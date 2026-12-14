@@ -1,0 +1,28 @@
+{
+  "name": "vragenwijzer-huwelijksdwang",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Statische, meertalige website over huwelijksdwang en uitbuiting, met een vragenwijzer voor professionals. Prototype van studenten van de minor Mensenhandel (Hogeschool Rotterdam).",
+  "license": "UNLICENSED",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "serve": "node scripts/serve.js",
+    "test": "node --test \"tests/unit/*.test.js\"",
+    "test:e2e": "playwright test",
+    "check": "node scripts/build.js && node --test \"tests/unit/*.test.js\" && playwright test",
+    "punten": "node scripts/punten.js",
+    "fonts": "node scripts/fonts.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@fontsource/barlow": "5.3.1",
+    "@fontsource/noto-naskh-arabic": "5.3.1",
+    "@fontsource/roboto-condensed": "5.3.1",
+    "@fontsource/vazirmatn": "5.3.1",
+    "@playwright/test": "1.66.0",
+    "docx": "9.16.2"
+  }
+}

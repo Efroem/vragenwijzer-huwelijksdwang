@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 400" width="480" height="400" aria-hidden="true" focusable="false">
+  <!-- Eigen abstracte illustratie: een deur die opengaat, twee ringen waarvan er een open is, en een pad naar buiten. -->
+  <circle cx="300" cy="190" r="160" fill="#9DCCDB" opacity="0.45"/>
+  <circle cx="120" cy="300" r="70" fill="#F3F7F9"/>
+  <!-- deuropening -->
+  <path d="M250 340V150a60 60 0 0 1 120 0v190z" fill="#361850"/>
+  <!-- licht door de deur -->
+  <path d="M262 340V156a48 48 0 0 1 96 0v184z" fill="#FDF8F0"/>
+  <!-- deur op een kier -->
+  <path d="M262 340V150l60-22v232z" fill="#1A6389"/>
+  <circle cx="308" cy="250" r="5" fill="#FDF8F0"/>
+  <!-- pad naar buiten -->
+  <path d="M310 360h-50l-70 30h150z" fill="#906823" opacity="0.85"/>
+  <!-- twee ringen: de ene gesloten, de andere open -->
+  <circle cx="110" cy="170" r="42" fill="none" stroke="#906823" stroke-width="12"/>
+  <path d="M176 150a42 42 0 1 1-50 52" fill="none" stroke="#1A6389" stroke-width="12" stroke-linecap="round"/>
+  <!-- kleine accenten -->
+  <circle cx="420" cy="90" r="10" fill="#906823"/>
+  <circle cx="60" cy="80" r="6" fill="#361850"/>
+  <rect x="400" y="300" width="40" height="8" fill="#361850"/>
+  <rect x="410" y="316" width="30" height="8" fill="#1A6389"/>
+</svg>

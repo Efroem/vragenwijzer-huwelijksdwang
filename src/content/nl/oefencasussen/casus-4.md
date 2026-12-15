@@ -1,0 +1,68 @@
+---
+titel: "Casus 4: een leerling is bang voor de zomerreis"
+samenvatting: Een leerling van 16 vertelt haar mentor dat ze bang is voor een lange reis naar familie in het buitenland. Thuis wordt gezegd dat ze daar gaat trouwen.
+volgorde: 4
+beschrijving: Oefencasus over een minderjarige met een dreigend huwelijk en een reis naar het buitenland.
+---
+
+::: blok blok--let
+Deze casus is verzonnen. Hij is gebaseerd op patronen uit onderzoek en praktijk, niet op een echte persoon.
+:::
+
+## De situatie
+
+Je bent mentor op een middelbare school. Een leerling van 16 blijft na de les achter. Ze vertelt dat ze in de zomervakantie met haar ouders voor lange tijd naar familie in het buitenland gaat. Thuis wordt gezegd dat ze daar gaat trouwen met een man die ze niet kent. Ze is niet getrouwd, ook niet religieus.
+
+Ze wil niet trouwen. Ze is bang voor wat er gebeurt als ze weigert. Niemand heeft haar bedreigd of geslagen. De reis begint over drie weken; ze weet niet zeker of dat niet eerder wordt. Of ze vandaag veilig naar huis kan, weet je niet.
+
+Sinds er over het huwelijk wordt gepraat, moet ze ’s avonds haar telefoon inleveren. Haar ouders kijken mee met wie ze appt. Ze gaat wel alleen naar school en naar haar sportclub, en ze heeft vriendinnen op school. Haar paspoort ligt thuis; ze kan erbij. Er is geen geweld.
+
+Thuis helpt ze mee in het huishouden, zoals veel jongeren. Ze hoeft niet te werken voor haar ouders of de familie. Volgens haar is er geen geld betaald of beloofd, en gaat het haar ouders niet om geld of aanzien. Of ze een bijbaantje heeft, weet je niet.
+
+Ze heeft nog nooit hulp gezocht. Ze wil niet dat je haar ouders belt: ze is bang voor wat er gebeurt als zij horen dat ze hulp heeft gevraagd.
+
+## Oefen met de vragenwijzer
+
+Doorloop de [vragenwijzer](pagina:vragenwijzer). Kies bij het werkveld "Onderwijs en jeugdhulp". Na de vraag over de leeftijd zie je eerst wat er anders is bij jongeren onder de 18. Kies daarna "Toch de vragen doorlopen". Wat is de uitkomst? Wat zou je doen?
+
++++ Bekijk de uitwerking
+
+### Verwachte uitkomst
+
+- **Noodblok:** omdat je niet weet of er nu gevaar is, zie je het noodblok, bij de eerste vragen en bovenaan de uitkomst. Na de vraag over de leeftijd zie je de uitleg voor jongeren onder de 18.
+- **Deel A:** sterke aanwijzingen voor (dreigende) huwelijksdwang.
+- **Deel B:** geen duidelijke aanwijzingen voor uitbuiting.
+- **Daarnaast:** de uitleg over reizen naar het buitenland en de route voor minderjarigen.
+
+### De antwoorden
+
+- **Vooraf:** **weet ik (nog) niet** bij acuut gevaar; werkveld onderwijs en jeugdhulp; jonger dan 18.
+- **Deel A:** nog niet getrouwd. **Ja** bij A1 (onder druk gezet om te trouwen), A2 (bang voor wat er gebeurt bij weigeren), A5 (reis naar het buitenland met kans op een huwelijk) en A6 (jonger dan 18). Nee bij A3 en A4.
+- **Werk en diensten:** nee bij W1 tot en met W4.
+- **Controle:** **ja** bij C3 (telefoon). Nee bij de andere vragen.
+- **Afhankelijkheid:** **weet ik (nog) niet** bij D2 (eigen inkomen). Nee bij de andere vragen.
+- **Voordeel:** nee bij V1, V2 en V3.
+- **Weggaan:** **ja** bij G1 (bang voor wat er gebeurt als ze hulp zoekt). Nee bij G2.
+
+### Waarom deze uitkomst?
+
+- **Noodblok:** bij acuut gevaar gaat veiligheid voor alles; dan bel je 112 ([Bakker & Storms, 2020](bron:bakker-storms-2020)). Je weet niet of ze veilig is, en de reis komt dichterbij. "Weet ik (nog) niet" telt nooit als "nee". Daarom toont de vragenwijzer het noodblok.
+- **Deel A is sterk:** ze wordt onder druk gezet, is bang om te weigeren, er is een reis met kans op een huwelijk en ze is 16. In Nederland moeten beide partners minstens 18 jaar zijn om te trouwen ([Rijksoverheid, z.d.](bron:rijksoverheid-huwelijksdwang)). Een religieus of traditioneel huwelijk met een minderjarige is een kindhuwelijk ([LKHA, 2022](bron:lkha-2022)).
+- **Deel B is "geen duidelijke aanwijzingen"**, omdat er geen werk of diensten zijn en niemand er voordeel van heeft. Bij minderjarigen hoeft er voor mensenhandel geen dwangmiddel te zijn, maar wel een oogmerk van uitbuiting ([*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 1](bron:wvsr)). Daar zijn hier geen aanwijzingen voor.
+- **Toch is dit ernstig.** Iemand dwingen tot een huwelijk is strafbaar ([*Wetboek van Strafrecht*, 1881, Artikel 284](bron:wvsr)). Wie iemand opzettelijk naar het buitenland lokt om haar daar tot een huwelijk te dwingen, is ook strafbaar ([*Wetboek van Strafrecht*, 1881, Artikel 285c](bron:wvsr)).
+
+### Kreeg je een andere uitkomst?
+
+Koos je bij V2 of V3 "weet ik (nog) niet"? Dan wordt deel B "mogelijk uitbuiting". Er is dan bij twee onderdelen nog iets onbekend, en een van die twee is voordeel. Dat is ook een goede uitkomst: vraag dan door. Wat je moet doen, blijft hetzelfde.
+
+### Wat doe je?
+
+- **Is er nu gevaar? Bel 112.**
+- Volg de meldcode en vraag advies aan Veilig Thuis of het LKHA. Dat kan ook bij twijfel ([LKHA, z.d.-a](bron:lkha-zd-a)). In het onderwijs is de meldcode verplicht ([Rijksoverheid, 2025](bron:rijksoverheid-meldcode)).
+- Spreek haar ouders niet aan zonder advies van een deskundige. Bij minderjarigen volgt een gesprek met de ouders pas in stap 5 van de meldcode, na een inschatting van de risico's ([Bakker & Storms, 2020](bron:bakker-storms-2020)).
+- Vertel haar dat ze zelf de Kindertelefoon kan bellen of chatten.
+- Is ze al vertrokken? Neem dan ook contact op met het LKHA en Nederland Wereldwijd ([Nederland Wereldwijd, z.d.](bron:nederland-wereldwijd-zd)).
+
+Lees meer in [Wat is anders bij minderjarigen?](pagina:kennisbank/minderjarigen) en [Wat is achterlating?](pagina:kennisbank/achterlating).
+
++++

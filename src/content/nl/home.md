@@ -28,6 +28,19 @@ beschrijving: Informatie en hulp bij huwelijksdwang en uitbuiting, met een vrage
   Zijn er aanwijzingen voor huwelijksdwang en uitbuiting? Een hulpmiddel voor het gesprek, geen juridisch oordeel.
 :::
 
+## Meer weten?
+
+::: kaarten kaarten--drie
+- [Wat is huwelijksdwang?](pagina:kennisbank/wat-is-huwelijksdwang)
+  En wat is het verschil met een gearrangeerd huwelijk?
+- [Wanneer is een gedwongen huwelijk mensenhandel?](pagina:kennisbank/wanneer-mensenhandel)
+  Niet elk gedwongen huwelijk is mensenhandel. Het gaat om uitbuiting.
+- [Welke signalen kun je zien?](pagina:kennisbank/signalen)
+  Er is niet één signaal. Let op de combinatie.
+:::
+
+[Alle onderwerpen in de kennisbank](pagina:kennisbank)
+
 ## Veilig deze site gebruiken
 
 Deze site slaat niets op en gebruikt geen cookies. Moet je snel weg? Klik op **Website sluiten** of druk twee keer op Esc. [Lees meer over veilig gebruiken](pagina:veilig).

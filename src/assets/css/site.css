@@ -362,6 +362,38 @@ strong, b { font-weight: 600; }
 .hw__kaart.is-bovenaan .org { border-block-start-color: var(--kleur-goud); }
 
 /* Uitklappen */
+/* ---------- Kennisbank (3/30/300) ---------- */
+.kb-lijst { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--ruimte-2); margin-block: var(--ruimte-3); }
+@media (min-width: 64em) { .kb-lijst { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.kb-item { border: 1px solid var(--kleur-rand); border-block-start: 4px solid var(--kleur-blauw); padding: var(--ruimte-2) var(--ruimte-3); background: #fff; }
+@media (max-width: 39.99em) { .kb-item { padding-inline: var(--ruimte-2); } }
+.kb-item__vraag { font-size: 1.375rem; margin-block: .25rem .5rem; }
+.kb-item__vraag a { text-decoration-thickness: 1px; }
+.kb-item__kern { margin-block: 0 .5rem; }
+.kb-item__punten { padding-inline-start: 1.25rem; margin-block: 0 .75rem; }
+.kb-item__meer { margin: 0; font-weight: 600; }
+.kb-item[hidden] { display: none; }
+.kb-zoek { margin-block: var(--ruimte-3) 0; padding: var(--ruimte-2) var(--ruimte-3); background: var(--kleur-tab); border: 1px solid var(--kleur-rand); }
+.kb-zoek[hidden] { display: none; }
+.kb-zoek__label { display: block; font-weight: 600; font-size: 1.125rem; }
+.kb-zoek__hulp { margin-block: .25rem .5rem; font-size: .9375rem; }
+.kb-zoek__veld { display: block; inline-size: 100%; max-inline-size: 32rem; font: inherit; padding: .5rem .75rem; border: 2px solid var(--kleur-tekst); border-radius: 0; background: #fff; color: var(--kleur-tekst); }
+.kb-zoek__status { margin-block: .5rem 0; min-block-size: 1.75rem; font-weight: 600; }
+.kb-zoek__status:empty { min-block-size: 0; margin: 0; }
+.kb-kort { background: var(--kleur-tab); border-inline-start: 4px solid var(--kleur-blauw); padding: var(--ruimte-2) var(--ruimte-3); margin-block: var(--ruimte-3); }
+.kb-kort h2 { font-size: 1.375rem; margin-block: 0 .5rem; }
+.kb-kort ul { margin: 0; padding-inline-start: 1.25rem; }
+details.kb-lang > summary { font-size: 1.125rem; }
+.kb-nav ul { list-style: none; padding: 0; margin-block: var(--ruimte-4) 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: .5rem; }
+.kb-nav a { display: block; padding: .5rem 0; font-weight: 600; }
+.kb-nav__label { display: block; font-weight: 400; color: var(--kleur-grijs); font-size: .9375rem; }
+.casuslijst { list-style: none; padding: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--ruimte-2); margin-block: var(--ruimte-3); }
+@media (min-width: 64em) { .casuslijst { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.casuslijst__item { margin: 0; border: 1px solid var(--kleur-rand); border-block-start: 4px solid var(--kleur-goud); padding: var(--ruimte-2) var(--ruimte-3); background: #fff; }
+.casuslijst__titel { font-size: 1.375rem; margin-block: .25rem .5rem; }
+.label { display: inline-block; margin: 0 0 .5rem; padding: .05rem .5rem; font-size: .875rem; font-weight: 600; border: 1px solid; }
+.label--test { color: #6b4d1a; background: #fdf3e1; border-color: var(--kleur-goud); }
+
 details.uitklap { border: 1px solid var(--kleur-rand); margin-block: var(--ruimte-2); background: #fff; }
 details.uitklap > summary {
   cursor: pointer; padding: .75rem 1rem; font-weight: 600; color: var(--kleur-blauw); list-style: none;

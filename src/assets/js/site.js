@@ -4,6 +4,7 @@
  * - Menu op kleine schermen
  * - Voorlezen met een lokale stem (geen tekst naar een server)
  * - Hulpwijzer: hulp in passende volgorde, zonder score
+ * - Kennisbank: zoeken in de onderwerpen (alleen in de pagina zelf)
  * Er wordt niets opgeslagen: geen cookies, localStorage of sessionStorage.
  */
 (function () {
@@ -170,6 +171,38 @@
       form.addEventListener('reset', function () { window.setTimeout(sorteer, 0); });
       sorteer();
     })(hulpwijzers[h]);
+  }
+
+  /* ---------- Kennisbank: zoeken in de onderwerpen ---------- */
+  var kbZoek = doc.querySelector('[data-kb-zoek]');
+  var kbItems = doc.querySelectorAll('[data-kb-item]');
+  if (kbZoek && kbItems.length) {
+    var kbVeld = kbZoek.querySelector('input');
+    var kbStatus = kbZoek.querySelector('[data-kb-zoekstatus]');
+    var plat = function (s) {
+      s = String(s || '').toLowerCase();
+      if (s.normalize) s = s.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+      return s;
+    };
+    var filter = function () {
+      var woorden = plat(kbVeld.value).split(/[^0-9a-z\u00c0-\uffff'-]+/).filter(function (w) { return w; });
+      var aantal = 0;
+      for (var q = 0; q < kbItems.length; q++) {
+        var tekst = ' ' + (kbItems[q].getAttribute('data-zoektekst') || '') + ' ';
+        var past = true;
+        for (var r = 0; r < woorden.length && past; r++) past = tekst.indexOf(woorden[r]) !== -1;
+        kbItems[q].hidden = !past;
+        if (past) aantal++;
+      }
+      if (!woorden.length) kbStatus.textContent = '';
+      else if (aantal === 0) kbStatus.textContent = kbZoek.getAttribute('data-tekst-geen');
+      else if (aantal === 1) kbStatus.textContent = kbZoek.getAttribute('data-tekst-een');
+      else kbStatus.textContent = kbZoek.getAttribute('data-tekst-meer').replace('{n}', String(aantal));
+    };
+    kbVeld.addEventListener('input', filter);
+    kbVeld.addEventListener('search', filter);
+    kbZoek.hidden = false;
+    if (kbVeld.value) filter();
   }
 
   /* ---------- Print: uitklapblokken openen ---------- */

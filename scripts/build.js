@@ -23,7 +23,7 @@ const data = {
 };
 const { componenten } = require('../src/templates/componenten');
 const layout = require('../src/templates/layout');
-const { relatief, kiesTaal } = require('../src/templates/helpers');
+const { relatief, kiesTaal, escapeHtml } = require('../src/templates/helpers');
 const { bronnenAlsHtml } = require('./lib/bronnen');
 
 const LETTERTYPE = { nl: 'latin', en: 'latin', tr: 'latin-ext', ar: 'arabic', fa: 'farsi' };
@@ -133,6 +133,14 @@ function maakCtx(taal, pagina, uitMap, slug, meta) {
       return true;
     },
     paginaUrl: (id, tl = taal, s) => relatief(uitMap, padVan(id, tl, s)),
+    /** Onderdelen van een collectie (kennisbank, oefencasussen), gesorteerd op "volgorde". */
+    collectie: (id = pagina.id, tl = taal) => {
+      const item = inventaris[tl] && inventaris[tl][id];
+      if (!item || !item.collectie) return [];
+      return Object.entries(item.collectie)
+        .map(([s, sub]) => ({ slug: s, meta: sub.meta, body: sub.body, url: relatief(uitMap, padVan(id, tl, s)) }))
+        .sort((a, b) => (Number(a.meta.volgorde) || 999) - (Number(b.meta.volgorde) || 999) || a.slug.localeCompare(b.slug));
+    },
     taalWisselUrl: (tl) => {
       if (ctx.bestaat(pagina.id, tl, slug)) return relatief(uitMap, padVan(pagina.id, tl, slug));
       if (ctx.bestaat(pagina.id, tl)) return relatief(uitMap, padVan(pagina.id, tl));
@@ -177,6 +185,36 @@ function maakCtx(taal, pagina, uitMap, slug, meta) {
   return ctx;
 }
 
+/**
+ * Kennisbank volgens de 3/30/300-regel:
+ *   laag 1: de kop (een vraag) en de kernzin (vet), in de paginakop;
+ *   laag 2: 3 tot 5 korte punten ("laag2" in de kopgegevens);
+ *   laag 3: de volledige tekst (de rest van het bestand), standaard ingeklapt.
+ */
+function kennisbankOnderwerp(ctx, item, slug) {
+  const { ui, meta } = ctx;
+  const plek = `${ctx.taal}/kennisbank/${slug}`;
+  const punten = Array.isArray(meta.laag2) ? meta.laag2 : [];
+  if (!meta.kernzin) fouten.push(`${plek}: kernzin ontbreekt`);
+  if (punten.length < 3 || punten.length > 5) fouten.push(`${plek}: laag2 moet 3 tot 5 punten hebben (nu ${punten.length})`);
+  if (meta.kernzin) meta.intro = `**${meta.kernzin}**`;
+  const delen = [];
+  delen.push(`<section class="kb-kort" aria-labelledby="kb-kort-kop">\n<h2 id="kb-kort-kop">${escapeHtml(ui.inHetKort)}</h2>\n<ul>${punten.map((z) => `<li>${ctx.inline(z)}</li>`).join('')}</ul>\n</section>`);
+  if (item.body && item.body.trim()) {
+    delen.push(`<details class="uitklap kb-lang">\n<summary>${escapeHtml(ui.leesVolledig)}</summary>\n<div class="uitklap__inhoud">\n${md.render(item.body, ctx.md)}\n</div>\n</details>`);
+  }
+  const alle = ctx.collectie('kennisbank');
+  const i = alle.findIndex((o) => o.slug === slug);
+  const vorige = alle[i - 1];
+  const volgende = alle[i + 1];
+  const nav = [];
+  if (vorige) nav.push(`<li class="kb-nav__vorige"><a href="${vorige.url}"><span class="kb-nav__label">${escapeHtml(ui.vorigOnderwerp)}</span> ${escapeHtml(vorige.meta.titel)}</a></li>`);
+  if (volgende) nav.push(`<li class="kb-nav__volgende"><a href="${volgende.url}"><span class="kb-nav__label">${escapeHtml(ui.volgendOnderwerp)}</span> ${escapeHtml(volgende.meta.titel)}</a></li>`);
+  nav.push(`<li class="kb-nav__alle"><a href="${ctx.paginaUrl('kennisbank')}">${escapeHtml(ui.alleOnderwerpen)}</a></li>`);
+  delen.push(`<nav class="kb-nav" aria-label="${escapeHtml(ui.kennisbank)}"><ul>${nav.join('')}</ul></nav>`);
+  return delen.join('\n');
+}
+
 function renderPagina(taal, pagina, item, uitPad, slug) {
   const uitMap = uitPad.replace(/index\.html$/, '');
   const meta = Object.assign({}, item.meta);
@@ -190,6 +228,8 @@ function renderPagina(taal, pagina, item, uitPad, slug) {
       .map((tl) => `<li><a href="${ctx.paginaUrl(pagina.id, tl)}" lang="${tl}" hreflang="${tl}">${config.talen[tl].naam}</a></li>`)
       .join('');
     inhoud = `<p>${ui.nietVertaald}</p><p>${ui.nietVertaaldKies}</p><ul>${links}</ul>`;
+  } else if (slug && pagina.collectie === 'kennisbank') {
+    inhoud = kennisbankOnderwerp(ctx, item, slug);
   } else {
     inhoud = md.render(item.body, ctx.md);
   }

@@ -14,6 +14,24 @@ function extLink(href, tekst, ctx, extraClass = '') {
   return `<a class="extern${extraClass ? ' ' + extraClass : ''}" href="${escapeHtml(href)}" rel="noopener noreferrer">${tekst}<span class="sr-only"> ${escapeHtml(ctx.ui.extern)}</span></a>`;
 }
 
+/**
+ * Zoektekst voor het zoekveld van de kennisbank: alle woorden van een onderwerp (laag 1, 2 en 3),
+ * zonder opmaak, bronverwijzingen en accenten, elk woord één keer. Werkt offline: de tekst staat in de pagina.
+ */
+function zoektekst(o) {
+  const delen = [o.meta.titel, o.meta.kort, o.meta.kernzin, ...(o.meta.laag2 || []), o.body || ''].join(' ');
+  const plat = delen
+    .replace(/\(\[[^\]]*\]\(bron:[^)]*\)(?:;\s*\[[^\]]*\]\(bron:[^)]*\))*\)/g, ' ') // (Auteur, jaar)
+    .replace(/\[\[[^\]]*\]\]/g, ' ') // [[component]]
+    .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1') // [tekst](link) → tekst
+    .replace(/\[(AANVULLEN|CONTROLEREN)[^\]]*\]/g, ' ')
+    .replace(/\{#[\w-]+\}/g, ' ')
+    .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase();
+  const woorden = plat.match(/[\p{L}\p{N}]+(?:[-'][\p{L}\p{N}]+)*/gu) || [];
+  return Array.from(new Set(woorden)).join(' ');
+}
+
 function orgPerId(ctx, id) {
   const org = ctx.data.organisaties.find((o) => o.id === id);
   if (!org) throw new Error(`Onbekende organisatie: ${id}`);
@@ -232,6 +250,39 @@ ${v.waarom ? `<p class="vl-waarom"><strong>${escapeHtml(t(vw.ui.waarom))}</stron
     const v = ctx.data.vragenwijzer.vervolg;
     const t = (x) => kiesTaal(x, ctx.taal);
     return `<ol class="meldcode">${v.meldcodeStappen.map((s) => `<li>${ctx.inline(t(s))}</li>`).join('')}</ol>`;
+  },
+
+  /** [[zoekveld-kennisbank]]: zoeken in de onderwerpen. Verborgen zonder JavaScript; het zoeken gebeurt in de browser. */
+  'zoekveld-kennisbank'(args, ctx) {
+    const u = ctx.ui;
+    return `<div class="kb-zoek" data-kb-zoek hidden data-tekst-een="${escapeHtml(u.kbZoekEen)}" data-tekst-meer="${escapeHtml(u.kbZoekMeer)}" data-tekst-geen="${escapeHtml(u.kbZoekGeen)}">
+<label class="kb-zoek__label" for="kb-zoekveld">${escapeHtml(u.kbZoekLabel)}</label>
+<p class="kb-zoek__hulp" id="kb-zoekhulp">${escapeHtml(u.kbZoekHulp)}</p>
+<input class="kb-zoek__veld" type="search" id="kb-zoekveld" aria-describedby="kb-zoekhulp" autocomplete="off" spellcheck="false">
+<p class="kb-zoek__status" role="status" data-kb-zoekstatus></p>
+</div>`;
+  },
+
+  /** [[onderwerpen]]: alle onderwerpen van de kennisbank met laag 1 en 2. */
+  onderwerpen: (args, ctx) => {
+    const items = ctx.collectie('kennisbank');
+    if (!items.length) return '';
+    return `<div class="kb-lijst">\n${items.map((o) => `<article class="kb-item" data-kb-item data-zoektekst="${escapeHtml(zoektekst(o))}">
+<h2 class="kb-item__vraag"><a href="${o.url}">${escapeHtml(o.meta.titel)}</a></h2>
+<p class="kb-item__kern"><strong>${ctx.inline(o.meta.kernzin || '')}</strong></p>
+<ul class="kb-item__punten">${(o.meta.laag2 || []).map((z) => `<li>${ctx.inline(z)}</li>`).join('')}</ul>
+<p class="kb-item__meer"><a href="${o.url}">${escapeHtml(ctx.ui.leesVolledig)}<span class="sr-only">: ${escapeHtml(o.meta.titel)}</span></a></p>
+</article>`).join('\n')}\n</div>`;
+  },
+
+  /** [[casussen]]: lijst van de oefencasussen; testcasussen krijgen een label. */
+  casussen: (args, ctx) => {
+    const items = ctx.collectie('oefencasussen');
+    if (!items.length) return '';
+    return `<ul class="casuslijst">\n${items.map((c) => `<li class="casuslijst__item">
+<h2 class="casuslijst__titel"><a href="${c.url}">${escapeHtml(c.meta.titel)}</a></h2>
+${c.meta.testcasus ? `<p class="label label--test">${escapeHtml(ctx.ui.testcasus)}</p>\n` : ''}<p>${ctx.inline(c.meta.samenvatting || '')}</p>
+</li>`).join('\n')}\n</ul>`;
   },
 
   /** De literatuurlijst in APA (uit src/data/bronnen.js). */

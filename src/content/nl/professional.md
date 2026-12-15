@@ -14,6 +14,10 @@ beschrijving: Vragenwijzer, gespreksvragen en vervolgstappen voor professionals 
   Acuut gevaar, de meldcode, advies vragen en mogelijke mensenhandel bespreken.
 - [Zo werkt de vragenwijzer](pagina:zo-werkt-het)
   De beslisregels in gewone taal en alle vragen op een rij, ook om te printen.
+- [Oefencasussen](pagina:oefencasussen)
+  Vijf verzonnen situaties om mee te oefenen, met uitwerking.
+- [Kennisbank](pagina:kennisbank)
+  Korte antwoorden op vragen over huwelijksdwang, uitbuiting en de wet, met de volledige uitleg en bronnen.
 :::
 
 ## Waarom dit hulpmiddel?

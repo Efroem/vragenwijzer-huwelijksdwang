@@ -41,7 +41,7 @@ test('Casus 1: sterke aanwijzingen huwelijksdwang, geen duidelijke aanwijzingen 
 });
 
 test('Casus 2 (testcasus): sterk en sterk', () => {
-  const u = beoordeel(antwoorden({ ...isJa('A1', 'A4', 'W1', 'W2', 'W5', 'W6', 'C4', 'D1', 'G1', 'V1') }), data);
+  const u = beoordeel(antwoorden({ ...isJa('A1', 'A4', 'W1', 'W2', 'W5', 'W6', 'C4', 'D1', 'D2', 'D4', 'G1', 'V1') }), data);
   assert.equal(u.deelA.uitkomst, 'sterk');
   assert.equal(u.deelB.uitkomst, 'sterk');
   assert.deepEqual(u.deelB.redenen, ['sterk']);
@@ -81,7 +81,7 @@ test('Casus 4: minderjarig, sterk huwelijksdwang, geen duidelijke aanwijzingen u
 });
 
 test('Casus 5: geen gedwongen huwelijk, wel sterke aanwijzingen uitbuiting, met melding', () => {
-  const casus5 = isJa('W2', 'W5', 'W6', 'C2', 'D1', 'G1', 'V1');
+  const casus5 = isJa('W2', 'W5', 'W6', 'C2', 'D1', 'D2', 'G1', 'V1');
   const u = beoordeel(antwoorden(casus5), data);
   assert.equal(u.deelA.uitkomst, 'geen');
   assert.equal(u.deelB.uitkomst, 'sterk');

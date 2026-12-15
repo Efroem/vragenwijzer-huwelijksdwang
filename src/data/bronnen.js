@@ -16,6 +16,10 @@
       apa: 'Apple. (z.d.). *Je Safari-geschiedenis, cache en cookies verwijderen op de iPhone*. Apple Support. Geraadpleegd op 14 december 2026, van https://support.apple.com/nl-nl/105082'
     },
     {
+      id: 'bago-2025',
+      apa: 'Bagó, Z. R., Hoff, S., & De Volder, E. (2025). *Comparative analysis of the legal and policy landscape on (trafficking for the exploitation of) forced marriage across Europe: How is forced marriage regulated, criminalised, and enforced, and when does it become human trafficking?* La Strada International; IMPACT. Geraadpleegd op 14 december 2026, van https://www.comensha.nl/media/ztgbj4my/3631-lsi_impact_the-legal-and-policy-landscape-on-trafficking-for-the-exploitation-of-forced-marriage-across-europe.pdf'
+    },
+    {
       id: 'bakker-2020',
       sorteer: 'Bakker 1',
       apa: 'Bakker, H. (2020, 8 juni). *Zes vragen over de meldcode bij eergerelateerd geweld*. Movisie. Geraadpleegd op 14 december 2026, van https://www.movisie.nl/artikel/zes-vragen-over-meldcode-eergerelateerd-geweld'
@@ -24,6 +28,14 @@
       id: 'bakker-storms-2020',
       sorteer: 'Bakker 2 Storms',
       apa: 'Bakker, H., & Storms, O. (2020). *De meldcode bij (vermoedens van) eergerelateerd geweld* [Factsheet]. Movisie. Geraadpleegd op 14 december 2026, van https://augeo.nl/-/media/Files/Factsheet-meldcode-bij-vermoedens-van-eergerelateerd-geweld-2020-movisie.ashx'
+    },
+    {
+      id: 'bouma-2020',
+      apa: 'Bouma, S., Berry, D., & Römkens, R. (2020). *Financiële (on)afhankelijkheid van vrouwen en partnergeweld: Wat is het verband?* [Literatuurstudie]. Atria. Geraadpleegd op 14 december 2026, van https://prod-cdn.atria.nl/wp-content/uploads/2021/02/05110322/Rapport_Financiele-onafhankelijkheid-en-partnergeweld.-Wat-is-het-verband-.pdf'
+    },
+    {
+      id: 'brottsbalk',
+      apa: '*Brottsbalk (1962:700)*. (1962, 21 december). Sveriges riksdag. Geraadpleegd op 14 december 2026, van https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/brottsbalk-1962700_sfs-1962-700/'
     },
     {
       id: 'comensha-zd-a',
@@ -39,6 +51,10 @@
       id: 'comensha-2025',
       sorteer: 'CoMensha 2025',
       apa: 'CoMensha. (2025, 27 mei). *Samen tegen uitbuiting van gedwongen huwelijken: Terugblik werkgroep*. Geraadpleegd op 14 december 2026, van https://www.comensha.nl/nieuws/samen-tegen-uitbuiting-van-gedwongen-huwelijken-terugblik-werkgroep/'
+    },
+    {
+      id: 'eerste-kamer-36835',
+      apa: 'Eerste Kamer der Staten-Generaal. (z.d.). *Implementatiewet herziene Europese richtlijn mensenhandel (36.835)*. Geraadpleegd op 14 december 2026, van https://www.eerstekamer.nl/wetsvoorstel/36835_implementatiewet_herziene'
     },
     {
       id: 'emm-2024',
@@ -75,8 +91,16 @@
       apa: 'Hoge Raad. (2020, 4 februari). *ECLI:NL:HR:2020:191*. Rechtspraak.nl. Geraadpleegd op 14 december 2026, van https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:HR:2020:191'
     },
     {
+      id: 'igvm-zd',
+      apa: 'Instituut voor de gelijkheid van vrouwen en mannen. (z.d.). *Wet- en regelgeving: Gedwongen huwelijken*. Geraadpleegd op 14 december 2026, van https://igvm-iefh.belgium.be/nl/themas/geweld/gedwongen-huwelijken/wet-en-regelgeving'
+    },
+    {
       id: 'kst-36835-3',
       apa: '*Kamerstukken II, 36835, nr. 3*. (2025, 1 oktober). Overheid.nl. Geraadpleegd op 14 december 2026, van https://zoek.officielebekendmakingen.nl/kst-36835-3.html'
+    },
+    {
+      id: 'kst-36835-30',
+      apa: '*Kamerstukken II, 36835, nr. 30*. (2026, 5 oktober). Overheid.nl. Geraadpleegd op 14 december 2026, van https://zoek.officielebekendmakingen.nl/kst-36835-30.html'
     },
     {
       id: 'kst-36835-4',
@@ -114,13 +138,17 @@
       apa: 'Raad voor de Kinderbescherming. (z.d.). *Huwelijksdwang*. Geraadpleegd op 14 december 2026, van https://www.kinderbescherming.nl/themas/h/huwelijksdwang'
     },
     {
+      id: 'rb-amsterdam-2022',
+      apa: 'Rechtbank Amsterdam. (2022, 29 juni). *ECLI:NL:RBAMS:2022:3860*. Rechtspraak.nl. Geraadpleegd op 14 december 2026, van https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2022:3860'
+    },
+    {
       id: 'richtlijn-2024-1712',
       apa: '*Richtlijn (EU) 2024/1712 van het Europees Parlement en de Raad van 13 juni 2024 tot wijziging van Richtlijn 2011/36/EU inzake de voorkoming en bestrijding van mensenhandel en de bescherming van slachtoffers daarvan*. (2024, 13 juni). EUR-Lex. Geraadpleegd op 14 december 2026, van https://eur-lex.europa.eu/eli/dir/2024/1712/oj'
     },
     {
       id: 'rijksoverheid-huwelijksdwang',
       sorteer: 'Rijksoverheid 0000',
-      apa: 'Rijksoverheid. (z.d.). *Aanpak huwelijksdwang*. Geraadpleegd op 14 december 2026, van https://www.rijksoverheid.nl/themas/recht-veiligheid-en-defensie/huwelijksdwang/huwelijksdwang-voorkomen'
+      apa: 'Rijksoverheid. (z.d.). *Aanpak huwelijksdwang*. Geraadpleegd op 15 december 2026, van https://www.rijksoverheid.nl/themas/recht-veiligheid-en-defensie/huwelijksdwang/huwelijksdwang-voorkomen'
     },
     {
       id: 'rijksoverheid-meldcode',
@@ -136,8 +164,20 @@
       apa: '*Staatsblad 2026, 429*. (2026, 30 november). Overheid.nl. Geraadpleegd op 14 december 2026, van https://zoek.officielebekendmakingen.nl/stb-2026-429.html'
     },
     {
+      id: 'stgb',
+      apa: '*Strafgesetzbuch*. (1871, 15 mei). Gesetze im Internet. Geraadpleegd op 14 december 2026, van https://www.gesetze-im-internet.de/stgb/'
+    },
+    {
+      id: 'unodc-2020',
+      apa: 'United Nations Office on Drugs and Crime. (2020). *Interlinkages between trafficking in persons and marriage* [Issue paper]. Geraadpleegd op 14 december 2026, van https://www.unodc.org/documents/human-trafficking/2020/UNODC_Interlinkages_Trafficking_in_Persons_and_Marriage.pdf'
+    },
+    {
       id: 'van-breevoort-2026',
       apa: 'Van Breevoort, D., Luu, N., Kawous, R., & Van den Elsen, I. (2026). *Niet geteld, is niet gezien? Professionals & gemeenschappen aan het woord; over omvang en meespelende factoren bij schadelijke praktijken*. Pharos. Geraadpleegd op 14 december 2026, van https://www.pharos.nl/wp-content/uploads/2026/04/Onderzoeksrapport-schadelijke-praktijken.pdf'
+    },
+    {
+      id: 'verdrag-istanbul',
+      apa: '*Verdrag van de Raad van Europa inzake het voorkomen en bestrijden van geweld tegen vrouwen en huiselijk geweld*. (2011, 11 mei). Overheid.nl. Geraadpleegd op 14 december 2026, van https://wetten.overheid.nl/BWBV0006074'
     },
     {
       id: 'wvsr',

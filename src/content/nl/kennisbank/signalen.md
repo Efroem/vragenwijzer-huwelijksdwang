@@ -2,7 +2,7 @@
 titel: Welke signalen kun je zien?
 kort: Signalen
 volgorde: 8
-kernzin: Er is niet één signaal dat bewijst dat er iets mis is; let op de combinatie van wat iemand zegt, doet en meemaakt, en op veranderingen.
+kernzin: Eén signaal zegt niet altijd iets. Let op de combinatie van wat iemand zegt, doet en meemaakt, en op veranderingen.
 laag2:
   - "Signalen van huwelijksdwang: bang zijn voor een reis of vakantie, lang wegblijven van school of werk, vertellen dat de familie een huwelijk regelt."
   - "Signalen van controle: een ander heeft het paspoort, het geld of de telefoon. Iemand mag niet alleen naar buiten."
@@ -16,11 +16,11 @@ beschrijving: Signalen van (dreigende) huwelijksdwang, achterlating en uitbuitin
 
 Er is niet één kenmerk in uiterlijk, gedrag of ontwikkeling waaraan je huwelijksdwang of achterlating herkent. Elke situatie is anders. Let daarom vooral op veranderingen in het gedrag van iemand ([LKHA, z.d.-a](bron:lkha-zd-a)). Ook in een werkgroep van CoMensha kwam naar voren dat er geen "harde" specifieke signalen zijn. Opvallende veranderingen, bijvoorbeeld in gedrag, houding, kleding of schoolkeuze, kunnen wel belangrijke aanwijzingen zijn ([CoMensha, 2025](bron:comensha-2025)).
 
-Voor de buitenwereld is huwelijksdwang meestal niet zichtbaar ([LKHA, 2022](bron:lkha-2022)). Signalen herkennen op tijd is belangrijk: als iemand eenmaal getrouwd is, is dat heel moeilijk terug te draaien ([LKHA, 2022](bron:lkha-2022)).
+Voor de buitenwereld is huwelijksdwang meestal niet zichtbaar ([LKHA, 2022](bron:lkha-2022)). Signalen op tijd herkennen is belangrijk: als iemand eenmaal getrouwd is, is dat heel moeilijk terug te draaien ([LKHA, 2022](bron:lkha-2022)).
 
 ## Signalen van (dreigende) huwelijksdwang of achterlating
 
-Het LKHA en CoMensha noemen onder meer deze signalen ([LKHA, z.d.-a](bron:lkha-zd-a); [LKHA, 2022](bron:lkha-2022); [CoMensha, 2025](bron:comensha-2025)):
+Het LKHA en CoMensha noemen onder meer deze signalen ([CoMensha, 2025](bron:comensha-2025); [LKHA, z.d.-a](bron:lkha-zd-a), [2022](bron:lkha-2022)):
 
 - **Gedrag:** iemand trekt zich terug of sluit zich af voor contact met anderen, is bang, boos of agressief, eet slecht, verwondt zichzelf of loopt weg van huis.
 - **School of werk:** (langdurige) afwezigheid zonder verklaring.

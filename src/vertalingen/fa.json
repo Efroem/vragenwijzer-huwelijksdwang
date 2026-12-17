@@ -90,16 +90,16 @@
       "vertaling": "24 ساعت شبانه‌روز، 7 روز هفته. از هلند و اتحادیه اروپا هزینه تماس محلی را می‌پردازی. می‌توانی به سفارتی در نزدیکی خودت هم زنگ بزنی؛ آن‌ها تو را وصل می‌کنند."
     },
     "[nederland-wereldwijd].contact[+31 85 773 7400].toelichting": {
-      "nl": "Alleen voor berichten, niet om te bellen. Stuur geen BSN of kopie van je paspoort.",
-      "vertaling": "فقط برای پیام، نه برای تماس. شماره BSN یا کپی پاسپورتت را نفرست."
+      "nl": "Alleen voor berichten, niet om te bellen. Stuur geen burgerservicenummer (BSN) of kopie van je paspoort.",
+      "vertaling": "فقط برای پیام، نه برای تماس. شماره شهروندی (burgerservicenummer، BSN) یا کپی پاسپورتت را نفرست."
     },
     "[comensha].kort": {
       "nl": "Landelijk coördinatiecentrum tegen mensenhandel",
       "vertaling": "مرکز هماهنگی ملی مبارزه با قاچاق انسان"
     },
     "[comensha].wat": {
-      "nl": "Landelijk coördinatiecentrum tegen mensenhandel. CoMensha regelt samen met de zorgcoördinatoren in de regio de eerste opvang en hulp voor (vermoedelijke) slachtoffers en registreert hen.",
-      "vertaling": "مرکز هماهنگی ملی مبارزه با قاچاق انسان. CoMensha همراه با هماهنگ‌کنندگان مراقبت در منطقه، پذیرش اولیه و کمک برای قربانیان (احتمالی) را ترتیب می‌دهد و آن‌ها را ثبت می‌کند."
+      "nl": "Landelijk coördinatiecentrum tegen mensenhandel. CoMensha regelt hulp en een veilige plek voor (vermoedelijke) slachtoffers. Dat doet CoMensha samen met de zorgcoördinatoren in de regio. CoMensha registreert ook de slachtoffers.",
+      "vertaling": "مرکز هماهنگی ملی مبارزه با قاچاق انسان. CoMensha برای قربانیان (احتمالی) کمک و یک جای امن ترتیب می‌دهد. این کار را همراه با هماهنگ‌کنندگان مراقبت در منطقه انجام می‌دهد. CoMensha قربانیان را هم ثبت می‌کند."
     },
     "[comensha].voorWie": {
       "nl": "Voor professionals die een (vermoedelijk) slachtoffer willen aanmelden, en voor iedereen met vragen of vermoedens over mensenhandel.",
@@ -118,8 +118,8 @@
       "vertaling": "برای زنانی که در ازدواج یا در خانه گیر افتاده‌اند"
     },
     "[femmes-for-freedom].wat": {
-      "nl": "Komt op voor de rechten van biculturele meisjes en vrouwen. De hulppagina gaat over huwelijksdwang, gedwongen achterlating, huwelijkse gevangenschap, thuis opgesloten zijn en polygamie. Femmes for Freedom geeft ook trainingen.",
-      "vertaling": "از حقوق دختران و زنان دوفرهنگی دفاع می‌کند. صفحه کمک آن درباره ازدواج اجباری، رها شدن اجباری در خارج از کشور، اسارت در ازدواج، زندانی بودن در خانه و چندهمسری است. Femmes for Freedom آموزش هم می‌دهد."
+      "nl": "Komt op voor de rechten van meisjes en vrouwen die met twee culturen opgroeien (biculturele meisjes en vrouwen). De hulppagina gaat over huwelijksdwang, gedwongen achterlating, niet mogen scheiden (huwelijkse gevangenschap), thuis opgesloten zijn en polygamie (meer dan één partner). Femmes for Freedom geeft ook trainingen.",
+      "vertaling": "از حقوق دختران و زنانی دفاع می‌کند که با دو فرهنگ بزرگ می‌شوند (دختران و زنان دوفرهنگی). صفحه کمک آن درباره ازدواج اجباری، رها شدن اجباری در خارج از کشور، اجازه نداشتن به طلاق (اسارت در ازدواج)، زندانی بودن در خانه و چندهمسری (داشتن بیش از یک همسر) است. Femmes for Freedom آموزش هم می‌دهد."
     },
     "[femmes-for-freedom].contact[070 362 6506].toelichting": {
       "nl": "Voor een afspraak op kantoor of een telefonische afspraak.",
@@ -400,7 +400,7 @@
       "vertaling": "چه می‌بینی یا می‌شنوی؟ آنچه می‌خواند را انتخاب کن."
     },
     "zorgen.vragen[zie].opties[trouwen].label": {
-      "nl": "De persoon moet trouwen, of is getrouwd met iemand die zij of hij niet zelf koos.",
+      "nl": "De persoon moet trouwen, of is getrouwd met iemand die hij of zij niet zelf koos.",
       "vertaling": "این شخص باید ازدواج کند یا با کسی ازدواج کرده که خودش انتخاب نکرده است."
     },
     "zorgen.vragen[zie].opties[vast].label": {
@@ -416,7 +416,7 @@
       "vertaling": "این شخص باید برای همسر یا خانواده زیاد کار کند و در برابر آن چیزی نمی‌گیرد."
     },
     "zorgen.vragen[zie].opties[bang].label": {
-      "nl": "De persoon is bang voor wat er gebeurt bij nee zeggen of weggaan.",
+      "nl": "De persoon is bang voor wat er gebeurt als hij of zij nee zegt of weggaat.",
       "vertaling": "این شخص می‌ترسد اگر نه بگوید یا برود چه اتفاقی بیفتد."
     },
     "zorgen.vragen[zie].opties[buitenland].label": {

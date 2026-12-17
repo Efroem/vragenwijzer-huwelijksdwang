@@ -2,7 +2,7 @@
 titel: Wat is huwelijksdwang, en wat is het verschil met een gearrangeerd huwelijk?
 kort: Wat is huwelijksdwang?
 volgorde: 1
-kernzin: Bij huwelijksdwang kan iemand niet vrij kiezen of en met wie hij of zij trouwt; bij een gearrangeerd huwelijk helpt de familie wel, maar kan iemand veilig nee zeggen.
+kernzin: Bij huwelijksdwang kan iemand niet vrij kiezen of en met wie hij of zij trouwt. Bij een gearrangeerd huwelijk helpt de familie wel, maar kan iemand veilig nee zeggen.
 laag2:
   - De druk komt vaak van ouders, familie of de gemeenschap. Het kan vrouwen en mannen overkomen.
   - Druk is niet altijd geweld. Ook schuldgevoel, de eer van de familie of de angst om je familie te verliezen kunnen iemand dwingen.
@@ -30,7 +30,7 @@ Voor de buitenwereld is huwelijksdwang meestal niet zichtbaar. Uit angst, schaam
 
 ## Huwelijksdwang ontwikkelt zich vaak geleidelijk
 
-Een situatie kan beginnen met aandringen of overtuigen en daarna overgaan in dreigementen of geweld. De druk kan van meerdere familieleden tegelijk komen. Kijk daarom niet alleen naar één gebeurtenis, maar ook naar de bredere sociale en familiale omstandigheden waarin iemand een beslissing neemt ([Van Breevoort et al., 2026](bron:van-breevoort-2026)).
+Een situatie kan beginnen met aandringen of overtuigen en daarna overgaan in dreigementen of geweld. Bij eergerelateerd geweld kan de dreiging van meerdere familieleden komen, soms ook van familie in het buitenland. Kijk daarom niet alleen naar één gebeurtenis, maar ook naar de bredere sociale en familiale omstandigheden waarin iemand een beslissing neemt ([Van Breevoort et al., 2026](bron:van-breevoort-2026)).
 
 ## Gearrangeerd of gedwongen?
 

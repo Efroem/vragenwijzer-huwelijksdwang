@@ -1,9 +1,9 @@
 ---
-vertaaldVan: b071e86d33
+vertaaldVan: 61ed89be02
 titel: How does the judge assess exploitation?
 kort: How the judge decides
 volgorde: 6
-kernzin: The judge looks at the kind of work and how long it lasts, at the restrictions for the person and at the benefit for someone else, and weighs these together.
+kernzin: The judge looks at the kind of work and how long it lasts, at the restrictions for the person and at the benefit for someone else. The judge weighs these points together.
 laag2:
   - "In 2009, the Hoge Raad named three points: the nature and duration of the work, the restrictions for the person and the economic benefit for someone else."
   - The judge weighs these points together. The standard is what is normal in Dutch society.
@@ -25,13 +25,13 @@ These points are weighed together, along with other relevant circumstances. The 
 
 ## Applied to a marriage
 
-This way of assessing can also be used for situations within a forced marriage. For example, does someone have to do household work for a long time? Then it can be examined how much work someone has to do, what restrictions that brings and what benefit the marriage partner gets from it. With forced sexual services too, it can be examined whether there is exploitation and whether the marriage partner profits from it ([Hoge Raad, 2009](bron:hr-2009)).
+The Hoge Raad named these criteria in a case about exploitation at work ([Hoge Raad, 2009](bron:hr-2009)). According to the government, they can also be used if someone is exploited after entering a forced marriage: the assessment frameworks for labour exploitation and sexual exploitation can then be followed ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)).
 
-The government follows this too. If someone is exploited after entering a forced marriage, the assessment frameworks for labour exploitation and sexual exploitation can be followed ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)). The explanatory note to amendment 31 names the same points: the nature and duration of the work or services, the restrictions and the benefit for the exploiter ([*Kamerstukken II, 36835, nr. 31*, 2026](bron:kst-36835-31)).
+For example, does someone have to do household work for a long time? Then it can be examined how much work someone has to do, what restrictions that brings and what benefit the marriage partner gets from it. With forced sexual services too, it can be examined whether there is exploitation and whether the marriage partner profits from it. The explanatory note to amendment 31 names the same points: the nature and duration of the work or services, the restrictions and the benefit for the exploiter ([*Kamerstukken II, 36835, nr. 31*, 2026](bron:kst-36835-31)).
 
 ## Minors
 
-For minor victims, the assessment of these points can lead to a different outcome ([Hoge Raad, 2016](bron:hr-2016)). According to the government too, the victim's age as a minor is taken into account in the assessment ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)). See also [What is different for minors?](pagina:kennisbank/minderjarigen)
+For minor victims, the assessment of these points can lead to a different outcome ([Hoge Raad, 2016](bron:hr-2016)). According to the government too, the victim's age as a minor is taken into account in the assessment where relevant ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)). See also [What is different for minors?](pagina:kennisbank/minderjarigen)
 
 ## Exploitation within a marriage
 
@@ -47,7 +47,7 @@ In a case before the Rechtbank Amsterdam (Amsterdam District Court) on 29 June 2
 
 The court ruled that the woman had not shown that she had married under coercion. So what she put forward was not established as proven ([Rechtbank Amsterdam, 2022](bron:rb-amsterdam-2022)).
 
-Note: this is a civil case, not a criminal case. The judgment is not about human trafficking and does not establish exploitation. The case does show which circumstances can play a part in whether someone really chose a marriage freely. Psychological pressure, social isolation, dependence and financial motives can be important, but must be well substantiated. Such circumstances can also point to a position in which someone can be exploited more easily. But a dependent position is not in itself proof of human trafficking ([Bagó et al., 2025](bron:bago-2025)).
+Note: this is a civil case, not a criminal case. The judgment is not about human trafficking and does not establish exploitation. The case does show which circumstances someone can put forward when asking whether they really chose a marriage freely: psychological pressure, social isolation, dependence and financial motives. These must then be well substantiated; in this case, that did not succeed. The case can therefore only be compared to a situation of exploitation to a limited extent. Such circumstances can also point to a position in which someone can be exploited more easily. But a dependent position is not in itself proof of human trafficking ([Bagó et al., 2025](bron:bago-2025)).
 
 ## What does this mean for you?
 

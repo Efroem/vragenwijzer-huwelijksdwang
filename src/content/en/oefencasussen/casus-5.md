@@ -1,5 +1,5 @@
 ---
-vertaaldVan: 8eefe3fe61
+vertaaldVan: 0fddfa6ac4
 titel: "Case 5: married voluntarily, but working every day without pay"
 samenvatting: A woman of 35 married of her own free will. She works every day in her husband's business, without pay. Her residence permit depends on him.
 volgorde: 5

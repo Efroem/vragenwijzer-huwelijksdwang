@@ -107,11 +107,11 @@
           type: 'checkbox',
           vraag: { nl: 'Wat zie of hoor je? Kies wat past.' },
           opties: [
-            { waarde: 'trouwen', label: { nl: 'De persoon moet trouwen, of is getrouwd met iemand die zij of hij niet zelf koos.' }, tags: ['huwelijk'] },
+            { waarde: 'trouwen', label: { nl: 'De persoon moet trouwen, of is getrouwd met iemand die hij of zij niet zelf koos.' }, tags: ['huwelijk'] },
             { waarde: 'vast', label: { nl: 'De persoon mag niet scheiden of weggaan.' }, tags: ['vast'] },
             { waarde: 'spullen', label: { nl: 'Iemand anders heeft het paspoort, het geld of de telefoon van de persoon.' }, tags: ['controle'] },
             { waarde: 'werk', label: { nl: 'De persoon moet veel werken voor partner of familie en krijgt er niets voor.' }, tags: ['werk'] },
-            { waarde: 'bang', label: { nl: 'De persoon is bang voor wat er gebeurt bij nee zeggen of weggaan.' }, tags: ['bang'] },
+            { waarde: 'bang', label: { nl: 'De persoon is bang voor wat er gebeurt als hij of zij nee zegt of weggaat.' }, tags: ['bang'] },
             { waarde: 'buitenland', label: { nl: 'Er is een reis naar het buitenland, en ik ben bang dat de persoon daar moet blijven of trouwen.' }, tags: ['reis'] }
           ]
         }

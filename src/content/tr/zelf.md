@@ -1,5 +1,5 @@
 ---
-vertaaldVan: e98b62356b
+vertaaldVan: 0e7b9ec8d9
 titel: Kendim için yardıma ihtiyacım var
 kort: Kendim için yardım
 intro: Kendi seçmediğin biriyle evlenmek zorunda mısın? Boşanmana izin verilmiyor mu? Eşin veya ailen için çalışmak zorundasın ve karşılığında bir şey almıyor musun? Yalnız değilsin. Sana yardım edebilecek insanlar var.
@@ -30,7 +30,7 @@ Kuruluşlar kendileri şunu söylüyor:
 
 Nederland Wereldwijd (Hollanda Dışişleri Bakanlığı'nın yurt dışı yardım hizmeti) şu önerileri veriyor ([Nederland Wereldwijd, z.d.](bron:nederland-wereldwijd-zd)):
 
-- **Yola çıkmadan önce:** bilgilerini topla. Örneğin yakın tarihli bir vesikalık fotoğraf, pasaportunun bir kopyası, adresler ve BSN numaran.
+- **Yola çıkmadan önce:** bilgilerini topla. Örneğin yakın tarihli bir vesikalık fotoğraf, pasaportunun bir kopyası, adresler ve kimlik numaran (burgerservicenummer, BSN).
 - Hikâyeni yaz. Yola çıkmadan önce güvendiğin birine e-postayla gönder.
 - Güvendiğin birine anlat. Örneğin aile doktoruna, bir öğretmene ya da bir arkadaşına. Ya da LKHA'dan veya Veilig Thuis'ten tavsiye al.
 - Dışişleri Bakanlığı'nın Reisapp uygulamasını telefonuna yükle. Bu uygulamada Hollanda'nın tüm büyükelçiliklerinin bilgileri var; internet olmadan da görünür.

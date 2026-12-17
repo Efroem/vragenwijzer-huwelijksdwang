@@ -1,9 +1,9 @@
 ---
-vertaaldVan: 9a19d03e73
+vertaaldVan: 0ff5887503
 titel: What is abandonment abroad?
 kort: Abandonment abroad
 volgorde: 12
-kernzin: In abandonment abroad, someone is left behind abroad against their will and prevented from returning; it is often linked to forced marriage.
+kernzin: In abandonment abroad, someone has to stay abroad against their will and is not allowed to return. This is often linked to forced marriage.
 laag2:
   - Someone is left behind abroad and cannot come back on their own. The rest of the family goes back to the Netherlands.
   - Often their passport and other papers are taken away, or they get no money.

@@ -7,7 +7,7 @@ beschrijving: Over dit project: doel, status, privacy en verantwoording.
 
 ## Waarom deze site?
 
-Een gedwongen huwelijk is niet vanzelf mensenhandel. Het kan mensenhandel zijn als iemand binnen of rond het huwelijk wordt uitgebuit ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)). Volgens het LKHA zijn er geen harde, specifieke signalen (LKHA, zoals geciteerd in [CoMensha, 2025](bron:comensha-2025)). Deze site wil professionals helpen om signalen te herkennen en de juiste vervolgstap te zetten. Daarnaast vinden mensen die het zelf meemaken, en mensen die zich zorgen maken, hier hulp.
+Een gedwongen huwelijk is niet vanzelf mensenhandel. Het kan mensenhandel zijn als iemand binnen of rond het huwelijk wordt uitgebuit ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)). Volgens het LKHA zijn er geen harde, specifieke signalen (LKHA, z.d., in [CoMensha, 2025](bron:comensha-2025)). Deze site wil professionals helpen om signalen te herkennen en de juiste vervolgstap te zetten. Daarnaast vinden mensen die het zelf meemaken, en mensen die zich zorgen maken, hier hulp.
 
 ## Status
 

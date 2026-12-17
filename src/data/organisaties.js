@@ -89,7 +89,7 @@
       wat: { nl: 'Hulp voor Nederlanders in het buitenland. Bij huwelijksdwang of achterlating helpt Buitenlandse Zaken samen met het LKHA bij de terugkeer naar Nederland, met tijdelijk onderdak en met reisdocumenten.' },
       contact: [
         { type: 'telefoon', waarde: '+31 247 247 247', href: 'tel:+31247247247', toelichting: { nl: '24 uur per dag, 7 dagen per week. Vanuit Nederland en de EU betaal je het lokale tarief. Je kunt ook een ambassade in de buurt bellen; die verbindt je door.' } },
-        { type: 'whatsapp', waarde: '+31 85 773 7400', href: 'https://wa.me/31857737400', toelichting: { nl: 'Alleen voor berichten, niet om te bellen. Stuur geen BSN of kopie van je paspoort.' } }
+        { type: 'whatsapp', waarde: '+31 85 773 7400', href: 'https://wa.me/31857737400', toelichting: { nl: 'Alleen voor berichten, niet om te bellen. Stuur geen burgerservicenummer (BSN) of kopie van je paspoort.' } }
       ]
     },
     {
@@ -104,7 +104,7 @@
         'https://comensha.nl/over-mensenhandel/verschillende-vormen-van-mensenhandel/uitbuiting-van-gedwongen-huwelijk/'
       ],
       doelgroepen: ['professional', 'naaste'],
-      wat: { nl: 'Landelijk coördinatiecentrum tegen mensenhandel. CoMensha regelt samen met de zorgcoördinatoren in de regio de eerste opvang en hulp voor (vermoedelijke) slachtoffers en registreert hen.' },
+      wat: { nl: 'Landelijk coördinatiecentrum tegen mensenhandel. CoMensha regelt hulp en een veilige plek voor (vermoedelijke) slachtoffers. Dat doet CoMensha samen met de zorgcoördinatoren in de regio. CoMensha registreert ook de slachtoffers.' },
       voorWie: { nl: 'Voor professionals die een (vermoedelijk) slachtoffer willen aanmelden, en voor iedereen met vragen of vermoedens over mensenhandel.' },
       voorProfessionals: { nl: 'Je kunt eerst telefonisch overleggen, ook anoniem. Aanmelden doe je daarna met het online aanmeldformulier. De zorgcoördinator mensenhandel in je regio vind je op de site van CoMensha.' },
       contact: [
@@ -125,7 +125,7 @@
         'https://www.femmesforfreedom.com/over-ons'
       ],
       doelgroepen: ['slachtoffer', 'naaste', 'professional'],
-      wat: { nl: 'Komt op voor de rechten van biculturele meisjes en vrouwen. De hulppagina gaat over huwelijksdwang, gedwongen achterlating, huwelijkse gevangenschap, thuis opgesloten zijn en polygamie. Femmes for Freedom geeft ook trainingen.' },
+      wat: { nl: 'Komt op voor de rechten van meisjes en vrouwen die met twee culturen opgroeien (biculturele meisjes en vrouwen). De hulppagina gaat over huwelijksdwang, gedwongen achterlating, niet mogen scheiden (huwelijkse gevangenschap), thuis opgesloten zijn en polygamie (meer dan één partner). Femmes for Freedom geeft ook trainingen.' },
       contact: [
         { type: 'telefoon', waarde: '070 362 6506', href: 'tel:0703626506', toelichting: { nl: 'Voor een afspraak op kantoor of een telefonische afspraak.' } },
         { type: 'email', waarde: 'info@femmesforfreedom.com', href: 'mailto:info@femmesforfreedom.com' }
@@ -236,7 +236,8 @@
       url: 'https://www.stichtinghumanitas.nl/hulpvragen/slachtoffers-mensenhandel',
       bronUrls: [
         'https://www.stichtinghumanitas.nl/hulpvragen/slachtoffers-mensenhandel',
-        'https://www.stichtinghumanitas.nl/welzijn-en-hulpverlening'
+        'https://www.stichtinghumanitas.nl/welzijn-en-hulpverlening',
+        'https://www.comensha.nl/voor-professionals/vind-een-zorgcoordinator/'
       ],
       doelgroepen: ['slachtoffer', 'naaste', 'professional'],
       wat: { nl: 'Expertisecentrum Seksualiteit, Sekswerk en Mensenhandel van Stichting Humanitas. Humanitas heeft een meld-, advies- en registratiepunt voor mensenhandel en coördineert de zorg voor slachtoffers in de regio Rotterdam.' },

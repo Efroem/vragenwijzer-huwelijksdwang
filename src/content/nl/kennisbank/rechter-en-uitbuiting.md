@@ -2,7 +2,7 @@
 titel: Hoe beoordeelt de rechter uitbuiting?
 kort: Hoe oordeelt de rechter?
 volgorde: 6
-kernzin: De rechter kijkt naar het soort werk en hoe lang het duurt, naar de beperkingen voor de persoon en naar het voordeel voor een ander, en weegt dat samen.
+kernzin: De rechter kijkt naar het soort werk en hoe lang het duurt, naar de beperkingen voor de persoon en naar het voordeel voor een ander. Die punten weegt de rechter samen.
 laag2:
   - "De Hoge Raad noemde in 2009 drie punten: de aard en duur van het werk, de beperkingen voor de persoon en het economisch voordeel voor een ander."
   - De rechter weegt die punten samen. De maatstaf is wat in de Nederlandse samenleving normaal is.
@@ -24,13 +24,13 @@ Die punten worden in samenhang gewogen, samen met andere omstandigheden die van 
 
 ## Toegepast op een huwelijk
 
-Deze manier van beoordelen kan ook worden gebruikt bij situaties binnen een gedwongen huwelijk. Moet iemand bijvoorbeeld langdurig huishoudelijk werk doen? Dan kan worden onderzocht hoeveel werk iemand moet doen, welke beperkingen dat oplevert en welk voordeel de huwelijkspartner ervan heeft. Ook bij gedwongen seksuele diensten kan worden onderzocht of er sprake is van uitbuiting en of de huwelijkspartner ervan profiteert ([Hoge Raad, 2009](bron:hr-2009)).
+De Hoge Raad noemde deze criteria in een zaak over uitbuiting in werk ([Hoge Raad, 2009](bron:hr-2009)). Volgens de regering kunnen ze ook worden gebruikt als iemand na het sluiten van een gedwongen huwelijk wordt uitgebuit: dan kan worden aangesloten bij de beoordelingskaders voor arbeidsuitbuiting en seksuele uitbuiting ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)).
 
-Ook de regering sluit hierbij aan. Wordt iemand na het sluiten van een gedwongen huwelijk uitgebuit? Dan kan worden aangesloten bij de beoordelingskaders voor arbeidsuitbuiting en seksuele uitbuiting ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)). De toelichting bij amendement 31 noemt dezelfde punten: de aard en duur van het werk of de diensten, de beperkingen en het voordeel voor de uitbuiter ([*Kamerstukken II, 36835, nr. 31*, 2026](bron:kst-36835-31)).
+Moet iemand bijvoorbeeld langdurig huishoudelijk werk doen? Dan kan worden onderzocht hoeveel werk iemand moet doen, welke beperkingen dat oplevert en welk voordeel de huwelijkspartner ervan heeft. Ook bij gedwongen seksuele diensten kan worden onderzocht of er sprake is van uitbuiting en of de huwelijkspartner ervan profiteert. De toelichting bij amendement 31 noemt dezelfde punten: de aard en duur van het werk of de diensten, de beperkingen en het voordeel voor de uitbuiter ([*Kamerstukken II, 36835, nr. 31*, 2026](bron:kst-36835-31)).
 
 ## Minderjarigen
 
-Bij minderjarige slachtoffers kan de beoordeling van deze punten tot een andere uitkomst leiden ([Hoge Raad, 2016](bron:hr-2016)). Ook volgens de regering wordt bij de beoordeling rekening gehouden met de minderjarige leeftijd van het slachtoffer ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)). Zie ook [Wat is anders bij minderjarigen?](pagina:kennisbank/minderjarigen)
+Bij minderjarige slachtoffers kan de beoordeling van deze punten tot een andere uitkomst leiden ([Hoge Raad, 2016](bron:hr-2016)). Ook volgens de regering wordt bij de beoordeling in voorkomende gevallen rekening gehouden met de minderjarige leeftijd van het slachtoffer ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)). Zie ook [Wat is anders bij minderjarigen?](pagina:kennisbank/minderjarigen)
 
 ## Uitbuiting binnen een huwelijk
 
@@ -46,7 +46,7 @@ In een zaak bij de Rechtbank Amsterdam van 29 juni 2022 vroeg een vrouw de recht
 
 De rechtbank oordeelde dat de vrouw niet had aangetoond dat zij onder dwang was getrouwd. Wat zij aanvoerde, is dus niet als bewezen vastgesteld ([Rechtbank Amsterdam, 2022](bron:rb-amsterdam-2022)).
 
-Let op: dit is een civiele zaak, geen strafzaak. De uitspraak gaat niet over mensenhandel en stelt geen uitbuiting vast. Wel laat de zaak zien welke omstandigheden een rol kunnen spelen bij de vraag of iemand echt vrij voor een huwelijk heeft gekozen. Psychische druk, sociale isolatie, afhankelijkheid en financiële motieven kunnen van belang zijn, maar moeten goed worden onderbouwd. Zulke omstandigheden kunnen ook wijzen op een positie waarin iemand makkelijker kan worden uitgebuit. Maar een afhankelijke positie is op zichzelf nog geen bewijs van mensenhandel ([Bagó et al., 2025](bron:bago-2025)).
+Let op: dit is een civiele zaak, geen strafzaak. De uitspraak gaat niet over mensenhandel en stelt geen uitbuiting vast. De zaak laat wel zien welke omstandigheden iemand kan aanvoeren bij de vraag of hij of zij echt vrij voor een huwelijk heeft gekozen: psychische druk, sociale isolatie, afhankelijkheid en financiële motieven. Die moeten dan goed worden onderbouwd; in deze zaak lukte dat niet. De zaak is daarom maar beperkt te vergelijken met een situatie van uitbuiting. Zulke omstandigheden kunnen ook wijzen op een positie waarin iemand makkelijker kan worden uitgebuit. Maar een afhankelijke positie is op zichzelf nog geen bewijs van mensenhandel ([Bagó et al., 2025](bron:bago-2025)).
 
 ## Wat betekent dit voor jou?
 

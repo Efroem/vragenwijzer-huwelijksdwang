@@ -23,7 +23,7 @@ In een privévenster onthoudt je browser niet welke websites je bezoekt. Sluit h
 
 - **Chrome:** klik rechtsboven op de drie puntjes (Meer) en kies **Nieuw incognitovenster**. Of druk op Ctrl + Shift + N (op een Mac: ⌘ + Shift + N) ([Google, z.d.-a](bron:google-zd-a)).
 
-Let op: websites, en de beheerder van het netwerk (bijvoorbeeld van school of je werk), kunnen soms toch zien wat je doet ([Google, z.d.-a](bron:google-zd-a)).
+Let op: websites en de beheerder van het netwerk kunnen soms toch zien wat je doet. Dat geldt bijvoorbeeld op school of op je werk ([Google, z.d.-a](bron:google-zd-a)).
 
 ## Je geschiedenis wissen
 

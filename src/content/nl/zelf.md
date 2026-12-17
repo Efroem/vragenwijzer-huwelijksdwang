@@ -29,7 +29,7 @@ Dit zeggen de organisaties zelf:
 
 Nederland Wereldwijd geeft deze tips ([Nederland Wereldwijd, z.d.](bron:nederland-wereldwijd-zd)):
 
-- **Voor je vertrekt:** verzamel je gegevens, zoals een recente pasfoto, een kopie van je paspoort, adressen en je BSN.
+- **Voor je vertrekt:** verzamel je gegevens, zoals een recente pasfoto, een kopie van je paspoort, adressen en je burgerservicenummer (BSN).
 - Schrijf je verhaal op. Mail het voor je vertrekt naar iemand die je vertrouwt.
 - Vertel het aan iemand die je vertrouwt, zoals je huisarts, een leraar of een vriend. Of vraag advies bij het LKHA of Veilig Thuis.
 - Zet de Reisapp van Buitenlandse Zaken op je telefoon. Daarin staan de gegevens van alle Nederlandse ambassades, ook zonder internet.

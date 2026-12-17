@@ -2,7 +2,7 @@
 titel: Wat is achterlating?
 kort: Achterlating
 volgorde: 12
-kernzin: Bij achterlating wordt iemand tegen zijn of haar wil in het buitenland achtergelaten en wordt terugkeren tegengehouden; het hangt vaak samen met huwelijksdwang.
+kernzin: Bij achterlating moet iemand tegen zijn of haar wil in het buitenland blijven en mag hij of zij niet terug. Dat hangt vaak samen met huwelijksdwang.
 laag2:
   - Iemand wordt in het buitenland achtergelaten en kan niet zelf terugkomen. De rest van de familie gaat terug naar Nederland.
   - Vaak worden het paspoort en andere papieren afgepakt, of krijgt iemand geen geld.

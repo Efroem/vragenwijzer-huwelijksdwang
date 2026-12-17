@@ -1,9 +1,9 @@
 ---
-vertaaldVan: 60048605fe
+vertaaldVan: a0e0c6fc81
 titel: Zorla evlilik nedir ve görücü usulü evlilikten farkı nedir?
 kort: Zorla evlilik nedir?
 volgorde: 1
-kernzin: Zorla evlilikte kişi evlenip evlenmeyeceğini ve kiminle evleneceğini özgürce seçemez; görücü usulü evlilikte aile yardımcı olur, ama kişi güvenle hayır diyebilir.
+kernzin: Zorla evlilikte kişi evlenip evlenmeyeceğini ve kiminle evleneceğini özgürce seçemez. Görücü usulü evlilikte aile yardımcı olur, ama kişi güvenle hayır diyebilir.
 laag2:
   - Baskı çoğu zaman ebeveynlerden, aileden ya da topluluktan gelir. Kadınların da erkeklerin de başına gelebilir.
   - Baskı her zaman şiddet değildir. Suçluluk duygusu, ailenin onuru ya da ailesini kaybetme korkusu da kişiyi zorlayabilir.

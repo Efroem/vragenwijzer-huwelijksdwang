@@ -1,9 +1,9 @@
 ---
-vertaaldVan: ef0ee88c28
+vertaaldVan: 8ccaa034f5
 titel: Zorla evlilik ne zaman insan ticaretidir?
 kort: Ne zaman insan ticareti?
 volgorde: 2
-kernzin: Zorla evlilik kendiliğinden insan ticareti değildir; bu ancak kişi ayrıca sömürülüyorsa ve insan ticaretinin tüm koşulları karşılanıyorsa olur.
+kernzin: Zorla evlilik kendiliğinden insan ticareti değildir. Bu ancak insan ticaretinin tüm koşulları karşılanırsa, sömürü amacı da dahil, olur.
 laag2:
   - "İnsan ticaretinin üç parçası vardır: bir eylem (örneğin devşirmek ya da barındırmak), bir araç (örneğin zorlama) ve amaç: sömürü."
   - "Sömürü, evliliğin yapılmasına bağlı olabilir. Örneğin: ebeveynler çocuklarının evliliği için çok para alır."

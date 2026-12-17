@@ -15,7 +15,7 @@ Je bent mentor op een middelbare school. Een leerling van 16 blijft na de les ac
 
 Ze wil niet trouwen. Ze is bang voor wat er gebeurt als ze weigert. Niemand heeft haar bedreigd of geslagen. De reis begint over drie weken; ze weet niet zeker of dat niet eerder wordt. Of ze vandaag veilig naar huis kan, weet je niet.
 
-Sinds er over het huwelijk wordt gepraat, moet ze ’s avonds haar telefoon inleveren. Haar ouders kijken mee met wie ze appt. Ze gaat wel alleen naar school en naar haar sportclub, en ze heeft vriendinnen op school. Haar paspoort ligt thuis; ze kan erbij. Er is geen geweld.
+Sinds er over het huwelijk wordt gepraat, moet ze 's avonds haar telefoon inleveren. Haar ouders kijken mee met wie ze appt. Ze gaat wel alleen naar school en naar haar sportclub, en ze heeft vriendinnen op school. Haar Nederlandse paspoort ligt thuis; ze kan erbij. Ze heeft een eigen pinpas. Er is geen geweld.
 
 Thuis helpt ze mee in het huishouden, zoals veel jongeren. Ze hoeft niet te werken voor haar ouders of de familie. Volgens haar is er geen geld betaald of beloofd, en gaat het haar ouders niet om geld of aanzien. Of ze een bijbaantje heeft, weet je niet.
 
@@ -46,10 +46,10 @@ Doorloop de [vragenwijzer](pagina:vragenwijzer). Kies bij het werkveld "Onderwij
 
 ### Waarom deze uitkomst?
 
-- **Noodblok:** bij acuut gevaar gaat veiligheid voor alles; dan bel je 112 ([Bakker & Storms, 2020](bron:bakker-storms-2020)). Je weet niet of ze veilig is, en de reis komt dichterbij. "Weet ik (nog) niet" telt nooit als "nee". Daarom toont de vragenwijzer het noodblok.
+- **Noodblok:** bij acuut gevaar neem je direct contact op met de politie ([Bakker & Storms, 2020](bron:bakker-storms-2020)); bel dan 112 ([LKHA, 2022](bron:lkha-2022)). Je weet niet of ze veilig is, en de reis komt dichterbij. "Weet ik (nog) niet" telt nooit als "nee". Daarom toont de vragenwijzer het noodblok.
 - **Deel A is sterk:** ze wordt onder druk gezet, is bang om te weigeren, er is een reis met kans op een huwelijk en ze is 16. In Nederland moeten beide partners minstens 18 jaar zijn om te trouwen ([Rijksoverheid, z.d.](bron:rijksoverheid-huwelijksdwang)). Een religieus of traditioneel huwelijk met een minderjarige is een kindhuwelijk ([LKHA, 2022](bron:lkha-2022)).
 - **Deel B is "geen duidelijke aanwijzingen"**, omdat er geen werk of diensten zijn en niemand er voordeel van heeft. Bij minderjarigen hoeft er voor mensenhandel geen dwangmiddel te zijn, maar wel een oogmerk van uitbuiting ([*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 1](bron:wvsr)). Daar zijn hier geen aanwijzingen voor.
-- **Toch is dit ernstig.** Iemand dwingen tot een huwelijk is strafbaar ([*Wetboek van Strafrecht*, 1881, Artikel 284](bron:wvsr)). Wie iemand opzettelijk naar het buitenland lokt om haar daar tot een huwelijk te dwingen, is ook strafbaar ([*Wetboek van Strafrecht*, 1881, Artikel 285c](bron:wvsr)).
+- **Toch is dit ernstig.** Iemand dwingen tot een huwelijk is strafbaar ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3); [*Wetboek van Strafrecht*, 1881, Artikel 284](bron:wvsr)). Wie iemand opzettelijk naar het buitenland lokt om haar daar tot een huwelijk te dwingen, is ook strafbaar ([*Wetboek van Strafrecht*, 1881, Artikel 285c](bron:wvsr)).
 
 ### Kreeg je een andere uitkomst?
 
@@ -59,7 +59,7 @@ Koos je bij V2 of V3 "weet ik (nog) niet"? Dan wordt deel B "mogelijk uitbuiting
 
 - **Is er nu gevaar? Bel 112.**
 - Volg de meldcode en vraag advies aan Veilig Thuis of het LKHA. Dat kan ook bij twijfel ([LKHA, z.d.-a](bron:lkha-zd-a)). In het onderwijs is de meldcode verplicht ([Rijksoverheid, 2025](bron:rijksoverheid-meldcode)).
-- Spreek haar ouders niet aan zonder advies van een deskundige. Bij minderjarigen volgt een gesprek met de ouders pas in stap 5 van de meldcode, na een inschatting van de risico's ([Bakker & Storms, 2020](bron:bakker-storms-2020)).
+- Spreek haar ouders niet aan zonder advies van een deskundige. Bij minderjarigen is het advies om het gesprek met de ouders pas in stap 5 van de meldcode te voeren, na een inschatting van de risico's ([Bakker & Storms, 2020](bron:bakker-storms-2020)).
 - Vertel haar dat ze zelf de Kindertelefoon kan bellen of chatten.
 - Is ze al vertrokken? Neem dan ook contact op met het LKHA en Nederland Wereldwijd ([Nederland Wereldwijd, z.d.](bron:nederland-wereldwijd-zd)).
 

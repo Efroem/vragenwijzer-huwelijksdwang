@@ -1,9 +1,9 @@
 ---
-vertaaldVan: 965201ad7f
+vertaaldVan: 17448a43df
 titel: Sömürü ile aile içi şiddet arasındaki sınır nerede?
 kort: Aile içi şiddetle sınır
 volgorde: 4
-kernzin: Kesin bir sınır yok, çünkü şiddet ve kontrol ikisinde de var; sömürüde kişi ayrıca reddedemeyeceği iş ya da hizmetleri de yapmak zorundadır.
+kernzin: Kesin bir sınır yok: şiddet ve kontrol ikisinde de görülür. Sömürüde kişi ayrıca reddedemeyeceği iş ya da hizmetleri de yapmak zorundadır.
 laag2:
   - Hollanda'da zorla evlilik, bir tür aile içi şiddettir.
   - Şiddet, tehdit ve paranın, telefonun veya pasaportun kontrolü hem aile içi şiddette hem de sömürüde görülür.

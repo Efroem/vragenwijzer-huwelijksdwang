@@ -1,9 +1,9 @@
 ---
-vertaaldVan: bca890d93c
+vertaaldVan: 205d85b80a
 titel: What does the law say, now and in future?
 kort: The law, now and in future
 volgorde: 5
-kernzin: Forcing someone into a marriage is already a criminal offence, and exploitation can already be human trafficking; from 1 April 2027, the law explicitly names exploitation "in forced marriages".
+kernzin: Forcing someone into a marriage is already a criminal offence, and exploitation can already be human trafficking. From 1 April 2027, the law explicitly names exploitation "in forced marriages".
 laag2:
   - Forcing someone to marry is a criminal offence. The punishment is a maximum of 2 years in prison.
   - Luring someone abroad to force them there, for example into a marriage, is also a criminal offence.

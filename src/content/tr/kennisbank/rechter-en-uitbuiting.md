@@ -1,9 +1,9 @@
 ---
-vertaaldVan: 5953f493c0
+vertaaldVan: a072d6deb6
 titel: Hâkim sömürüyü nasıl değerlendirir?
 kort: Hâkim nasıl karar verir?
 volgorde: 6
-kernzin: Hâkim işin türüne ve ne kadar sürdüğüne, kişi üzerindeki kısıtlamalara ve bir başkasının elde ettiği çıkara bakar ve bunları birlikte tartar.
+kernzin: Hâkim işin türüne ve ne kadar sürdüğüne, kişi üzerindeki kısıtlamalara ve bir başkasının elde ettiği çıkara bakar. Hâkim bu noktaları birlikte tartar.
 laag2:
   - "Hoge Raad 2009'da üç noktayı belirtti: işin türü ve süresi, kişi üzerindeki kısıtlamalar ve bir başkasının elde ettiği ekonomik çıkar."
   - Hâkim bu noktaları birlikte tartar. Ölçüt, Hollanda toplumunda neyin normal olduğudur.

@@ -34,7 +34,7 @@
       opvang: { nl: 'Opvang en hulpverlening' },
       migratie: { nl: 'Migratieketen (IND, COA, VluchtelingenWerk, Nidos)' },
       politie: { nl: 'Politie, KMar en OM' },
-      gespecialiseerd: { nl: 'Gespecialiseerd (Veilig Thuis, LKHA, CoMensha, zorgcoördinatie mensenhandel)' },
+      gespecialiseerd: { nl: 'Gespecialiseerd (Veilig Thuis, LKHA, CoMensha, zorgcoördinator mensenhandel)' },
       anders: { nl: 'Anders' },
 
       // Leeftijd (vraag P3)
@@ -129,7 +129,7 @@
         { nl: '**Dit is een hulpmiddel voor het gesprek, geen juridisch oordeel. Er wordt niets opgeslagen of verstuurd. Vul geen namen in.**' },
         { nl: 'Beantwoord de vragen over de persoon om wie je je zorgen maakt. "Ja" betekent steeds: dit signaal is er. Weet je het (nog) niet? Kies dan "Weet ik (nog) niet". Dat telt nooit als "nee".' },
         { nl: 'Eerst zijn er drie vragen vooraf. Daarna volgen deel A over het huwelijk en deel B over uitbuiting, in vijf onderdelen. Bij elke vraag staat een gespreksvraag die je aan de persoon kunt stellen.' },
-        { nl: 'Eén signaal zegt weinig. Het gaat om het totaalbeeld: er is niet één kenmerk waaraan je huwelijksdwang herkent ([Raad voor de Kinderbescherming, z.d.](bron:rvdk-zd); [LKHA, z.d.-a](bron:lkha-zd-a)).' },
+        { nl: 'Eén signaal zegt weinig. Het gaat om het totaalbeeld: er is niet één kenmerk waaraan je huwelijksdwang herkent ([LKHA, z.d.-a](bron:lkha-zd-a); [Raad voor de Kinderbescherming, z.d.](bron:rvdk-zd)).' },
         { nl: 'De beslisregels zijn een concept en worden nog getoetst door een juridisch expert.' }
       ]
     },
@@ -164,7 +164,7 @@
         onderdeel: 'werk',
         titel: { nl: 'Deel B1. Werk en diensten' },
         kort: { nl: 'B1. Werk' },
-        intro: { nl: 'Deel B gaat over uitbuiting. Een gedwongen huwelijk is niet vanzelf mensenhandel ([CoMensha, 2025](bron:comensha-2025)). Het gaat om uitbuiting die nauw samenhangt met het sluiten van het huwelijk, of om uitbuiting na het huwelijk ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)). Huishoudelijk werk of zorg voor de familie is op zich geen uitbuiting; een ongelijke taakverdeling valt er niet onder ([*Kamerstukken II, 36835, nr. 31*, 2026](bron:kst-36835-31)).' },
+        intro: { nl: 'Deel B gaat over uitbuiting. Een gedwongen huwelijk is niet vanzelf mensenhandel ([CoMensha, 2025](bron:comensha-2025)). Het gaat om uitbuiting die nauw samenhangt met het sluiten van het huwelijk, of om uitbuiting na het huwelijk ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)). Gewone onenigheid in een huwelijk of een ongelijke taakverdeling valt er niet onder ([*Kamerstukken II, 36835, nr. 31*, 2026](bron:kst-36835-31)).' },
         element: { nl: 'Bestanddeel: oogmerk van uitbuiting. De rechter kijkt onder meer naar de aard en duur van het werk ([Hoge Raad, 2009](bron:hr-2009)).' },
         vragen: ['W1', 'W2', 'W3', 'W4', 'W5', 'W6']
       },
@@ -226,7 +226,7 @@
         hint: { nl: 'Bijvoorbeeld: geweld of dreiging nu, een vertrek naar het buitenland binnenkort, of iemand wordt vastgehouden.' },
         kort: { nl: 'acuut gevaar' },
         gespreksvraag: { nl: 'Ben je nu veilig? Moet je binnenkort op reis, en met wie?' },
-        waarom: { nl: 'Bij acuut gevaar gaat veiligheid voor alles: neem dan direct contact op met de politie via 112 ([Bakker & Storms, 2020](bron:bakker-storms-2020); [LKHA, 2022](bron:lkha-2022)).' }
+        waarom: { nl: 'Bij acuut gevaar gaat veiligheid voor alles: neem dan direct contact op met de politie ([Bakker & Storms, 2020](bron:bakker-storms-2020); [LKHA, 2022](bron:lkha-2022)). Bel 112 ([LKHA, 2022](bron:lkha-2022)).' }
       },
       P2: {
         vraag: { nl: 'In welk werkveld werk je?' },
@@ -303,10 +303,10 @@
         waarom: { nl: 'Gedwongen of verplichte arbeid is een vorm van uitbuiting in de wet ([*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 2](bron:wvsr)). De rechter kijkt onder meer naar de aard en duur van het werk en het economisch voordeel voor de ander ([Hoge Raad, 2009](bron:hr-2009)).' }
       },
       W3: {
-        vraag: { nl: 'Wordt de persoon gedwongen tot seks met anderen (bijvoorbeeld prostitutie), of tot seks waarbij de partner de persoon als bezit behandelt?' },
+        vraag: { nl: 'Wordt de persoon gedwongen tot seks met anderen (bijvoorbeeld prostitutie), of tot seks met de partner terwijl de persoon zo weinig vrijheid heeft dat de partner hem of haar als bezit behandelt?' },
         kort: { nl: 'seks met anderen of seks als bezit' },
         gespreksvraag: { nl: 'Kun je seks weigeren? Moet je ook met anderen seks hebben?' },
-        waarom: { nl: 'Seksuele uitbuiting is een vorm van uitbuiting in de wet ([*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 2](bron:wvsr)). De Hoge Raad bevestigde mensenhandel binnen een huwelijk: een man dwong zijn vrouw haar inkomsten uit prostitutie aan hem te geven ([Hoge Raad, 2020](bron:hr-2020)).' }
+        waarom: { nl: 'Seksuele uitbuiting is een vorm van uitbuiting in de wet ([*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 2](bron:wvsr)). De Hoge Raad bevestigde mensenhandel binnen een huwelijk: een man dwong zijn vrouw haar inkomsten uit prostitutie aan hem te geven ([Hoge Raad, 2020](bron:hr-2020)). Ook seks met de partner zelf kan uitbuiting zijn, als de persoon door de vrijheidsbeperkingen als een "seksslaaf" wordt behandeld ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)).' }
       },
       W4: {
         vraag: { nl: 'Moet de persoon bedelen of strafbare feiten plegen voor de partner of de familie?' },
@@ -329,7 +329,7 @@
         alleenAls: { vragen: ['W1', 'W2', 'W3', 'W4'], antwoorden: ['ja', 'onbekend'] },
         alleenAlsTekst: { nl: 'Alleen als bij W1 tot en met W4 minstens één keer "ja" of "weet ik (nog) niet" staat.' },
         gespreksvraag: { nl: 'Kun je dit werk of seks weigeren? Wat gebeurt er als je nee zegt?' },
-        waarom: { nl: 'Taken in huis zijn op zich geen uitbuiting. Of iemand kan weigeren, zegt iets over dwang en over de beperkingen die het werk meebrengt ([Hoge Raad, 2009](bron:hr-2009); [*Kamerstukken II, 36835, nr. 31*, 2026](bron:kst-36835-31)).' }
+        waarom: { nl: 'Een ongelijke taakverdeling in huis is geen uitbuiting. Of iemand kan weigeren, zegt iets over dwang en over de beperkingen die het werk meebrengt ([Hoge Raad, 2009](bron:hr-2009); [*Kamerstukken II, 36835, nr. 31*, 2026](bron:kst-36835-31)).' }
       },
 
       // ---------- Deel B2: controle ----------
@@ -412,7 +412,7 @@
 
       // ---------- Deel B5: weggaan ----------
       G1: {
-        vraag: { nl: 'Is de persoon bang voor de gevolgen van weggaan of hulp zoeken, zoals bedreiging, verstoting, of het verlies van verblijfsrecht of de kinderen?' },
+        vraag: { nl: 'Is de persoon bang voor de gevolgen van weggaan of hulp zoeken, zoals bedreiging, verstoting of het verlies van het verblijfsrecht of van de kinderen?' },
         kort: { nl: 'bang voor de gevolgen van weggaan of hulp zoeken' },
         gespreksvraag: { nl: 'Wat gebeurt er als je weg wilt of om hulp vraagt?' },
         waarom: { nl: 'Gevolgen zoals verstoting of het verlies van contact met de familie kunnen zwaar wegen en de keuzevrijheid beperken ([Van Breevoort et al., 2026](bron:van-breevoort-2026)). Ook loyaliteit aan ouders en familie speelt mee; bespreek die ([LKHA, z.d.-b](bron:lkha-zd-b)).' }
@@ -478,7 +478,7 @@
       stappen: [
         { nl: '**Acuut gevaar? Bel 112.**' },
         { nl: 'Volg de meldcode van je organisatie en vraag advies aan Veilig Thuis of het LKHA. Dat kan ook bij twijfel ([LKHA, z.d.-a](bron:lkha-zd-a)).' },
-        { nl: 'Spreek ouders of familie niet aan zonder advies van een deskundige. Bij minderjarigen volgt een gesprek met de ouders pas in stap 5 van de meldcode, na een inschatting van de risico\'s ([Bakker & Storms, 2020](bron:bakker-storms-2020)).' },
+        { nl: 'Spreek ouders of familie niet aan zonder advies van een deskundige. Bij minderjarigen is het advies om het gesprek met de ouders pas in stap 5 van de meldcode te voeren, na een inschatting van de risico\'s ([Bakker & Storms, 2020](bron:bakker-storms-2020)).' },
         { nl: 'De jongere kan zelf de Kindertelefoon bellen of chatten.' }
       ],
       contacten: ['112', 'veilig-thuis', 'lkha', 'kindertelefoon'],
@@ -576,7 +576,7 @@
         { nl: 'Vraag advies, ook bij twijfel: bij Veilig Thuis (gratis en anoniem, dag en nacht) of bij het LKHA ([LKHA, z.d.-a](bron:lkha-zd-a)).' },
         { nl: 'Spreek de persoon alleen, op een veilige plek. Het kan de enige kans zijn ([Bakker & Storms, 2020](bron:bakker-storms-2020)).' },
         { nl: 'Laat geen familielid, vriend of bekende uit de gemeenschap tolken. Gebruik een professionele tolk ([HM Government, 2023](bron:hm-government-2023)).' },
-        { nl: 'Ga niet zelf in gesprek met de partner of de familie voordat een deskundige de risico\'s heeft ingeschat. Zo\'n gesprek kan het gevaar vergroten ([Bakker & Storms, 2020](bron:bakker-storms-2020); [LKHA, 2022](bron:lkha-2022); [HM Government, 2023](bron:hm-government-2023)).' },
+        { nl: 'Ga niet zelf in gesprek met de partner of de familie voordat een deskundige de risico\'s heeft ingeschat. Zo\'n gesprek kan het gevaar vergroten ([Bakker & Storms, 2020](bron:bakker-storms-2020); [HM Government, 2023](bron:hm-government-2023); [LKHA, 2022](bron:lkha-2022)).' },
         { nl: 'Leg feitelijk vast wat je ziet en hoort, en bespreek dat met een deskundige ([Bakker, 2020](bron:bakker-2020)). Houd de persoon op de hoogte van elke stap en blijf in contact ([Bakker & Storms, 2020](bron:bakker-storms-2020)).' }
       ],
       uitbuitingKop: { nl: 'Bij mogelijke uitbuiting' },
@@ -596,7 +596,7 @@
       meldcodeBron: { nl: 'De vijf stappen van de meldcode ([Rijksoverheid, 2025](bron:rijksoverheid-meldcode)). Bij stap 5 stel je twee vragen: is hulp verlenen of organiseren (ook) mogelijk, en is melden bij Veilig Thuis noodzakelijk? Je meldt bij acute of structurele onveiligheid. Bij (vermoedens van) eergerelateerd geweld raadpleeg je altijd een deskundige van Veilig Thuis of de politie; bij huwelijksdwang of achterlating kan dat ook het LKHA zijn ([Bakker & Storms, 2020](bron:bakker-storms-2020)).' },
       minderjarigKop: { nl: 'Jonger dan 18' },
       minderjarig: [
-        { nl: 'Volg de meldcode. Spreek ouders pas na een inschatting van de risico\'s door een deskundige ([Bakker & Storms, 2020](bron:bakker-storms-2020)).' },
+        { nl: 'Volg de meldcode. Spreek ouders pas aan na overleg met een deskundige en een inschatting van de risico\'s ([Bakker & Storms, 2020](bron:bakker-storms-2020)).' },
         { nl: 'De jongere kan zelf de Kindertelefoon bellen of chatten.' }
       ],
       contacten: {

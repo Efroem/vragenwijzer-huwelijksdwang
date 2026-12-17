@@ -1,5 +1,5 @@
 ---
-vertaaldVan: d04d49f4df
+vertaaldVan: e0b6801fca
 titel: What forms of exploitation occur within a marriage?
 kort: Forms of exploitation
 volgorde: 3
@@ -26,7 +26,7 @@ Doing household work is not in itself exploitation. It is not only about how muc
 
 A marriage does not automatically mean consent to sex. According to the Istanbul Convention, consent must be given voluntarily and as the result of the person's free will. This also applies between former or current spouses and partners ([*Verdrag van de Raad van Europa*, 2011, Artikel 36](bron:verdrag-istanbul)). So sex without consent within a marriage is sexual violence.
 
-Whether it is also sexual exploitation in the sense of human trafficking depends on the circumstances. Usually it involves sex with a third party. It can also involve sex with the partner themselves, if this happens under such restrictions on freedom that the victim is treated as a "sex slave" ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3); [CoMensha, 2025](bron:comensha-2025)). If someone forces a partner to hand over the proceeds of (voluntary) sex work, that too can be exploitation ([Hoge Raad, 2020](bron:hr-2020)).
+Whether it is also sexual exploitation in the sense of human trafficking depends on the circumstances. Usually it involves sex with a third party. It can also involve sex with the partner themselves, if this happens under such restrictions on freedom that the victim is treated as a "sex slave" ([CoMensha, 2025](bron:comensha-2025); [*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)). If someone forces a partner to hand over the proceeds of (voluntary) sex work, that too can be exploitation ([Hoge Raad, 2020](bron:hr-2020)).
 
 ## Exploitation when the marriage is entered into
 

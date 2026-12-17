@@ -25,7 +25,7 @@ Huishoudelijk werk doen is op zichzelf geen uitbuiting. Het gaat er niet alleen 
 
 Een huwelijk betekent niet automatisch toestemming voor seks. Volgens het Verdrag van Istanbul moet toestemming vrijwillig worden gegeven en voortkomen uit de vrije wil van de persoon. Dat geldt ook tussen (ex-)echtgenoten en partners ([*Verdrag van de Raad van Europa*, 2011, Artikel 36](bron:verdrag-istanbul)). Seks zonder toestemming binnen een huwelijk is dus seksueel geweld.
 
-Of het ook seksuele uitbuiting is in de zin van mensenhandel, hangt af van de omstandigheden. Meestal gaat het om seks met een derde. Het kan ook gaan om seks met de partner zelf, als dat gebeurt onder zulke vrijheidsbeperkingen dat het slachtoffer als "seksslaaf" wordt behandeld ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3); [CoMensha, 2025](bron:comensha-2025)). Ook als iemand een partner dwingt hem de opbrengst van (vrijwillig) sekswerk af te staan, kan dat uitbuiting zijn ([Hoge Raad, 2020](bron:hr-2020)).
+Of het ook seksuele uitbuiting is in de zin van mensenhandel, hangt af van de omstandigheden. Meestal gaat het om seks met een derde. Het kan ook gaan om seks met de partner zelf, als dat gebeurt onder zulke vrijheidsbeperkingen dat het slachtoffer als "seksslaaf" wordt behandeld ([CoMensha, 2025](bron:comensha-2025); [*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)). Ook als iemand een partner dwingt hem de opbrengst van (vrijwillig) sekswerk af te staan, kan dat uitbuiting zijn ([Hoge Raad, 2020](bron:hr-2020)).
 
 ## Uitbuiting bij het sluiten van het huwelijk
 

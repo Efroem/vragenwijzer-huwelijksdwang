@@ -13,7 +13,7 @@ Deze casus is verzonnen. Hij is gebaseerd op patronen uit onderzoek en rechtspra
 
 Een vrouw van 35 komt bij je met rugklachten. Je spreekt haar alleen. Ze vertelt dat ze vier jaar geleden is getrouwd, voor de wet. Ze koos zelf voor haar man; niemand zette haar onder druk. Er is bij het huwelijk geen geld betaald, en het huwelijk hoefde niemand iets op te leveren. Scheiden wil ze niet: ze wil dat het werk minder wordt.
 
-Haar man heeft een schoonmaakbedrijf. Sinds drie jaar werkt ze daar elke dag, van ’s ochtends vroeg tot ’s avonds laat, ook in het weekend. Ze krijgt geen loon. Haar man zegt dat het bedrijf zo minder personeel hoeft te betalen. Vraagt ze om een dag vrij, dan zegt hij dat het bedrijf haar nodig heeft, en moet ze toch werken.
+Haar man heeft een schoonmaakbedrijf. Sinds drie jaar werkt ze daar elke dag, van 's ochtends vroeg tot 's avonds laat, ook in het weekend. Ze krijgt geen loon. Haar man zegt dat het bedrijf zo minder personeel hoeft te betalen. Vraagt ze om een dag vrij, dan zegt hij dat het bedrijf haar nodig heeft, en moet ze toch werken.
 
 Haar man beheert al het geld. Ze heeft geen eigen bankrekening en geen eigen inkomen. Haar paspoort heeft ze zelf. Ze heeft een eigen telefoon, belt met vriendinnen en mag alleen de deur uit, maar heeft daar bijna geen tijd voor. Hij heeft haar nooit geslagen of bedreigd. Ze hebben geen kinderen.
 

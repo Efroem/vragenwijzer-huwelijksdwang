@@ -1,5 +1,5 @@
 ---
-vertaaldVan: 58b76e5823
+vertaaldVan: a1759201b6
 titel: "Case 3: the housework and caring for the in-laws"
 samenvatting: A woman of 31 married under pressure. She does all the housework and looks after her parents-in-law. Her husband has her passport and bank card. You do not know much yet.
 volgorde: 3
@@ -58,7 +58,7 @@ Go through the [question guide](pagina:vragenwijzer) with this situation in mind
 ### Why this result?
 
 - **Part A is strong**, because there is a yes to two questions: she married under pressure and out of fear of the consequences of refusing. Agreeing under pressure is not a free choice ([Van Breevoort et al., 2026](bron:van-breevoort-2026)).
-- **Work and services is still unknown.** A lot of housework and care is not in itself exploitation. An unequal division of tasks does not count as such ([*Kamerstukken II, 36835, nr. 31*, 2026](bron:kst-36835-31)). What matters is whether she can refuse, and the nature and duration of the work ([Hoge Raad, 2009](bron:hr-2009)). You do not know that yet.
+- **Work and services is still unknown.** A lot of housework and care is not in itself exploitation: what matters is the combination with restrictions on freedom ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)). An unequal division of tasks does not count as such ([*Kamerstukken II, 36835, nr. 31*, 2026](bron:kst-36835-31)). What matters is whether she can refuse, and the nature and duration of the work ([Hoge Raad, 2009](bron:hr-2009)). You do not know that yet.
 - **Control is an indication:** someone else has her passport and she cannot access her money. The court takes such restrictions into account ([Hoge Raad, 2009](bron:hr-2009)).
 - **Part B is "possible"**, because too much is still unknown to rule out exploitation. This applies to work and services, benefit, dependence and leaving. And with control there is already an indication. You can read how the rules work on [How the question guide works](pagina:zo-werkt-het).
 - **This is a grey area.** It may be forced marriage and domestic violence, but also exploitation. Read more in [Where is the line between exploitation and domestic violence?](pagina:kennisbank/grens-huiselijk-geweld)
@@ -80,6 +80,6 @@ Do this step by step and in your own words. Also check whether it is safe to kee
 
 ### What do you do?
 
-Ask further questions and consult an expert. Follow the reporting code (meldcode) and ask Veilig Thuis or the LKHA for advice ([Rijksoverheid, 2025](bron:rijksoverheid-meldcode); [LKHA, z.d.-a](bron:lkha-zd-a)). About possible human trafficking you can consult CoMensha, also anonymously ([CoMensha, z.d.-a](bron:comensha-zd-a)). Do not talk to her husband or family yourself ([Bakker & Storms, 2020](bron:bakker-storms-2020)). See [Route and next steps](pagina:route).
+Ask further questions and consult an expert. Follow the reporting code (meldcode) and ask Veilig Thuis or the LKHA for advice ([LKHA, z.d.-a](bron:lkha-zd-a); [Rijksoverheid, 2025](bron:rijksoverheid-meldcode)). About possible human trafficking you can consult CoMensha, also anonymously ([CoMensha, z.d.-a](bron:comensha-zd-a)). Do not talk to her husband or family yourself ([Bakker & Storms, 2020](bron:bakker-storms-2020)). See [Route and next steps](pagina:route).
 
 +++

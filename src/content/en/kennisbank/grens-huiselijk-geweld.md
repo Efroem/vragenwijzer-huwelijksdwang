@@ -1,9 +1,9 @@
 ---
-vertaaldVan: cec12baec1
+vertaaldVan: 87b88ebfd6
 titel: Where is the line between exploitation and domestic violence?
 kort: Line with domestic violence
 volgorde: 4
-kernzin: There is no hard line, because violence and control are part of both; with exploitation, someone also has to do work or services that they cannot refuse.
+kernzin: There is no hard line: violence and control occur in both. With exploitation, someone also has to do work or services that they cannot refuse.
 laag2:
   - In the Netherlands, forced marriage is a form of domestic violence.
   - Violence, threats and control over money, phone or passport occur in domestic violence and in exploitation.
@@ -38,7 +38,7 @@ The research behind this site describes two ways of looking at the line:
 - **From domestic violence:** look mainly at coercion, control and the lack of a real choice.
 - **From criminal law:** look at the work or services, the restrictions and the benefit for someone else, as the Supreme Court of the Netherlands (Hoge Raad) does.
 
-The [question guide](pagina:vragenwijzer) currently follows the criteria of the Hoge Raad. This is a draft that is still being tested by a legal expert. Financial benefit does not always have to be clear before you ask further: the idea that human trafficking is mainly about money may be a reason why professionals are slower to recognise exploitation in a marriage ([Expertisecentrum Mensenhandel en Mensensmokkel, 2024](bron:emm-2024)).
+The [question guide](pagina:vragenwijzer) currently follows the criteria of the Hoge Raad. This is a draft that is still being tested by a legal expert. Financial benefit does not always have to be clear before you ask further. Many professionals think financial gain is necessary to speak of exploitation ([Expertisecentrum Mensenhandel en Mensensmokkel, 2024](bron:emm-2024)). That may be a reason why exploitation in a marriage is recognised less quickly.
 
 ## Why the distinction matters
 

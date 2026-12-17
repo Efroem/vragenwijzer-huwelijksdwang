@@ -1,5 +1,5 @@
 ---
-vertaaldVan: 3b38c66b4d
+vertaaldVan: a10e8b96fc
 titel: Bu siteyi güvenle kullan
 kort: Güvenli kullanım
 intro: Biri telefonuna ya da bilgisayarına bakıyor olabilir mi? Burada bu siteyi nasıl güvenle kullanacağını okuyabilirsin.
@@ -24,7 +24,7 @@ Gizli bir pencerede tarayıcın hangi web sitelerini ziyaret ettiğini hatırlam
 
 - **Chrome:** sağ üstteki üç noktaya (Diğer; Felemenkçe: Meer) tıkla ve **Yeni Gizli pencere**'yi (Felemenkçe: **Nieuw incognitovenster**) seç. Ya da Ctrl + Shift + N tuşlarına bas (Mac'te: ⌘ + Shift + N) ([Google, z.d.-a](bron:google-zd-a)).
 
-Dikkat: web siteleri ve ağ yöneticisi (örneğin okulunun ya da işyerinin), ne yaptığını bazen yine de görebilir ([Google, z.d.-a](bron:google-zd-a)).
+Dikkat: web siteleri ve ağ yöneticisi ne yaptığını bazen yine de görebilir. Bu örneğin okulda ya da işyerinde geçerlidir ([Google, z.d.-a](bron:google-zd-a)).
 
 ## Geçmişini sil
 

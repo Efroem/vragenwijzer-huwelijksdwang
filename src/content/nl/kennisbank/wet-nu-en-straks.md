@@ -2,7 +2,7 @@
 titel: Wat zegt de wet, nu en straks?
 kort: De wet, nu en straks
 volgorde: 5
-kernzin: Iemand dwingen tot een huwelijk is nu al strafbaar, en uitbuiting kan nu al mensenhandel zijn; vanaf 1 april 2027 noemt de wet uitbuiting "bij gedwongen huwelijken" uitdrukkelijk.
+kernzin: Iemand dwingen tot een huwelijk is nu al strafbaar, en uitbuiting kan nu al mensenhandel zijn. Vanaf 1 april 2027 noemt de wet uitbuiting "bij gedwongen huwelijken" uitdrukkelijk.
 laag2:
   - Iemand dwingen te trouwen is strafbaar. De straf is maximaal 2 jaar gevangenis.
   - Iemand naar het buitenland lokken om hem of haar daar te dwingen, bijvoorbeeld tot een huwelijk, is ook strafbaar.

@@ -20,7 +20,7 @@ Beantwoord de vragen als je wilt. Het advies dat het beste past, komt dan bovena
 - **Luister** en neem de persoon serieus.
 - **Vraag advies** bij Veilig Thuis of het LKHA. Dat kan ook als je twijfelt ([LKHA, z.d.-a](bron:lkha-zd-a)). Iemand die de persoon vertrouwt, mag ook namens hem of haar contact opnemen met het LKHA.
 - **Praat met de persoon alleen**, op een veilige plek ([Bakker & Storms, 2020](bron:bakker-storms-2020)).
-- **Spreek de partner of de familie niet zelf aan.** Dat kan gevaarlijk zijn voor de persoon. Vraag eerst advies aan een deskundige ([LKHA, 2022](bron:lkha-2022); [HM Government, 2023](bron:hm-government-2023)).
+- **Spreek de partner of de familie niet zelf aan.** Dat kan gevaarlijk zijn voor de persoon. Vraag eerst advies aan een deskundige ([HM Government, 2023](bron:hm-government-2023); [LKHA, 2022](bron:lkha-2022)).
 - **Is de persoon in het buitenland achtergelaten?** Neem dan direct contact op met het LKHA. Ga niet in gesprek met ouders, partner of familie ([LKHA, 2022](bron:lkha-2022)). Nederland Wereldwijd is dag en nacht bereikbaar.
 
 ## Wat gebeurt er als je contact opneemt?

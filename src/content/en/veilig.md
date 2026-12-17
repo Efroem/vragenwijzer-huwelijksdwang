@@ -1,5 +1,5 @@
 ---
-vertaaldVan: 3b38c66b4d
+vertaaldVan: a10e8b96fc
 titel: Using this site safely
 kort: Using safely
 intro: Do you think someone is watching on your phone or computer? Here you can read how to use this site safely.
@@ -24,7 +24,7 @@ In a private window, your browser does not remember which websites you visit. Cl
 
 - **Chrome:** at the top right, click the three dots (More) and choose **New Incognito window**. Or press Ctrl + Shift + N (on a Mac: ⌘ + Shift + N) ([Google, z.d.-a](bron:google-zd-a)).
 
-Note: websites, and the network administrator (for example at school or work), can sometimes still see what you do ([Google, z.d.-a](bron:google-zd-a)).
+Note: websites and the network administrator can sometimes still see what you do. This applies, for example, at school or at work ([Google, z.d.-a](bron:google-zd-a)).
 
 ## Clearing your history
 

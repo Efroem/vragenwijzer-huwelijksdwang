@@ -1,9 +1,9 @@
 ---
-vertaaldVan: 499a36b186
+vertaaldVan: 360cf7f547
 titel: What do you do if you suspect something?
 kort: What do you do if you suspect something?
 volgorde: 10
-kernzin: Take the sign seriously, do not work on your own and ask for advice from Veilig Thuis, the LKHA or CoMensha; if there is immediate danger, call 112.
+kernzin: Take the sign seriously and do not work on your own. Ask for advice from Veilig Thuis, the LKHA or CoMensha. Is there immediate danger? Then call 112.
 laag2:
   - Is there danger now? Call 112.
   - "Follow the meldcode: map the signs, consult, talk to the person, weigh the seriousness and decide."
@@ -19,7 +19,7 @@ You do not have to decide yourself whether there is forced marriage or human tra
 
 ## Immediate danger
 
-Is there an immediate threat? Then call 112 ([Bakker & Storms, 2020](bron:bakker-storms-2020)). Is someone abroad? Then contact the LKHA straight away ([LKHA, 2022](bron:lkha-2022)). Nederland Wereldwijd (help abroad from the Dutch Ministry of Foreign Affairs) can also help then ([Nederland Wereldwijd, z.d.](bron:nederland-wereldwijd-zd)). Are you worried about a trip that is coming up? Then contact the LKHA in good time, even if you are in doubt ([LKHA, z.d.-a](bron:lkha-zd-a)).
+Is there immediate danger? Then call 112 ([LKHA, 2022](bron:lkha-2022)). Is someone abroad? Then contact the LKHA straight away ([LKHA, 2022](bron:lkha-2022)). Nederland Wereldwijd (help abroad from the Dutch Ministry of Foreign Affairs) can also help then ([Nederland Wereldwijd, z.d.](bron:nederland-wereldwijd-zd)). Are you worried about a trip that is coming up? Then contact the LKHA in good time, even if you are in doubt ([LKHA, z.d.-a](bron:lkha-zd-a)).
 
 ## The meldcode
 

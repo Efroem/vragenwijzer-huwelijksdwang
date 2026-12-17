@@ -1,5 +1,5 @@
 ---
-vertaaldVan: 802b02d33d
+vertaaldVan: 3849c04285
 titel: "Case 2: working every day for the in-laws"
 samenvatting: A woman of 27 came to the Netherlands after a marriage she did not choose herself. She works every day at home and in her in-laws' shop, without pay.
 volgorde: 2

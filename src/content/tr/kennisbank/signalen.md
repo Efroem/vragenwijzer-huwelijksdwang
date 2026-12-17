@@ -1,9 +1,9 @@
 ---
-vertaaldVan: ec7b56131d
+vertaaldVan: 92ead49c7b
 titel: Hangi belirtileri görebilirsin?
 kort: Belirtiler
 volgorde: 8
-kernzin: Bir şeylerin yanlış olduğunu kanıtlayan tek bir belirti yoktur; kişinin ne söylediğine, ne yaptığına ve ne yaşadığına ve değişikliklere birlikte dikkat et.
+kernzin: Tek bir belirti her zaman bir şey anlatmaz. Kişinin ne söylediğine, ne yaptığına ve ne yaşadığına ve değişikliklere birlikte dikkat et.
 laag2:
   - "Zorla evlilik belirtileri: bir yolculuktan ya da tatilden korkmak, okuldan ya da işten uzun süre uzak kalmak, ailenin bir evlilik ayarladığını anlatmak."
   - "Kontrol belirtileri: pasaport, para ya da telefon başkasında. Kişi tek başına dışarı çıkamaz."

@@ -1,5 +1,5 @@
 ---
-vertaaldVan: 31e82f5485
+vertaaldVan: 3ea61422e0
 titel: When is a forced marriage human trafficking?
 kort: Home
 layout: home
@@ -12,8 +12,8 @@ beschrijving: Information and help with forced marriage and exploitation, with a
 ::: blok blok--paars
 ## In brief
 
-- **Forced marriage** means marrying, or having to stay married, without a free choice. Forcing someone into a marriage is a criminal offence ([*Wetboek van Strafrecht*, 1881, Artikel 284](bron:wvsr)).
-- **A forced marriage is not automatically human trafficking** ([CoMensha, 2025](bron:comensha-2025)). It can be human trafficking if someone is exploited within or around the marriage. For example: someone has to work very long hours at home or in a business, and cannot refuse ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)).
+- **Forced marriage** means marrying, or having to stay married, without a free choice. Forcing someone into a marriage is a criminal offence ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3); [*Wetboek van Strafrecht*, 1881, Artikel 284](bron:wvsr)).
+- **A forced marriage is not automatically human trafficking** ([CoMensha, 2025](bron:comensha-2025)). It can be human trafficking if someone is exploited within or around the marriage. For example: someone has to work very long hours at home and is not allowed to go outside alone ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)).
 - **From 1 April 2027**, the law explicitly names exploitation in forced marriages as a form of human trafficking ([*Staatsblad 2026, 312*, 2026](bron:stb-2026-312); [*Staatsblad 2026, 429*, 2026](bron:stb-2026-429)).
 - **Not sure?** Ask Veilig Thuis or the LKHA for advice. You can also do this anonymously.
 :::

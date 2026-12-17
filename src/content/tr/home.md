@@ -1,5 +1,5 @@
 ---
-vertaaldVan: 31e82f5485
+vertaaldVan: 3ea61422e0
 titel: Zorla evlilik ne zaman insan ticaretidir?
 kort: Ana sayfa
 layout: home
@@ -12,8 +12,8 @@ beschrijving: Zorla evlilik ve sömürü hakkında bilgi ve yardım; profesyonel
 ::: blok blok--paars
 ## Kısaca
 
-- **Zorla evlilik**, özgür iradenle seçmeden evlenmek ya da evli kalmak zorunda olmaktır. Birini evlenmeye zorlamak suçtur ([*Wetboek van Strafrecht*, 1881, Artikel 284](bron:wvsr)).
-- **Zorla evlilik kendiliğinden insan ticareti değildir** ([CoMensha, 2025](bron:comensha-2025)). Evliliğin içinde ya da çevresinde biri sömürülüyorsa insan ticareti olabilir. Örneğin: biri evde ya da bir işletmede çok fazla çalışmak zorundadır ve reddedemez ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)).
+- **Zorla evlilik**, özgür iradenle seçmeden evlenmek ya da evli kalmak zorunda olmaktır. Birini evlenmeye zorlamak suçtur ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3); [*Wetboek van Strafrecht*, 1881, Artikel 284](bron:wvsr)).
+- **Zorla evlilik kendiliğinden insan ticareti değildir** ([CoMensha, 2025](bron:comensha-2025)). Evliliğin içinde ya da çevresinde biri sömürülüyorsa insan ticareti olabilir. Örneğin: biri evde çok fazla çalışmak zorundadır ve tek başına dışarı çıkamaz ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)).
 - **1 Nisan 2027'den itibaren** kanun, zorla evliliklerdeki sömürüyü açıkça insan ticaretinin bir biçimi olarak sayıyor ([*Staatsblad 2026, 312*, 2026](bron:stb-2026-312); [*Staatsblad 2026, 429*, 2026](bron:stb-2026-429)).
 - **Tereddüt mü ediyorsun?** Veilig Thuis'ten (aile içi şiddet ve çocuk istismarı danışma ve bildirim merkezi) ya da LKHA'dan (Hollanda'da zorla evlilik ve yurt dışında bırakılma konusunda ulusal uzmanlık merkezi) tavsiye al. Bunu isimsiz de yapabilirsin.
 :::

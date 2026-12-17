@@ -131,7 +131,8 @@ function pasDataToe(src, datasets, taal) {
 /**
  * Maak of werk het vertaalbestand van een taal bij: elk pad krijgt het huidige Nederlands.
  * Een bestaande vertaling blijft staan als het Nederlands gelijk is. Is het Nederlands veranderd,
- * dan wordt de vertaling leeg en staat de oude vertaling in "vorigeVertaling".
+ * dan wordt de vertaling leeg en staat de oude vertaling in "vorigeVertaling". Is de vertaling
+ * weer ingevuld, dan verdwijnt "vorigeVertaling" bij de volgende run.
  */
 function werkVertaalbestandBij(src, datasets, taal) {
   const p = vertaalBestand(src, taal);
@@ -144,7 +145,8 @@ function werkVertaalbestandBij(src, datasets, taal) {
       const e = (oud[naam] || {})[pad];
       const leegVertaling = Array.isArray(obj.nl) ? [] : '';
       if (e && zelfde(e.nl, obj.nl)) {
-        nieuw[naam][pad] = e;
+        // Is de vertaling weer ingevuld, dan is de oude vertaling niet meer nodig.
+        nieuw[naam][pad] = leeg(e.vertaling) ? e : { nl: e.nl, vertaling: e.vertaling };
         tel.gelijk++;
       } else if (e) {
         nieuw[naam][pad] = { nl: obj.nl, vertaling: leegVertaling, vorigeVertaling: leeg(e.vertaling) ? e.vorigeVertaling || '' : e.vertaling };

@@ -57,7 +57,7 @@ Doorloop de [vragenwijzer](pagina:vragenwijzer) met deze situatie in gedachten. 
 ### Waarom deze uitkomst?
 
 - **Deel A is sterk**, omdat er bij twee vragen ja staat: ze trouwde onder druk en uit angst voor de gevolgen van weigeren. Instemmen onder druk is geen vrije keuze ([Van Breevoort et al., 2026](bron:van-breevoort-2026)).
-- **Werk en diensten is nog onbekend.** Veel huishoudelijk werk en zorg is op zich geen uitbuiting. Een ongelijke taakverdeling valt er niet onder ([*Kamerstukken II, 36835, nr. 31*, 2026](bron:kst-36835-31)). Het gaat erom of ze kan weigeren, en om de aard en duur van het werk ([Hoge Raad, 2009](bron:hr-2009)). Dat weet je nog niet.
+- **Werk en diensten is nog onbekend.** Veel huishoudelijk werk en zorg is niet vanzelf uitbuiting: het gaat om de combinatie met vrijheidsbeperkingen ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)). Een ongelijke taakverdeling valt er niet onder ([*Kamerstukken II, 36835, nr. 31*, 2026](bron:kst-36835-31)). Het gaat erom of ze kan weigeren, en om de aard en duur van het werk ([Hoge Raad, 2009](bron:hr-2009)). Dat weet je nog niet.
 - **Controle is een aanwijzing:** iemand anders heeft haar paspoort en ze kan niet bij haar geld. De rechter weegt zulke beperkingen mee ([Hoge Raad, 2009](bron:hr-2009)).
 - **Deel B is "mogelijk"**, omdat er nog te veel onbekend is om uitbuiting uit te sluiten. Dat geldt voor werk en diensten, voordeel, afhankelijkheid en weggaan. En bij controle is er al een aanwijzing. Hoe de regels werken, lees je op [Zo werkt de vragenwijzer](pagina:zo-werkt-het).
 - **Dit is een grijs gebied.** Het kan gaan om huwelijksdwang en huiselijk geweld, maar ook om uitbuiting. Lees meer in [Waar ligt de grens tussen uitbuiting en huiselijk geweld?](pagina:kennisbank/grens-huiselijk-geweld)
@@ -79,6 +79,6 @@ Doe dit stap voor stap en in je eigen woorden. Kijk ook of het veilig is om door
 
 ### Wat doe je?
 
-Vraag verder uit en overleg met een deskundige. Volg de meldcode en vraag advies aan Veilig Thuis of het LKHA ([Rijksoverheid, 2025](bron:rijksoverheid-meldcode); [LKHA, z.d.-a](bron:lkha-zd-a)). Over mogelijke mensenhandel kun je overleggen met CoMensha, ook anoniem ([CoMensha, z.d.-a](bron:comensha-zd-a)). Ga niet zelf in gesprek met haar man of familie ([Bakker & Storms, 2020](bron:bakker-storms-2020)). Zie [Route en vervolgstappen](pagina:route).
+Vraag verder uit en overleg met een deskundige. Volg de meldcode en vraag advies aan Veilig Thuis of het LKHA ([LKHA, z.d.-a](bron:lkha-zd-a); [Rijksoverheid, 2025](bron:rijksoverheid-meldcode)). Over mogelijke mensenhandel kun je overleggen met CoMensha, ook anoniem ([CoMensha, z.d.-a](bron:comensha-zd-a)). Ga niet zelf in gesprek met haar man of familie ([Bakker & Storms, 2020](bron:bakker-storms-2020)). Zie [Route en vervolgstappen](pagina:route).
 
 +++

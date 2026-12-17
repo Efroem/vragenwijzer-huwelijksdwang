@@ -1,9 +1,9 @@
 ---
-vertaaldVan: 89d772931f
+vertaaldVan: 5686379ff3
 titel: Reşit olmayanlarda ne farklıdır?
 kort: Reşit olmayanlar
 volgorde: 7
-kernzin: 18 yaşından küçük bir çocukta insan ticareti için zorlama gerekmez, yalnızca sömürü amacı yeterlidir; Hollanda'da evlenmek ancak 18 yaşından itibaren mümkündür.
+kernzin: 18 yaşından küçük bir çocukta insan ticareti için zorlama gerekmez, yalnızca sömürü amacı yeterlidir. Hollanda'da evlenmek ancak 18 yaşından itibaren mümkündür.
 laag2:
   - 18 yaşından küçük bir çocuğun insan ticareti için zorlama ya da aldatma olması gerekmez. Çocuğu sömürme amacı yeterlidir.
   - Hollanda'da evlenmek için her iki eşin de en az 18 yaşında olması gerekir. Yurt dışında yapılmış bir çocuk evliliği burada ancak her iki eş de 18 yaşına geldiğinde geçerli sayılır.

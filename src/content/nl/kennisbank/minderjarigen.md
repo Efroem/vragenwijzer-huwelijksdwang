@@ -2,25 +2,25 @@
 titel: Wat is anders bij minderjarigen?
 kort: Minderjarigen
 volgorde: 7
-kernzin: Bij een kind onder de 18 is voor mensenhandel geen dwang nodig, alleen het doel van uitbuiting; trouwen mag in Nederland pas vanaf 18 jaar.
+kernzin: Bij een kind onder de 18 is voor mensenhandel geen dwang nodig, alleen het doel van uitbuiting. Trouwen mag in Nederland pas vanaf 18 jaar.
 laag2:
   - Voor mensenhandel van een kind onder de 18 hoeft er geen dwang of misleiding te zijn. Het doel om het kind uit te buiten is genoeg.
   - In Nederland moeten beide partners minstens 18 jaar zijn om te trouwen. Een kindhuwelijk uit het buitenland telt hier pas als beide partners 18 zijn.
   - Volg de meldcode en vraag advies aan Veilig Thuis of het LKHA.
-  - Praat niet met de ouders voordat je advies hebt gevraagd. Soms zetten de ouders zelf de druk.
+  - Praat niet met de ouders voordat je advies hebt gevraagd. Soms zetten de ouders zelf druk op de jongere.
   - Een jongere kan zelf de Kindertelefoon bellen of chatten.
 beschrijving: Wat er juridisch en in de aanpak anders is als het (mogelijke) slachtoffer jonger is dan 18 jaar.
 ---
 
 ## Geen middel nodig, wel het doel van uitbuiting
 
-Bij volwassenen is mensenhandel alleen strafbaar als er een middel is gebruikt, zoals dwang, geweld of misleiding. Bij kinderen onder de 18 is dat anders. Strafbaar is iedereen die een kind werft, vervoert, overbrengt, huisvest of opneemt met het oogmerk van uitbuiting, ook zonder middel ([*Wetboek van Strafrecht*, 1881, Artikel 273f](bron:wvsr); [CoMensha, z.d.-b](bron:comensha-zd-b)). Het oogmerk van uitbuiting moet er dus wel zijn.
+Bij volwassenen is mensenhandel alleen strafbaar als er een middel is gebruikt, zoals dwang, geweld of misleiding. Bij kinderen onder de 18 is dat anders. Strafbaar is iedereen die een kind werft, vervoert, overbrengt, huisvest of opneemt met het oogmerk van uitbuiting, ook zonder middel ([CoMensha, z.d.-b](bron:comensha-zd-b); [*Wetboek van Strafrecht*, 1881, Artikel 273f](bron:wvsr)). Het oogmerk van uitbuiting moet er dus wel zijn.
 
 Vanaf 1 april 2027 staat dit in een apart lid van artikel 273f: kinderhandel, met een maximale gevangenisstraf van vijftien jaar ([*Staatsblad 2026, 312*, 2026](bron:stb-2026-312)). Ook de Europese richtlijn tegen mensenhandel bepaalt dat bij kinderen geen middel nodig is ([Richtlijn (EU) 2024/1712, 2024](bron:richtlijn-2024-1712)).
 
 ## De beoordeling kan anders uitvallen
 
-Bij minderjarige slachtoffers kan de beoordeling van uitbuiting tot een andere uitkomst leiden dan bij volwassenen ([Hoge Raad, 2016](bron:hr-2016)). Ook bij uitbuiting binnen een gedwongen huwelijk wordt rekening gehouden met de minderjarige leeftijd van het slachtoffer ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)). Meer hierover lees je bij [Hoe beoordeelt de rechter uitbuiting?](pagina:kennisbank/rechter-en-uitbuiting)
+Bij minderjarige slachtoffers kan de beoordeling van uitbuiting tot een andere uitkomst leiden dan bij volwassenen ([Hoge Raad, 2016](bron:hr-2016)). Ook bij uitbuiting binnen een gedwongen huwelijk wordt in voorkomende gevallen rekening gehouden met de minderjarige leeftijd van het slachtoffer ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)). Meer hierover lees je bij [Hoe beoordeelt de rechter uitbuiting?](pagina:kennisbank/rechter-en-uitbuiting)
 
 ## Trouwen onder de 18
 

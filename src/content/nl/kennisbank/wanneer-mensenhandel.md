@@ -2,7 +2,7 @@
 titel: Wanneer is een gedwongen huwelijk mensenhandel?
 kort: Wanneer mensenhandel?
 volgorde: 2
-kernzin: Een gedwongen huwelijk is niet vanzelf mensenhandel; dat is het pas als iemand ook wordt uitgebuit en aan alle voorwaarden van mensenhandel is voldaan.
+kernzin: Een gedwongen huwelijk is niet vanzelf mensenhandel. Dat is het pas als aan alle voorwaarden van mensenhandel is voldaan, ook het doel van uitbuiting.
 laag2:
   - "Mensenhandel heeft drie delen: een handeling (zoals werven of huisvesten), een middel (zoals dwang) en het doel: uitbuiting."
   - "Uitbuiting kan vastzitten aan het sluiten van het huwelijk. Bijvoorbeeld: ouders krijgen veel geld voor het huwelijk van hun kind."
@@ -55,7 +55,7 @@ Uitbuiting binnen een huwelijk kan ook mensenhandel zijn als het huwelijk zelf n
 
 Maak onderscheid tussen kwetsbaarheid en uitbuiting. Een afhankelijke positie kan wijzen op een groter risico op uitbuiting, maar is op zichzelf geen bewijs van mensenhandel. Zo oordeelde de hoogste rechter van Litouwen in een zaak over een schijnhuwelijk dat kwetsbaarheid alleen niet genoeg is. Er moet ook worden bewezen dat die kwetsbaarheid zo is misbruikt dat het slachtoffer niet meer uit vrije wil kon handelen ([Bagó et al., 2025](bron:bago-2025)).
 
-In de literatuur is bovendien omstreden of het gedwongen huwelijk zelf al uitbuiting is, of alleen de uitbuiting die erbij of daarna komt ([Bagó et al., 2025](bron:bago-2025)). De Europese richtlijn tegen mensenhandel spreekt van uitbuiting "van gedwongen huwelijken" ([Richtlijn (EU) 2024/1712, 2024](bron:richtlijn-2024-1712)).
+In de literatuur is bovendien omstreden of het gedwongen huwelijk zelf al uitbuiting is, of alleen de uitbuiting die erbij of daarna komt ([Bagó et al., 2025](bron:bago-2025)). Volgens een Europees rapport kan een gedwongen huwelijk op zichzelf al vallen onder een vorm van uitbuiting uit artikel 273f: "slavernij en met slavernij te vergelijken praktijken". Dan moet wel aan alle onderdelen van mensenhandel zijn voldaan ([Bagó et al., 2025](bron:bago-2025); [*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 2](bron:wvsr)). De Europese richtlijn tegen mensenhandel spreekt van uitbuiting "van gedwongen huwelijken" ([Richtlijn (EU) 2024/1712, 2024](bron:richtlijn-2024-1712)).
 
 ## Wat betekent dit voor jou als professional?
 

@@ -2,7 +2,7 @@
 titel: Wat doe je bij een vermoeden?
 kort: Wat doe je bij een vermoeden?
 volgorde: 10
-kernzin: Neem het signaal serieus, ga niet alleen aan de slag en vraag advies bij Veilig Thuis, het LKHA of CoMensha; is er acuut gevaar, bel dan 112.
+kernzin: Neem het signaal serieus en ga niet alleen aan de slag. Vraag advies bij Veilig Thuis, het LKHA of CoMensha. Is er acuut gevaar? Bel dan 112.
 laag2:
   - Is er nu gevaar? Bel 112.
   - "Volg de meldcode: signalen in kaart brengen, overleggen, in gesprek gaan, de ernst afwegen en beslissen."
@@ -18,7 +18,7 @@ Je hoeft niet zelf te bepalen of er juridisch sprake is van huwelijksdwang of me
 
 ## Acuut gevaar
 
-Is er acute dreiging? Bel dan 112 ([Bakker & Storms, 2020](bron:bakker-storms-2020)). Is iemand in het buitenland? Neem dan direct contact op met het LKHA ([LKHA, 2022](bron:lkha-2022)). Ook Nederland Wereldwijd kan dan helpen ([Nederland Wereldwijd, z.d.](bron:nederland-wereldwijd-zd)). Maak je je zorgen over een reis die op komst is? Neem dan op tijd contact op met het LKHA, ook als je twijfelt ([LKHA, z.d.-a](bron:lkha-zd-a)).
+Is er acuut gevaar? Bel dan 112 ([LKHA, 2022](bron:lkha-2022)). Is iemand in het buitenland? Neem dan direct contact op met het LKHA ([LKHA, 2022](bron:lkha-2022)). Ook Nederland Wereldwijd kan dan helpen ([Nederland Wereldwijd, z.d.](bron:nederland-wereldwijd-zd)). Maak je je zorgen over een reis die op komst is? Neem dan op tijd contact op met het LKHA, ook als je twijfelt ([LKHA, z.d.-a](bron:lkha-zd-a)).
 
 ## De meldcode
 
@@ -30,7 +30,7 @@ Bij stap 5 stel je twee vragen: is hulp verlenen of organiseren (ook) mogelijk, 
 
 Bij (vermoedens van) eergerelateerd geweld krijgen de stappen een eigen invulling. Openheid kan hier juist gevaarlijk zijn voor de persoon. Raadpleeg altijd een deskundige, en ga nooit met de ouders of familie in gesprek zonder overleg en zonder plan van aanpak ([Bakker & Storms, 2020](bron:bakker-storms-2020)).
 
-## Wie kan je om advies vragen?
+## Wie kun je om advies vragen?
 
 - **Veilig Thuis** is het advies- en meldpunt voor huiselijk geweld en kindermishandeling. Voor huwelijksdwang en het voorkomen van achterlating binnen Nederland is Veilig Thuis het aangewezen meld- en overlegpunt ([CoMensha, 2025](bron:comensha-2025)).
 - **Het LKHA** geeft professionals informatie, advies en ondersteuning bij huwelijksdwang en achterlating, en geeft trainingen en workshops ([Rijksoverheid, z.d.](bron:rijksoverheid-huwelijksdwang)). Bel ook bij twijfel ([LKHA, z.d.-a](bron:lkha-zd-a)). Meldingen van huwelijksdwang en achterlating in het buitenland gaan naar het LKHA ([CoMensha, 2025](bron:comensha-2025)).

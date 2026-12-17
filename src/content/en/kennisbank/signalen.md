@@ -1,9 +1,9 @@
 ---
-vertaaldVan: 1d7aa367ff
+vertaaldVan: 5d79cbcedd
 titel: What signs can you see?
 kort: Signs
 volgorde: 8
-kernzin: No single sign proves that something is wrong; look at the combination of what someone says, does and experiences, and at changes.
+kernzin: One sign does not always mean something. Look at the combination of what someone says, does and experiences, and at changes.
 laag2:
   - "Signs of forced marriage: being afraid of a trip or holiday, staying away from school or work for a long time, saying that the family is arranging a marriage."
   - "Signs of control: someone else has the passport, the money or the phone. The person is not allowed to go out alone."
@@ -21,7 +21,7 @@ To the outside world, forced marriage is usually not visible ([LKHA, 2022](bron:
 
 ## Signs of (impending) forced marriage or abandonment abroad
 
-The LKHA and CoMensha name, among others, these signs ([LKHA, z.d.-a](bron:lkha-zd-a); [LKHA, 2022](bron:lkha-2022); [CoMensha, 2025](bron:comensha-2025)):
+The LKHA and CoMensha name, among others, these signs ([CoMensha, 2025](bron:comensha-2025); [LKHA, z.d.-a](bron:lkha-zd-a), [2022](bron:lkha-2022)):
 
 - **Behaviour:** someone withdraws or shuts themselves off from contact with others, is afraid, angry or aggressive, eats poorly, harms themselves or runs away from home.
 - **School or work:** (long) absence without explanation.

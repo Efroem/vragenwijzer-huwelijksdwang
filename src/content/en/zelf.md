@@ -1,5 +1,5 @@
 ---
-vertaaldVan: e98b62356b
+vertaaldVan: 0e7b9ec8d9
 titel: I need help myself
 kort: I need help
 intro: Do you have to marry someone you did not choose? Are you not allowed to divorce? Do you have to work for your partner or family without getting anything for it? You are not alone. There are people who can help you.
@@ -30,7 +30,7 @@ This is what the organisations say themselves:
 
 Nederland Wereldwijd (help abroad from the Dutch Ministry of Foreign Affairs) gives these tips ([Nederland Wereldwijd, z.d.](bron:nederland-wereldwijd-zd)):
 
-- **Before you leave:** collect your details, such as a recent passport photo, a copy of your passport, addresses and your BSN (Dutch citizen service number).
+- **Before you leave:** collect your details, such as a recent passport photo, a copy of your passport, addresses and your citizen service number (BSN).
 - Write down your story. Email it to someone you trust before you leave.
 - Tell someone you trust, such as your GP, a teacher or a friend. Or ask the LKHA or Veilig Thuis for advice.
 - Put the Reisapp (travel app) of the Dutch Ministry of Foreign Affairs on your phone. It contains the details of all Dutch embassies, even without internet.

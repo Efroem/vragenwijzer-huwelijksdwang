@@ -1,9 +1,9 @@
 ---
-vertaaldVan: 499a36b186
+vertaaldVan: 360cf7f547
 titel: ماذا تفعل عند الاشتباه؟
 kort: ماذا تفعل عند الاشتباه؟
 volgorde: 10
-kernzin: خذ العلامة على محمل الجد، ولا تبدأ العمل وحدك، واطلب المشورة من Veilig Thuis أو LKHA أو CoMensha؛ وإذا كان هناك خطر فوري فاتصل بالرقم 112.
+kernzin: خذ العلامة على محمل الجد ولا تبدأ العمل وحدك. اطلب المشورة من Veilig Thuis أو LKHA أو CoMensha. هل هناك خطر فوري؟ اتصل إذن بالرقم 112.
 laag2:
   - هل هناك خطر الآن؟ اتصل بالرقم 112.
   - "اتبع بروتوكول الإبلاغ (meldcode): سجّل العلامات، وتشاور، وتحدث مع الشخص، وقدّر مدى الخطورة، وقرر."
@@ -19,7 +19,7 @@ beschrijving: الخطوات عند الاشتباه في زواج قسري أو
 
 ## الخطر الفوري
 
-هل هناك تهديد فوري؟ فاتصل بالرقم 112 ([Bakker & Storms, 2020](bron:bakker-storms-2020)). هل الشخص في الخارج؟ فاتصل مباشرة بـ LKHA ([LKHA, 2022](bron:lkha-2022)). كما يمكن لـ Nederland Wereldwijd أن تساعد حينئذ ([Nederland Wereldwijd, z.d.](bron:nederland-wereldwijd-zd)). هل أنت قلق بشأن سفرة قادمة؟ فاتصل بـ LKHA في وقت مبكر، حتى لو كنت متردّدًا ([LKHA, z.d.-a](bron:lkha-zd-a)).
+هل هناك خطر فوري؟ فاتصل بالرقم 112 ([LKHA, 2022](bron:lkha-2022)). هل الشخص في الخارج؟ فاتصل مباشرة بـ LKHA ([LKHA, 2022](bron:lkha-2022)). كما يمكن لـ Nederland Wereldwijd أن تساعد حينئذ ([Nederland Wereldwijd, z.d.](bron:nederland-wereldwijd-zd)). هل أنت قلق بشأن سفرة قادمة؟ فاتصل بـ LKHA في وقت مبكر، حتى لو كنت متردّدًا ([LKHA, z.d.-a](bron:lkha-zd-a)).
 
 ## بروتوكول الإبلاغ (meldcode)
 

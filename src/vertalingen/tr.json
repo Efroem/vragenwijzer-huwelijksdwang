@@ -90,16 +90,16 @@
       "vertaling": "Günde 24 saat, haftada 7 gün. Hollanda'dan ve AB'den yerel tarife ödersin. Yakındaki bir büyükelçiliği de arayabilirsin; seni bağlarlar."
     },
     "[nederland-wereldwijd].contact[+31 85 773 7400].toelichting": {
-      "nl": "Alleen voor berichten, niet om te bellen. Stuur geen BSN of kopie van je paspoort.",
-      "vertaling": "Yalnızca mesaj için, aramak için değil. BSN numaranı veya pasaportunun kopyasını gönderme."
+      "nl": "Alleen voor berichten, niet om te bellen. Stuur geen burgerservicenummer (BSN) of kopie van je paspoort.",
+      "vertaling": "Yalnızca mesaj için, aramak için değil. Kimlik numaranı (burgerservicenummer, BSN) veya pasaportunun kopyasını gönderme."
     },
     "[comensha].kort": {
       "nl": "Landelijk coördinatiecentrum tegen mensenhandel",
       "vertaling": "İnsan ticaretiyle mücadele için ulusal koordinasyon merkezi"
     },
     "[comensha].wat": {
-      "nl": "Landelijk coördinatiecentrum tegen mensenhandel. CoMensha regelt samen met de zorgcoördinatoren in de regio de eerste opvang en hulp voor (vermoedelijke) slachtoffers en registreert hen.",
-      "vertaling": "İnsan ticaretiyle mücadele için ulusal koordinasyon merkezi. CoMensha, bölgelerdeki bakım koordinatörleriyle birlikte (olası) mağdurlar için ilk barınmayı ve yardımı düzenler ve onları kaydeder."
+      "nl": "Landelijk coördinatiecentrum tegen mensenhandel. CoMensha regelt hulp en een veilige plek voor (vermoedelijke) slachtoffers. Dat doet CoMensha samen met de zorgcoördinatoren in de regio. CoMensha registreert ook de slachtoffers.",
+      "vertaling": "İnsan ticaretiyle mücadele için ulusal koordinasyon merkezi. CoMensha, (olası) mağdurlar için yardım ve güvenli bir yer ayarlar. Bunu bölgelerdeki bakım koordinatörleriyle birlikte yapar. CoMensha mağdurları ayrıca kaydeder."
     },
     "[comensha].voorWie": {
       "nl": "Voor professionals die een (vermoedelijk) slachtoffer willen aanmelden, en voor iedereen met vragen of vermoedens over mensenhandel.",
@@ -118,8 +118,8 @@
       "vertaling": "Evlilikte veya evde mahsur kalmış kadınlar için"
     },
     "[femmes-for-freedom].wat": {
-      "nl": "Komt op voor de rechten van biculturele meisjes en vrouwen. De hulppagina gaat over huwelijksdwang, gedwongen achterlating, huwelijkse gevangenschap, thuis opgesloten zijn en polygamie. Femmes for Freedom geeft ook trainingen.",
-      "vertaling": "Çok kültürlü kız ve kadınların haklarını savunur. Yardım sayfası zorla evlilik, zorla yurt dışında bırakılma, evlilik esareti, evde kilit altında tutulma ve çok eşlilik hakkındadır. Femmes for Freedom eğitimler de verir."
+      "nl": "Komt op voor de rechten van meisjes en vrouwen die met twee culturen opgroeien (biculturele meisjes en vrouwen). De hulppagina gaat over huwelijksdwang, gedwongen achterlating, niet mogen scheiden (huwelijkse gevangenschap), thuis opgesloten zijn en polygamie (meer dan één partner). Femmes for Freedom geeft ook trainingen.",
+      "vertaling": "İki kültürle büyüyen kız ve kadınların (iki kültürlü kız ve kadınlar) haklarını savunur. Yardım sayfası zorla evlilik, zorla yurt dışında bırakılma, boşanamama (evlilik esareti), evde kilit altında tutulma ve çok eşlilik (birden fazla eş) hakkındadır. Femmes for Freedom eğitimler de verir."
     },
     "[femmes-for-freedom].contact[070 362 6506].toelichting": {
       "nl": "Voor een afspraak op kantoor of een telefonische afspraak.",
@@ -400,8 +400,8 @@
       "vertaling": "Ne görüyorsun veya duyuyorsun? Uyanı seç."
     },
     "zorgen.vragen[zie].opties[trouwen].label": {
-      "nl": "De persoon moet trouwen, of is getrouwd met iemand die zij of hij niet zelf koos.",
-      "vertaling": "Kişinin, kendi seçmediği biriyle evlenmesi gerekiyor ya da onunla evli."
+      "nl": "De persoon moet trouwen, of is getrouwd met iemand die hij of zij niet zelf koos.",
+      "vertaling": "Kişi evlenmek zorunda ya da kendi seçmediği biriyle evli."
     },
     "zorgen.vragen[zie].opties[vast].label": {
       "nl": "De persoon mag niet scheiden of weggaan.",
@@ -416,8 +416,8 @@
       "vertaling": "Kişinin eşi veya ailesi için çok çalışması gerekiyor ve karşılığında hiçbir şey almıyor."
     },
     "zorgen.vragen[zie].opties[bang].label": {
-      "nl": "De persoon is bang voor wat er gebeurt bij nee zeggen of weggaan.",
-      "vertaling": "Kişi, hayır derse veya giderse ne olacağından korkuyor."
+      "nl": "De persoon is bang voor wat er gebeurt als hij of zij nee zegt of weggaat.",
+      "vertaling": "Kişi, hayır derse ya da giderse ne olacağından korkuyor."
     },
     "zorgen.vragen[zie].opties[buitenland].label": {
       "nl": "Er is een reis naar het buitenland, en ik ben bang dat de persoon daar moet blijven of trouwen.",

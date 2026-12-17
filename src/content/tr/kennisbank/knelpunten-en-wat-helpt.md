@@ -1,9 +1,9 @@
 ---
-vertaaldVan: 5d4598abfe
+vertaaldVan: b1325de1a6
 titel: Profesyoneller hangi zorluklarla karşılaşıyor ve onlara ne yardımcı olur?
 kort: Zorluklar ve yardımcı olanlar
 volgorde: 11
-kernzin: Profesyonellerin, evlilikteki sömürüyü fark etmek için ortak bir çerçevesi ve somut soruları yok; pratik bilgi, örnekler ve zamanında tavsiye onlara yardımcı olur.
+kernzin: Profesyonellerin, evlilikteki sömürüyü fark etmek için ortak bir çerçevesi ve somut soruları yok. Pratik bilgi, örnekler ve zamanında tavsiye onlara yardımcı olur.
 laag2:
   - Zorla evlilik ile insan ticaretini birbirine bağlayan ortak bir çerçeve yok.
   - Birçok profesyonel insan ticaretini daha çok para kazanmakla ilişkilendirir. Bu yüzden evlilikteki sömürüyü daha geç fark eder.

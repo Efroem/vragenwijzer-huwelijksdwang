@@ -38,7 +38,7 @@ Je kunt bij elke vraag kiezen uit **Ja**, **Nee** en **Weet ik (nog) niet**. "We
 
 - **De handeling wordt niet apart gevraagd.** De vragen gaan over wat je als professional kunt zien en horen: het huwelijk, het werk, de middelen en het voordeel. Of er ook een handeling is (zoals werven, overbrengen of huisvesten), beoordelen politie en justitie. [CONTROLEREN: deze keuze laten toetsen door de juridisch expert]
 - **Elk soort huwelijk telt mee.** De vragen gelden voor een officieel huwelijk, een religieus of informeel huwelijk en een gepland huwelijk. Het wetsvoorstel 36 835 noemt uitbuiting binnen een huwelijk of geregistreerd partnerschap. Vergelijkbare relaties worden alleen in de toelichting genoemd ([*Kamerstukken II, 36835, nr. 31*, 2026](bron:kst-36835-31)). Het wetsvoorstel ligt nog bij de Eerste Kamer.
-- **Ook zonder gedwongen huwelijk.** Uitbuiting binnen een huwelijk kan ook mensenhandel zijn als het huwelijk vrijwillig is gesloten ([Hoge Raad, 2020](bron:hr-2020); [*Handelingen I 2026/27, nr. 01*, 2026](bron:handelingen-ek-2026-01)). De uitkomst meldt dat.
+- **Ook zonder gedwongen huwelijk.** Uitbuiting binnen een huwelijk kan ook mensenhandel zijn als het huwelijk vrijwillig is gesloten. Dat zei de minister in de Eerste Kamer ([*Handelingen I 2026/27, nr. 01*, 2026](bron:handelingen-ek-2026-01)). De Hoge Raad bevestigde al eerder mensenhandel binnen een huwelijk ([Hoge Raad, 2020](bron:hr-2020)). De uitkomst meldt dat.
 - **Minderjarigen.** Is de persoon jonger dan 18, of weet je de leeftijd niet? Dan gebruikt de vragenwijzer de regels voor minderjarigen: er is geen middel nodig.
 - **Niets wordt opgeslagen.** De antwoorden staan alleen in je browser zolang de pagina open is. Met "Opnieuw beginnen" wis je alles.
 

@@ -1,27 +1,27 @@
 ---
-vertaaldVan: 24ac195995
+vertaaldVan: a40d7826d8
 titel: What is different for minors?
 kort: Minors
 volgorde: 7
-kernzin: For a child under 18, human trafficking does not require coercion, only the purpose of exploitation; in the Netherlands you can only marry from the age of 18.
+kernzin: For a child under 18, human trafficking does not require coercion, only the purpose of exploitation. In the Netherlands you can only marry from the age of 18.
 laag2:
   - For human trafficking of a child under 18, there does not have to be coercion or deception. The purpose of exploiting the child is enough.
   - In the Netherlands, both partners must be at least 18 to marry. A child marriage from abroad only counts here once both partners are 18.
   - Follow the meldcode and ask Veilig Thuis or the LKHA for advice.
-  - Do not talk to the parents before you have asked for advice. Sometimes the parents themselves are the source of the pressure.
+  - Do not talk to the parents before you have asked for advice. Sometimes the parents themselves put pressure on the young person.
   - A young person can call or chat with the Kindertelefoon themselves.
 beschrijving: What is different legally and in the approach when the (possible) victim is younger than 18.
 ---
 
 ## No means needed, but the purpose of exploitation is
 
-For adults, human trafficking is only punishable if a means has been used, such as coercion, violence or deception. For children under 18 this is different. Anyone who recruits, transports, transfers, houses or takes in a child with the intent to exploit them commits a criminal offence, even without a means ([*Wetboek van Strafrecht*, 1881, Artikel 273f](bron:wvsr); [CoMensha, z.d.-b](bron:comensha-zd-b)). So the intent to exploit must still be there.
+For adults, human trafficking is only punishable if a means has been used, such as coercion, violence or deception. For children under 18 this is different. Anyone who recruits, transports, transfers, houses or takes in a child with the intent to exploit them commits a criminal offence, even without a means ([CoMensha, z.d.-b](bron:comensha-zd-b); [*Wetboek van Strafrecht*, 1881, Artikel 273f](bron:wvsr)). So the intent to exploit must still be there.
 
 From 1 April 2027, this is in a separate paragraph of Article 273f of the Dutch Criminal Code: child trafficking, with a maximum prison sentence of fifteen years ([*Staatsblad 2026, 312*, 2026](bron:stb-2026-312)). The European directive against human trafficking also provides that no means is needed for children ([Richtlijn (EU) 2024/1712, 2024](bron:richtlijn-2024-1712)).
 
 ## The assessment can come out differently
 
-For minor victims, the assessment of exploitation can lead to a different outcome than for adults ([Hoge Raad, 2016](bron:hr-2016)). With exploitation within a forced marriage too, the victim's age as a minor is taken into account ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)). You can read more about this in [How does the judge assess exploitation?](pagina:kennisbank/rechter-en-uitbuiting)
+For minor victims, the assessment of exploitation can lead to a different outcome than for adults ([Hoge Raad, 2016](bron:hr-2016)). With exploitation within a forced marriage too, the victim's age as a minor is taken into account where relevant ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)). You can read more about this in [How does the judge assess exploitation?](pagina:kennisbank/rechter-en-uitbuiting)
 
 ## Marrying under 18
 

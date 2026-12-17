@@ -2,10 +2,10 @@
 titel: Waar lopen professionals tegenaan, en wat helpt hen?
 kort: Knelpunten en wat helpt
 volgorde: 11
-kernzin: Professionals missen een gedeeld kader en concrete vragen om uitbuiting in een huwelijk te herkennen; praktische informatie, voorbeelden en op tijd advies helpen hen.
+kernzin: Professionals missen een gedeeld kader en concrete vragen om uitbuiting in een huwelijk te herkennen. Praktische informatie, voorbeelden en op tijd advies helpen hen.
 laag2:
   - Er is geen gezamenlijk kader dat huwelijksdwang en mensenhandel met elkaar verbindt.
-  - Veel professionals denken bij mensenhandel vooral aan geld verdienen. Uitbuiting in een huwelijk zien ze daardoor minder snel.
+  - Veel professionals vinden dat er bij mensenhandel geld verdiend moet worden. Dat kan een reden zijn dat uitbuiting in een huwelijk minder snel wordt gezien.
   - De grens met huiselijk geweld is niet scherp.
   - Slachtoffers praten vaak niet makkelijk, uit angst, schaamte of loyaliteit.
   - "Wat helpt: duidelijke signalen, voorbeeldvragen, voorbeelden uit de praktijk en weten waar je met je vragen terechtkunt."
@@ -22,11 +22,11 @@ Beide organisaties vinden het dus belangrijk om mogelijke uitbuiting apart te on
 
 ### Geen gezamenlijk kader
 
-Professionals hebben nog weinig concrete handvatten om te bepalen wanneer een gedwongen huwelijk ook uitbuiting kan zijn. Er is geen gedeeld kader dat de werkvelden van huwelijksdwang en mensenhandel met elkaar verbindt (LKHA, persoonlijke communicatie, 30 september 2026; [Expertisecentrum Mensenhandel en Mensensmokkel, 2024](bron:emm-2024)).
+Professionals hebben nog weinig concrete handvatten om te bepalen wanneer een gedwongen huwelijk ook uitbuiting kan zijn ([Expertisecentrum Mensenhandel en Mensensmokkel, 2024](bron:emm-2024)). Er is geen gedeeld kader dat de werkvelden van huwelijksdwang en mensenhandel met elkaar verbindt (LKHA, persoonlijke communicatie, 30 september 2026).
 
 ### Een beperkt beeld van mensenhandel
 
-Het Expertisecentrum Mensenhandel en Mensensmokkel (EMM) besprak een afstudeeronderzoek waarin achttien professionals uit de hulpverlening, de strafrechtketen en de migratieketen fictieve situaties kregen voorgelegd. De meeste professionals vonden dat een huwelijk ook gedwongen kan zijn als iemand heeft ingestemd. Maar veel van hen vonden financieel gewin nodig om van uitbuiting te spreken. Daardoor zijn ze terughoudend om een gedwongen huwelijk als mensenhandel te zien als het financiële voordeel niet direct duidelijk is. Ook de rol van de familie en culturele verwachtingen maakt de beoordeling ingewikkeld. Professionals hebben behoefte aan concrete handvatten om cultuursensitief te kunnen handelen ([Expertisecentrum Mensenhandel en Mensensmokkel, 2024](bron:emm-2024)).
+Het Expertisecentrum Mensenhandel en Mensensmokkel (EMM) besprak een afstudeeronderzoek waarin achttien professionals uit de hulpverlening, de strafrechtketen en de migratieketen fictieve situaties kregen voorgelegd. De meeste professionals vonden dat een huwelijk ook gedwongen kan zijn als iemand heeft ingestemd. Maar veel van hen vonden financieel gewin nodig om van uitbuiting te spreken. Ook waren ze terughoudend om een gedwongen huwelijk als mensenhandel te zien. Ook de rol van de familie en culturele verwachtingen maakt de beoordeling ingewikkeld. Professionals hebben behoefte aan concrete handvatten om cultuursensitief te kunnen handelen ([Expertisecentrum Mensenhandel en Mensensmokkel, 2024](bron:emm-2024)).
 
 ### Een grijs gebied met huiselijk geweld
 
@@ -46,7 +46,7 @@ Huwelijksdwang kan ook opduiken in werk dat er niet direct over gaat, zoals in d
 
 ## Wat helpt professionals?
 
-Professionals hebben vooral behoefte aan praktische informatie (CCV, persoonlijke communicatie, [AANVULLEN: datum van het contact]):
+Professionals hebben vooral behoefte aan praktische informatie (Centrum voor Criminaliteitspreventie en Veiligheid [CCV], persoonlijke communicatie, [AANVULLEN: datum van het contact]):
 
 - duidelijke signalen waaraan je huwelijksdwang kunt herkennen;
 - voorbeelden uit de praktijk;

@@ -2,7 +2,7 @@
 titel: Hoe voer je het gesprek?
 kort: Het gesprek voeren
 volgorde: 9
-kernzin: Spreek de persoon alleen, vraag door naar wat er echt gebeurt en wat er gebeurt bij weigeren, en vraag advies voordat je met de familie praat.
+kernzin: Spreek de persoon zonder anderen erbij. Vraag door naar wat er echt gebeurt en wat er gebeurt bij nee zeggen. Vraag advies voordat je met de familie praat.
 laag2:
   - Spreek de persoon alleen, op een veilige plek. Laat geen familielid tolken.
   - "Stel concrete vragen. Bijvoorbeeld: Kon je nee zeggen tegen dit huwelijk? Wat zou er zijn gebeurd als je had geweigerd?"
@@ -24,7 +24,7 @@ Het LKHA merkt in de praktijk dat iemand die tot een huwelijk wordt gedwongen, g
 
 ## Vraag naar de echte keuze
 
-Kijk verder dan wat iemand op dat moment zegt. Iemand kan zeggen zelf met het huwelijk te hebben ingestemd, terwijl er in werkelijkheid veel druk was vanuit de familie. Onderzoek daarom of iemand echt een keuze had, en wat er zou zijn gebeurd bij een weigering ([Expertisecentrum Mensenhandel en Mensensmokkel, 2024](bron:emm-2024)). Voorbeeldvragen uit het vragenkader van het onderzoek achter deze site:
+Kijk verder dan wat iemand op dat moment zegt. Iemand kan zeggen zelf met het huwelijk te hebben ingestemd, terwijl er in werkelijkheid veel druk was vanuit de familie. Onderzoek daarom of iemand echt een keuze had, en wat er zou zijn gebeurd bij een weigering ([Expertisecentrum Mensenhandel en Mensensmokkel, 2024](bron:emm-2024); [Van Breevoort et al., 2026](bron:van-breevoort-2026)). Voorbeeldvragen uit het vragenkader van het onderzoek achter deze site:
 
 - Kon je nee zeggen tegen dit huwelijk?
 - Wat zou er zijn gebeurd als je had geweigerd?
@@ -40,13 +40,13 @@ Een gedwongen huwelijk is niet vanzelf mensenhandel. Vraag daarom ook naar wat e
 - **Voordeel voor een ander:** Wie verdient er aan jouw werk of aan het huwelijk?
 - **Weggaan:** Wat gebeurt er als je weg wilt of om hulp vraagt?
 
-Bij werk gaat het niet alleen om hoeveel werk iemand doet, maar ook om de vraag of iemand het kan weigeren. Neem financieel voordeel mee, maar ga er niet van uit dat dat er altijd moet zijn voordat je verder vraagt ([Expertisecentrum Mensenhandel en Mensensmokkel, 2024](bron:emm-2024)). Bij weggaan gaat het ook om de gevolgen die iemand verwacht: bedreiging, het verlies van inkomen of het verbreken van het contact met familie of kinderen. De werkelijke mogelijkheid om het huwelijk te verlaten is een belangrijk aandachtspunt ([United Nations Office on Drugs and Crime, 2020](bron:unodc-2020)).
+Bij werk gaat het niet alleen om hoeveel werk iemand doet, maar ook om de vraag of iemand het kan weigeren. Neem financieel voordeel mee. Veel professionals vinden financieel gewin nodig om van uitbuiting te spreken ([Expertisecentrum Mensenhandel en Mensensmokkel, 2024](bron:emm-2024)), maar in de vragenwijzer is het geen voorwaarde om verder te vragen. Bij weggaan gaat het ook om de gevolgen die iemand verwacht: bedreiging, het verlies van inkomen of het verbreken van het contact met familie of kinderen. De werkelijke mogelijkheid om het huwelijk te verlaten is een belangrijk aandachtspunt ([United Nations Office on Drugs and Crime, 2020](bron:unodc-2020)).
 
 Het vragenkader is een eerste versie. Het is gebaseerd op de literatuur en de eerste gesprekken met professionals, en moet nog verder worden besproken en getoetst.
 
 ## Hoe je het gesprek voert
 
-Het LKHA geeft professionals onder meer deze tips ([LKHA, z.d.-a](bron:lkha-zd-a); [LKHA, z.d.-b](bron:lkha-zd-b)):
+Het LKHA geeft professionals onder meer deze tips ([LKHA, z.d.-a](bron:lkha-zd-a), [z.d.-b](bron:lkha-zd-b)):
 
 - **Ga niet alleen aan de slag.** Deel je zorgen en dilemma's met het LKHA.
 - **Gebruik duidelijke taal en vraag door.** Vraag wat iemand bedoelt met woorden als "gearrangeerd" of "uithuwelijking": die betekenen niet voor iedereen hetzelfde.

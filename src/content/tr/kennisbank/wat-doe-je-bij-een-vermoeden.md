@@ -1,9 +1,9 @@
 ---
-vertaaldVan: e5e5a3bc94
+vertaaldVan: a2e740dfa5
 titel: Bir şüphe olduğunda ne yaparsın?
 kort: Şüphe olduğunda ne yaparsın?
 volgorde: 10
-kernzin: Belirtiyi ciddiye al, tek başına harekete geçme ve Veilig Thuis'ten, LKHA'dan ya da CoMensha'dan tavsiye al; acil tehlike varsa 112'yi ara.
+kernzin: Belirtiyi ciddiye al ve tek başına harekete geçme. Veilig Thuis'ten, LKHA'dan ya da CoMensha'dan tavsiye al. Acil tehlike mi var? O zaman 112'yi ara.
 laag2:
   - Şu an tehlike var mı? 112'yi ara.
   - "Bildirim protokolünü (meldcode) uygula: belirtileri toplamak, danışmak, görüşme yapmak, ciddiyeti tartmak ve karar vermek."

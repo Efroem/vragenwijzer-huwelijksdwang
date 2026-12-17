@@ -1,12 +1,12 @@
 ---
-vertaaldVan: 1ab93f6362
+vertaaldVan: dca7f312d2
 titel: What problems do professionals run into, and what helps them?
 kort: Problems and what helps
 volgorde: 11
-kernzin: Professionals lack a shared framework and concrete questions to recognise exploitation in a marriage; practical information, examples and advice in good time help them.
+kernzin: Professionals lack a shared framework and concrete questions to recognise exploitation in a marriage. Practical information, examples and advice in good time help them.
 laag2:
   - There is no shared framework that links forced marriage and human trafficking.
-  - Many professionals think of human trafficking mainly as making money. This makes them less quick to see exploitation in a marriage.
+  - Many professionals think that money has to be made in human trafficking. This can be a reason why exploitation in a marriage is seen less quickly.
   - The line with domestic violence is not sharp.
   - Victims often do not find it easy to talk, out of fear, shame or loyalty.
   - "What helps: clear signs, example questions, examples from practice and knowing where you can go with your questions."
@@ -23,11 +23,11 @@ So both organisations think it is important to examine possible exploitation sep
 
 ### No shared framework
 
-Professionals still have few concrete tools to determine when a forced marriage may also be exploitation. There is no shared framework that links the fields of forced marriage and human trafficking (LKHA, personal communication, 30 September 2026; [Expertisecentrum Mensenhandel en Mensensmokkel, 2024](bron:emm-2024)).
+Professionals still have few concrete tools to determine when a forced marriage may also be exploitation ([Expertisecentrum Mensenhandel en Mensensmokkel, 2024](bron:emm-2024)). There is no shared framework that links the fields of forced marriage and human trafficking (LKHA, personal communication, 30 September 2026).
 
 ### A limited picture of human trafficking
 
-The Expertisecentrum Mensenhandel en Mensensmokkel (EMM) discussed a graduation study in which eighteen professionals from social care, the criminal justice chain and the migration chain were presented with fictional situations. Most professionals thought that a marriage can also be forced if someone has agreed to it. But many of them thought financial gain was necessary to speak of exploitation. As a result, they are reluctant to see a forced marriage as human trafficking if the financial benefit is not immediately clear. The role of the family and cultural expectations also make the assessment complicated. Professionals need concrete tools to be able to act in a culturally sensitive way ([Expertisecentrum Mensenhandel en Mensensmokkel, 2024](bron:emm-2024)).
+The Expertisecentrum Mensenhandel en Mensensmokkel (EMM) discussed a graduation study in which eighteen professionals from social care, the criminal justice chain and the migration chain were presented with fictional situations. Most professionals thought that a marriage can also be forced if someone has agreed to it. But many of them thought financial gain was necessary to speak of exploitation. They were also reluctant to see a forced marriage as human trafficking. The role of the family and cultural expectations also make the assessment complicated. Professionals need concrete tools to be able to act in a culturally sensitive way ([Expertisecentrum Mensenhandel en Mensensmokkel, 2024](bron:emm-2024)).
 
 ### A grey area with domestic violence
 
@@ -47,7 +47,7 @@ Forced marriage can also come up in work that is not directly about it, such as 
 
 ## What helps professionals?
 
-Professionals mainly need practical information (CCV, personal communication, [AANVULLEN: datum van het contact]):
+Professionals mainly need practical information (Centrum voor Criminaliteitspreventie en Veiligheid [CCV], personal communication, [AANVULLEN: datum van het contact]):
 
 - clear signs by which you can recognise forced marriage;
 - examples from practice;

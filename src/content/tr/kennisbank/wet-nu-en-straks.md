@@ -1,9 +1,9 @@
 ---
-vertaaldVan: d30d7f3a67
+vertaaldVan: 947e51cacb
 titel: Kanun şimdi ve gelecekte ne diyor?
 kort: Kanun, şimdi ve gelecekte
 volgorde: 5
-kernzin: Birini evlenmeye zorlamak şimdiden suçtur ve sömürü şimdiden insan ticareti olabilir; 1 Nisan 2027'den itibaren kanun "zorla evliliklerdeki" sömürüyü açıkça anıyor.
+kernzin: Birini evlenmeye zorlamak şimdiden suçtur ve sömürü şimdiden insan ticareti olabilir. 1 Nisan 2027'den itibaren kanun "zorla evliliklerdeki" sömürüyü açıkça anıyor.
 laag2:
   - Birini evlenmeye zorlamak suçtur. Ceza en fazla 2 yıl hapistir.
   - Birini, orada örneğin evlenmeye zorlamak için yurt dışına çekmek de suçtur.

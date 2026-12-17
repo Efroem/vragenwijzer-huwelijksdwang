@@ -1,5 +1,5 @@
 ---
-vertaaldVan: 6a44170150
+vertaaldVan: 9d57436cdd
 titel: I am a professional
 kort: Professional
 intro: Tools to recognise (threatened) forced marriage and exploitation, to hold the conversation and to take the right next step.
@@ -24,7 +24,7 @@ beschrijving: Question guide, conversation questions and next steps for professi
 ## Why this tool?
 
 - A forced marriage is not automatically human trafficking. What matters is exploitation within or around the marriage ([CoMensha, 2025](bron:comensha-2025); [*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)).
-- According to the LKHA there are "no 'hard' specific signs" of a forced marriage. Striking changes, for example in behaviour, can however be important indications (LKHA, as quoted in [CoMensha, 2025](bron:comensha-2025)) (our translation). So you need to keep asking questions.
+- According to the LKHA there are "no 'hard' specific signs" of a forced marriage. Striking changes, for example in behaviour, can however be important indications (LKHA, z.d., in [CoMensha, 2025](bron:comensha-2025)) (our translation). So you need to keep asking questions.
 - In a study among professionals there was some reluctance to describe forced marriages as human trafficking ([Expertisecentrum Mensenhandel en Mensensmokkel, 2024](bron:emm-2024)).
 
 The question guide helps you to organise the signs according to the elements of human trafficking and the criteria of the court. It is a tool for the conversation and for consulting an expert. It is **not a legal judgement**.

@@ -15,7 +15,7 @@ Je werkt in de zorg. Een vrouw van 24 komt bij je op het spreekuur met hoofdpijn
 
 Ze wilde eigenlijk niet trouwen. Haar ouders en andere familieleden bleven maandenlang aandringen. Niemand heeft haar bedreigd, maar ze was bang dat haar familie het contact met haar zou verbreken als ze nee zei. Uiteindelijk stemde ze in.
 
-Haar man kijkt geregeld op haar telefoon en wil weten met wie ze appt. Hij wordt boos als ze zonder hem de deur uitgaat: alleen naar haar werk mag ze alleen. Hij heeft haar nooit bedreigd of geslagen, zegt ze.
+Haar man kijkt geregeld op haar telefoon en wil weten met wie ze appt. Hij wordt boos als ze zonder hem de deur uitgaat: alleen naar haar werk mag ze zonder hem. Hij heeft haar nooit bedreigd of geslagen, zegt ze.
 
 Ze werkt drie dagen per week in een winkel, krijgt zelf haar loon en heeft een eigen bankrekening en haar eigen paspoort. Het huishouden doen ze samen. Ze hebben geen kinderen. Ze heeft contact met haar zus en met collega's. Haar verblijf in Nederland hangt niet af van haar man. Bij het huwelijk is geen geld of iets anders betaald, en het huwelijk hoefde niemand iets op te leveren.
 
@@ -44,7 +44,7 @@ Doorloop de [vragenwijzer](pagina:vragenwijzer) met deze situatie in gedachten. 
 
 - **Deel A is sterk**, omdat er bij twee vragen van deel A ja staat. Ze kon niet vrij kiezen: ze stemde in onder druk en uit angst voor de gevolgen. Instemmen onder druk is geen vrije keuze ([Van Breevoort et al., 2026](bron:van-breevoort-2026)).
 - **Deel B is "geen duidelijke aanwijzingen"**, omdat er geen werk of diensten zijn die ze moet doen en waar een ander voordeel van heeft. Volgens de criteria van de Hoge Raad kijkt de rechter bij uitbuiting naar de aard en duur van het werk, de beperkingen en het economisch voordeel ([Hoge Raad, 2009](bron:hr-2009)). De controle door haar man is wel een zorgelijk signaal, maar geen uitbuiting. Een gedwongen huwelijk is op zichzelf niet automatisch mensenhandel ([CoMensha, 2025](bron:comensha-2025)).
-- **Wel huwelijksdwang:** iemand dwingen tot een huwelijk is strafbaar als dwang ([*Wetboek van Strafrecht*, 1881, Artikel 284](bron:wvsr)), en huwelijksdwang is een vorm van huiselijk geweld ([Rijksoverheid, z.d.](bron:rijksoverheid-huwelijksdwang)).
+- **Wel huwelijksdwang:** iemand dwingen tot een huwelijk is strafbaar als dwang ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3); [*Wetboek van Strafrecht*, 1881, Artikel 284](bron:wvsr)), en huwelijksdwang is een vorm van huiselijk geweld ([Rijksoverheid, z.d.](bron:rijksoverheid-huwelijksdwang)).
 
 ### Wat zou je nog vragen?
 
@@ -54,6 +54,6 @@ Doorloop de [vragenwijzer](pagina:vragenwijzer) met deze situatie in gedachten. 
 
 ### Wat doe je?
 
-Volg de meldcode en vraag advies aan Veilig Thuis of het LKHA ([Rijksoverheid, 2025](bron:rijksoverheid-meldcode); [LKHA, z.d.-a](bron:lkha-zd-a)). Ga niet zelf in gesprek met haar man of haar familie voordat je advies hebt gevraagd ([Bakker & Storms, 2020](bron:bakker-storms-2020)). Zie ook [Route en vervolgstappen](pagina:route).
+Volg de meldcode en vraag advies aan Veilig Thuis of het LKHA ([LKHA, z.d.-a](bron:lkha-zd-a); [Rijksoverheid, 2025](bron:rijksoverheid-meldcode)). Ga niet zelf in gesprek met haar man of haar familie voordat je advies hebt gevraagd ([Bakker & Storms, 2020](bron:bakker-storms-2020)). Zie ook [Route en vervolgstappen](pagina:route).
 
 +++

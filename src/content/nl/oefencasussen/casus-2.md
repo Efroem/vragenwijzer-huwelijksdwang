@@ -14,7 +14,7 @@ Deze casus is verzonnen. Hij is gebaseerd op patronen uit onderzoek en praktijk,
 
 Een vrouw van 27 komt bij je, samen met haar schoonmoeder. Je spreekt haar even alleen. Ze vertelt dat ze twee jaar geleden is getrouwd, in het buitenland en voor de wet. Haar familie bleef aandringen tot ze ja zei tegen een man die zij niet zelf had gekozen. Daarna kwam ze naar Nederland. Er is niet gedreigd en er is bij het huwelijk geen geld betaald. Haar familie vond dat het tijd werd dat ze trouwde; om geld of aanzien ging het volgens haar niet. Ze was niet bang om te weigeren; ze zei ja omdat haar familie bleef aandringen.
 
-Ze woont met haar man bij haar schoonouders. Elke dag staat ze om zes uur op. Ze doet het hele huishouden voor de familie en werkt daarna in de winkel van haar schoonfamilie, tot ’s avonds laat. Dat gaat al twee jaar zo, ook in het weekend. Ze krijgt er geen loon voor. Ze heeft geen eigen inkomen. De schoonfamilie hoeft door haar werk geen personeel te betalen. Als ze zegt dat ze moe is of niet wil, moet ze toch doorwerken.
+Ze woont met haar man bij haar schoonouders. Elke dag staat ze om zes uur op. Ze doet het hele huishouden voor de familie en werkt daarna in de winkel van haar schoonfamilie, tot 's avonds laat. Dat gaat al twee jaar zo, ook in het weekend. Ze krijgt er geen loon voor. Ze heeft geen eigen inkomen. De schoonfamilie hoeft door haar werk geen personeel te betalen. Als ze zegt dat ze moe is of niet wil, moet ze toch doorwerken.
 
 Ze mag niet alleen naar buiten: alleen met haar schoonmoeder. Buiten de familie kent ze in Nederland bijna niemand. Haar paspoort ligt in haar eigen kast. Ze heeft een eigen telefoon en mag haar familie bellen. Ze heeft een bankrekening waar ze zelf bij kan, maar er staat geen geld op. Er is geen geweld. Ze hebben geen kinderen.
 
@@ -43,7 +43,7 @@ Doorloop de [vragenwijzer](pagina:vragenwijzer) met deze situatie in gedachten. 
 
 ### Waarom deze uitkomst?
 
-- **Deel A is sterk:** ze kon niet vrij kiezen voor het huwelijk, en ze mag niet scheiden. Dat laatste heet huwelijksgevangenschap: iemand wil het huwelijk beëindigen, maar wordt daarin feitelijk of juridisch tegengehouden ([Van Breevoort et al., 2026](bron:van-breevoort-2026)).
+- **Deel A is sterk:** ze kon niet vrij kiezen voor het huwelijk, en ze mag niet scheiden. Dat laatste heet huwelijkse gevangenschap: iemand wil het huwelijk beëindigen, maar wordt daarin feitelijk of juridisch tegengehouden ([Van Breevoort et al., 2026](bron:van-breevoort-2026)).
 - **Deel B is sterk**, omdat alle drie de voorwaarden van de vragenwijzer gelden:
   - **werk en diensten:** ze moet veel werk doen en kan het niet weigeren. Het gaat niet alleen om hoeveel werk iemand doet, maar ook of iemand kan weigeren. Een ongelijke taakverdeling alleen is geen uitbuiting ([*Kamerstukken II, 36835, nr. 31*, 2026](bron:kst-36835-31));
   - **minstens twee van controle, afhankelijkheid en weggaan:** ze mag niet alleen naar buiten, haar verblijfsrecht hangt af van haar man en ze is bang voor de gevolgen van weggaan;

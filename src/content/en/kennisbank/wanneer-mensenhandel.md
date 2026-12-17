@@ -1,9 +1,9 @@
 ---
-vertaaldVan: bcebbe7099
+vertaaldVan: 2e528f97da
 titel: When is a forced marriage human trafficking?
 kort: When is it human trafficking?
 volgorde: 2
-kernzin: A forced marriage is not automatically human trafficking; it only is when someone is also exploited and all the conditions of human trafficking are met.
+kernzin: A forced marriage is not automatically human trafficking. It only is when all the conditions of human trafficking are met, including the purpose of exploitation.
 laag2:
   - "Human trafficking has three parts: an act (such as recruiting or housing), a means (such as coercion) and the purpose: exploitation."
   - "Exploitation can be tied to entering the marriage. For example: parents receive a lot of money for their child's marriage."
@@ -56,7 +56,7 @@ Exploitation within a marriage can also be human trafficking if the marriage its
 
 Distinguish between vulnerability and exploitation. A dependent position can point to a greater risk of exploitation, but is not in itself proof of human trafficking. For example, in a case about a sham marriage, the highest court of Lithuania ruled that vulnerability alone is not enough. It must also be proven that this vulnerability was abused in such a way that the victim could no longer act of their own free will ([Bagó et al., 2025](bron:bago-2025)).
 
-In the literature it is also disputed whether the forced marriage itself is already exploitation, or only the exploitation that comes with it or after it ([Bagó et al., 2025](bron:bago-2025)). The European directive against human trafficking speaks of exploitation "of forced marriages" (our translation) ([Richtlijn (EU) 2024/1712, 2024](bron:richtlijn-2024-1712)).
+In the literature it is also disputed whether the forced marriage itself is already exploitation, or only the exploitation that comes with it or after it ([Bagó et al., 2025](bron:bago-2025)). According to a European report, a forced marriage in itself can already fall under a form of exploitation in Article 273f: "slavery and practices similar to slavery". All the elements of human trafficking must then be met ([Bagó et al., 2025](bron:bago-2025); [*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 2](bron:wvsr)). The European directive against human trafficking speaks of exploitation "of forced marriages" (our translation) ([Richtlijn (EU) 2024/1712, 2024](bron:richtlijn-2024-1712)).
 
 ## What does this mean for you as a professional?
 

@@ -1,9 +1,9 @@
 ---
-vertaaldVan: 3846496783
+vertaaldVan: 005cc9bd71
 titel: What is forced marriage, and how is it different from an arranged marriage?
 kort: What is forced marriage?
 volgorde: 1
-kernzin: In a forced marriage, someone cannot freely choose whether and whom they marry; in an arranged marriage, the family does help, but someone can safely say no.
+kernzin: In a forced marriage, someone cannot freely choose whether and whom they marry. In an arranged marriage, the family does help, but someone can safely say no.
 laag2:
   - The pressure often comes from parents, family or the community. It can happen to women and men.
   - Pressure is not always violence. Guilt, family honour or fear of losing your family can also force someone.
@@ -31,7 +31,7 @@ To the outside world, forced marriage is usually not visible. Out of fear, shame
 
 ## Forced marriage often develops gradually
 
-A situation can begin with pushing or persuading and then turn into threats or violence. The pressure can come from several family members at the same time. So do not look at just one event, but also at the wider social and family circumstances in which someone makes a decision ([Van Breevoort et al., 2026](bron:van-breevoort-2026)).
+A situation can begin with pushing or persuading and then turn into threats or violence. With honour-based violence, the threat can come from several family members, sometimes also from family abroad. So do not look at just one event, but also at the wider social and family circumstances in which someone makes a decision ([Van Breevoort et al., 2026](bron:van-breevoort-2026)).
 
 ## Arranged or forced?
 

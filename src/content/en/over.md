@@ -1,5 +1,5 @@
 ---
-vertaaldVan: 1c9c37a6e3
+vertaaldVan: bc21fd637b
 titel: About this project
 kort: About
 intro: This site is a prototype made by students of the Human Trafficking minor at Hogeschool Rotterdam.
@@ -8,7 +8,7 @@ beschrijving: About this project: purpose, status, privacy and accountability.
 
 ## Why this site?
 
-A forced marriage is not automatically human trafficking. It can be human trafficking if someone is exploited within or around the marriage ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)). According to the LKHA there are no hard, specific signs (LKHA, as quoted in [CoMensha, 2025](bron:comensha-2025)). This site wants to help professionals to recognise signs and take the right next step. People who are experiencing it themselves, and people who are worried, can also find help here.
+A forced marriage is not automatically human trafficking. It can be human trafficking if someone is exploited within or around the marriage ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)). According to the LKHA there are no hard, specific signs (LKHA, z.d., in [CoMensha, 2025](bron:comensha-2025)). This site wants to help professionals to recognise signs and take the right next step. People who are experiencing it themselves, and people who are worried, can also find help here.
 
 ## Status
 

@@ -1,9 +1,9 @@
 ---
-vertaaldVan: 98eb0a1f6c
+vertaaldVan: cc12b387cc
 titel: Yurt dışında bırakılma nedir?
 kort: Yurt dışında bırakılma
 volgorde: 12
-kernzin: Yurt dışında bırakılmada biri isteği dışında yurt dışında bırakılır ve geri dönmesi engellenir; çoğu zaman zorla evlilikle bağlantılıdır.
+kernzin: Yurt dışında bırakılmada biri isteği dışında yurt dışında kalmak zorunda kalır ve geri dönmesine izin verilmez. Bu çoğu zaman zorla evlilikle bağlantılıdır.
 laag2:
   - Biri yurt dışında bırakılır ve kendi başına geri dönemez. Ailenin geri kalanı Hollanda'ya döner.
   - Çoğu zaman pasaportu ve diğer belgeleri alınır ya da kişiye para verilmez.

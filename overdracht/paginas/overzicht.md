@@ -1,6 +1,6 @@
 # Overzicht van de pagina's
 
-Versie 0.3.0 van 17 december 2026. Per pagina: het bestand in deze map en het adres op de studentensite. Interne links in de bestanden gebruiken dat adres; vervang ze door het adres van de pagina in WordPress.
+Versie 1.0.0 van 17 december 2026. Per pagina: het bestand in deze map en het adres op de studentensite. Interne links in de bestanden gebruiken dat adres; vervang ze door het adres van de pagina in WordPress.
 
 | Taal | Pagina | Bestand | Adres op de studentensite |
 |---|---|---|---|

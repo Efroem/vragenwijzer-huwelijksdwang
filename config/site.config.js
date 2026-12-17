@@ -30,7 +30,7 @@ module.exports = {
   quickExitUrl: 'https://www.knmi.nl/nederland-nu/weer/verwachtingen',
 
   // Versie en datum (staan in de voettekst en op "Over dit project").
-  versie: '0.3.0',
+  versie: '1.0.0',
   datum: '2026-12-17',
 
   // Adres van de live site (voor de link in documenten; de site zelf gebruikt relatieve links).

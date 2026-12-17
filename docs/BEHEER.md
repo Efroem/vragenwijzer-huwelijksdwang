@@ -16,7 +16,7 @@ De site is statisch: een script maakt van teksten en gegevens gewone HTML-pagina
 | `src/vertalingen/` | Per taal de vertaling van de teksten uit `src/data/`. |
 | `src/templates/` | De opbouw van de pagina's (`layout.js`) en de componenten (`componenten.js`). |
 | `src/assets/` | Stijlen (`css/`), scripts (`js/`, met de beslisregels in `beslisregels.js`), lettertypen (`fonts/`, met licentie) en afbeeldingen (`img/`). |
-| `scripts/` | Bouwen (`build.js`), vertaalcontrole (`vertalingen.js`), overdracht (`overdracht.js`), open punten (`punten.js`), lokale server (`serve.js`), lettertypen bijwerken (`fonts.js`) en de Word-documenten (`word.js`). |
+| `scripts/` | Bouwen (`build.js`), vertaalcontrole (`vertalingen.js`), overdracht (`overdracht.js`), open punten (`punten.js`), lokale server (`serve.js`), lettertypen bijwerken (`fonts.js`), de Word-documenten (`word.js`) en de offline zip (`zip.js`). |
 | `tests/` | Unit-tests (`unit/`), browsertests (`e2e/`) en de antwoorden van de oefencasussen (`casussen.js`). |
 | `docs/` | Deze handleiding, de beslisregels, de designkeuzes, de vertaalrichtlijn en het testrapport. |
 | `overdracht/` | Voor het webbureau: schone HTML per pagina en de losse vragenwijzer (zie "Samenvoegen met WordPress"). |
@@ -107,6 +107,10 @@ Maak de map opnieuw na elke wijziging in de inhoud of de vragenwijzer, en commit
 ## Open punten
 
 `npm run punten` toont alle `[AANVULLEN: …]` en `[CONTROLEREN: …]`. Op de site staan ze als gemarkeerde tekst.
+
+## Offline versie (zip)
+
+`npm run zip` (na `npm run build`) maakt in `oplevering/` het bestand "Beroepsproduct website - <siteName> - v<versie>.zip": de map `dist/` met een `LEESMIJ.txt` ("Open index.html"). Een andere map geef je mee: `node scripts/zip.js <map>`. Uitpakken en `index.html` openen is genoeg; de site werkt dan zonder internet.
 
 ## Word-documenten
 

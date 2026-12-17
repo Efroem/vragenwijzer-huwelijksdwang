@@ -1,6 +1,6 @@
 # Testrapport
 
-Stand: 17 december 2026 (versie 0.3.0: Nederlands, Engels en Arabisch volledig; Turks en Dari/Farsi de kernpagina's).
+Stand: 17 december 2026 (versie 1.0.0: Nederlands, Engels en Arabisch volledig; Turks en Dari/Farsi de kernpagina's).
 
 ## Automatische tests
 
@@ -58,6 +58,19 @@ Overgeslagen tests draaien bewust maar in één browser (Chromium): de linkcontr
 - een vertaling van een Nederlandse tekst die daarna is gewijzigd, wordt niet getoond: dan staat er Nederlands;
 - elke taal heeft alle vaste teksten (menu, knoppen, voettekst), met dezelfde invulplekken.
 
+## Controle van de inhoud
+
+Op 17 december zijn alle Nederlandse teksten nagelopen op twee punten.
+
+- **Bronnen:** klopt elke bewering met de bron waarnaar ze verwijst? Gevonden en verbeterd:
+  - beweringen zonder bronverwijzing, zoals het advies om bij acuut gevaar 112 te bellen;
+  - opvattingen van één organisatie die als feit waren geschreven; nu staat erbij van wie de uitleg is;
+  - de uitspraak van de Hoge Raad uit 2009 staat nu als het algemene kader voor uitbuiting, en de uitspraak van de Rechtbank Amsterdam als maar deels vergelijkbaar;
+  - de volgorde van de bronnen bij meerdere verwijzingen: nu zoals in de literatuurlijst (APA 7).
+- **Taal:** spelling, grammatica en B1. De kernzinnen van de kennisbank en andere lange zinnen zijn gesplitst, en afkortingen als BSN en CCV zijn voluit geschreven.
+
+Daarna zijn dezelfde wijzigingen in alle vertalingen verwerkt, en de vertaalcontrole meldt in geen enkele taal een afwijking.
+
 ## Controle van de vertalingen
 
 De kernpagina's, testcasus 2 en 3, de organisaties, de hulpwijzer en (in het Engels en Arabisch) de vragen, uitkomsten en vervolgstappen van de vragenwijzer zijn terugvertaald naar het Nederlands en vergeleken met de brontekst. Gevonden en verbeterd:
@@ -74,6 +87,8 @@ Afwijkingen in betekenis, ontkenningen, getallen, telefoonnummers of tijden zijn
 - **Screenshots op 1280 px en mobiel:** home, zelf hulp, professional en de vragenwijzer (start, vooraf, uitkomst). Ook de vaste kop bij scrollen op 1024 en 1280 px.
 - **Op 320 px, alle pagina's met uitklapblokken open:** geen tekst steekt buiten zijn kaart of blok.
 - **15 december, screenshots op 375 en 1280 px:** de kennisbank (met en zonder zoekterm), de oefencasussen, casus 3 met de uitwerking open en de homepage met "Meer weten?".
+- **17 december, de offline zip:** uitgepakt met Windows (Alles uitpakken) en via file:// geopend in Chromium, Chrome en Firefox: de homepage, de vragenwijzer (gestart), de Arabische homepage, een Dari/Farsi-pagina en de Engelse kennisbank. Geen fouten, geen externe verzoeken, de lettertypen laden.
+- **17 december, de Word-documenten** (als pdf): titelpagina, inhoudsopgave, koppen, lijsten, tabellen, voettekst en de literatuurlijst (APA, hangende inspringing, dubbele regelafstand).
 - **17 december, screenshots op 375 en 1280 px:** in het Arabisch de homepage, zelf hulp, de kennisbank en de uitkomst van testcasus 2; in het Dari/Farsi de homepage, zelf hulp en een kennisbankonderwerp (375 px) en de professionalpagina (1280 px); in het Turks de homepage (1280 px). De opmaak spiegelt van rechts naar links, de lettertypen laden, de pijlen wijzen de goede kant op en de knop "Website sluiten" staat in de hoek.
 
 ## Gevonden en opgelost
@@ -99,6 +114,6 @@ Afwijkingen in betekenis, ontkenningen, getallen, telefoonnummers of tijden zijn
 - **Edge:** staat niet op deze computer. De zip handmatig testen in Edge.
 - **Echte telefoon:** iPhone (Safari) en Android (Chrome), vooral de knop "Website sluiten" en voorlezen.
 - **Inhoud:**
-  - een controle van de beweringen tegen de bronnen door een tweede lezer;
-  - een controle op spelling en B1.
+  - de juridische toets van de beslisregels en van de kennisbank-onderwerpen over de wet en de rechtspraak;
+  - de toets met vijf professionals (testcasus 2 en 3).
 - **Vertalingen:** laten nakijken door moedertaalsprekers. Ga daarbij ook na of de menunamen van de browsers op "Veilig gebruiken" kloppen in een browser in die taal.

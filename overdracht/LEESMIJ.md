@@ -1,6 +1,6 @@
 # Overdracht: inhoud en vragenwijzer voor WordPress
 
-Versie 0.3.0 van 17 december 2026. Deze map is gemaakt met `npm run overdracht` (na `npm run build`) en is bedoeld voor het webbureau dat de inhoud in de WordPress-site van het LKHA plaatst. Zie ook `docs/BEHEER.md` in de repository.
+Versie 1.0.0 van 17 december 2026. Deze map is gemaakt met `npm run overdracht` (na `npm run build`) en is bedoeld voor het webbureau dat de inhoud in de WordPress-site van het LKHA plaatst. Zie ook `docs/BEHEER.md` in de repository.
 
 ## Wat staat waar
 

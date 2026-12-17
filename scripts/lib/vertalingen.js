@@ -17,7 +17,7 @@ const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
 
-const TAALCODES = ['nl', 'en', 'ar', 'tr', 'fa'];
+const TAALCODES = Object.keys(require('../../config/site.config').talen);
 
 /** Is dit een tekstobject: { nl: '…', en: '…' } (alleen taalcodes als sleutels)? De tekst mag ook een lijst zijn (zoals de maanden). */
 function isTekst(x) {

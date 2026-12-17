@@ -27,7 +27,6 @@ const { relatief, kiesTaal, escapeHtml } = require('../src/templates/helpers');
 const { bronnenAlsHtml } = require('./lib/bronnen');
 const vertalingen = require('./lib/vertalingen');
 
-const LETTERTYPE = { nl: 'latin', en: 'latin', tr: 'latin-ext', ar: 'arabic', fa: 'farsi' };
 
 const fouten = [];
 const waarschuwingen = [];
@@ -54,6 +53,8 @@ function kopieerMap(van, naar) {
 
 // ---------- 1. Inventaris: welke pagina's bestaan in welke taal ----------
 const actieveTalen = Object.keys(config.talen).filter((t) => config.talen[t].actief);
+// Talen met alle pagina's: daarnaar verwijst een pagina die in een andere taal niet vertaald is.
+const volledigeTalen = actieveTalen.filter((t) => config.talen[t].volledig);
 const registry = paginas.filter((p) => !p.alleenTestMode || config.testMode);
 
 // Vertalingen van de data (src/vertalingen/<taal>.json). Een verouderde vertaling wordt niet gebruikt:
@@ -154,7 +155,7 @@ function maakCtx(taal, pagina, uitMap, slug, meta) {
     voorouders,
     collectieSlug: slug || null,
     actieveTalen,
-    lettertype: LETTERTYPE[taal] || 'latin',
+    lettertype: config.talen[taal].lettertype || 'latin',
     rel: (doel) => relatief(uitMap, doel),
     bestaat: (id, tl = taal, s) => {
       const item = inventaris[tl] && inventaris[tl][id];
@@ -234,7 +235,7 @@ function kennisbankOnderwerp(ctx, item, slug) {
     delen.push(`<details class="uitklap kb-lang">\n<summary>${escapeHtml(ui.leesVolledig)}</summary>\n<div class="uitklap__inhoud">\n${md.render(item.body, ctx.md)}\n</div>\n</details>`);
   } else if (!config.talen[ctx.taal].volledig) {
     // Alleen laag 1 en 2 vertaald: verwijs naar de volledige uitleg in een andere taal
-    const links = ['nl', 'en', 'ar']
+    const links = volledigeTalen
       .filter((tl) => tl !== ctx.taal && ctx.bestaat('kennisbank', tl, slug))
       .map((tl) => `<li><a href="${ctx.paginaUrl('kennisbank', tl, slug)}" lang="${tl}" hreflang="${tl}">${escapeHtml(config.talen[tl].naam)}</a></li>`)
       .join('');
@@ -260,9 +261,9 @@ function renderPagina(taal, pagina, item, uitPad, slug) {
   const ctx = maakCtx(taal, pagina, uitMap, slug, meta);
   let inhoud;
   if (item.body == null) {
-    // Niet vertaald: korte melding met links naar NL, EN en AR
+    // Niet vertaald: korte melding met links naar de volledig vertaalde talen
     const ui = ctx.ui;
-    const links = ['nl', 'en', 'ar']
+    const links = volledigeTalen
       .filter((tl) => ctx.bestaat(pagina.id, tl))
       .map((tl) => `<li><a href="${ctx.paginaUrl(pagina.id, tl)}" lang="${tl}" hreflang="${tl}">${config.talen[tl].naam}</a></li>`)
       .join('');

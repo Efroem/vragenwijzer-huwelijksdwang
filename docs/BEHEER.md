@@ -2,9 +2,30 @@
 
 Handleiding voor wie de site onderhoudt: bouwen, teksten wijzigen, vertalen, samenvoegen met WordPress en publiceren. Dezelfde inhoud staat in de Beheerhandleiding website (Word) bij de oplevering.
 
+## Opbouw
+
+De site is statisch: een script maakt van teksten en gegevens gewone HTML-pagina's. Er is geen database en geen server-code nodig. Alle instellingen staan in één bestand.
+
+| Map of bestand | Wat staat erin |
+|---|---|
+| `config/site.config.js` | Alle instellingen: naam, afzender (`brand`), testfase, feedbacklink, `noindex`, talen, versie en de datums van controle van de contactgegevens. |
+| `src/content/<taal>/` | De teksten per pagina, in Markdown. De kennisbank (`kennisbank/`) en de oefencasussen (`oefencasussen/`) hebben één bestand per onderwerp of casus. |
+| `src/data/` | De vragenwijzer (`vragenwijzer.js`: alle vragen, teksten en drempels), de organisaties, de hulpwijzer en de bronnen. |
+| `src/paginas.js` | Welke pagina's er zijn, hun adres en welke pagina's kernpagina's zijn. |
+| `src/i18n/` | Vaste teksten (menu, knoppen, voettekst): `ui.js` (Nederlands) en één bestand per andere taal. |
+| `src/vertalingen/` | Per taal de vertaling van de teksten uit `src/data/`. |
+| `src/templates/` | De opbouw van de pagina's (`layout.js`) en de componenten (`componenten.js`). |
+| `src/assets/` | Stijlen (`css/`), scripts (`js/`, met de beslisregels in `beslisregels.js`), lettertypen (`fonts/`, met licentie) en afbeeldingen (`img/`). |
+| `scripts/` | Bouwen (`build.js`), vertaalcontrole (`vertalingen.js`), overdracht (`overdracht.js`), open punten (`punten.js`), lokale server (`serve.js`) en lettertypen bijwerken (`fonts.js`). |
+| `tests/` | Unit-tests (`unit/`), browsertests (`e2e/`) en de antwoorden van de oefencasussen (`casussen.js`). |
+| `docs/` | Deze handleiding, de beslisregels, de designkeuzes, de vertaalrichtlijn en het testrapport. |
+| `overdracht/` | Voor het webbureau: schone HTML per pagina en de losse vragenwijzer (zie "Samenvoegen met WordPress"). |
+| `dist/` | De gebouwde site. `npm run build` maakt deze map opnieuw; pas hem niet zelf aan. Hij staat niet in de repository. |
+| `.github/workflows/pages.yml` | Bouwt en publiceert de site bij elke push naar `main`. |
+
 ## Bouwen en bekijken
 
-Je hebt Node.js 24 of nieuwer nodig (getest met 24.16). Je hoeft niets te installeren.
+Je hebt Node.js 24 of nieuwer nodig (getest met 24.16). Voor bouwen hoef je niets te installeren.
 
 ```
 npm run build    # maakt dist/
@@ -12,6 +33,14 @@ npm run serve    # http://127.0.0.1:4173/
 ```
 
 Je kunt `dist/index.html` ook direct openen in de browser (offline).
+
+Voor de tests en de overdracht installeer je eenmalig de pakketten: `npm install` en `npx playwright install chromium firefox`. Daarna:
+
+```
+npm test            # unit-tests: beslisregels, data en vertalingen
+npm run test:e2e    # browsertests: elke pagina in elke taal, vragenwijzer, toegankelijkheid (axe-core)
+npm run check       # alles: build, overdracht, unit-tests en browsertests
+```
 
 ## Teksten wijzigen
 
@@ -56,6 +85,16 @@ De site is in het Nederlands geschreven. Engels en Arabisch zijn volledig vertaa
 
 **Wat de controle bewaakt:** bronverwijzingen (met hun tekst), links, componenten, ankers, markeringen en getallen moeten in de vertaling gelijk zijn aan het Nederlands. Wijkt iets af, dan meldt de build dat.
 
+## Een taal toevoegen
+
+1. **Config:** zet de taal in `config/site.config.js` onder `talen`, met de taalcode (ISO 639-1, bijvoorbeeld `so` voor Somalisch) en de naam in die taal. Kies `dir` (`ltr`, of `rtl` voor een taal die van rechts naar links loopt), `status: 'automatisch'` (of `'nagekeken'`), `actief: false` tot de vertaling klaar is, en `volledig: true` (alle pagina's) of `false` (alleen de kernpagina's).
+2. **Lettertype:** kies bij `lettertype` een set die de letters van de taal bevat: `latin` (standaard), `latin-ext` (letters als ş, ğ en ı), `arabic` of `farsi`. Voor een ander schrift voeg je een lettertype met een open licentie toe: zet het in `scripts/fonts.js` (uit een @fontsource-pakket) of zet de woff2-bestanden en de licentie zelf in `src/assets/fonts/`. Maak er in `scripts/build.js` een nieuwe set van (zoals `fonts-arabic.css`) en zet in `src/assets/css/site.css` een regel `:lang(<taal>)` met de lettertypen, zoals bij `ar` en `fa`.
+3. **Vaste teksten:** kopieer `src/i18n/en.js` naar `src/i18n/<taal>.js` en vertaal alle teksten. Laat de sleutels en de invulplekken (`{n}`, `{naam}`) staan. `npm test` controleert dat elke sleutel er is.
+4. **Pagina's:** kopieer de bestanden uit `src/content/nl/` naar `src/content/<taal>/` en vertaal ze volgens `docs/vertalen.md`. Bij `volledig: false` vertaal je alleen de kernpagina's (`kern: true` in `src/paginas.js`) en van de kennisbank alleen de kopgegevens (laag 1 en 2). Stempel elk vertaald bestand: `node scripts/vertalingen.js stempel <taal> <bestand>`.
+5. **Teksten uit de data:** `node scripts/vertalingen.js data <taal>` maakt `src/vertalingen/<taal>.json`. Vul bij elke tekst `vertaling` in.
+6. **Woordenlijst:** voeg in `docs/vertalen.md` een kolom toe voor de nieuwe taal.
+7. **Aanzetten en testen:** zet `actief: true`. Draai `node scripts/vertalingen.js controle <taal>`, `npm run build`, `npm test` en `npm run test:e2e`. De browsertests lopen dan vanzelf ook voor de nieuwe taal, en de taalkeuze toont haar op elke pagina.
+
 ## Samenvoegen met WordPress (`overdracht/`)
 
 `npm run overdracht` (na `npm run build`) maakt de map `overdracht/` voor het webbureau van het LKHA:
@@ -71,13 +110,33 @@ Maak de map opnieuw na elke wijziging in de inhoud of de vragenwijzer, en commit
 
 ## Publiceren
 
-Een push naar `main` bouwt en publiceert de site via GitHub Actions (`.github/workflows/pages.yml`).
+Een push naar `main` bouwt en publiceert de site via GitHub Actions (`.github/workflows/pages.yml`). De job "bouwen" maakt de site en draait de unit-tests; faalt er een, dan wordt er niets gepubliceerd. De job "publiceren" zet `dist/` op GitHub Pages.
+
+1. Draai lokaal `npm run check`.
+2. Verhoog `versie` en `datum` in de config. Ze staan in de voettekst en op "Over dit project".
+3. Commit en push naar `main`. Tip: gebruik in git het noreply-adres van GitHub als e-mailadres, zodat je eigen adres niet openbaar wordt.
+4. Volg de publicatie op GitHub onder **Actions** (of met de GitHub CLI: `gh run watch`).
+5. Controleer de live site: https://efroem.github.io/vragenwijzer-huwelijksdwang/. De versie staat in de voettekst.
+
+Ging er iets mis? Draai de wijziging terug met `git revert <commit>` en push opnieuw; dan staat de vorige versie weer online.
 
 ## Checklist voor de overdracht
 
-- [ ] Juridische toets van de beslisregels afgerond.
-- [ ] Schriftelijk akkoord van het LKHA. Pas daarna `brand: "lkha"` in de config.
-- [ ] `noindex: false` en `testMode: false`.
-- [ ] Contactgegevens opnieuw gecontroleerd, met nieuwe datums.
-- [ ] Vertalingen nagekeken door moedertaalsprekers; per taal de status `nagekeken` in de config.
-- [ ] Repository en GitHub Pages overgedragen of geëxporteerd.
+**Inhoud en toetsing**
+- [ ] De juridische toets van de beslisregels en van de kennisbank-onderwerpen over de wet en de rechtspraak is afgerond. De uitkomst staat in `src/data/vragenwijzer.js` en `docs/beslisregels.md`.
+- [ ] De juridische stand is bijgewerkt ("stand per …"), bijvoorbeeld na de inwerkingtreding van Stb. 2026, 312 op 1 april 2027 en na de behandeling van wetsvoorstel 36 835 in de Eerste Kamer.
+- [ ] Alle `[AANVULLEN]` en `[CONTROLEREN]` zijn opgelost (`npm run punten`).
+- [ ] De contactgegevens zijn opnieuw gecontroleerd op de eigen website van elke organisatie, met nieuwe datums in `controleDatums`.
+- [ ] Moedertaalsprekers hebben de vertalingen nagekeken; per taal staat de status op `nagekeken`.
+
+**Instellingen in `config/site.config.js`**
+- [ ] `brand: "lkha"` alleen na schriftelijk akkoord van het LKHA. Dan verdwijnen de studentenregel in de voettekst en het label "Prototype". Vul `lkha.logo` en `lkha.naam` alleen in met wat het LKHA zelf aanlevert.
+- [ ] `testMode: false`: de testpagina en de testbalk verdwijnen, en daarmee de feedbackknop.
+- [ ] `noindex: false`: zoekmachines mogen de site dan opnemen. Doe dit pas als de site definitief is.
+- [ ] `siteName` is de definitieve naam en `basisUrl` het nieuwe adres.
+
+**Repository en GitHub Pages**
+- [ ] **Overdragen:** in GitHub, bij de repository: Settings → General → Danger Zone → Transfer ownership, naar een account of organisatie van het LKHA. Controleer daarna bij Settings → Pages dat de bron "GitHub Actions" is, en pas `basisUrl` aan.
+- [ ] **Of exporteren:** download de repository (Code → Download ZIP, of `git clone`) en zet hem in de eigen omgeving. De site zelf is de map `dist/` na `npm run build`; die werkt op elke webserver, ook zonder GitHub.
+- [ ] **Of samenvoegen** met de WordPress-site van het LKHA via `overdracht/` (zie hierboven).
+- [ ] Controleer na de overdracht het nieuwe adres en pas links in documenten aan.

@@ -39,12 +39,14 @@ module.exports = {
   // Talen. actief: wordt gebouwd. status: "bron", "automatisch" (label "Automatisch vertaald,
   // nog niet nagekeken door een moedertaalspreker") of "nagekeken" (label verdwijnt).
   // volledig: false = alleen de kernpagina's (de overige pagina's tonen een korte melding).
+  // lettertype: welke set lettertypen de taal laadt: "latin" (standaard), "latin-ext" (letters als ş en ğ),
+  // "arabic" (Arabisch schrift) of "farsi" (Perzisch schrift). Zie docs/BEHEER.md, "Een taal toevoegen".
   talen: {
     nl: { naam: 'Nederlands', dir: 'ltr', status: 'bron', actief: true, volledig: true },
     en: { naam: 'English', dir: 'ltr', status: 'automatisch', actief: true, volledig: true },
-    ar: { naam: 'العربية', dir: 'rtl', status: 'automatisch', actief: true, volledig: true },
-    tr: { naam: 'Türkçe', dir: 'ltr', status: 'automatisch', actief: true, volledig: false },
-    fa: { naam: 'دری / فارسی', dir: 'rtl', status: 'automatisch', actief: true, volledig: false }
+    ar: { naam: 'العربية', dir: 'rtl', status: 'automatisch', actief: true, volledig: true, lettertype: 'arabic' },
+    tr: { naam: 'Türkçe', dir: 'ltr', status: 'automatisch', actief: true, volledig: false, lettertype: 'latin-ext' },
+    fa: { naam: 'دری / فارسی', dir: 'rtl', status: 'automatisch', actief: true, volledig: false, lettertype: 'farsi' }
   },
 
   // Namen van de groep op "Over dit project". Standaard leeg: alleen vullen als iedereen akkoord is.

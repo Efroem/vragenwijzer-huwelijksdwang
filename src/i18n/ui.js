@@ -101,6 +101,7 @@ module.exports = {
   }
 };
 
-for (const taal of ['en', 'ar', 'tr', 'fa']) {
-  if (fs.existsSync(path.join(__dirname, taal + '.js'))) module.exports[taal] = require('./' + taal);
+// Laad de vaste teksten van elke taal uit de config die een eigen bestand heeft.
+for (const taal of Object.keys(require('../../config/site.config').talen)) {
+  if (taal !== 'nl' && fs.existsSync(path.join(__dirname, taal + '.js'))) module.exports[taal] = require('./' + taal);
 }

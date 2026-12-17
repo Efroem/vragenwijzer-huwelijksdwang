@@ -75,7 +75,7 @@ test('Elke tekst heeft een Nederlandse versie', () => {
     if (Array.isArray(x)) return x.forEach((y, i) => loop(y, `${pad}[${i}]`));
     if (x && typeof x === 'object') {
       const sleutels = Object.keys(x);
-      if (sleutels.some((k) => ['en', 'ar', 'tr', 'fa'].includes(k))) assert.ok('nl' in x, `${pad}: geen nl`);
+      if (sleutels.some((k) => k !== 'nl' && k in config.talen)) assert.ok('nl' in x, `${pad}: geen nl`);
       for (const k of sleutels) loop(x[k], `${pad}.${k}`);
     }
   })(vw, 'vw');

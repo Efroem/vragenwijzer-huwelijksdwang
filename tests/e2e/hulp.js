@@ -33,7 +33,13 @@ function bewaak(page, basis) {
 /** axe-core met WCAG 2.2 AA; geeft een leesbare lijst van fouten terug. */
 async function axeFouten(page) {
   // Bovenaan meten: anders ligt de vaste kop over knoppen en meldt axe "target-size" voor een bedekte knop.
-  await page.evaluate(() => window.scrollTo(0, 0));
+  // Eerst de lettertypen laten laden: verspringt de opmaak tijdens de meting, dan meldt axe soms ten onrechte
+  // "target-size" voor de tabs in de kop (gezien in Firefox).
+  await page.evaluate(async () => {
+    await document.fonts.ready;
+    window.scrollTo(0, 0);
+    await new Promise((klaar) => requestAnimationFrame(() => requestAnimationFrame(klaar)));
+  });
   const r = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa']).analyze();
   return r.violations.map((v) => `${v.id} (${v.impact}): ${v.nodes.slice(0, 5).map((n) => n.target.join(' ')).join(' | ')}`);
 }

@@ -1,0 +1,1939 @@
+{
+  "_uitleg": "Vul per pad \"vertaling\" in. Laat \"nl\" staan: daaraan ziet de build of de vertaling nog klopt. Zie docs/BEHEER.md.",
+  "organisaties": {
+    "[112].kort": {
+      "nl": "Bij direct gevaar",
+      "vertaling": "عند الخطر المباشر"
+    },
+    "[112].wat": {
+      "nl": "Bel 112 als het levensgevaarlijk is of als er op dit moment een misdrijf gebeurt. Is het geen spoed? Bel dan de politie: 0900-8844.",
+      "vertaling": "اتصل بالرقم 112 إذا كانت الحياة في خطر أو إذا كانت جريمة تحدث الآن. إذا لم تكن الحالة عاجلة، فاتصل بالشرطة: 0900-8844."
+    },
+    "[112].contact[112NL-app].toelichting": {
+      "nl": "Voor als bellen lastig is, bijvoorbeeld omdat je doof of slechthorend bent of moeilijk spreekt. De meldkamer begint dan een chat met je. Vul na het downloaden eerst je gegevens in.",
+      "vertaling": "لحالات يصعب فيها الاتصال الهاتفي، مثلًا لأنك أصم أو ضعيف السمع أو تجد صعوبة في الكلام. عندئذٍ يبدأ مركز الطوارئ محادثة كتابية معك. بعد تنزيل التطبيق أدخل بياناتك أولًا."
+    },
+    "[112].alsJeBelt": {
+      "nl": "Je vertelt wat er is gebeurd, waar hulp nodig is en welke hulpdienst je nodig hebt. De medewerker verbindt je door.",
+      "vertaling": "تخبر الموظف بما حدث وأين تحتاج إلى المساعدة وأي جهة إسعاف تحتاج إليها. ثم يحوّلك الموظف."
+    },
+    "[veilig-thuis].kort": {
+      "nl": "Advies en hulp bij geweld thuis en in de familie",
+      "vertaling": "المشورة والمساعدة عند العنف في البيت وفي العائلة"
+    },
+    "[veilig-thuis].wat": {
+      "nl": "Advies- en meldpunt voor huiselijk geweld en kindermishandeling. Veilig Thuis noemt een gedwongen huwelijk als signaal bij geweld in naam van de eer.",
+      "vertaling": "مركز للمشورة والإبلاغ عن العنف المنزلي وإساءة معاملة الأطفال. يعدّ Veilig Thuis الزواج القسري علامة على العنف باسم الشرف."
+    },
+    "[veilig-thuis].voorWie": {
+      "nl": "Voor wie zelf geweld meemaakt, voor wie zich zorgen maakt om iemand anders en voor professionals.",
+      "vertaling": "لمن يتعرض هو نفسه للعنف، ولمن يقلق على شخص آخر، وللمهنيين."
+    },
+    "[veilig-thuis].contact[0800-2000].toelichting": {
+      "nl": "Gratis en anoniem. Dag en nacht bereikbaar.",
+      "vertaling": "مجاني وبدون كشف الهوية. متاح ليلًا ونهارًا."
+    },
+    "[veilig-thuis].contact[Chat via veiligthuis.nl].toelichting": {
+      "nl": "Anoniem.",
+      "vertaling": "بدون كشف الهوية."
+    },
+    "[veilig-thuis].anoniem": {
+      "nl": "\"Je kunt advies vragen of een melding doen zonder je naam te noemen.\" (Veilig Thuis)",
+      "vertaling": "\"يمكنك طلب المشورة أو تقديم بلاغ دون ذكر اسمك.\" (Veilig Thuis، ترجمتنا)"
+    },
+    "[veilig-thuis].alsJeBelt": {
+      "nl": "Je krijgt een medewerker die luistert, meedenkt en advies geeft. Je hoeft geen melding te doen, maar het mag wel. Na een melding kijkt Veilig Thuis wat er aan de hand is, overlegt met andere organisaties en zet zo nodig hulp in.",
+      "vertaling": "ستتحدث إلى موظف يستمع إليك ويفكر معك ويقدم لك المشورة. لست مضطرًا إلى تقديم بلاغ، لكن يمكنك ذلك. بعد البلاغ ينظر Veilig Thuis في ما يحدث، ويتشاور مع جهات أخرى، ويوفر المساعدة عند الحاجة."
+    },
+    "[lkha].kort": {
+      "nl": "Hulp bij huwelijksdwang en achterlating, ook in het buitenland",
+      "vertaling": "مساعدة في حالات الزواج القسري والترك، وكذلك في الخارج"
+    },
+    "[lkha].wat": {
+      "nl": "Landelijk expertisepunt voor huwelijksdwang en achterlating, onderdeel van Veilig Thuis Haaglanden. Het LKHA luistert, geeft advies en denkt mee over wat je kunt doen. Samen met het ministerie van Buitenlandse Zaken helpt het LKHA slachtoffers in het buitenland om veilig terug te komen naar Nederland.",
+      "vertaling": "مركز وطني للخبرة في الزواج القسري والترك، وهو جزء من Veilig Thuis Haaglanden. يستمع LKHA إليك ويقدم المشورة ويفكر معك فيما يمكنك فعله. وبالتعاون مع وزارة الخارجية يساعد LKHA الضحايا في الخارج على العودة بأمان إلى هولندا."
+    },
+    "[lkha].voorWie": {
+      "nl": "Voor slachtoffers in Nederland en in het buitenland, voor naasten en voor professionals. Iemand die je vertrouwt, mag ook namens jou contact opnemen.",
+      "vertaling": "للضحايا في هولندا وفي الخارج، وللأشخاص المقربين منهم، وللمهنيين. ويمكن لشخص تثق به أن يتصل نيابةً عنك."
+    },
+    "[lkha].voorProfessionals": {
+      "nl": "Advies en overleg over een casus, hulp bij het inschatten van de veiligheid, een kennisbank en trainingen. Professionals kunnen ook een melding doen; het LKHA raadt aan om eerst te bellen.",
+      "vertaling": "المشورة والتشاور بشأن حالة، والمساعدة في تقدير الخطر على السلامة، وقاعدة معرفة، ودورات تدريبية. ويمكن للمهنيين أيضًا تقديم بلاغ؛ وينصح LKHA بالاتصال هاتفيًا أولًا."
+    },
+    "[lkha].contact[070-3454319].toelichting": {
+      "nl": "Niet gratis. Na 17.00 uur kom je bij een ander nummer uit; het LKHA neemt dan de volgende werkdag contact met je op.",
+      "vertaling": "ليس مجانيًا. بعد الساعة 17.00 تصل إلى رقم آخر؛ ثم يتصل بك LKHA في يوم العمل التالي."
+    },
+    "[lkha].letOp": {
+      "nl": "Het LKHA heeft geen chat of WhatsApp.",
+      "vertaling": "ليس لدى LKHA دردشة أو واتساب."
+    },
+    "[lkha].anoniem": {
+      "nl": "\"Je hoeft niet te zeggen wie je bent of waar je woont.\" Het LKHA doet niets zonder overleg met jou. (LKHA)",
+      "vertaling": "\"لست مضطرًا إلى قول من أنت أو أين تسكن.\" لا يفعل LKHA شيئًا دون التشاور معك. (LKHA، ترجمتنا)"
+    },
+    "[lkha].alsJeBelt": {
+      "nl": "Je spreekt direct met een medewerker.",
+      "vertaling": "تتحدث مباشرةً مع موظف."
+    },
+    "[nederland-wereldwijd].kort": {
+      "nl": "Hulp als je in het buitenland bent",
+      "vertaling": "مساعدة عندما تكون في الخارج"
+    },
+    "[nederland-wereldwijd].wat": {
+      "nl": "Hulp voor Nederlanders in het buitenland. Bij huwelijksdwang of achterlating helpt Buitenlandse Zaken samen met het LKHA bij de terugkeer naar Nederland, met tijdelijk onderdak en met reisdocumenten.",
+      "vertaling": "مساعدة للهولنديين في الخارج. في حالات الزواج القسري أو الترك، تساعد وزارة الخارجية بالتعاون مع LKHA في العودة إلى هولندا، وفي توفير مأوى مؤقت ووثائق السفر."
+    },
+    "[nederland-wereldwijd].contact[+31 247 247 247].toelichting": {
+      "nl": "24 uur per dag, 7 dagen per week. Vanuit Nederland en de EU betaal je het lokale tarief. Je kunt ook een ambassade in de buurt bellen; die verbindt je door.",
+      "vertaling": "على مدار 24 ساعة، 7 أيام في الأسبوع. من هولندا ومن الاتحاد الأوروبي تدفع التعرفة المحلية. ويمكنك أيضًا الاتصال بسفارة قريبة؛ وهي ستحوّلك."
+    },
+    "[nederland-wereldwijd].contact[+31 85 773 7400].toelichting": {
+      "nl": "Alleen voor berichten, niet om te bellen. Stuur geen BSN of kopie van je paspoort.",
+      "vertaling": "للرسائل فقط، وليس للاتصال. لا ترسل رقم BSN ولا نسخة من جواز سفرك."
+    },
+    "[comensha].kort": {
+      "nl": "Landelijk coördinatiecentrum tegen mensenhandel",
+      "vertaling": "مركز وطني للتنسيق ضد الاتجار بالبشر"
+    },
+    "[comensha].wat": {
+      "nl": "Landelijk coördinatiecentrum tegen mensenhandel. CoMensha regelt samen met de zorgcoördinatoren in de regio de eerste opvang en hulp voor (vermoedelijke) slachtoffers en registreert hen.",
+      "vertaling": "مركز وطني للتنسيق ضد الاتجار بالبشر. ينظم CoMensha بالتعاون مع منسقي الرعاية في المنطقة الاستقبال الأول والمساعدة للضحايا (المحتملين) ويسجلهم."
+    },
+    "[comensha].voorWie": {
+      "nl": "Voor professionals die een (vermoedelijk) slachtoffer willen aanmelden, en voor iedereen met vragen of vermoedens over mensenhandel.",
+      "vertaling": "للمهنيين الذين يريدون تسجيل ضحية (محتملة)، ولكل من لديه أسئلة أو شكوك حول الاتجار بالبشر."
+    },
+    "[comensha].voorProfessionals": {
+      "nl": "Je kunt eerst telefonisch overleggen, ook anoniem. Aanmelden doe je daarna met het online aanmeldformulier. De zorgcoördinator mensenhandel in je regio vind je op de site van CoMensha.",
+      "vertaling": "يمكنك التشاور هاتفيًا أولًا، ويمكن أن يكون ذلك دون كشف الهوية. بعد ذلك تقدّم التسجيل عبر نموذج التسجيل على الإنترنت. وتجد منسق الرعاية الخاص بالاتجار بالبشر في منطقتك على موقع CoMensha."
+    },
+    "[comensha].contact[085 112 0600].toelichting": {
+      "nl": "Maandag tot en met vrijdag van 9.00 tot 17.00 uur. Ook anoniem.",
+      "vertaling": "من الاثنين إلى الجمعة من 9.00 إلى 17.00. ويمكن أيضًا دون كشف الهوية."
+    },
+    "[femmes-for-freedom].kort": {
+      "nl": "Voor vrouwen die vastzitten in een huwelijk of thuis",
+      "vertaling": "للنساء العالقات في زواج أو في البيت"
+    },
+    "[femmes-for-freedom].wat": {
+      "nl": "Komt op voor de rechten van biculturele meisjes en vrouwen. De hulppagina gaat over huwelijksdwang, gedwongen achterlating, huwelijkse gevangenschap, thuis opgesloten zijn en polygamie. Femmes for Freedom geeft ook trainingen.",
+      "vertaling": "تدافع عن حقوق الفتيات والنساء من خلفيات ثقافية مزدوجة. تتناول صفحة المساعدة الزواج القسري، والترك القسري، والاحتجاز في الزواج، والحبس في البيت، وتعدد الزوجات. كما تقدم Femmes for Freedom دورات تدريبية."
+    },
+    "[femmes-for-freedom].contact[070 362 6506].toelichting": {
+      "nl": "Voor een afspraak op kantoor of een telefonische afspraak.",
+      "vertaling": "لموعد في المكتب أو موعد هاتفي."
+    },
+    "[fier].kort": {
+      "nl": "Anoniem chatten over geweld, uitbuiting en eer",
+      "vertaling": "دردشة بدون كشف الهوية حول العنف والاستغلال والشرف"
+    },
+    "[fier].wat": {
+      "nl": "Landelijk expertisecentrum voor (seksueel) geweld, uitbuiting en eerkwesties. Fier biedt behandeling, een veilige verblijfplek en hulp bij uitbuiting.",
+      "vertaling": "مركز وطني للخبرة في العنف (الجنسي) والاستغلال وقضايا الشرف. يقدم Fier العلاج ومكان إقامة آمنًا ومساعدة في حالات الاستغلال."
+    },
+    "[fier].voorWie": {
+      "nl": "Voor iedereen, van elke leeftijd. Ook als je je zorgen maakt om iemand anders. Druk vanuit de familie om te trouwen is een van de onderwerpen.",
+      "vertaling": "للجميع، من أي عمر. وأيضًا إذا كنت قلقًا على شخص آخر. ومن المواضيع ضغط العائلة على الزواج."
+    },
+    "[fier].contact[fier.nl/chat].toelichting": {
+      "nl": "Maandag tot en met vrijdag van 16.00 tot 03.00 uur. Zaterdag, zondag en feestdagen van 20.00 tot 03.00 uur.",
+      "vertaling": "من الاثنين إلى الجمعة من 16.00 إلى 03.00. السبت والأحد والعطل الرسمية من 20.00 إلى 03.00."
+    },
+    "[fier].contact[088-208 00 00].toelichting": {
+      "nl": "Voor advies en aanmelding.",
+      "vertaling": "للمشورة والتسجيل."
+    },
+    "[fier].anoniem": {
+      "nl": "Over de chat: \"Wij weten dan niet wie je bent en kunnen daar ook niet achter komen.\" (Fier)",
+      "vertaling": "عن الدردشة: \"لا نعرف عندئذٍ من أنت، ولا يمكننا معرفة ذلك.\" (Fier، ترجمتنا)"
+    },
+    "[fier].alsJeBelt": {
+      "nl": "In de chat luisteren medewerkers, ze geven informatie en helpen je als je dat wilt.",
+      "vertaling": "في الدردشة يستمع إليك الموظفون ويقدمون لك المعلومات ويساعدونك إذا أردت ذلك."
+    },
+    "[slachtofferhulp].kort": {
+      "nl": "Hulp na een misdrijf",
+      "vertaling": "مساعدة بعد جريمة"
+    },
+    "[slachtofferhulp].wat": {
+      "nl": "Hulp na een misdrijf, een verkeersongeval of een andere ingrijpende gebeurtenis, voor slachtoffers en nabestaanden. De hulp is altijd gratis.",
+      "vertaling": "مساعدة بعد جريمة أو حادث سير أو حدث صادم آخر، للضحايا ولأقارب المتوفين. المساعدة مجانية دائمًا."
+    },
+    "[slachtofferhulp].contact[0900-0101].toelichting": {
+      "nl": "Standaard belkosten. Maandag tot en met vrijdag van 8.00 tot 20.00 uur, zaterdag van 10.00 tot 17.00 uur.",
+      "vertaling": "بتكلفة الاتصال المعتادة. من الاثنين إلى الجمعة من 8.00 إلى 20.00، والسبت من 10.00 إلى 17.00."
+    },
+    "[slachtofferhulp].contact[088-746 00 00].toelichting": {
+      "nl": "Als je geen 0900-nummer kunt bellen.",
+      "vertaling": "إذا لم تستطع الاتصال برقم يبدأ بـ 0900."
+    },
+    "[slachtofferhulp].contact[Chat via slachtofferhulp.nl].toelichting": {
+      "nl": "Anoniem, via de chatknop op de website.",
+      "vertaling": "بدون كشف الهوية، عبر زر الدردشة على الموقع."
+    },
+    "[slachtofferhulp].anoniem": {
+      "nl": "\"Als je wilt blijf je anoniem. Soms hebben we gegevens van je nodig.\" (Slachtofferhulp Nederland)",
+      "vertaling": "\"إذا أردت، فيمكنك البقاء مجهول الهوية. أحيانًا نحتاج إلى بعض بياناتك.\" (Slachtofferhulp Nederland، ترجمتنا)"
+    },
+    "[kindertelefoon].kort": {
+      "nl": "Voor kinderen en jongeren van 8 tot 18 jaar",
+      "vertaling": "للأطفال والشباب من 8 إلى 18 سنة"
+    },
+    "[kindertelefoon].wat": {
+      "nl": "Voor kinderen en jongeren van 8 tot 18 jaar.",
+      "vertaling": "للأطفال والشباب من 8 إلى 18 سنة."
+    },
+    "[kindertelefoon].contact[0800-0432].toelichting": {
+      "nl": "Gratis. Het nummer staat niet op de telefoonrekening. Elke dag van 11.00 tot 21.00 uur.",
+      "vertaling": "مجاني. لا يظهر الرقم في فاتورة الهاتف. كل يوم من 11.00 إلى 21.00."
+    },
+    "[kindertelefoon].contact[Chat via kindertelefoon.nl].toelichting": {
+      "nl": "Elke dag van 11.00 tot 21.00 uur.",
+      "vertaling": "كل يوم من 11.00 إلى 21.00."
+    },
+    "[kindertelefoon].anoniem": {
+      "nl": "\"Je hoeft niet je echte naam te zeggen.\" (De Kindertelefoon)",
+      "vertaling": "\"لست مضطرًا إلى ذكر اسمك الحقيقي.\" (De Kindertelefoon، ترجمتنا)"
+    },
+    "[kindertelefoon].alsJeBelt": {
+      "nl": "Je krijgt een vrijwilliger aan de lijn. Het gesprek gaat op jouw tempo.",
+      "vertaling": "ستتحدث إلى متطوع على الخط. وتسير المحادثة بإيقاعك أنت."
+    },
+    "[politie].kort": {
+      "nl": "Als het geen spoed is",
+      "vertaling": "عندما لا تكون الحالة عاجلة"
+    },
+    "[politie].wat": {
+      "nl": "Voor contact met de politie als het geen spoed is. Mensenhandel melden: bel 0900-8844 en vraag naar het Team Migratiecriminaliteit en Mensenhandel, of gebruik het online meldformulier.",
+      "vertaling": "للاتصال بالشرطة عندما لا تكون الحالة عاجلة. للإبلاغ عن الاتجار بالبشر: اتصل بالرقم 0900-8844 واسأل عن Team Migratiecriminaliteit en Mensenhandel (فريق جرائم الهجرة والاتجار بالبشر)، أو استخدم نموذج البلاغ على الإنترنت."
+    },
+    "[politie].contact[0900-8844].toelichting": {
+      "nl": "2 cent per minuut plus je gewone belkosten.",
+      "vertaling": "2 سنت في الدقيقة إضافةً إلى تكلفة اتصالك المعتادة."
+    },
+    "[meld-misdaad-anoniem].kort": {
+      "nl": "Anoniem informatie over een misdrijf doorgeven",
+      "vertaling": "الإبلاغ عن معلومات حول جريمة دون كشف الهوية"
+    },
+    "[meld-misdaad-anoniem].wat": {
+      "nl": "Onafhankelijk meldpunt, los van de politie. Je geeft anoniem informatie door over een misdrijf, ook over mensenhandel. M. stuurt de informatie door naar de politie, de gemeente of een opsporingsdienst.",
+      "vertaling": "جهة بلاغات مستقلة عن الشرطة. تقدّم معلومات حول جريمة دون كشف هويتك، بما في ذلك الاتجار بالبشر. تحيل M. المعلومات إلى الشرطة أو البلدية أو جهة تحقيق."
+    },
+    "[meld-misdaad-anoniem].contact[0800-7000].toelichting": {
+      "nl": "Werkdagen van 8.00 tot 22.00 uur, weekend van 9.00 tot 17.00 uur. Online melden kan altijd.",
+      "vertaling": "أيام العمل من 8.00 إلى 22.00، وعطلة نهاية الأسبوع من 9.00 إلى 17.00. والإبلاغ عبر الإنترنت ممكن دائمًا."
+    },
+    "[meld-misdaad-anoniem].anoniem": {
+      "nl": "M. ziet geen telefoonnummer of IP-adres, neemt geen gesprekken op en slaat geen gegevens op. (Meld Misdaad Anoniem)",
+      "vertaling": "لا ترى M. رقم الهاتف ولا عنوان IP، ولا تسجّل المكالمات، ولا تحفظ أي بيانات. (Meld Misdaad Anoniem)"
+    },
+    "[meld-misdaad-anoniem].letOp": {
+      "nl": "Ben je zelf het enige slachtoffer en zijn er geen getuigen? Dan kun je hier niet melden. Ga dan naar de politie.",
+      "vertaling": "هل أنت الضحية الوحيدة ولا يوجد شهود؟ عندئذٍ لا يمكنك الإبلاغ هنا. توجّه إلى الشرطة."
+    },
+    "[emm].kort": {
+      "nl": "Analyse van signalen; geen meldpunt",
+      "vertaling": "تحليل العلامات؛ وليس جهة بلاغات"
+    },
+    "[emm].wat": {
+      "nl": "Samenwerkingsverband van politie, Koninklijke Marechaussee, Nederlandse Arbeidsinspectie, IND en Openbaar Ministerie. Het EMM verwerkt signalen over mensenhandel en mensensmokkel tot analyses.",
+      "vertaling": "إطار تعاون بين الشرطة والشرطة العسكرية الملكية ومفتشية العمل الهولندية وIND والنيابة العامة. يعالج EMM العلامات المتعلقة بالاتجار بالبشر وتهريب البشر ويحوّلها إلى تحليلات."
+    },
+    "[emm].letOp": {
+      "nl": "Het EMM is geen meldpunt. Melden doe je bij de politie (0900-8844), bij acuut gevaar via 112, of anoniem bij Meld Misdaad Anoniem (0800-7000).",
+      "vertaling": "EMM ليس جهة بلاغات. تقدّم البلاغ إلى الشرطة (0900-8844)، وعند الخطر الفوري عبر 112، أو دون كشف الهوية إلى Meld Misdaad Anoniem (0800-7000)."
+    },
+    "[humanitas-essm].kort": {
+      "nl": "Meld- en adviespunt mensenhandel in de regio Rotterdam",
+      "vertaling": "جهة للإبلاغ والمشورة حول الاتجار بالبشر في منطقة روتردام"
+    },
+    "[humanitas-essm].wat": {
+      "nl": "Expertisecentrum Seksualiteit, Sekswerk en Mensenhandel van Stichting Humanitas. Humanitas heeft een meld-, advies- en registratiepunt voor mensenhandel en coördineert de zorg voor slachtoffers in de regio Rotterdam.",
+      "vertaling": "مركز الخبرة في الجنسانية والعمل الجنسي والاتجار بالبشر التابع لمؤسسة Stichting Humanitas. لدى Humanitas جهة للإبلاغ والمشورة والتسجيل في الاتجار بالبشر، وتنسّق رعاية الضحايا في منطقة روتردام."
+    },
+    "[humanitas-essm].voorWie": {
+      "nl": "Voor slachtoffers, voor mensen met een vermoeden (ook als je het niet zeker weet) en voor professionals.",
+      "vertaling": "للضحايا، ولمن لديه شك (حتى لو لم يكن متأكدًا)، وللمهنيين."
+    },
+    "[humanitas-essm].contact[010-236 52 56].toelichting": {
+      "nl": "Meldnummer. Elke dag van 8.30 tot 22.00 uur, ook in het weekend.",
+      "vertaling": "رقم البلاغات. كل يوم من 8.30 إلى 22.00، وكذلك في عطلة نهاية الأسبوع."
+    },
+    "[humanitas-essm].contact[010-27 13 777].toelichting": {
+      "nl": "Verwijslijn voor professionals. Werkdagen van 9.00 tot 17.00 uur.",
+      "vertaling": "خط الإحالة للمهنيين. أيام العمل من 9.00 إلى 17.00."
+    },
+    "[humanitas-essm].contact[pmw@stichtinghumanitas.nl].toelichting": {
+      "nl": "Voor minder dringende zaken.",
+      "vertaling": "للحالات الأقل إلحاحًا."
+    },
+    "[humanitas-essm].anoniem": {
+      "nl": "\"U kunt ook anoniem uw zorgen met ons delen.\" (Stichting Humanitas)",
+      "vertaling": "\"يمكنك أيضًا أن تشاركنا مخاوفك دون كشف هويتك.\" (Stichting Humanitas، ترجمتنا)"
+    },
+    "[humanitas-essm].alsJeBelt": {
+      "nl": "Een maatschappelijk werker loopt de signalen met je door en geeft advies.",
+      "vertaling": "يراجع أخصائي اجتماعي العلامات معك ويقدم لك المشورة."
+    },
+    "[humanitas-essm].letOp": {
+      "nl": "Werkt in de regio Rotterdam. Voor andere regio's: zie de zorgcoördinatoren mensenhandel van CoMensha.",
+      "vertaling": "يعمل في منطقة روتردام. للمناطق الأخرى: انظر منسقي الرعاية الخاصين بالاتجار بالبشر لدى CoMensha."
+    },
+    "[rijksoverheid-meldcode].kort": {
+      "nl": "De vijf stappen en het afwegingskader",
+      "vertaling": "الخطوات الخمس وإطار التقييم"
+    },
+    "[rijksoverheid-meldcode].wat": {
+      "nl": "Uitleg over de meldcode: vijf stappen bij een vermoeden van huiselijk geweld of kindermishandeling, met een afwegingskader bij de laatste stap.",
+      "vertaling": "شرح لبروتوكول الإبلاغ (meldcode): خمس خطوات عند الاشتباه في عنف منزلي أو إساءة معاملة الأطفال، مع إطار للتقييم في الخطوة الأخيرة."
+    },
+    "[rijksoverheid-huwelijksdwang].kort": {
+      "nl": "Informatie over huwelijksdwang",
+      "vertaling": "معلومات عن الزواج القسري"
+    },
+    "[rijksoverheid-huwelijksdwang].wat": {
+      "nl": "Informatie van de overheid over huwelijksdwang, met verwijzingen naar het LKHA en Nederland Wereldwijd.",
+      "vertaling": "معلومات من الحكومة عن الزواج القسري، مع إحالات إلى LKHA وNederland Wereldwijd."
+    }
+  },
+  "hulpwijzer": {
+    "zelf.vragen[gevaar].vraag": {
+      "nl": "Ben je nu in gevaar?",
+      "vertaling": "هل أنت في خطر الآن؟"
+    },
+    "zelf.vragen[gevaar].opties[ja].label": {
+      "nl": "Ja",
+      "vertaling": "نعم"
+    },
+    "zelf.vragen[gevaar].opties[nee].label": {
+      "nl": "Nee",
+      "vertaling": "لا"
+    },
+    "zelf.vragen[gevaar].opties[weetniet].label": {
+      "nl": "Weet ik niet",
+      "vertaling": "لا أعرف"
+    },
+    "zelf.vragen[waar].vraag": {
+      "nl": "Waar ben je nu?",
+      "vertaling": "أين أنت الآن؟"
+    },
+    "zelf.vragen[waar].opties[nl].label": {
+      "nl": "In Nederland",
+      "vertaling": "في هولندا"
+    },
+    "zelf.vragen[waar].opties[reis].label": {
+      "nl": "In Nederland, maar ik moet binnenkort op reis",
+      "vertaling": "في هولندا، لكن عليّ السفر قريبًا"
+    },
+    "zelf.vragen[waar].opties[buitenland].label": {
+      "nl": "In het buitenland",
+      "vertaling": "في الخارج"
+    },
+    "zelf.vragen[leeftijd].vraag": {
+      "nl": "Ben je jonger dan 18 jaar?",
+      "vertaling": "هل عمرك أقل من 18 سنة؟"
+    },
+    "zelf.vragen[herken].vraag": {
+      "nl": "Herken je dit? Kies wat bij jou past.",
+      "vertaling": "هل تتعرف على هذا؟ اختر ما ينطبق عليك."
+    },
+    "zelf.vragen[herken].opties[trouwen].label": {
+      "nl": "Ik moet trouwen met iemand die ik niet zelf heb gekozen.",
+      "vertaling": "يجب عليّ أن أتزوج من شخص لم أختره بنفسي."
+    },
+    "zelf.vragen[herken].opties[vast].label": {
+      "nl": "Ik mag niet scheiden of weggaan.",
+      "vertaling": "لا يُسمح لي بالطلاق أو بالرحيل."
+    },
+    "zelf.vragen[herken].opties[spullen].label": {
+      "nl": "Iemand anders heeft mijn paspoort, geld of telefoon.",
+      "vertaling": "شخص آخر يحتفظ بجواز سفري أو مالي أو هاتفي."
+    },
+    "zelf.vragen[herken].opties[werk].label": {
+      "nl": "Ik moet veel werken voor mijn partner of familie en ik krijg er niets voor.",
+      "vertaling": "يجب عليّ أن أعمل كثيرًا لأجل شريكي أو عائلتي ولا أحصل على شيء مقابل ذلك."
+    },
+    "zelf.vragen[herken].opties[bang].label": {
+      "nl": "Ik ben bang voor wat er gebeurt als ik nee zeg of wegga.",
+      "vertaling": "أخاف مما سيحدث إذا قلت لا أو رحلت."
+    },
+    "zelf.vragen[herken].opties[buitenland].label": {
+      "nl": "Ik ben bang dat ik in het buitenland moet blijven of daar moet trouwen.",
+      "vertaling": "أخاف أن أضطر إلى البقاء في الخارج أو الزواج هناك."
+    },
+    "zorgen.vragen[gevaar].vraag": {
+      "nl": "Is de persoon nu in gevaar?",
+      "vertaling": "هل الشخص في خطر الآن؟"
+    },
+    "zorgen.vragen[waar].vraag": {
+      "nl": "Waar is de persoon nu?",
+      "vertaling": "أين الشخص الآن؟"
+    },
+    "zorgen.vragen[waar].opties[nl].label": {
+      "nl": "In Nederland",
+      "vertaling": "في هولندا"
+    },
+    "zorgen.vragen[waar].opties[reis].label": {
+      "nl": "In Nederland, maar de persoon gaat binnenkort op reis",
+      "vertaling": "في هولندا، لكن الشخص سيسافر قريبًا"
+    },
+    "zorgen.vragen[waar].opties[buitenland].label": {
+      "nl": "In het buitenland",
+      "vertaling": "في الخارج"
+    },
+    "zorgen.vragen[leeftijd].vraag": {
+      "nl": "Hoe oud is de persoon?",
+      "vertaling": "كم عمر الشخص؟"
+    },
+    "zorgen.vragen[leeftijd].opties[jong].label": {
+      "nl": "Jonger dan 18 jaar",
+      "vertaling": "أقل من 18 سنة"
+    },
+    "zorgen.vragen[leeftijd].opties[volwassen].label": {
+      "nl": "18 jaar of ouder",
+      "vertaling": "18 سنة أو أكثر"
+    },
+    "zorgen.vragen[zie].vraag": {
+      "nl": "Wat zie of hoor je? Kies wat past.",
+      "vertaling": "ماذا ترى أو تسمع؟ اختر ما ينطبق."
+    },
+    "zorgen.vragen[zie].opties[trouwen].label": {
+      "nl": "De persoon moet trouwen, of is getrouwd met iemand die zij of hij niet zelf koos.",
+      "vertaling": "يجب على الشخص أن يتزوج، أو هو متزوج من شخص لم يختره بنفسه."
+    },
+    "zorgen.vragen[zie].opties[vast].label": {
+      "nl": "De persoon mag niet scheiden of weggaan.",
+      "vertaling": "لا يُسمح للشخص بالطلاق أو بالرحيل."
+    },
+    "zorgen.vragen[zie].opties[spullen].label": {
+      "nl": "Iemand anders heeft het paspoort, het geld of de telefoon van de persoon.",
+      "vertaling": "شخص آخر يحتفظ بجواز سفر الشخص أو ماله أو هاتفه."
+    },
+    "zorgen.vragen[zie].opties[werk].label": {
+      "nl": "De persoon moet veel werken voor partner of familie en krijgt er niets voor.",
+      "vertaling": "يجب على الشخص أن يعمل كثيرًا لأجل الشريك أو العائلة ولا يحصل على شيء مقابل ذلك."
+    },
+    "zorgen.vragen[zie].opties[bang].label": {
+      "nl": "De persoon is bang voor wat er gebeurt bij nee zeggen of weggaan.",
+      "vertaling": "الشخص خائف مما سيحدث إذا قال لا أو رحل."
+    },
+    "zorgen.vragen[zie].opties[buitenland].label": {
+      "nl": "Er is een reis naar het buitenland, en ik ben bang dat de persoon daar moet blijven of trouwen.",
+      "vertaling": "هناك سفر إلى الخارج، وأخاف أن يضطر الشخص إلى البقاء هناك أو الزواج."
+    }
+  },
+  "vragenwijzer": {
+    "opties.ja": {
+      "nl": "Ja",
+      "vertaling": "نعم"
+    },
+    "opties.nee": {
+      "nl": "Nee",
+      "vertaling": "لا"
+    },
+    "opties.onbekend": {
+      "nl": "Weet ik (nog) niet",
+      "vertaling": "لا أعرف (بعد)"
+    },
+    "opties.zorg": {
+      "nl": "Zorg",
+      "vertaling": "الرعاية الصحية"
+    },
+    "opties.onderwijs": {
+      "nl": "Onderwijs en jeugdhulp",
+      "vertaling": "التعليم ومساعدة الشباب"
+    },
+    "opties.sociaal": {
+      "nl": "Sociaal domein (wijkteam, gemeente, maatschappelijk werk)",
+      "vertaling": "المجال الاجتماعي (فريق الحي، البلدية، العمل الاجتماعي)"
+    },
+    "opties.opvang": {
+      "nl": "Opvang en hulpverlening",
+      "vertaling": "الإيواء والمساعدة"
+    },
+    "opties.migratie": {
+      "nl": "Migratieketen (IND, COA, VluchtelingenWerk, Nidos)",
+      "vertaling": "سلسلة الهجرة (IND وCOA وVluchtelingenWerk وNidos)"
+    },
+    "opties.politie": {
+      "nl": "Politie, KMar en OM",
+      "vertaling": "الشرطة والشرطة العسكرية الملكية (KMar) والنيابة العامة (OM)"
+    },
+    "opties.gespecialiseerd": {
+      "nl": "Gespecialiseerd (Veilig Thuis, LKHA, CoMensha, zorgcoördinatie mensenhandel)",
+      "vertaling": "جهات متخصصة (Veilig Thuis وLKHA وCoMensha وتنسيق الرعاية في الاتجار بالبشر)"
+    },
+    "opties.anders": {
+      "nl": "Anders",
+      "vertaling": "غير ذلك"
+    },
+    "opties.volwassen": {
+      "nl": "18 jaar of ouder",
+      "vertaling": "18 سنة أو أكثر"
+    },
+    "opties.minderjarig": {
+      "nl": "Jonger dan 18",
+      "vertaling": "أقل من 18 سنة"
+    },
+    "opties.leeftijdOnbekend": {
+      "nl": "Weet ik niet",
+      "vertaling": "لا أعرف"
+    },
+    "opties.officieel": {
+      "nl": "Een officieel huwelijk (in Nederland of in het buitenland)",
+      "vertaling": "زواج رسمي (في هولندا أو في الخارج)"
+    },
+    "opties.religieus": {
+      "nl": "Alleen een religieus of informeel huwelijk",
+      "vertaling": "زواج ديني أو غير رسمي فقط"
+    },
+    "opties.nietGetrouwd": {
+      "nl": "Nog niet getrouwd",
+      "vertaling": "لم يتزوج بعد"
+    },
+    "opties.soortOnbekend": {
+      "nl": "Weet ik niet",
+      "vertaling": "لا أعرف"
+    },
+    "ui.jaNeeOnbekend": {
+      "nl": "Ja / Nee / Weet ik (nog) niet",
+      "vertaling": "نعم / لا / لا أعرف (بعد)"
+    },
+    "ui.gespreksvraag": {
+      "nl": "Gespreksvraag",
+      "vertaling": "سؤال للمحادثة"
+    },
+    "ui.waarom": {
+      "nl": "Waarom vragen we dit?",
+      "vertaling": "لماذا نسأل هذا؟"
+    },
+    "ui.begin": {
+      "nl": "Begin met de vragen",
+      "vertaling": "ابدأ بالأسئلة"
+    },
+    "ui.volgende": {
+      "nl": "Volgende",
+      "vertaling": "التالي"
+    },
+    "ui.vorige": {
+      "nl": "Vorige",
+      "vertaling": "السابق"
+    },
+    "ui.naarUitkomst": {
+      "nl": "Bekijk de uitkomst",
+      "vertaling": "اعرض النتيجة"
+    },
+    "ui.opnieuw": {
+      "nl": "Opnieuw beginnen",
+      "vertaling": "ابدأ من جديد"
+    },
+    "ui.opnieuwUitleg": {
+      "nl": "Alle antwoorden worden gewist.",
+      "vertaling": "ستُمسح كل الإجابات."
+    },
+    "ui.aanpassen": {
+      "nl": "Antwoorden aanpassen",
+      "vertaling": "تعديل الإجابات"
+    },
+    "ui.afdrukken": {
+      "nl": "Afdrukken of opslaan als pdf",
+      "vertaling": "طباعة أو حفظ بصيغة PDF"
+    },
+    "ui.stap": {
+      "nl": "Stap {n} van {totaal}",
+      "vertaling": "الخطوة {n} من {totaal}"
+    },
+    "ui.beantwoord": {
+      "nl": "{n} van {totaal} vragen beantwoord",
+      "vertaling": "تمت الإجابة عن {n} من {totaal} أسئلة"
+    },
+    "ui.voortgang": {
+      "nl": "Voortgang",
+      "vertaling": "التقدم"
+    },
+    "ui.onderdelen": {
+      "nl": "Onderdelen van de vragenwijzer",
+      "vertaling": "أجزاء دليل الأسئلة"
+    },
+    "ui.nietBeantwoordMelding": {
+      "nl": "Je hoeft niet alles te beantwoorden. Een vraag zonder antwoord telt als \"weet ik (nog) niet\".",
+      "vertaling": "لست مضطرًا إلى الإجابة عن كل شيء. السؤال بلا إجابة يُعدّ \"لا أعرف (بعد)\"."
+    },
+    "ui.verderMetVragen": {
+      "nl": "Toch de vragen doorlopen",
+      "vertaling": "أريد متابعة الأسئلة مع ذلك"
+    },
+    "ui.naarRoute": {
+      "nl": "Naar route en vervolgstappen",
+      "vertaling": "إلى المسار والخطوات التالية"
+    },
+    "ui.naarKennisbank": {
+      "nl": "Naar de kennisbank",
+      "vertaling": "إلى قاعدة المعرفة"
+    },
+    "ui.zoWerktHet": {
+      "nl": "Zo werkt de vragenwijzer",
+      "vertaling": "كيف يعمل دليل الأسئلة"
+    },
+    "ui.gesprekVoeren": {
+      "nl": "Tips voor het gesprek",
+      "vertaling": "نصائح للمحادثة"
+    },
+    "ui.alleHulp": {
+      "nl": "Alle hulp en contactgegevens",
+      "vertaling": "كل المساعدة وبيانات الاتصال"
+    },
+    "ui.extern": {
+      "nl": "(externe website)",
+      "vertaling": "(موقع خارجي)"
+    },
+    "ui.nieuwTabblad": {
+      "nl": "(opent in een nieuw tabblad)",
+      "vertaling": "(يفتح في تبويب جديد)"
+    },
+    "ui.linksUitleg": {
+      "nl": "Links in de vragenwijzer openen in een nieuw tabblad. Zo blijven je antwoorden op deze pagina staan.",
+      "vertaling": "تُفتح الروابط في دليل الأسئلة في تبويب جديد. وهكذا تبقى إجاباتك في هذه الصفحة."
+    },
+    "ui.opnieuwBevestig": {
+      "nl": "Weet je het zeker? Alle antwoorden worden gewist.",
+      "vertaling": "هل أنت متأكد؟ ستُمسح كل الإجابات."
+    },
+    "ui.opnieuwJa": {
+      "nl": "Ja, wis alles",
+      "vertaling": "نعم، امسح كل شيء"
+    },
+    "ui.annuleren": {
+      "nl": "Annuleren",
+      "vertaling": "إلغاء"
+    },
+    "ui.gewist": {
+      "nl": "Alle antwoorden zijn gewist.",
+      "vertaling": "تم مسح كل الإجابات."
+    },
+    "ui.stappenNav": {
+      "nl": "Stappen van de vragenwijzer",
+      "vertaling": "خطوات دليل الأسئلة"
+    },
+    "ui.huidigeStap": {
+      "nl": "(huidige stap)",
+      "vertaling": "(الخطوة الحالية)"
+    },
+    "ui.kolomStatus": {
+      "nl": "Status",
+      "vertaling": "الحالة"
+    },
+    "ui.vragenErbij": {
+      "nl": "Er zijn vragen bijgekomen: {ids}.",
+      "vertaling": "أُضيفت أسئلة: {ids}."
+    },
+    "ui.vragenWeg": {
+      "nl": "Deze vragen zijn niet meer nodig: {ids}.",
+      "vertaling": "لم تعد هذه الأسئلة لازمة: {ids}."
+    },
+    "ui.gecontroleerd": {
+      "nl": "Gegevens gecontroleerd op",
+      "vertaling": "تم التحقق من البيانات في"
+    },
+    "ui.contactTypes.telefoon": {
+      "nl": "Telefoon",
+      "vertaling": "الهاتف"
+    },
+    "ui.contactTypes.buitenland": {
+      "nl": "Vanuit het buitenland",
+      "vertaling": "من الخارج"
+    },
+    "ui.contactTypes.chat": {
+      "nl": "Chat",
+      "vertaling": "الدردشة"
+    },
+    "ui.contactTypes.whatsapp": {
+      "nl": "WhatsApp",
+      "vertaling": "واتساب"
+    },
+    "ui.contactTypes.email": {
+      "nl": "E-mail",
+      "vertaling": "البريد الإلكتروني"
+    },
+    "ui.contactTypes.formulier": {
+      "nl": "Formulier",
+      "vertaling": "نموذج"
+    },
+    "ui.contactTypes.app": {
+      "nl": "App",
+      "vertaling": "تطبيق"
+    },
+    "ui.status.aanwijzing": {
+      "nl": "Aanwijzing",
+      "vertaling": "مؤشر"
+    },
+    "ui.status.onbekend": {
+      "nl": "Nog onbekend",
+      "vertaling": "غير معروف بعد"
+    },
+    "ui.status.geen": {
+      "nl": "Geen aanwijzing",
+      "vertaling": "لا مؤشر"
+    },
+    "ui.jaBij": {
+      "nl": "Ja bij",
+      "vertaling": "نعم في"
+    },
+    "ui.onbekendBij": {
+      "nl": "Onbekend bij",
+      "vertaling": "غير معروف في"
+    },
+    "ui.criterium": {
+      "nl": "Bestanddeel en criterium",
+      "vertaling": "العنصر والمعيار"
+    },
+    "ui.antwoordenKop": {
+      "nl": "Je antwoorden",
+      "vertaling": "إجاباتك"
+    },
+    "ui.nietBeantwoord": {
+      "nl": "Niet beantwoord (telt als \"weet ik (nog) niet\")",
+      "vertaling": "لم تتم الإجابة (تُعدّ \"لا أعرف (بعد)\")"
+    },
+    "ui.nietGesteld": {
+      "nl": "Niet gesteld",
+      "vertaling": "لم يُطرح"
+    },
+    "ui.printKop": {
+      "nl": "Vragenwijzer huwelijksdwang en uitbuiting: uitkomst",
+      "vertaling": "دليل أسئلة الزواج القسري والاستغلال: النتيجة"
+    },
+    "ui.printDatum": {
+      "nl": "Datum",
+      "vertaling": "التاريخ"
+    },
+    "ui.printWerkveld": {
+      "nl": "Werkveld",
+      "vertaling": "مجال العمل"
+    },
+    "ui.printLeeftijd": {
+      "nl": "Leeftijd",
+      "vertaling": "العمر"
+    },
+    "ui.printVersie": {
+      "nl": "Versie van de vragenwijzer",
+      "vertaling": "إصدار دليل الأسئلة"
+    },
+    "ui.printPrivacy": {
+      "nl": "Bewaar dit volgens de privacyregels van je organisatie.",
+      "vertaling": "احتفظ بهذا وفق قواعد الخصوصية في مؤسستك."
+    },
+    "ui.geenWerkveld": {
+      "nl": "Niet ingevuld",
+      "vertaling": "لم يُدخل"
+    },
+    "ui.vraag": {
+      "nl": "Vraag",
+      "vertaling": "السؤال"
+    },
+    "ui.antwoord": {
+      "nl": "Antwoord",
+      "vertaling": "الإجابة"
+    },
+    "ui.maanden": {
+      "nl": [
+        "januari",
+        "februari",
+        "maart",
+        "april",
+        "mei",
+        "juni",
+        "juli",
+        "augustus",
+        "september",
+        "oktober",
+        "november",
+        "december"
+      ],
+      "vertaling": [
+        "يناير",
+        "فبراير",
+        "مارس",
+        "أبريل",
+        "مايو",
+        "يونيو",
+        "يوليو",
+        "أغسطس",
+        "سبتمبر",
+        "أكتوبر",
+        "نوفمبر",
+        "ديسمبر"
+      ]
+    },
+    "start.titel": {
+      "nl": "Voordat je begint",
+      "vertaling": "قبل أن تبدأ"
+    },
+    "start.tekst[0]": {
+      "nl": "**Dit is een hulpmiddel voor het gesprek, geen juridisch oordeel. Er wordt niets opgeslagen of verstuurd. Vul geen namen in.**",
+      "vertaling": "**هذه أداة مساعدة للمحادثة، وليست حكمًا قانونيًا. لا يُحفظ شيء ولا يُرسل شيء. لا تدخل أسماء.**"
+    },
+    "start.tekst[1]": {
+      "nl": "Beantwoord de vragen over de persoon om wie je je zorgen maakt. \"Ja\" betekent steeds: dit signaal is er. Weet je het (nog) niet? Kies dan \"Weet ik (nog) niet\". Dat telt nooit als \"nee\".",
+      "vertaling": "أجب عن الأسئلة حول الشخص الذي تقلق عليه. \"نعم\" تعني دائمًا: هذه العلامة موجودة. لا تعرف (بعد)؟ اختر إذن \"لا أعرف (بعد)\". ولا يُعدّ هذا أبدًا \"لا\"."
+    },
+    "start.tekst[2]": {
+      "nl": "Eerst zijn er drie vragen vooraf. Daarna volgen deel A over het huwelijk en deel B over uitbuiting, in vijf onderdelen. Bij elke vraag staat een gespreksvraag die je aan de persoon kunt stellen.",
+      "vertaling": "في البداية ثلاثة أسئلة تمهيدية. بعد ذلك الجزء A عن الزواج والجزء B عن الاستغلال، في خمسة أقسام. مع كل سؤال يوجد سؤال للمحادثة يمكنك أن تطرحه على الشخص."
+    },
+    "start.tekst[3]": {
+      "nl": "Eén signaal zegt weinig. Het gaat om het totaalbeeld: er is niet één kenmerk waaraan je huwelijksdwang herkent ([Raad voor de Kinderbescherming, z.d.](bron:rvdk-zd); [LKHA, z.d.-a](bron:lkha-zd-a)).",
+      "vertaling": "علامة واحدة تعني القليل. المهم هو الصورة الكاملة: لا توجد سمة واحدة تتعرف بها على الزواج القسري ([Raad voor de Kinderbescherming, z.d.](bron:rvdk-zd); [LKHA, z.d.-a](bron:lkha-zd-a))."
+    },
+    "start.tekst[4]": {
+      "nl": "De beslisregels zijn een concept en worden nog getoetst door een juridisch expert.",
+      "vertaling": "قواعد القرار مسودة، وسيراجعها خبير قانوني لاحقًا."
+    },
+    "stappen[start].titel": {
+      "nl": "Start",
+      "vertaling": "البداية"
+    },
+    "stappen[vooraf].titel": {
+      "nl": "Vooraf",
+      "vertaling": "تمهيد"
+    },
+    "stappen[vooraf].kort": {
+      "nl": "Vooraf",
+      "vertaling": "تمهيد"
+    },
+    "stappen[kortpad].titel": {
+      "nl": "Jonger dan 18",
+      "vertaling": "أقل من 18 سنة"
+    },
+    "stappen[huwelijk].titel": {
+      "nl": "Deel A. Het huwelijk",
+      "vertaling": "الجزء A. الزواج"
+    },
+    "stappen[huwelijk].kort": {
+      "nl": "A. Huwelijk",
+      "vertaling": "A. الزواج"
+    },
+    "stappen[huwelijk].intro": {
+      "nl": "Huwelijksdwang is trouwen zonder vrije keuze. Het gaat ook om getrouwd moeten blijven: niet mogen scheiden (huwelijkse gevangenschap). De druk kan komen van ouders, familie of de gemeenschap. Een gearrangeerd huwelijk kan vrijwillig zijn; het verschil zit in dwang en het ontbreken van een echte keuze ([Van Breevoort et al., 2026](bron:van-breevoort-2026)).",
+      "vertaling": "الزواج القسري هو الزواج دون حرية في الاختيار. ويشمل أيضًا الإجبار على البقاء متزوجًا: عدم السماح بالطلاق (الاحتجاز في الزواج). وقد يأتي الضغط من الوالدين أو العائلة أو المجتمع. قد يكون الزواج المُرتَّب طوعيًا؛ والفرق يكمن في الإكراه وغياب الاختيار الحقيقي ([Van Breevoort et al., 2026](bron:van-breevoort-2026))."
+    },
+    "stappen[werk].titel": {
+      "nl": "Deel B1. Werk en diensten",
+      "vertaling": "الجزء B1. العمل والخدمات"
+    },
+    "stappen[werk].kort": {
+      "nl": "B1. Werk",
+      "vertaling": "B1. العمل"
+    },
+    "stappen[werk].intro": {
+      "nl": "Deel B gaat over uitbuiting. Een gedwongen huwelijk is niet vanzelf mensenhandel ([CoMensha, 2025](bron:comensha-2025)). Het gaat om uitbuiting die nauw samenhangt met het sluiten van het huwelijk, of om uitbuiting na het huwelijk ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)). Huishoudelijk werk of zorg voor de familie is op zich geen uitbuiting; een ongelijke taakverdeling valt er niet onder ([*Kamerstukken II, 36835, nr. 31*, 2026](bron:kst-36835-31)).",
+      "vertaling": "يتناول الجزء B الاستغلال. الزواج القسري ليس اتجارًا بالبشر تلقائيًا ([CoMensha, 2025](bron:comensha-2025)). المقصود هو الاستغلال المرتبط ارتباطًا وثيقًا بعقد الزواج، أو الاستغلال بعد الزواج ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)). العمل المنزلي أو رعاية العائلة ليس استغلالًا في حد ذاته؛ ولا يدخل في ذلك التوزيع غير المتكافئ للمهام ([*Kamerstukken II, 36835, nr. 31*, 2026](bron:kst-36835-31))."
+    },
+    "stappen[werk].element": {
+      "nl": "Bestanddeel: oogmerk van uitbuiting. De rechter kijkt onder meer naar de aard en duur van het werk ([Hoge Raad, 2009](bron:hr-2009)).",
+      "vertaling": "العنصر: قصد الاستغلال. ينظر القاضي، من بين أمور أخرى، في طبيعة العمل ومدته ([Hoge Raad, 2009](bron:hr-2009))."
+    },
+    "stappen[controle].titel": {
+      "nl": "Deel B2. Controle",
+      "vertaling": "الجزء B2. السيطرة"
+    },
+    "stappen[controle].kort": {
+      "nl": "B2. Controle",
+      "vertaling": "B2. السيطرة"
+    },
+    "stappen[controle].element": {
+      "nl": "Bestanddeel: middel, zoals dwang, geweld of dreiging. De rechter kijkt naar de beperkingen voor de persoon ([Hoge Raad, 2009](bron:hr-2009)).",
+      "vertaling": "العنصر: الوسيلة، مثل الإكراه أو العنف أو التهديد. ينظر القاضي في القيود المفروضة على الشخص ([Hoge Raad, 2009](bron:hr-2009))."
+    },
+    "stappen[afhankelijkheid].titel": {
+      "nl": "Deel B3. Afhankelijkheid",
+      "vertaling": "الجزء B3. التبعية"
+    },
+    "stappen[afhankelijkheid].kort": {
+      "nl": "B3. Afhankelijkheid",
+      "vertaling": "B3. التبعية"
+    },
+    "stappen[afhankelijkheid].intro": {
+      "nl": "Afhankelijkheid alleen is nog geen uitbuiting. Het wordt belangrijk als iemand die afhankelijkheid gebruikt om de persoon te laten werken of diensten te laten verrichten.",
+      "vertaling": "التبعية وحدها ليست استغلالًا بعد. وتصبح مهمة عندما يستخدم شخص هذه التبعية ليجعل الشخص يعمل أو يؤدي خدمات."
+    },
+    "stappen[afhankelijkheid].element": {
+      "nl": "Bestanddeel: middel, namelijk misbruik van een kwetsbare positie ([*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 1](bron:wvsr)).",
+      "vertaling": "العنصر: الوسيلة، وهي إساءة استغلال وضع ضعف ([*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 1](bron:wvsr))."
+    },
+    "stappen[voordeel].titel": {
+      "nl": "Deel B4. Voordeel voor een ander",
+      "vertaling": "الجزء B4. منفعة لشخص آخر"
+    },
+    "stappen[voordeel].kort": {
+      "nl": "B4. Voordeel",
+      "vertaling": "B4. المنفعة"
+    },
+    "stappen[voordeel].intro": {
+      "nl": "In een onderzoek onder professionals vonden de meeste respondenten dat er voor mensenhandel in elk geval financieel gewin moet zijn. Er was ook terughoudendheid om gedwongen huwelijken als mensenhandel te zien ([Expertisecentrum Mensenhandel en Mensensmokkel, 2024](bron:emm-2024)). Vraag daarom ook door als je (nog) geen geld ziet.",
+      "vertaling": "في دراسة بين المهنيين، رأى معظم المشاركين أنه لا بد في الاتجار بالبشر من وجود مكسب مالي على الأقل. كما كان هناك تحفظ على اعتبار الزواج القسري اتجارًا بالبشر ([Expertisecentrum Mensenhandel en Mensensmokkel, 2024](bron:emm-2024)). لذلك واصل السؤال أيضًا إذا لم ترَ مالًا (بعد)."
+    },
+    "stappen[voordeel].element": {
+      "nl": "Bestanddeel: oogmerk van uitbuiting. De rechter kijkt naar het economisch voordeel voor de ander ([Hoge Raad, 2009](bron:hr-2009)).",
+      "vertaling": "العنصر: قصد الاستغلال. ينظر القاضي في المنفعة الاقتصادية للشخص الآخر ([Hoge Raad, 2009](bron:hr-2009))."
+    },
+    "stappen[weggaan].titel": {
+      "nl": "Deel B5. Weggaan",
+      "vertaling": "الجزء B5. الرحيل"
+    },
+    "stappen[weggaan].kort": {
+      "nl": "B5. Weggaan",
+      "vertaling": "B5. الرحيل"
+    },
+    "stappen[weggaan].element": {
+      "nl": "Bestanddeel: middel. Kan de persoon de situatie echt verlaten? De rechter kijkt naar de beperkingen voor de persoon ([Hoge Raad, 2009](bron:hr-2009)).",
+      "vertaling": "العنصر: الوسيلة. هل يستطيع الشخص فعلًا مغادرة الوضع؟ ينظر القاضي في القيود المفروضة على الشخص ([Hoge Raad, 2009](bron:hr-2009))."
+    },
+    "stappen[uitkomst].titel": {
+      "nl": "Uitkomst",
+      "vertaling": "النتيجة"
+    },
+    "stappen[uitkomst].kort": {
+      "nl": "Uitkomst",
+      "vertaling": "النتيجة"
+    },
+    "vragen.P1.vraag": {
+      "nl": "Is er nu acuut gevaar?",
+      "vertaling": "هل يوجد خطر فوري الآن؟"
+    },
+    "vragen.P1.hint": {
+      "nl": "Bijvoorbeeld: geweld of dreiging nu, een vertrek naar het buitenland binnenkort, of iemand wordt vastgehouden.",
+      "vertaling": "مثلًا: عنف أو تهديد الآن، أو سفر إلى الخارج قريبًا، أو شخص محتجز."
+    },
+    "vragen.P1.kort": {
+      "nl": "acuut gevaar",
+      "vertaling": "خطر فوري"
+    },
+    "vragen.P1.gespreksvraag": {
+      "nl": "Ben je nu veilig? Moet je binnenkort op reis, en met wie?",
+      "vertaling": "هل أنت بأمان الآن؟ هل عليك السفر قريبًا، ومع من؟"
+    },
+    "vragen.P1.waarom": {
+      "nl": "Bij acuut gevaar gaat veiligheid voor alles: neem dan direct contact op met de politie via 112 ([Bakker & Storms, 2020](bron:bakker-storms-2020); [LKHA, 2022](bron:lkha-2022)).",
+      "vertaling": "عند الخطر الفوري تأتي السلامة قبل كل شيء: اتصل مباشرةً بالشرطة عبر 112 ([Bakker & Storms, 2020](bron:bakker-storms-2020); [LKHA, 2022](bron:lkha-2022))."
+    },
+    "vragen.P2.vraag": {
+      "nl": "In welk werkveld werk je?",
+      "vertaling": "في أي مجال تعمل؟"
+    },
+    "vragen.P2.kort": {
+      "nl": "werkveld",
+      "vertaling": "مجال العمل"
+    },
+    "vragen.P2.waarom": {
+      "nl": "Je werkveld bepaalt welke vervolgstappen je in de uitkomst ziet, bijvoorbeeld of de meldcode huiselijk geweld en kindermishandeling voor jou verplicht is ([Rijksoverheid, 2025](bron:rijksoverheid-meldcode)).",
+      "vertaling": "يحدد مجال عملك الخطوات التالية التي تراها في النتيجة، مثلًا ما إذا كان بروتوكول الإبلاغ عن العنف المنزلي وإساءة معاملة الأطفال (meldcode) إلزاميًا عليك ([Rijksoverheid, 2025](bron:rijksoverheid-meldcode))."
+    },
+    "vragen.P3.vraag": {
+      "nl": "Hoe oud is de persoon?",
+      "vertaling": "كم عمر الشخص؟"
+    },
+    "vragen.P3.kort": {
+      "nl": "leeftijd",
+      "vertaling": "العمر"
+    },
+    "vragen.P3.waarom": {
+      "nl": "Voor minderjarigen gelden andere regels. Bij mensenhandel van iemand onder de 18 hoeft er geen dwangmiddel te zijn; het oogmerk van uitbuiting is genoeg ([*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 1](bron:wvsr)). Weet je de leeftijd niet, dan gaat de vragenwijzer uit van jonger dan 18.",
+      "vertaling": "للقاصرين قواعد أخرى. في الاتجار بشخص دون 18 سنة لا يلزم وجود وسيلة إكراه؛ ويكفي قصد الاستغلال ([*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 1](bron:wvsr)). إذا كنت لا تعرف العمر، ينطلق دليل الأسئلة من أنه أقل من 18 سنة."
+    },
+    "vragen.A0.vraag": {
+      "nl": "Om wat voor huwelijk gaat het?",
+      "vertaling": "ما نوع الزواج؟"
+    },
+    "vragen.A0.kort": {
+      "nl": "soort huwelijk",
+      "vertaling": "نوع الزواج"
+    },
+    "vragen.A0.hint": {
+      "nl": "Dit antwoord telt niet mee in de uitkomst. De vragen hierna gelden voor elk soort huwelijk.",
+      "vertaling": "هذه الإجابة لا تدخل في النتيجة. الأسئلة التالية تنطبق على كل نوع من الزواج."
+    },
+    "vragen.A0.gespreksvraag": {
+      "nl": "Waar en hoe is het huwelijk gesloten: bij de gemeente, in het buitenland of alleen religieus?",
+      "vertaling": "أين وكيف عُقد الزواج: لدى البلدية، أم في الخارج، أم دينيًا فقط؟"
+    },
+    "vragen.A0.waarom": {
+      "nl": "Het wetsvoorstel over uitbuiting binnen een huwelijk noemt in de wettekst alleen het huwelijk en het geregistreerd partnerschap. Vergelijkbare relaties, zoals een religieus of informeel huwelijk, staan alleen in de toelichting ([*Kamerstukken II, 36835, nr. 31*, 2026](bron:kst-36835-31)). Of die eronder vallen, is dus nog niet zeker. Iemand dwingen tot een religieus huwelijk is wel strafbaar ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)).",
+      "vertaling": "يذكر مشروع القانون المتعلق بالاستغلال داخل الزواج في نص القانون الزواج والشراكة المسجلة فقط. أما العلاقات المشابهة، مثل الزواج الديني أو غير الرسمي، فترد في المذكرة التفسيرية فقط ([*Kamerstukken II, 36835, nr. 31*, 2026](bron:kst-36835-31)). لذلك ليس مؤكدًا بعد ما إذا كانت تدخل في نطاقه. أما إجبار شخص على زواج ديني فهو معاقب عليه ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3))."
+    },
+    "vragen.A1.vraag": {
+      "nl": "Wordt of werd de persoon onder druk gezet om te trouwen?",
+      "vertaling": "هل يتعرض الشخص أو تعرض لضغط ليتزوج؟"
+    },
+    "vragen.A1.kort": {
+      "nl": "onder druk gezet om te trouwen",
+      "vertaling": "ضغط للزواج"
+    },
+    "vragen.A1.gespreksvraag": {
+      "nl": "Kon je nee zeggen tegen dit huwelijk?",
+      "vertaling": "هل كنت تستطيع أن تقول لا لهذا الزواج؟"
+    },
+    "vragen.A1.waarom": {
+      "nl": "Van echte toestemming is geen sprake als iemand alleen instemt onder druk, of als weigeren in de praktijk geen optie is. Die druk is niet altijd zichtbaar, bijvoorbeeld bij sociale isolatie, economische afhankelijkheid, emotionele manipulatie, schaamte of familie-eer ([Van Breevoort et al., 2026](bron:van-breevoort-2026)).",
+      "vertaling": "لا توجد موافقة حقيقية إذا وافق الشخص تحت الضغط فقط، أو إذا كان الرفض غير ممكن عمليًا. وهذا الضغط ليس ظاهرًا دائمًا، مثلًا في حالات العزلة الاجتماعية أو التبعية الاقتصادية أو التلاعب العاطفي أو الخجل أو شرف العائلة ([Van Breevoort et al., 2026](bron:van-breevoort-2026))."
+    },
+    "vragen.A2.vraag": {
+      "nl": "Is de persoon bang voor wat er gebeurt bij weigeren?",
+      "vertaling": "هل الشخص خائف مما سيحدث إذا رفض؟"
+    },
+    "vragen.A2.kort": {
+      "nl": "bang voor de gevolgen van weigeren",
+      "vertaling": "الخوف من عواقب الرفض"
+    },
+    "vragen.A2.gespreksvraag": {
+      "nl": "Wat zou er zijn gebeurd als je had geweigerd?",
+      "vertaling": "ماذا كان سيحدث لو رفضت؟"
+    },
+    "vragen.A2.waarom": {
+      "nl": "Formele toestemming betekent niet automatisch een vrije keuze. Daarom vraag je naar de gevolgen van een \"nee\", zoals verstoting, reputatieschade of het verlies van contact met de familie ([Van Breevoort et al., 2026](bron:van-breevoort-2026)).",
+      "vertaling": "الموافقة الشكلية لا تعني تلقائيًا اختيارًا حرًا. لذلك تسأل عن عواقب قول \"لا\"، مثل النبذ أو الإضرار بالسمعة أو فقدان الاتصال بالعائلة ([Van Breevoort et al., 2026](bron:van-breevoort-2026))."
+    },
+    "vragen.A3.vraag": {
+      "nl": "Zijn dreigementen, geweld of chantage gebruikt om de persoon te laten trouwen, bijvoorbeeld met een beroep op de familie-eer?",
+      "vertaling": "هل استُخدمت تهديدات أو عنف أو ابتزاز لإجبار الشخص على الزواج، مثلًا بالاستناد إلى شرف العائلة؟"
+    },
+    "vragen.A3.kort": {
+      "nl": "dreigementen, geweld of chantage",
+      "vertaling": "تهديدات أو عنف أو ابتزاز"
+    },
+    "vragen.A3.gespreksvraag": {
+      "nl": "Wie zette je onder druk, en hoe?",
+      "vertaling": "من ضغط عليك، وكيف؟"
+    },
+    "vragen.A3.waarom": {
+      "nl": "Iemand met geweld of bedreiging dwingen iets te doen, is strafbaar als dwang ([*Wetboek van Strafrecht*, 1881, Artikel 284](bron:wvsr)). Daarom telt dit signaal in de uitkomst zwaarder dan de andere.",
+      "vertaling": "إجبار شخص على فعل شيء بالعنف أو التهديد معاقب عليه بوصفه إكراهًا ([*Wetboek van Strafrecht*, 1881, Artikel 284](bron:wvsr)). لذلك تُحتسب هذه العلامة في النتيجة بوزن أكبر من غيرها."
+    },
+    "vragen.A4.vraag": {
+      "nl": "Mag de persoon niet scheiden, of werkt de partner of de familie niet mee aan een (religieuze) scheiding?",
+      "vertaling": "هل لا يُسمح للشخص بالطلاق، أو هل لا يتعاون الشريك أو العائلة في طلاق (ديني)؟"
+    },
+    "vragen.A4.kort": {
+      "nl": "mag niet scheiden (huwelijkse gevangenschap)",
+      "vertaling": "لا يُسمح بالطلاق (الاحتجاز في الزواج)"
+    },
+    "vragen.A4.gespreksvraag": {
+      "nl": "Wat gebeurt er als je wilt scheiden?",
+      "vertaling": "ماذا يحدث إذا أردت الطلاق؟"
+    },
+    "vragen.A4.waarom": {
+      "nl": "Dit heet huwelijkse gevangenschap: iemand wil het huwelijk beëindigen, maar wordt daarin feitelijk of juridisch tegengehouden, bijvoorbeeld door religieuze regels, sociale druk of een (ex-)partner die niet meewerkt ([Van Breevoort et al., 2026](bron:van-breevoort-2026)).",
+      "vertaling": "يسمى هذا الاحتجاز في الزواج: شخص يريد إنهاء الزواج، لكنه يُمنع من ذلك فعليًا أو قانونيًا، مثلًا بسبب قواعد دينية أو ضغط اجتماعي أو شريك (أو شريك سابق) لا يتعاون ([Van Breevoort et al., 2026](bron:van-breevoort-2026))."
+    },
+    "vragen.A5.vraag": {
+      "nl": "Is er een reis naar het buitenland gepland of geweest, met kans op een huwelijk of achterlating?",
+      "vertaling": "هل خُطط لسفر إلى الخارج أو حدث سفر، مع احتمال زواج أو ترك؟"
+    },
+    "vragen.A5.kort": {
+      "nl": "reis naar het buitenland, kans op huwelijk of achterlating",
+      "vertaling": "سفر إلى الخارج، احتمال زواج أو ترك"
+    },
+    "vragen.A5.gespreksvraag": {
+      "nl": "Ga je op reis? Waarheen, waarom, hoe lang en met wie? Bewaar je zelf je paspoort?",
+      "vertaling": "هل ستسافر؟ إلى أين، ولماذا، ولكم من الوقت، ومع من؟ هل يبقى جواز سفرك معك؟"
+    },
+    "vragen.A5.waarom": {
+      "nl": "Achterlating kan eruitzien als een familiebezoek of een vakantie. Vaak worden reisdocumenten ingenomen en wordt het contact beperkt ([Van Breevoort et al., 2026](bron:van-breevoort-2026)). Iemand buiten Nederland lokken om hem of haar te dwingen, is strafbaar ([*Wetboek van Strafrecht*, 1881, Artikel 285c](bron:wvsr)).",
+      "vertaling": "قد يبدو الترك كزيارة عائلية أو عطلة. وغالبًا تُؤخذ وثائق السفر ويُقيَّد الاتصال ([Van Breevoort et al., 2026](bron:van-breevoort-2026)). واستدراج شخص إلى خارج هولندا لإكراهه معاقب عليه ([*Wetboek van Strafrecht*, 1881, Artikel 285c](bron:wvsr))."
+    },
+    "vragen.A6.vraag": {
+      "nl": "Was of is de persoon jonger dan 18 bij het huwelijk?",
+      "vertaling": "هل كان الشخص أو هو أقل من 18 سنة عند الزواج؟"
+    },
+    "vragen.A6.hint": {
+      "nl": "Dit geldt ook voor een gepland huwelijk en voor een religieus of informeel huwelijk.",
+      "vertaling": "ينطبق هذا أيضًا على زواج مخطط له وعلى الزواج الديني أو غير الرسمي."
+    },
+    "vragen.A6.kort": {
+      "nl": "jonger dan 18 bij het (geplande) huwelijk",
+      "vertaling": "أقل من 18 سنة عند الزواج (المخطط له)"
+    },
+    "vragen.A6.gespreksvraag": {
+      "nl": "Hoe oud was je toen je trouwde? Of: wanneer moet het huwelijk plaatsvinden?",
+      "vertaling": "كم كان عمرك عندما تزوجت؟ أو: متى يجب أن يتم الزواج؟"
+    },
+    "vragen.A6.waarom": {
+      "nl": "In Nederland moeten beide partners minstens 18 jaar zijn om te trouwen. Een huwelijk tussen minderjarigen in het buitenland ziet de overheid als kindhuwelijk; het wordt pas erkend als beide partners 18 zijn ([Rijksoverheid, z.d.](bron:rijksoverheid-huwelijksdwang)).",
+      "vertaling": "في هولندا يجب أن يبلغ الشريكان 18 سنة على الأقل ليتزوجا. وتعدّ الحكومة الزواج بين قاصرين في الخارج زواج أطفال؛ ولا يُعترف به إلا عندما يبلغ الشريكان 18 سنة ([Rijksoverheid, z.d.](bron:rijksoverheid-huwelijksdwang))."
+    },
+    "vragen.W1.vraag": {
+      "nl": "Moet de persoon veel huishoudelijk werk of zorgtaken doen voor de partner of de (schoon)familie?",
+      "vertaling": "هل يجب على الشخص أن يقوم بكثير من الأعمال المنزلية أو مهام الرعاية للشريك أو لعائلة الزوج/الزوجة؟"
+    },
+    "vragen.W1.kort": {
+      "nl": "veel huishoudelijk werk of zorgtaken",
+      "vertaling": "كثير من الأعمال المنزلية أو مهام الرعاية"
+    },
+    "vragen.W1.gespreksvraag": {
+      "nl": "Wat moet je doen in huis of voor de familie?",
+      "vertaling": "ماذا يجب عليك أن تفعل في البيت أو لأجل العائلة؟"
+    },
+    "vragen.W1.waarom": {
+      "nl": "De regering noemt als voorbeeld van uitbuiting na het huwelijk dat de partner het slachtoffer dwingt tot veel huishoudelijk werk, met beperkingen van de vrijheid ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)). Gewoon huishoudelijk werk of een ongelijke taakverdeling is geen uitbuiting ([*Kamerstukken II, 36835, nr. 31*, 2026](bron:kst-36835-31)).",
+      "vertaling": "تذكر الحكومة مثالًا على الاستغلال بعد الزواج، وهو أن يجبر الشريك الضحية على كثير من الأعمال المنزلية مع قيود على الحرية ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)). أما العمل المنزلي العادي أو التوزيع غير المتكافئ للمهام فليس استغلالًا ([*Kamerstukken II, 36835, nr. 31*, 2026](bron:kst-36835-31))."
+    },
+    "vragen.W2.vraag": {
+      "nl": "Moet de persoon buitenshuis werken, bijvoorbeeld in een bedrijf van de partner of de familie, zonder zelf het loon te krijgen?",
+      "vertaling": "هل يجب على الشخص أن يعمل خارج البيت، مثلًا في شركة الشريك أو العائلة، دون أن يحصل هو نفسه على الأجر؟"
+    },
+    "vragen.W2.kort": {
+      "nl": "werk buitenshuis zonder eigen loon",
+      "vertaling": "عمل خارج البيت دون أجر خاص به"
+    },
+    "vragen.W2.gespreksvraag": {
+      "nl": "Werk je ook buitenshuis? Wie krijgt het geld dat je verdient?",
+      "vertaling": "هل تعمل أيضًا خارج البيت؟ من يحصل على المال الذي تكسبه؟"
+    },
+    "vragen.W2.waarom": {
+      "nl": "Gedwongen of verplichte arbeid is een vorm van uitbuiting in de wet ([*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 2](bron:wvsr)). De rechter kijkt onder meer naar de aard en duur van het werk en het economisch voordeel voor de ander ([Hoge Raad, 2009](bron:hr-2009)).",
+      "vertaling": "العمل القسري أو الإلزامي شكل من أشكال الاستغلال في القانون ([*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 2](bron:wvsr)). وينظر القاضي، من بين أمور أخرى، في طبيعة العمل ومدته وفي المنفعة الاقتصادية للشخص الآخر ([Hoge Raad, 2009](bron:hr-2009))."
+    },
+    "vragen.W3.vraag": {
+      "nl": "Wordt de persoon gedwongen tot seks met anderen (bijvoorbeeld prostitutie), of tot seks waarbij de partner de persoon als bezit behandelt?",
+      "vertaling": "هل يُجبر الشخص على ممارسة الجنس مع آخرين (مثلًا الدعارة)، أو على ممارسة جنس يعامله فيه الشريك كأنه ملكية؟"
+    },
+    "vragen.W3.kort": {
+      "nl": "seks met anderen of seks als bezit",
+      "vertaling": "جنس مع آخرين أو جنس كأنه ملكية"
+    },
+    "vragen.W3.gespreksvraag": {
+      "nl": "Kun je seks weigeren? Moet je ook met anderen seks hebben?",
+      "vertaling": "هل تستطيع رفض الجنس؟ هل عليك أيضًا ممارسة الجنس مع آخرين؟"
+    },
+    "vragen.W3.waarom": {
+      "nl": "Seksuele uitbuiting is een vorm van uitbuiting in de wet ([*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 2](bron:wvsr)). De Hoge Raad bevestigde mensenhandel binnen een huwelijk: een man dwong zijn vrouw haar inkomsten uit prostitutie aan hem te geven ([Hoge Raad, 2020](bron:hr-2020)).",
+      "vertaling": "الاستغلال الجنسي شكل من أشكال الاستغلال في القانون ([*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 2](bron:wvsr)). وأكدت المحكمة العليا الهولندية (Hoge Raad) وقوع الاتجار بالبشر داخل الزواج: رجل أجبر زوجته على تسليمه دخلها من الدعارة ([Hoge Raad, 2020](bron:hr-2020))."
+    },
+    "vragen.W4.vraag": {
+      "nl": "Moet de persoon bedelen of strafbare feiten plegen voor de partner of de familie?",
+      "vertaling": "هل يجب على الشخص أن يتسول أو يرتكب جرائم لأجل الشريك أو العائلة؟"
+    },
+    "vragen.W4.kort": {
+      "nl": "bedelen of strafbare feiten plegen",
+      "vertaling": "التسول أو ارتكاب جرائم"
+    },
+    "vragen.W4.gespreksvraag": {
+      "nl": "Moet je voor je partner of familie geld inzamelen of dingen doen die niet mogen?",
+      "vertaling": "هل عليك جمع المال لأجل شريكك أو عائلتك أو فعل أشياء ممنوعة؟"
+    },
+    "vragen.W4.waarom": {
+      "nl": "Gedwongen bedelen en uitbuiting van strafbare activiteiten zijn vormen van uitbuiting in de wet ([*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 2](bron:wvsr)).",
+      "vertaling": "التسول القسري واستغلال الأنشطة الإجرامية من أشكال الاستغلال في القانون ([*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 2](bron:wvsr))."
+    },
+    "vragen.W5.vraag": {
+      "nl": "Gaat het om veel uren, (bijna) elke dag, en al langere tijd?",
+      "vertaling": "هل يتعلق الأمر بساعات كثيرة، (تقريبًا) كل يوم، ومنذ وقت طويل؟"
+    },
+    "vragen.W5.kort": {
+      "nl": "veel uren, elke dag, lange tijd",
+      "vertaling": "ساعات كثيرة، كل يوم، منذ وقت طويل"
+    },
+    "vragen.W5.alleenAlsTekst": {
+      "nl": "Alleen als bij W1 tot en met W4 minstens één keer \"ja\" of \"weet ik (nog) niet\" staat.",
+      "vertaling": "فقط إذا كانت الإجابة في الأسئلة من W1 إلى W4 \"نعم\" أو \"لا أعرف (بعد)\" مرة واحدة على الأقل."
+    },
+    "vragen.W5.gespreksvraag": {
+      "nl": "Hoeveel uur per dag ben je hiermee bezig? Sinds wanneer?",
+      "vertaling": "كم ساعة في اليوم تقضيها في هذا؟ ومنذ متى؟"
+    },
+    "vragen.W5.waarom": {
+      "nl": "De rechter kijkt naar de aard en duur van het werk ([Hoge Raad, 2009](bron:hr-2009)). In de vragenwijzer telt dit als een ernstige aard of omvang van het werk.",
+      "vertaling": "ينظر القاضي في طبيعة العمل ومدته ([Hoge Raad, 2009](bron:hr-2009)). وفي دليل الأسئلة يُحتسب هذا على أنه طبيعة أو حجم خطير للعمل."
+    },
+    "vragen.W6.vraag": {
+      "nl": "Moet de persoon dit werk of deze diensten doen, ook als de persoon dat niet wil?",
+      "vertaling": "هل يجب على الشخص أن يقوم بهذا العمل أو هذه الخدمات حتى لو لم يرد ذلك؟"
+    },
+    "vragen.W6.hint": {
+      "nl": "\"Ja\" betekent: weigeren kan niet, of heeft gevolgen.",
+      "vertaling": "\"نعم\" تعني: لا يمكن الرفض، أو للرفض عواقب."
+    },
+    "vragen.W6.kort": {
+      "nl": "kan het werk of de diensten niet weigeren",
+      "vertaling": "لا يستطيع رفض العمل أو الخدمات"
+    },
+    "vragen.W6.alleenAlsTekst": {
+      "nl": "Alleen als bij W1 tot en met W4 minstens één keer \"ja\" of \"weet ik (nog) niet\" staat.",
+      "vertaling": "فقط إذا كانت الإجابة في الأسئلة من W1 إلى W4 \"نعم\" أو \"لا أعرف (بعد)\" مرة واحدة على الأقل."
+    },
+    "vragen.W6.gespreksvraag": {
+      "nl": "Kun je dit werk of seks weigeren? Wat gebeurt er als je nee zegt?",
+      "vertaling": "هل تستطيع رفض هذا العمل أو الجنس؟ ماذا يحدث إذا قلت لا؟"
+    },
+    "vragen.W6.waarom": {
+      "nl": "Taken in huis zijn op zich geen uitbuiting. Of iemand kan weigeren, zegt iets over dwang en over de beperkingen die het werk meebrengt ([Hoge Raad, 2009](bron:hr-2009); [*Kamerstukken II, 36835, nr. 31*, 2026](bron:kst-36835-31)).",
+      "vertaling": "المهام في البيت ليست استغلالًا في حد ذاتها. أما قدرة الشخص على الرفض فتدل على الإكراه وعلى القيود التي يفرضها العمل ([Hoge Raad, 2009](bron:hr-2009); [*Kamerstukken II, 36835, nr. 31*, 2026](bron:kst-36835-31))."
+    },
+    "vragen.C1.vraag": {
+      "nl": "Heeft iemand anders het paspoort of andere documenten van de persoon in handen?",
+      "vertaling": "هل يحتفظ شخص آخر بجواز سفر الشخص أو بوثائقه الأخرى؟"
+    },
+    "vragen.C1.kort": {
+      "nl": "een ander heeft paspoort of documenten",
+      "vertaling": "شخص آخر يحتفظ بجواز السفر أو الوثائق"
+    },
+    "vragen.C1.gespreksvraag": {
+      "nl": "Wie bewaart je paspoort en je verblijfspas?",
+      "vertaling": "من يحتفظ بجواز سفرك وبطاقة إقامتك؟"
+    },
+    "vragen.C1.waarom": {
+      "nl": "Geen beschikking meer hebben over je identiteitsdocumenten staat in de lijst met signalen die samen kunnen wijzen op eergerelateerd geweld ([Bakker & Storms, 2020](bron:bakker-storms-2020)). Bij achterlating worden reisdocumenten vaak ingenomen ([Van Breevoort et al., 2026](bron:van-breevoort-2026)).",
+      "vertaling": "عدم القدرة على التصرف في وثائق الهوية مذكور في قائمة العلامات التي قد تشير معًا إلى العنف المرتبط بالشرف ([Bakker & Storms, 2020](bron:bakker-storms-2020)). وفي حالات الترك غالبًا تُؤخذ وثائق السفر ([Van Breevoort et al., 2026](bron:van-breevoort-2026))."
+    },
+    "vragen.C2.vraag": {
+      "nl": "Heeft de persoon geen toegang tot eigen geld of een eigen bankrekening?",
+      "vertaling": "هل لا يستطيع الشخص الوصول إلى ماله الخاص أو إلى حسابه المصرفي الخاص؟"
+    },
+    "vragen.C2.kort": {
+      "nl": "geen toegang tot eigen geld",
+      "vertaling": "لا وصول إلى ماله الخاص"
+    },
+    "vragen.C2.gespreksvraag": {
+      "nl": "Wie beheert je geld en je bankpas?",
+      "vertaling": "من يدير مالك وبطاقتك المصرفية؟"
+    },
+    "vragen.C2.waarom": {
+      "nl": "Economische afhankelijkheid kan de ruimte voor eigen keuzes ondermijnen ([Van Breevoort et al., 2026](bron:van-breevoort-2026)). Geen eigen inkomen is een risicofactor bij huwelijksdwang ([LKHA, 2022](bron:lkha-2022)).",
+      "vertaling": "قد تقوّض التبعية الاقتصادية مجال الاختيارات الشخصية ([Van Breevoort et al., 2026](bron:van-breevoort-2026)). وغياب الدخل الخاص عامل خطر في الزواج القسري ([LKHA, 2022](bron:lkha-2022))."
+    },
+    "vragen.C3.vraag": {
+      "nl": "Wordt de telefoon of het contact met familie en vrienden gecontroleerd of beperkt?",
+      "vertaling": "هل يُراقَب الهاتف أو الاتصال بالعائلة والأصدقاء أو يُقيَّد؟"
+    },
+    "vragen.C3.kort": {
+      "nl": "telefoon of contacten gecontroleerd",
+      "vertaling": "مراقبة الهاتف أو الاتصالات"
+    },
+    "vragen.C3.gespreksvraag": {
+      "nl": "Mag je zelf bellen en afspreken met wie je wilt?",
+      "vertaling": "هل يُسمح لك بالاتصال والالتقاء بمن تريد؟"
+    },
+    "vragen.C3.waarom": {
+      "nl": "Controle door familieleden en je afsluiten voor sociale contacten zijn signalen van huwelijksdwang ([LKHA, 2022](bron:lkha-2022)). De rechter weegt de beperkingen voor de persoon mee ([Hoge Raad, 2009](bron:hr-2009)).",
+      "vertaling": "مراقبة أفراد العائلة والعزل عن العلاقات الاجتماعية من علامات الزواج القسري ([LKHA, 2022](bron:lkha-2022)). ويأخذ القاضي القيود المفروضة على الشخص في الحسبان ([Hoge Raad, 2009](bron:hr-2009))."
+    },
+    "vragen.C4.vraag": {
+      "nl": "Mag de persoon niet alleen naar buiten?",
+      "vertaling": "هل لا يُسمح للشخص بالخروج وحده؟"
+    },
+    "vragen.C4.kort": {
+      "nl": "mag niet alleen naar buiten",
+      "vertaling": "لا يُسمح له بالخروج وحده"
+    },
+    "vragen.C4.gespreksvraag": {
+      "nl": "Mag je alleen naar buiten?",
+      "vertaling": "هل يُسمح لك بالخروج وحدك؟"
+    },
+    "vragen.C4.waarom": {
+      "nl": "De regering noemt uitbuiting waarbij de vrijheid van het slachtoffer wordt beperkt als voorbeeld ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)). De rechter weegt zulke beperkingen mee ([Hoge Raad, 2009](bron:hr-2009)).",
+      "vertaling": "تذكر الحكومة مثالًا على الاستغلال الذي تُقيَّد فيه حرية الضحية ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)). ويأخذ القاضي مثل هذه القيود في الحسبان ([Hoge Raad, 2009](bron:hr-2009))."
+    },
+    "vragen.C5.vraag": {
+      "nl": "Is er sprake van dreiging, intimidatie of (seksueel) geweld?",
+      "vertaling": "هل يوجد تهديد أو ترهيب أو عنف (جنسي)؟"
+    },
+    "vragen.C5.kort": {
+      "nl": "dreiging, intimidatie of geweld",
+      "vertaling": "تهديد أو ترهيب أو عنف"
+    },
+    "vragen.C5.gespreksvraag": {
+      "nl": "Ben je weleens bang voor je partner of je familie? Wat gebeurt er dan?",
+      "vertaling": "هل تخاف أحيانًا من شريكك أو من عائلتك؟ ماذا يحدث عندئذٍ؟"
+    },
+    "vragen.C5.waarom": {
+      "nl": "Geweld en bedreiging zijn middelen in de omschrijving van mensenhandel ([*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 1](bron:wvsr)). Tekenen van mishandeling of geweld zijn ook signalen van huwelijksdwang ([LKHA, 2022](bron:lkha-2022)).",
+      "vertaling": "العنف والتهديد من الوسائل في تعريف الاتجار بالبشر ([*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 1](bron:wvsr)). وآثار سوء المعاملة أو العنف أيضًا من علامات الزواج القسري ([LKHA, 2022](bron:lkha-2022))."
+    },
+    "vragen.D1.vraag": {
+      "nl": "Hangt het verblijfsrecht van de persoon af van de partner?",
+      "vertaling": "هل يعتمد حق إقامة الشخص على الشريك؟"
+    },
+    "vragen.D1.kort": {
+      "nl": "verblijfsrecht hangt af van de partner",
+      "vertaling": "حق الإقامة مرتبط بالشريك"
+    },
+    "vragen.D1.gespreksvraag": {
+      "nl": "Hangt je verblijfsvergunning af van je partner?",
+      "vertaling": "هل يعتمد تصريح إقامتك على شريكك؟"
+    },
+    "vragen.D1.waarom": {
+      "nl": "Een afhankelijke verblijfsvergunning is een risicofactor bij huwelijksdwang ([LKHA, 2022](bron:lkha-2022)). Ook de verblijfsstatus bepaalt hoe vrij iemand kan kiezen ([Van Breevoort et al., 2026](bron:van-breevoort-2026)).",
+      "vertaling": "تصريح الإقامة التابع عامل خطر في الزواج القسري ([LKHA, 2022](bron:lkha-2022)). كما أن وضع الإقامة يحدد مدى حرية الاختيار لدى الشخص ([Van Breevoort et al., 2026](bron:van-breevoort-2026))."
+    },
+    "vragen.D2.vraag": {
+      "nl": "Heeft de persoon geen eigen inkomen, of mag de persoon niet werken?",
+      "vertaling": "هل ليس لدى الشخص دخل خاص، أو لا يُسمح له بالعمل؟"
+    },
+    "vragen.D2.kort": {
+      "nl": "geen eigen inkomen of mag niet werken",
+      "vertaling": "لا دخل خاص أو لا يُسمح بالعمل"
+    },
+    "vragen.D2.gespreksvraag": {
+      "nl": "Heb je een eigen inkomen? Mag je werken als je dat wilt?",
+      "vertaling": "هل لديك دخل خاص بك؟ هل يُسمح لك بالعمل إذا أردت؟"
+    },
+    "vragen.D2.waarom": {
+      "nl": "Geen eigen inkomen hebben is een sterk afhankelijke positie en een risicofactor bij huwelijksdwang ([LKHA, 2022](bron:lkha-2022)).",
+      "vertaling": "عدم وجود دخل خاص يعني وضعًا شديد التبعية وعامل خطر في الزواج القسري ([LKHA, 2022](bron:lkha-2022))."
+    },
+    "vragen.D3.vraag": {
+      "nl": "Hangt het contact met de kinderen af van de partner of de familie?",
+      "vertaling": "هل يعتمد الاتصال بالأطفال على الشريك أو العائلة؟"
+    },
+    "vragen.D3.kort": {
+      "nl": "contact met de kinderen hangt af van partner of familie",
+      "vertaling": "الاتصال بالأطفال يعتمد على الشريك أو العائلة"
+    },
+    "vragen.D3.gespreksvraag": {
+      "nl": "Ben je bang het contact met je kinderen te verliezen als je weggaat?",
+      "vertaling": "هل تخاف أن تفقد الاتصال بأطفالك إذا رحلت؟"
+    },
+    "vragen.D3.waarom": {
+      "nl": "Wie bang is het contact met de kinderen te verliezen, kan in een situatie blijven die hij of zij niet wil. Misbruik van zo'n kwetsbare positie is een middel in de omschrijving van mensenhandel ([*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 1](bron:wvsr)).",
+      "vertaling": "من يخاف أن يفقد الاتصال بالأطفال قد يبقى في وضع لا يريده. وإساءة استغلال هذا الوضع الضعيف وسيلة في تعريف الاتجار بالبشر ([*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 1](bron:wvsr))."
+    },
+    "vragen.D4.vraag": {
+      "nl": "Heeft de persoon geen eigen netwerk buiten de partner en de familie?",
+      "vertaling": "هل ليس لدى الشخص شبكة علاقات خاصة به خارج الشريك والعائلة؟"
+    },
+    "vragen.D4.kort": {
+      "nl": "geen eigen netwerk buiten de familie",
+      "vertaling": "لا شبكة علاقات خاصة خارج العائلة"
+    },
+    "vragen.D4.gespreksvraag": {
+      "nl": "Wat wil jij, en wie kan jou helpen?",
+      "vertaling": "ماذا تريد أنت، ومن يستطيع مساعدتك؟"
+    },
+    "vragen.D4.waarom": {
+      "nl": "Geen netwerk buiten de familie maakt iemand sterk afhankelijk ([LKHA, 2022](bron:lkha-2022)) en maakt het moeilijker om hulp te zoeken ([Van Breevoort et al., 2026](bron:van-breevoort-2026)).",
+      "vertaling": "غياب شبكة علاقات خارج العائلة يجعل الشخص شديد التبعية ([LKHA, 2022](bron:lkha-2022)) ويصعّب عليه طلب المساعدة ([Van Breevoort et al., 2026](bron:van-breevoort-2026))."
+    },
+    "vragen.V1.vraag": {
+      "nl": "Heeft iemand anders voordeel van het werk of de diensten, zoals geld, gratis arbeid of seks?",
+      "vertaling": "هل يستفيد شخص آخر من العمل أو الخدمات، مثل المال أو العمل المجاني أو الجنس؟"
+    },
+    "vragen.V1.kort": {
+      "nl": "een ander heeft voordeel van het werk",
+      "vertaling": "شخص آخر يستفيد من العمل"
+    },
+    "vragen.V1.gespreksvraag": {
+      "nl": "Wie verdient er aan jouw werk?",
+      "vertaling": "من يكسب من عملك؟"
+    },
+    "vragen.V1.waarom": {
+      "nl": "De rechter kijkt naar het economisch voordeel dat een ander behaalt ([Hoge Raad, 2009](bron:hr-2009)). Ook wie een ander dwingt de opbrengst van seks af te staan, kan iemand uitbuiten ([Hoge Raad, 2020](bron:hr-2020)).",
+      "vertaling": "ينظر القاضي في المنفعة الاقتصادية التي يحصل عليها شخص آخر ([Hoge Raad, 2009](bron:hr-2009)). كما أن من يجبر شخصًا على التنازل عن عائدات الجنس قد يستغله ([Hoge Raad, 2020](bron:hr-2020))."
+    },
+    "vragen.V2.vraag": {
+      "nl": "Is er bij het huwelijk geld of iets anders betaald aan de ouders, de familie of een bemiddelaar?",
+      "vertaling": "هل دُفع مال أو شيء آخر عند الزواج للوالدين أو العائلة أو وسيط؟"
+    },
+    "vragen.V2.kort": {
+      "nl": "geld of iets anders betaald bij het huwelijk",
+      "vertaling": "دُفع مال أو شيء آخر عند الزواج"
+    },
+    "vragen.V2.gespreksvraag": {
+      "nl": "Is er bij het huwelijk geld betaald? Aan wie, en wat werd daarvoor van je verwacht?",
+      "vertaling": "هل دُفع مال عند الزواج؟ لمن، وماذا كان مطلوبًا منك مقابل ذلك؟"
+    },
+    "vragen.V2.waarom": {
+      "nl": "De regering noemt als voorbeeld ouders die hun kind dwingen te trouwen en daarvoor een groot geldbedrag krijgen ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)). De Raad van State waarschuwde voor een te beperkte uitleg ([*Kamerstukken II, 36835, nr. 4*, 2025](bron:kst-36835-4)). Onderhandelen over een bruidsschat kan ook bij de voorbereiding van een huwelijk horen ([LKHA, z.d.-b](bron:lkha-zd-b)): vraag dus door.",
+      "vertaling": "تذكر الحكومة مثالًا على والدين يجبران ابنهما أو ابنتهما على الزواج ويحصلان مقابل ذلك على مبلغ كبير من المال ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)). وحذّر مجلس الدولة من تفسير ضيق جدًا ([*Kamerstukken II, 36835, nr. 4*, 2025](bron:kst-36835-4)). كما قد تكون المفاوضة على المهر جزءًا من التحضير للزواج ([LKHA, z.d.-b](bron:lkha-zd-b)): لذلك واصل السؤال."
+    },
+    "vragen.V3.vraag": {
+      "nl": "Moest het huwelijk een ander iets opleveren, zoals geld, bezit of aanzien?",
+      "vertaling": "هل كان على الزواج أن يعود على شخص آخر بشيء، مثل المال أو الممتلكات أو المكانة؟"
+    },
+    "vragen.V3.kort": {
+      "nl": "het huwelijk moest een ander iets opleveren",
+      "vertaling": "كان على الزواج أن يعود على شخص آخر بشيء"
+    },
+    "vragen.V3.gespreksvraag": {
+      "nl": "Waarom dringt je familie aan op dit huwelijk?",
+      "vertaling": "لماذا تلحّ عائلتك على هذا الزواج؟"
+    },
+    "vragen.V3.waarom": {
+      "nl": "Bij een economisch huwelijk gaat het om belangen zoals inkomen, bezit, familievermogen, status of bestaanszekerheid. Het is huwelijksdwang als iemand niet vrij kan weigeren ([Van Breevoort et al., 2026](bron:van-breevoort-2026)).",
+      "vertaling": "في الزواج الاقتصادي يتعلق الأمر بمصالح مثل الدخل والممتلكات وثروة العائلة والمكانة والأمان المعيشي. ويكون الزواج قسريًا إذا لم يستطع الشخص الرفض بحرية ([Van Breevoort et al., 2026](bron:van-breevoort-2026))."
+    },
+    "vragen.G1.vraag": {
+      "nl": "Is de persoon bang voor de gevolgen van weggaan of hulp zoeken, zoals bedreiging, verstoting, of het verlies van verblijfsrecht of de kinderen?",
+      "vertaling": "هل الشخص خائف من عواقب الرحيل أو طلب المساعدة، مثل التهديد أو النبذ أو فقدان حق الإقامة أو الأطفال؟"
+    },
+    "vragen.G1.kort": {
+      "nl": "bang voor de gevolgen van weggaan of hulp zoeken",
+      "vertaling": "الخوف من عواقب الرحيل أو طلب المساعدة"
+    },
+    "vragen.G1.gespreksvraag": {
+      "nl": "Wat gebeurt er als je weg wilt of om hulp vraagt?",
+      "vertaling": "ماذا يحدث إذا أردت الرحيل أو طلبت المساعدة؟"
+    },
+    "vragen.G1.waarom": {
+      "nl": "Gevolgen zoals verstoting of het verlies van contact met de familie kunnen zwaar wegen en de keuzevrijheid beperken ([Van Breevoort et al., 2026](bron:van-breevoort-2026)). Ook loyaliteit aan ouders en familie speelt mee; bespreek die ([LKHA, z.d.-b](bron:lkha-zd-b)).",
+      "vertaling": "عواقب مثل النبذ أو فقدان الاتصال بالعائلة قد تكون ثقيلة وتحدّ من حرية الاختيار ([Van Breevoort et al., 2026](bron:van-breevoort-2026)). كما أن الولاء للوالدين والعائلة يؤدي دورًا؛ فناقشه ([LKHA, z.d.-b](bron:lkha-zd-b))."
+    },
+    "vragen.G2.vraag": {
+      "nl": "Is weggaan of hulp zoeken eerder tegengehouden?",
+      "vertaling": "هل مُنع الشخص سابقًا من الرحيل أو من طلب المساعدة؟"
+    },
+    "vragen.G2.kort": {
+      "nl": "eerder tegengehouden bij weggaan of hulp zoeken",
+      "vertaling": "مُنع سابقًا من الرحيل أو طلب المساعدة"
+    },
+    "vragen.G2.gespreksvraag": {
+      "nl": "Heb je eerder geprobeerd weg te gaan of hulp te vragen? Wat gebeurde er toen?",
+      "vertaling": "هل حاولت من قبل أن ترحل أو تطلب المساعدة؟ ماذا حدث حينها؟"
+    },
+    "vragen.G2.waarom": {
+      "nl": "Tegengehouden worden is een beperking van de vrijheid, die de rechter meeweegt ([Hoge Raad, 2009](bron:hr-2009)). Uitbuiting binnen een huwelijk kan ook voorkomen in de vorm van huwelijkse gevangenschap ([*Kamerstukken II, 36835, nr. 31*, 2026](bron:kst-36835-31)).",
+      "vertaling": "المنع تقييد للحرية، ويأخذه القاضي في الحسبان ([Hoge Raad, 2009](bron:hr-2009)). وقد يظهر الاستغلال داخل الزواج أيضًا في شكل احتجاز في الزواج ([*Kamerstukken II, 36835, nr. 31*, 2026](bron:kst-36835-31))."
+    },
+    "kortpad.titel": {
+      "nl": "Jonger dan 18: andere regels",
+      "vertaling": "أقل من 18 سنة: قواعد أخرى"
+    },
+    "kortpad.titelOnbekend": {
+      "nl": "Leeftijd onbekend: ga uit van jonger dan 18",
+      "vertaling": "العمر غير معروف: انطلق من أنه أقل من 18 سنة"
+    },
+    "kortpad.tekstOnbekend": {
+      "nl": "Je weet niet of de persoon jonger is dan 18. Ga daarom uit van de regels voor minderjarigen.",
+      "vertaling": "أنت لا تعرف ما إذا كان الشخص أقل من 18 سنة. لذلك انطلق من قواعد القاصرين."
+    },
+    "kortpad.regelsKop": {
+      "nl": "Wat is anders?",
+      "vertaling": "ما الذي يختلف؟"
+    },
+    "kortpad.regels[0]": {
+      "nl": "Bij mensenhandel van een minderjarige hoeft er geen dwangmiddel te zijn, zoals geweld, dreiging of misbruik van een kwetsbare positie. Het oogmerk van uitbuiting is genoeg ([*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 1](bron:wvsr)).",
+      "vertaling": "في الاتجار بقاصر لا يلزم وجود وسيلة إكراه، مثل العنف أو التهديد أو إساءة استغلال وضع ضعف. ويكفي قصد الاستغلال ([*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 1](bron:wvsr))."
+    },
+    "kortpad.regels[1]": {
+      "nl": "Bij minderjarigen kan de rechter de omstandigheden anders wegen dan bij volwassenen ([Hoge Raad, 2016](bron:hr-2016)).",
+      "vertaling": "في حالة القاصرين قد يزن القاضي الظروف بشكل مختلف عنه في حالة البالغين ([Hoge Raad, 2016](bron:hr-2016))."
+    },
+    "kortpad.regels[2]": {
+      "nl": "In Nederland moeten beide partners minstens 18 jaar zijn om te trouwen. Een huwelijk tussen minderjarigen in het buitenland ziet de overheid als kindhuwelijk ([Rijksoverheid, z.d.](bron:rijksoverheid-huwelijksdwang)).",
+      "vertaling": "في هولندا يجب أن يبلغ الشريكان 18 سنة على الأقل ليتزوجا. وتعدّ الحكومة الزواج بين قاصرين في الخارج زواج أطفال ([Rijksoverheid, z.d.](bron:rijksoverheid-huwelijksdwang))."
+    },
+    "kortpad.stappenKop": {
+      "nl": "Wat kun je doen?",
+      "vertaling": "ماذا يمكنك أن تفعل؟"
+    },
+    "kortpad.stappen[0]": {
+      "nl": "**Acuut gevaar? Bel 112.**",
+      "vertaling": "**خطر فوري؟ اتصل بالرقم 112.**"
+    },
+    "kortpad.stappen[1]": {
+      "nl": "Volg de meldcode van je organisatie en vraag advies aan Veilig Thuis of het LKHA. Dat kan ook bij twijfel ([LKHA, z.d.-a](bron:lkha-zd-a)).",
+      "vertaling": "اتبع بروتوكول الإبلاغ (meldcode) في مؤسستك واطلب المشورة من Veilig Thuis أو LKHA. ويمكنك ذلك أيضًا عند الشك ([LKHA, z.d.-a](bron:lkha-zd-a))."
+    },
+    "kortpad.stappen[2]": {
+      "nl": "Spreek ouders of familie niet aan zonder advies van een deskundige. Bij minderjarigen volgt een gesprek met de ouders pas in stap 5 van de meldcode, na een inschatting van de risico's ([Bakker & Storms, 2020](bron:bakker-storms-2020)).",
+      "vertaling": "لا تتحدث إلى الوالدين أو العائلة دون مشورة خبير. وفي حالة القاصرين تأتي المحادثة مع الوالدين في الخطوة 5 من بروتوكول الإبلاغ فقط، بعد تقدير المخاطر ([Bakker & Storms, 2020](bron:bakker-storms-2020))."
+    },
+    "kortpad.stappen[3]": {
+      "nl": "De jongere kan zelf de Kindertelefoon bellen of chatten.",
+      "vertaling": "يمكن للشاب أو الشابة الاتصال بـ Kindertelefoon بنفسه أو الدردشة معها."
+    },
+    "kortpad.verderTekst": {
+      "nl": "Je kunt de vragen daarna toch doorlopen. De uitkomst gebruikt dan de regels voor minderjarigen.",
+      "vertaling": "يمكنك بعد ذلك متابعة الأسئلة مع ذلك. وعندئذٍ تستخدم النتيجة قواعد القاصرين."
+    },
+    "nood.titel": {
+      "nl": "Eerst: veiligheid",
+      "vertaling": "أولًا: السلامة"
+    },
+    "nood.tekst": {
+      "nl": "Is er nu gevaar? Bel 112. Vraag daarna advies aan Veilig Thuis of het LKHA. Gaat de persoon naar het buitenland, of is de persoon daar al? Neem dan ook contact op met Nederland Wereldwijd. Je kunt daarna verder met de vragen.",
+      "vertaling": "هل يوجد خطر الآن؟ اتصل بالرقم 112. ثم اطلب المشورة من Veilig Thuis أو LKHA. هل سيسافر الشخص إلى الخارج، أو هو هناك بالفعل؟ فاتصل أيضًا بـ Nederland Wereldwijd. يمكنك بعد ذلك متابعة الأسئلة."
+    },
+    "uitkomst.titel": {
+      "nl": "Uitkomst",
+      "vertaling": "النتيجة"
+    },
+    "uitkomst.intro": {
+      "nl": "Dit is een indicatie voor het gesprek en je vervolgstappen. Het is geen juridisch oordeel.",
+      "vertaling": "هذا مؤشر للمحادثة ولخطواتك التالية. وهو ليس حكمًا قانونيًا."
+    },
+    "uitkomst.deelA.kop": {
+      "nl": "Deel A. (Dreigende) huwelijksdwang",
+      "vertaling": "الجزء A. الزواج القسري (أو خطره)"
+    },
+    "uitkomst.deelA.sterk.titel": {
+      "nl": "Sterke aanwijzingen voor (dreigende) huwelijksdwang",
+      "vertaling": "مؤشرات قوية على الزواج القسري (أو خطره)"
+    },
+    "uitkomst.deelA.enkele.titel": {
+      "nl": "Enkele aanwijzingen voor (dreigende) huwelijksdwang",
+      "vertaling": "بعض المؤشرات على الزواج القسري (أو خطره)"
+    },
+    "uitkomst.deelA.geen.titel": {
+      "nl": "Geen aanwijzingen voor (dreigende) huwelijksdwang",
+      "vertaling": "لا مؤشرات على الزواج القسري (أو خطره)"
+    },
+    "uitkomst.deelA.onbekendLet": {
+      "nl": "Bij {n} vragen van deel A weet je het (nog) niet. Je vindt ze hieronder bij \"Hierover weet je nog te weinig\".",
+      "vertaling": "في {n} من أسئلة الجزء A لا تعرف (بعد). تجدها أدناه تحت \"لا تعرف عن هذا إلا القليل\"."
+    },
+    "uitkomst.werkKanWeigeren": {
+      "nl": "Er is werk of er zijn diensten, maar de persoon kan weigeren.",
+      "vertaling": "يوجد عمل أو خدمات، لكن الشخص يستطيع الرفض."
+    },
+    "uitkomst.deelB.kop": {
+      "nl": "Deel B. Uitbuiting",
+      "vertaling": "الجزء B. الاستغلال"
+    },
+    "uitkomst.deelB.sterk.titel": {
+      "nl": "Sterke aanwijzingen voor uitbuiting en mogelijk mensenhandel: overleg direct",
+      "vertaling": "مؤشرات قوية على الاستغلال وعلى احتمال الاتجار بالبشر: تشاور فورًا"
+    },
+    "uitkomst.deelB.sterk.tekst": {
+      "nl": "Er zijn aanwijzingen bij werk en diensten, bij de vrijheid van de persoon en bij voordeel of de ernst van het werk. Overleg direct met een deskundige en over mogelijke mensenhandel met CoMensha.",
+      "vertaling": "توجد مؤشرات في العمل والخدمات، وفي حرية الشخص، وفي المنفعة أو في خطورة العمل. تشاور فورًا مع خبير، وبشأن احتمال الاتجار بالبشر مع CoMensha."
+    },
+    "uitkomst.deelB.mogelijk.titel": {
+      "nl": "Mogelijk uitbuiting: vraag verder uit en overleg",
+      "vertaling": "استغلال محتمل: واصل السؤال وتشاور"
+    },
+    "uitkomst.deelB.mogelijk.tekst": {
+      "nl": "Er zijn aanwijzingen, of er is nog te veel onbekend om uitbuiting uit te sluiten. Vraag verder uit met de gespreksvragen hieronder en overleg met een deskundige.",
+      "vertaling": "توجد مؤشرات، أو لا يزال هناك الكثير مما هو غير معروف لاستبعاد الاستغلال. واصل السؤال بأسئلة المحادثة أدناه وتشاور مع خبير."
+    },
+    "uitkomst.deelB.geen.titel": {
+      "nl": "Geen duidelijke aanwijzingen voor uitbuiting",
+      "vertaling": "لا مؤشرات واضحة على الاستغلال"
+    },
+    "uitkomst.deelB.geen.tekst": {
+      "nl": "Dat betekent niet dat er niets aan de hand is. Het kan wel om huwelijksdwang of huiselijk geweld gaan; huwelijksdwang is een vorm van huiselijk geweld ([Rijksoverheid, z.d.](bron:rijksoverheid-huwelijksdwang)). Volg de meldcode en vraag advies aan Veilig Thuis of het LKHA.",
+      "vertaling": "هذا لا يعني أنه لا توجد مشكلة. فقد يتعلق الأمر بزواج قسري أو عنف منزلي؛ والزواج القسري شكل من أشكال العنف المنزلي ([Rijksoverheid, z.d.](bron:rijksoverheid-huwelijksdwang)). اتبع بروتوكول الإبلاغ (meldcode) واطلب المشورة من Veilig Thuis أو LKHA."
+    },
+    "uitkomst.redenen.sterk": {
+      "nl": "Aanwijzing bij werk en diensten, bij minstens twee van controle, afhankelijkheid en weggaan, en bij voordeel of de ernst van het werk.",
+      "vertaling": "مؤشر في العمل والخدمات، وفي اثنين على الأقل من السيطرة والتبعية والرحيل، وفي المنفعة أو خطورة العمل."
+    },
+    "uitkomst.redenen.sterkMinderjarig": {
+      "nl": "Aanwijzing bij werk en diensten, en bij voordeel of de ernst van het werk. Bij minderjarigen is geen middel nodig.",
+      "vertaling": "مؤشر في العمل والخدمات، وفي المنفعة أو خطورة العمل. وفي حالة القاصرين لا حاجة إلى وسيلة."
+    },
+    "uitkomst.redenen.a": {
+      "nl": "Er is een aanwijzing bij werk en diensten.",
+      "vertaling": "يوجد مؤشر في العمل والخدمات."
+    },
+    "uitkomst.redenen.b": {
+      "nl": "Bij twee of meer onderdelen is nog te veel onbekend, waaronder werk en diensten of voordeel.",
+      "vertaling": "في عنصرين أو أكثر لا يزال الكثير غير معروف، ومنها العمل والخدمات أو المنفعة."
+    },
+    "uitkomst.redenen.c": {
+      "nl": "Er zijn sterke aanwijzingen voor huwelijksdwang én er is bij het huwelijk geld of iets anders betaald. Uitbuiting kan nauw samenhangen met het sluiten van het huwelijk ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)).",
+      "vertaling": "توجد مؤشرات قوية على الزواج القسري، وقد دُفع مال أو شيء آخر عند الزواج. وقد يرتبط الاستغلال ارتباطًا وثيقًا بعقد الزواج ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3))."
+    },
+    "uitkomst.redenen.d": {
+      "nl": "Er is een vorm van werk of diensten, maar het is nog onbekend of de persoon kan weigeren. Daarnaast is er een aanwijzing bij een ander onderdeel.",
+      "vertaling": "يوجد شكل من العمل أو الخدمات، لكن لا يزال غير معروف ما إذا كان الشخص يستطيع الرفض. وإضافةً إلى ذلك يوجد مؤشر في عنصر آخر."
+    },
+    "uitkomst.minderjarig.titel": {
+      "nl": "Regels voor minderjarigen",
+      "vertaling": "قواعد القاصرين"
+    },
+    "uitkomst.minderjarig.tekst": {
+      "nl": "Je gaf aan dat de persoon jonger is dan 18. De uitkomst gebruikt de regels voor minderjarigen: er hoeft geen dwangmiddel te zijn ([*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 1](bron:wvsr)).",
+      "vertaling": "ذكرت أن الشخص أقل من 18 سنة. تستخدم النتيجة قواعد القاصرين: لا يلزم وجود وسيلة إكراه ([*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 1](bron:wvsr))."
+    },
+    "uitkomst.minderjarig.tekstOnbekend": {
+      "nl": "Je weet de leeftijd niet. Daarom gebruikt de uitkomst de regels voor minderjarigen: er hoeft geen dwangmiddel te zijn ([*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 1](bron:wvsr)). Probeer de leeftijd te achterhalen.",
+      "vertaling": "أنت لا تعرف العمر. لذلك تستخدم النتيجة قواعد القاصرين: لا يلزم وجود وسيلة إكراه ([*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 1](bron:wvsr)). حاول معرفة العمر."
+    },
+    "uitkomst.zonderGedwongenHuwelijk.titel": {
+      "nl": "Ook zonder gedwongen huwelijk",
+      "vertaling": "حتى دون زواج قسري"
+    },
+    "uitkomst.zonderGedwongenHuwelijk.tekst": {
+      "nl": "Uitbuiting binnen een huwelijk kan ook zonder gedwongen huwelijk mensenhandel zijn. De Hoge Raad bevestigde mensenhandel binnen een huwelijk ([Hoge Raad, 2020](bron:hr-2020)). De minister zei in de Eerste Kamer dat uitbuiting binnen een vrijwillig gesloten huwelijk ook onder de nieuwe wet kan vallen ([*Handelingen I 2026/27, nr. 01*, 2026](bron:handelingen-ek-2026-01)). Een wijziging die dit uitdrukkelijk in de wet zet, ligt nog bij de Eerste Kamer ([*Kamerstukken II, 36835, nr. 31*, 2026](bron:kst-36835-31)).",
+      "vertaling": "قد يكون الاستغلال داخل الزواج اتجارًا بالبشر حتى دون زواج قسري. وأكدت المحكمة العليا الهولندية (Hoge Raad) وقوع الاتجار بالبشر داخل الزواج ([Hoge Raad, 2020](bron:hr-2020)). وقال الوزير في مجلس الشيوخ (Eerste Kamer) إن الاستغلال داخل زواج عُقد طوعًا قد يندرج أيضًا تحت القانون الجديد ([*Handelingen I 2026/27, nr. 01*, 2026](bron:handelingen-ek-2026-01)). وتعديل ينص على ذلك صراحةً في القانون لا يزال لدى مجلس الشيوخ (Eerste Kamer) ([*Kamerstukken II, 36835, nr. 31*, 2026](bron:kst-36835-31))."
+    },
+    "uitkomst.art284.titel": {
+      "nl": "Huwelijksdwang is zelf strafbaar",
+      "vertaling": "الزواج القسري نفسه معاقب عليه"
+    },
+    "uitkomst.art284.tekst": {
+      "nl": "Ook zonder aanwijzingen voor uitbuiting is iemand dwingen tot een huwelijk strafbaar als dwang ([*Wetboek van Strafrecht*, 1881, Artikel 284](bron:wvsr)). Volg de meldcode en vraag advies aan Veilig Thuis of het LKHA.",
+      "vertaling": "حتى دون مؤشرات على الاستغلال، فإن إجبار شخص على الزواج معاقب عليه بوصفه إكراهًا ([*Wetboek van Strafrecht*, 1881, Artikel 284](bron:wvsr)). اتبع بروتوكول الإبلاغ (meldcode) واطلب المشورة من Veilig Thuis أو LKHA."
+    },
+    "uitkomst.buitenland.titel": {
+      "nl": "Reis naar het buitenland",
+      "vertaling": "السفر إلى الخارج"
+    },
+    "uitkomst.buitenland.punten[0]": {
+      "nl": "Gaat de persoon binnenkort op reis? Neem contact op met het LKHA. Vraag naar de reis: waarheen, waarom, hoe lang, met wie, en wie het paspoort bewaart ([LKHA, z.d.-a](bron:lkha-zd-a)).",
+      "vertaling": "هل سيسافر الشخص قريبًا؟ اتصل بـ LKHA. اسأل عن السفر: إلى أين، ولماذا، ولكم من الوقت، ومع من، ومن يحتفظ بجواز السفر ([LKHA, z.d.-a](bron:lkha-zd-a))."
+    },
+    "uitkomst.buitenland.punten[1]": {
+      "nl": "Is de persoon al in het buitenland achtergelaten? Ga dan niet in gesprek met ouders, partner of familie, maar neem direct contact op met het LKHA ([LKHA, 2022](bron:lkha-2022)). Nederland Wereldwijd van het ministerie van Buitenlandse Zaken is 24 uur per dag bereikbaar.",
+      "vertaling": "هل تُرك الشخص بالفعل في الخارج؟ فلا تتحدث إلى الوالدين أو الشريك أو العائلة، بل اتصل مباشرةً بـ LKHA ([LKHA, 2022](bron:lkha-2022)). وNederland Wereldwijd التابعة لوزارة الخارجية متاحة على مدار 24 ساعة."
+    },
+    "uitkomst.onbeantwoord": {
+      "nl": "Je hebt {n} vragen niet beantwoord. Die tellen als \"weet ik (nog) niet\".",
+      "vertaling": "لم تجب عن {n} من الأسئلة. وهي تُعدّ \"لا أعرف (بعد)\"."
+    },
+    "uitkomst.waaromKop": {
+      "nl": "Waarom deze uitkomst?",
+      "vertaling": "لماذا هذه النتيجة؟"
+    },
+    "uitkomst.deelAJa": {
+      "nl": "Ja bij:",
+      "vertaling": "نعم في:"
+    },
+    "uitkomst.deelAGeenJa": {
+      "nl": "Bij deel A heb je geen enkele keer \"ja\" gekozen.",
+      "vertaling": "في الجزء A لم تختر \"نعم\" ولو مرة واحدة."
+    },
+    "uitkomst.onbekendKop": {
+      "nl": "Hierover weet je nog te weinig",
+      "vertaling": "لا تعرف عن هذا إلا القليل"
+    },
+    "uitkomst.onbekendIntro": {
+      "nl": "Deze vragen staan op \"weet ik (nog) niet\" of zijn niet beantwoord. Je kunt ze in een volgend gesprek stellen.",
+      "vertaling": "هذه الأسئلة على \"لا أعرف (بعد)\" أو لم تتم الإجابة عنها. يمكنك طرحها في محادثة لاحقة."
+    },
+    "uitkomst.onbekendLeeg": {
+      "nl": "Je hebt bij geen enkele vraag \"weet ik (nog) niet\" gekozen.",
+      "vertaling": "لم تختر \"لا أعرف (بعد)\" في أي سؤال."
+    },
+    "uitkomst.vervolgKop": {
+      "nl": "Vervolgstappen",
+      "vertaling": "الخطوات التالية"
+    },
+    "uitkomst.contactKop": {
+      "nl": "Contact en advies",
+      "vertaling": "التواصل والمشورة"
+    },
+    "uitkomst.standKop": {
+      "nl": "Juridische stand per 14 december 2026",
+      "vertaling": "الوضع القانوني حتى 14 ديسمبر 2026"
+    },
+    "uitkomst.stand": {
+      "nl": "Nu geldt artikel 273f van het Wetboek van Strafrecht. Vanaf 1 april 2027 noemt de wet uitbuiting \"bij gedwongen huwelijken\" uitdrukkelijk als vorm van uitbuiting ([*Staatsblad 2026, 312*, 2026](bron:stb-2026-312); [*Staatsblad 2026, 429*, 2026](bron:stb-2026-429)).",
+      "vertaling": "يسري حاليًا البند 273f من قانون العقوبات (Wetboek van Strafrecht). واعتبارًا من 1 أبريل 2027 يذكر القانون صراحةً الاستغلال \"في حالات الزواج القسري\" بوصفه شكلًا من أشكال الاستغلال ([*Staatsblad 2026, 312*, 2026](bron:stb-2026-312); [*Staatsblad 2026, 429*, 2026](bron:stb-2026-429))."
+    },
+    "uitkomst.geenOordeel": {
+      "nl": "Deze uitkomst is een indicatie, geen juridisch oordeel. Of iets mensenhandel is, beoordelen uiteindelijk de politie, het Openbaar Ministerie en de rechter. De beslisregels zijn een concept, te toetsen door een juridisch expert.",
+      "vertaling": "هذه النتيجة مؤشر وليست حكمًا قانونيًا. وفي النهاية تقرر الشرطة والنيابة العامة والقاضي ما إذا كان الأمر اتجارًا بالبشر. وقواعد القرار مسودة، ينبغي أن يراجعها خبير قانوني."
+    },
+    "vervolg.iedereenKop": {
+      "nl": "Voor iedereen",
+      "vertaling": "للجميع"
+    },
+    "vervolg.iedereen[0]": {
+      "nl": "**Acuut gevaar? Bel 112.**",
+      "vertaling": "**خطر فوري؟ اتصل بالرقم 112.**"
+    },
+    "vervolg.iedereen[1]": {
+      "nl": "Vraag advies, ook bij twijfel: bij Veilig Thuis (gratis en anoniem, dag en nacht) of bij het LKHA ([LKHA, z.d.-a](bron:lkha-zd-a)).",
+      "vertaling": "اطلب المشورة، حتى عند الشك: من Veilig Thuis (مجانًا وبدون كشف الهوية، ليلًا ونهارًا) أو من LKHA ([LKHA, z.d.-a](bron:lkha-zd-a))."
+    },
+    "vervolg.iedereen[2]": {
+      "nl": "Spreek de persoon alleen, op een veilige plek. Het kan de enige kans zijn ([Bakker & Storms, 2020](bron:bakker-storms-2020)).",
+      "vertaling": "تحدث إلى الشخص وحده، في مكان آمن. فقد تكون الفرصة الوحيدة ([Bakker & Storms, 2020](bron:bakker-storms-2020))."
+    },
+    "vervolg.iedereen[3]": {
+      "nl": "Laat geen familielid, vriend of bekende uit de gemeenschap tolken. Gebruik een professionele tolk ([HM Government, 2023](bron:hm-government-2023)).",
+      "vertaling": "لا تدع أحد أفراد العائلة أو صديقًا أو شخصًا معروفًا من المجتمع يترجم. استخدم مترجمًا محترفًا ([HM Government, 2023](bron:hm-government-2023))."
+    },
+    "vervolg.iedereen[4]": {
+      "nl": "Ga niet zelf in gesprek met de partner of de familie voordat een deskundige de risico's heeft ingeschat. Zo'n gesprek kan het gevaar vergroten ([Bakker & Storms, 2020](bron:bakker-storms-2020); [LKHA, 2022](bron:lkha-2022); [HM Government, 2023](bron:hm-government-2023)).",
+      "vertaling": "لا تتحدث بنفسك إلى الشريك أو العائلة قبل أن يقدّر خبير المخاطر. فمثل هذه المحادثة قد تزيد الخطر ([Bakker & Storms, 2020](bron:bakker-storms-2020); [LKHA, 2022](bron:lkha-2022); [HM Government, 2023](bron:hm-government-2023))."
+    },
+    "vervolg.iedereen[5]": {
+      "nl": "Leg feitelijk vast wat je ziet en hoort, en bespreek dat met een deskundige ([Bakker, 2020](bron:bakker-2020)). Houd de persoon op de hoogte van elke stap en blijf in contact ([Bakker & Storms, 2020](bron:bakker-storms-2020)).",
+      "vertaling": "دوّن بشكل واقعي ما تراه وتسمعه، وناقشه مع خبير ([Bakker, 2020](bron:bakker-2020)). أطلع الشخص على كل خطوة وابقَ على اتصال ([Bakker & Storms, 2020](bron:bakker-storms-2020))."
+    },
+    "vervolg.uitbuitingKop": {
+      "nl": "Bij mogelijke uitbuiting",
+      "vertaling": "عند احتمال الاستغلال"
+    },
+    "vervolg.uitbuiting[0]": {
+      "nl": "Overleg over mogelijke mensenhandel met CoMensha. Je kunt bellen voor overleg, ook anoniem, en een vermoedelijk slachtoffer aanmelden met het formulier voor professionals.",
+      "vertaling": "تشاور مع CoMensha بشأن احتمال الاتجار بالبشر. يمكنك الاتصال للتشاور، ويمكن أن يكون ذلك دون كشف الهوية، كما يمكنك تسجيل ضحية محتملة عبر نموذج المهنيين."
+    },
+    "vervolg.uitbuiting[1]": {
+      "nl": "Zoek de zorgcoördinator mensenhandel in je regio. Op de website van CoMensha staat een overzicht.",
+      "vertaling": "ابحث عن منسق الرعاية الخاص بالاتجار بالبشر في منطقتك. تجد قائمة بهم على موقع CoMensha."
+    },
+    "vervolg.sterkExtra": {
+      "nl": "**Overleg direct**, niet pas na het volgende gesprek.",
+      "vertaling": "**تشاور فورًا**، وليس بعد المحادثة التالية فقط."
+    },
+    "vervolg.meldcodeKop": {
+      "nl": "De meldcode",
+      "vertaling": "بروتوكول الإبلاغ (meldcode)"
+    },
+    "vervolg.meldcodeStappen[0]": {
+      "nl": "In kaart brengen van signalen met behulp van de signalenkaart.",
+      "vertaling": "رصد العلامات بمساعدة بطاقة العلامات."
+    },
+    "vervolg.meldcodeStappen[1]": {
+      "nl": "Overleggen met een collega of indien nodig met Veilig Thuis.",
+      "vertaling": "التشاور مع زميل، أو مع Veilig Thuis عند الحاجة."
+    },
+    "vervolg.meldcodeStappen[2]": {
+      "nl": "In gesprek gaan met de betrokkene(n) om zorgen te bespreken.",
+      "vertaling": "التحدث مع المعنيّين لمناقشة المخاوف."
+    },
+    "vervolg.meldcodeStappen[3]": {
+      "nl": "Afweging maken van de ernst van de situatie.",
+      "vertaling": "تقدير مدى خطورة الوضع."
+    },
+    "vervolg.meldcodeStappen[4]": {
+      "nl": "Een beslissing nemen.",
+      "vertaling": "اتخاذ قرار."
+    },
+    "vervolg.meldcodeBron": {
+      "nl": "De vijf stappen van de meldcode ([Rijksoverheid, 2025](bron:rijksoverheid-meldcode)). Bij stap 5 stel je twee vragen: is hulp verlenen of organiseren (ook) mogelijk, en is melden bij Veilig Thuis noodzakelijk? Je meldt bij acute of structurele onveiligheid. Bij (vermoedens van) eergerelateerd geweld raadpleeg je altijd een deskundige van Veilig Thuis of de politie; bij huwelijksdwang of achterlating kan dat ook het LKHA zijn ([Bakker & Storms, 2020](bron:bakker-storms-2020)).",
+      "vertaling": "الخطوات الخمس لبروتوكول الإبلاغ ([Rijksoverheid, 2025](bron:rijksoverheid-meldcode)). في الخطوة 5 تطرح سؤالين: هل تقديم المساعدة أو تنظيمها ممكن (أيضًا)، وهل الإبلاغ إلى Veilig Thuis ضروري؟ تُبلغ عند انعدام الأمان الحاد أو المستمر. وعند (الاشتباه في) عنف مرتبط بالشرف تستشير دائمًا خبيرًا من Veilig Thuis أو من الشرطة؛ وفي حالات الزواج القسري أو الترك قد يكون ذلك أيضًا LKHA ([Bakker & Storms, 2020](bron:bakker-storms-2020))."
+    },
+    "vervolg.minderjarigKop": {
+      "nl": "Jonger dan 18",
+      "vertaling": "أقل من 18 سنة"
+    },
+    "vervolg.minderjarig[0]": {
+      "nl": "Volg de meldcode. Spreek ouders pas na een inschatting van de risico's door een deskundige ([Bakker & Storms, 2020](bron:bakker-storms-2020)).",
+      "vertaling": "اتبع بروتوكول الإبلاغ. لا تتحدث إلى الوالدين إلا بعد أن يقدّر خبير المخاطر ([Bakker & Storms, 2020](bron:bakker-storms-2020))."
+    },
+    "vervolg.minderjarig[1]": {
+      "nl": "De jongere kan zelf de Kindertelefoon bellen of chatten.",
+      "vertaling": "يمكن للشاب أو الشابة الاتصال بـ Kindertelefoon بنفسه أو الدردشة معها."
+    },
+    "werkvelden.zorg.tekst": {
+      "nl": "In de gezondheidszorg is de meldcode huiselijk geweld en kindermishandeling verplicht ([Rijksoverheid, 2025](bron:rijksoverheid-meldcode)). Huwelijksdwang is een vorm van huiselijk geweld ([Rijksoverheid, z.d.](bron:rijksoverheid-huwelijksdwang)).",
+      "vertaling": "في الرعاية الصحية يكون بروتوكول الإبلاغ عن العنف المنزلي وإساءة معاملة الأطفال (meldcode) إلزاميًا ([Rijksoverheid, 2025](bron:rijksoverheid-meldcode)). والزواج القسري شكل من أشكال العنف المنزلي ([Rijksoverheid, z.d.](bron:rijksoverheid-huwelijksdwang))."
+    },
+    "werkvelden.onderwijs.tekst": {
+      "nl": "In het onderwijs, de kinderopvang en de jeugdhulp is de meldcode huiselijk geweld en kindermishandeling verplicht ([Rijksoverheid, 2025](bron:rijksoverheid-meldcode)). Huwelijksdwang is een vorm van huiselijk geweld ([Rijksoverheid, z.d.](bron:rijksoverheid-huwelijksdwang)).",
+      "vertaling": "في التعليم ورعاية الأطفال ومساعدة الشباب يكون بروتوكول الإبلاغ عن العنف المنزلي وإساءة معاملة الأطفال (meldcode) إلزاميًا ([Rijksoverheid, 2025](bron:rijksoverheid-meldcode)). والزواج القسري شكل من أشكال العنف المنزلي ([Rijksoverheid, z.d.](bron:rijksoverheid-huwelijksdwang))."
+    },
+    "werkvelden.sociaal.tekst": {
+      "nl": "In de maatschappelijke ondersteuning en de jeugdhulp is de meldcode huiselijk geweld en kindermishandeling verplicht ([Rijksoverheid, 2025](bron:rijksoverheid-meldcode)). Ga na of jouw functie daaronder valt. Huwelijksdwang is een vorm van huiselijk geweld ([Rijksoverheid, z.d.](bron:rijksoverheid-huwelijksdwang)).",
+      "vertaling": "في الدعم الاجتماعي ومساعدة الشباب يكون بروتوكول الإبلاغ عن العنف المنزلي وإساءة معاملة الأطفال (meldcode) إلزاميًا ([Rijksoverheid, 2025](bron:rijksoverheid-meldcode)). تحقق مما إذا كانت وظيفتك تندرج تحته. والزواج القسري شكل من أشكال العنف المنزلي ([Rijksoverheid, z.d.](bron:rijksoverheid-huwelijksdwang))."
+    },
+    "werkvelden.opvang.tekst": {
+      "nl": "In de maatschappelijke ondersteuning, de jeugdhulp en de gezondheidszorg is de meldcode huiselijk geweld en kindermishandeling verplicht ([Rijksoverheid, 2025](bron:rijksoverheid-meldcode)). Ga na of jouw organisatie daaronder valt.",
+      "vertaling": "في الدعم الاجتماعي ومساعدة الشباب والرعاية الصحية يكون بروتوكول الإبلاغ عن العنف المنزلي وإساءة معاملة الأطفال (meldcode) إلزاميًا ([Rijksoverheid, 2025](bron:rijksoverheid-meldcode)). تحقق مما إذا كانت مؤسستك تندرج تحته."
+    },
+    "werkvelden.migratie.tekst": {
+      "nl": "De meldcode huiselijk geweld en kindermishandeling is verplicht in onder meer de gezondheidszorg, de jeugdhulp en justitie ([Rijksoverheid, 2025](bron:rijksoverheid-meldcode)). [CONTROLEREN: of en hoe de meldcode geldt voor IND, COA, VluchtelingenWerk en Nidos] [AANVULLEN: eigen werkwijzen in de migratieketen bij signalen van mensenhandel]",
+      "vertaling": "بروتوكول الإبلاغ عن العنف المنزلي وإساءة معاملة الأطفال (meldcode) إلزامي في الرعاية الصحية ومساعدة الشباب والعدالة، من بين مجالات أخرى ([Rijksoverheid, 2025](bron:rijksoverheid-meldcode)). [CONTROLEREN: of en hoe de meldcode geldt voor IND, COA, VluchtelingenWerk en Nidos] [AANVULLEN: eigen werkwijzen in de migratieketen bij signalen van mensenhandel]"
+    },
+    "werkvelden.politie.tekst": {
+      "nl": "De meldcode huiselijk geweld en kindermishandeling is verplicht in onder meer justitie ([Rijksoverheid, 2025](bron:rijksoverheid-meldcode)). [CONTROLEREN: of en hoe de meldcode geldt voor politie, KMar en OM] [AANVULLEN: eigen werkinstructies van politie, KMar en OM bij mensenhandel en eergerelateerd geweld]",
+      "vertaling": "بروتوكول الإبلاغ عن العنف المنزلي وإساءة معاملة الأطفال (meldcode) إلزامي في العدالة، من بين مجالات أخرى ([Rijksoverheid, 2025](bron:rijksoverheid-meldcode)). [CONTROLEREN: of en hoe de meldcode geldt voor politie, KMar en OM] [AANVULLEN: eigen werkinstructies van politie, KMar en OM bij mensenhandel en eergerelateerd geweld]"
+    },
+    "werkvelden.gespecialiseerd.tekst": {
+      "nl": "Je organisatie heeft eigen werkwijzen. Overleg met een collega, en bij mogelijke mensenhandel met CoMensha en de zorgcoördinator mensenhandel in de regio.",
+      "vertaling": "لدى مؤسستك أساليب عمل خاصة بها. تشاور مع زميل، وعند احتمال الاتجار بالبشر مع CoMensha ومنسق الرعاية الخاص بالاتجار بالبشر في المنطقة."
+    },
+    "werkvelden.anders.tekst": {
+      "nl": "De meldcode is verplicht in de gezondheidszorg, het onderwijs, de kinderopvang, de maatschappelijke ondersteuning, de jeugdhulp en justitie ([Rijksoverheid, 2025](bron:rijksoverheid-meldcode)). Werk je ergens anders, dan kun je toch advies vragen bij Veilig Thuis of het LKHA.",
+      "vertaling": "بروتوكول الإبلاغ (meldcode) إلزامي في الرعاية الصحية والتعليم ورعاية الأطفال والدعم الاجتماعي ومساعدة الشباب والعدالة ([Rijksoverheid, 2025](bron:rijksoverheid-meldcode)). وإذا كنت تعمل في مكان آخر، فيمكنك مع ذلك طلب المشورة من Veilig Thuis أو LKHA."
+    },
+    "regelsUitleg.onderdelenTitel": {
+      "nl": "Deel B: status per onderdeel",
+      "vertaling": "الجزء B: الحالة لكل قسم"
+    },
+    "regelsUitleg.kolomOnderdeel": {
+      "nl": "Onderdeel",
+      "vertaling": "القسم"
+    },
+    "regelsUitleg.kolomAanwijzing": {
+      "nl": "Aanwijzing als …",
+      "vertaling": "مؤشر إذا …"
+    },
+    "regelsUitleg.kolomOnbekend": {
+      "nl": "Nog onbekend als …",
+      "vertaling": "غير معروف بعد إذا …"
+    },
+    "regelsUitleg.kolomElement": {
+      "nl": "Bestanddeel en criterium",
+      "vertaling": "العنصر والمعيار"
+    },
+    "regelsUitleg.onderdelen[0].naam": {
+      "nl": "Werk en diensten (W1–W6)",
+      "vertaling": "العمل والخدمات (W1–W6)"
+    },
+    "regelsUitleg.onderdelen[0].aanwijzing": {
+      "nl": "er een vorm van werk of diensten is (ja bij W1, W2, W3 of W4) én de persoon het moet doen, ook als hij of zij dat niet wil (ja bij W6). Bij minderjarigen: ja bij W6 of W5.",
+      "vertaling": "وُجد شكل من العمل أو الخدمات (نعم في W1 أو W2 أو W3 أو W4) وكان على الشخص القيام به حتى لو لم يرد ذلك (نعم في W6). في حالة القاصرين: نعم في W6 أو W5."
+    },
+    "regelsUitleg.onderdelen[0].onbekend": {
+      "nl": "er een vorm is, maar onbekend is of de persoon kan weigeren; of als bij W1–W4 geen ja staat, maar wel \"weet ik (nog) niet\".",
+      "vertaling": "وُجد شكل، لكن غير معروف ما إذا كان الشخص يستطيع الرفض؛ أو إذا لم تكن هناك \"نعم\" في W1–W4 لكن توجد \"لا أعرف (بعد)\"."
+    },
+    "regelsUitleg.onderdelen[0].element": {
+      "nl": "Oogmerk van uitbuiting; de aard en duur van het werk (Hoge Raad, 2009). Ja bij W5 telt als ernstige aard of omvang.",
+      "vertaling": "قصد الاستغلال؛ طبيعة العمل ومدته (Hoge Raad, 2009). نعم في W5 تُحتسب على أنها طبيعة أو حجم خطير."
+    },
+    "regelsUitleg.onderdelen[1].naam": {
+      "nl": "Controle (C1–C5)",
+      "vertaling": "السيطرة (C1–C5)"
+    },
+    "regelsUitleg.onderdelen[1].aanwijzing": {
+      "nl": "er minstens één keer ja staat.",
+      "vertaling": "وُجدت \"نعم\" مرة واحدة على الأقل."
+    },
+    "regelsUitleg.onderdelen[1].onbekend": {
+      "nl": "er geen ja staat, maar wel minstens één keer \"weet ik (nog) niet\" of een vraag zonder antwoord.",
+      "vertaling": "لا توجد \"نعم\"، لكن توجد \"لا أعرف (بعد)\" مرة واحدة على الأقل أو سؤال بلا إجابة."
+    },
+    "regelsUitleg.onderdelen[1].element": {
+      "nl": "Middel (dwang, geweld, dreiging); de beperkingen voor de persoon (Hoge Raad, 2009).",
+      "vertaling": "الوسيلة (إكراه، عنف، تهديد)؛ القيود المفروضة على الشخص (Hoge Raad, 2009)."
+    },
+    "regelsUitleg.onderdelen[2].naam": {
+      "nl": "Afhankelijkheid (D1–D4)",
+      "vertaling": "التبعية (D1–D4)"
+    },
+    "regelsUitleg.onderdelen[2].aanwijzing": {
+      "nl": "er minstens één keer ja staat.",
+      "vertaling": "وُجدت \"نعم\" مرة واحدة على الأقل."
+    },
+    "regelsUitleg.onderdelen[2].onbekend": {
+      "nl": "er geen ja staat, maar wel minstens één keer \"weet ik (nog) niet\" of een vraag zonder antwoord.",
+      "vertaling": "لا توجد \"نعم\"، لكن توجد \"لا أعرف (بعد)\" مرة واحدة على الأقل أو سؤال بلا إجابة."
+    },
+    "regelsUitleg.onderdelen[2].element": {
+      "nl": "Middel: misbruik van een kwetsbare positie (artikel 273f Wetboek van Strafrecht).",
+      "vertaling": "الوسيلة: إساءة استغلال وضع ضعف (البند 273f من Wetboek van Strafrecht)."
+    },
+    "regelsUitleg.onderdelen[3].naam": {
+      "nl": "Voordeel (V1–V3)",
+      "vertaling": "المنفعة (V1–V3)"
+    },
+    "regelsUitleg.onderdelen[3].aanwijzing": {
+      "nl": "er minstens één keer ja staat.",
+      "vertaling": "وُجدت \"نعم\" مرة واحدة على الأقل."
+    },
+    "regelsUitleg.onderdelen[3].onbekend": {
+      "nl": "er geen ja staat, maar wel minstens één keer \"weet ik (nog) niet\" of een vraag zonder antwoord.",
+      "vertaling": "لا توجد \"نعم\"، لكن توجد \"لا أعرف (بعد)\" مرة واحدة على الأقل أو سؤال بلا إجابة."
+    },
+    "regelsUitleg.onderdelen[3].element": {
+      "nl": "Oogmerk van uitbuiting; het economisch voordeel voor de ander (Hoge Raad, 2009).",
+      "vertaling": "قصد الاستغلال؛ المنفعة الاقتصادية للشخص الآخر (Hoge Raad, 2009)."
+    },
+    "regelsUitleg.onderdelen[4].naam": {
+      "nl": "Weggaan (G1–G2)",
+      "vertaling": "الرحيل (G1–G2)"
+    },
+    "regelsUitleg.onderdelen[4].aanwijzing": {
+      "nl": "er minstens één keer ja staat.",
+      "vertaling": "وُجدت \"نعم\" مرة واحدة على الأقل."
+    },
+    "regelsUitleg.onderdelen[4].onbekend": {
+      "nl": "er geen ja staat, maar wel minstens één keer \"weet ik (nog) niet\" of een vraag zonder antwoord.",
+      "vertaling": "لا توجد \"نعم\"، لكن توجد \"لا أعرف (بعد)\" مرة واحدة على الأقل أو سؤال بلا إجابة."
+    },
+    "regelsUitleg.onderdelen[4].element": {
+      "nl": "Middel; de beperkingen voor de persoon (Hoge Raad, 2009).",
+      "vertaling": "الوسيلة؛ القيود المفروضة على الشخص (Hoge Raad, 2009)."
+    },
+    "regelsUitleg.deelATitel": {
+      "nl": "Deel A: (dreigende) huwelijksdwang",
+      "vertaling": "الجزء A: الزواج القسري (أو خطره)"
+    },
+    "regelsUitleg.deelA[0].uitkomst": {
+      "nl": "Sterke aanwijzingen",
+      "vertaling": "مؤشرات قوية"
+    },
+    "regelsUitleg.deelA[0].regel": {
+      "nl": "Ja bij A3 (dreigementen, geweld of chantage), of ja bij minstens twee van A1 tot en met A6.",
+      "vertaling": "نعم في A3 (تهديدات أو عنف أو ابتزاز)، أو نعم في اثنين على الأقل من A1 إلى A6."
+    },
+    "regelsUitleg.deelA[1].uitkomst": {
+      "nl": "Enkele aanwijzingen",
+      "vertaling": "بعض المؤشرات"
+    },
+    "regelsUitleg.deelA[1].regel": {
+      "nl": "Ja bij één van A1, A2, A4, A5 of A6.",
+      "vertaling": "نعم في واحد من A1 أو A2 أو A4 أو A5 أو A6."
+    },
+    "regelsUitleg.deelA[2].uitkomst": {
+      "nl": "Geen aanwijzingen",
+      "vertaling": "لا مؤشرات"
+    },
+    "regelsUitleg.deelA[2].regel": {
+      "nl": "Geen ja bij A1 tot en met A6. Vragen met \"weet ik (nog) niet\" staan in de uitkomst onder \"Hierover weet je nog te weinig\". A0 (soort huwelijk) telt niet mee.",
+      "vertaling": "لا توجد \"نعم\" في A1 إلى A6. والأسئلة التي إجابتها \"لا أعرف (بعد)\" تظهر في النتيجة تحت \"لا تعرف عن هذا إلا القليل\". ولا يُحتسب A0 (نوع الزواج)."
+    },
+    "regelsUitleg.deelBTitel": {
+      "nl": "Deel B: uitbuiting (18 jaar of ouder)",
+      "vertaling": "الجزء B: الاستغلال (18 سنة أو أكثر)"
+    },
+    "regelsUitleg.deelB[0].uitkomst": {
+      "nl": "Sterke aanwijzingen voor uitbuiting en mogelijk mensenhandel: overleg direct",
+      "vertaling": "مؤشرات قوية على الاستغلال وعلى احتمال الاتجار بالبشر: تشاور فورًا"
+    },
+    "regelsUitleg.deelB[0].regel": {
+      "nl": "Aanwijzing bij werk en diensten, plus aanwijzing bij minstens twee van controle, afhankelijkheid en weggaan, plus aanwijzing bij voordeel of ja bij W5 (ernstige aard of omvang).",
+      "vertaling": "مؤشر في العمل والخدمات، إضافةً إلى مؤشر في اثنين على الأقل من السيطرة والتبعية والرحيل، إضافةً إلى مؤشر في المنفعة أو نعم في W5 (طبيعة أو حجم خطير)."
+    },
+    "regelsUitleg.deelB[1].uitkomst": {
+      "nl": "Mogelijk uitbuiting: vraag verder uit en overleg",
+      "vertaling": "استغلال محتمل: واصل السؤال وتشاور"
+    },
+    "regelsUitleg.deelB[1].regel": {
+      "nl": "(a) Aanwijzing bij werk en diensten, maar niet sterk. Of (b) onbekend bij twee of meer van de vijf onderdelen, waaronder werk en diensten of voordeel. Of (c) sterke aanwijzingen bij deel A én ja bij V2 (geld of iets anders betaald bij het huwelijk). Of (d) werk en diensten is onbekend terwijl er wel een vorm is (ja bij W1–W4), en er is een aanwijzing bij voordeel, controle, afhankelijkheid of weggaan.",
+      "vertaling": "(a) مؤشر في العمل والخدمات، لكن ليس قويًا. أو (b) غير معروف في قسمين أو أكثر من الأقسام الخمسة، ومنها العمل والخدمات أو المنفعة. أو (c) مؤشرات قوية في الجزء A ونعم في V2 (دُفع مال أو شيء آخر عند الزواج). أو (d) العمل والخدمات غير معروف مع وجود شكل منه (نعم في W1–W4)، ويوجد مؤشر في المنفعة أو السيطرة أو التبعية أو الرحيل."
+    },
+    "regelsUitleg.deelB[2].uitkomst": {
+      "nl": "Geen duidelijke aanwijzingen voor uitbuiting",
+      "vertaling": "لا مؤشرات واضحة على الاستغلال"
+    },
+    "regelsUitleg.deelB[2].regel": {
+      "nl": "Geen van de regels hierboven. De uitkomst zegt er altijd bij dat het wel om huwelijksdwang of huiselijk geweld kan gaan, en wijst op de meldcode.",
+      "vertaling": "لا توجد أي من القواعد أعلاه. وتذكر النتيجة دائمًا أن الأمر قد يتعلق مع ذلك بزواج قسري أو عنف منزلي، وتشير إلى بروتوكول الإبلاغ (meldcode)."
+    },
+    "regelsUitleg.minderjarigTitel": {
+      "nl": "Deel B: jonger dan 18 of leeftijd onbekend",
+      "vertaling": "الجزء B: أقل من 18 سنة أو العمر غير معروف"
+    },
+    "regelsUitleg.minderjarig[0].uitkomst": {
+      "nl": "Sterke aanwijzingen voor uitbuiting en mogelijk mensenhandel: overleg direct",
+      "vertaling": "مؤشرات قوية على الاستغلال وعلى احتمال الاتجار بالبشر: تشاور فورًا"
+    },
+    "regelsUitleg.minderjarig[0].regel": {
+      "nl": "Aanwijzing bij werk en diensten (een vorm met ja, plus ja bij W6 of W5), plus aanwijzing bij voordeel of ja bij W5. Een middel (controle, afhankelijkheid, weggaan) is bij minderjarigen niet nodig.",
+      "vertaling": "مؤشر في العمل والخدمات (شكل بإجابة نعم، إضافةً إلى نعم في W6 أو W5)، إضافةً إلى مؤشر في المنفعة أو نعم في W5. ولا حاجة إلى وسيلة (سيطرة، تبعية، رحيل) في حالة القاصرين."
+    },
+    "regelsUitleg.minderjarig[1].uitkomst": {
+      "nl": "Mogelijk uitbuiting: vraag verder uit en overleg",
+      "vertaling": "استغلال محتمل: واصل السؤال وتشاور"
+    },
+    "regelsUitleg.minderjarig[1].regel": {
+      "nl": "Aanwijzing bij werk en diensten, maar niet sterk; of regel (b), (c) of (d) van de volwassenen.",
+      "vertaling": "مؤشر في العمل والخدمات، لكن ليس قويًا؛ أو القاعدة (b) أو (c) أو (d) الخاصة بالبالغين."
+    },
+    "regelsUitleg.minderjarig[2].uitkomst": {
+      "nl": "Geen duidelijke aanwijzingen voor uitbuiting",
+      "vertaling": "لا مؤشرات واضحة على الاستغلال"
+    },
+    "regelsUitleg.minderjarig[2].regel": {
+      "nl": "Geen van de regels hierboven. De uitkomst toont altijd de route voor minderjarigen.",
+      "vertaling": "لا توجد أي من القواعد أعلاه. وتعرض النتيجة دائمًا المسار الخاص بالقاصرين."
+    },
+    "regelsUitleg.kolomUitkomst": {
+      "nl": "Uitkomst",
+      "vertaling": "النتيجة"
+    },
+    "regelsUitleg.kolomRegel": {
+      "nl": "Regel",
+      "vertaling": "القاعدة"
+    }
+  }
+}

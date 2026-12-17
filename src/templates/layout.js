@@ -39,7 +39,7 @@ function kop(ctx) {
       .join('');
     taalkeuze = `<div class="taalkeuze">
 <details class="taalkeuze__menu">
-<summary aria-label="${escapeHtml(ui.taalkeuzeLabel)}">${icoon.wereld}<span>${escapeHtml(config.talen[ctx.taal].naam)}</span></summary>
+<summary>${icoon.wereld}<span>${escapeHtml(config.talen[ctx.taal].naam)}</span><span class="sr-only">. ${escapeHtml(ui.taalkeuzeLabel)}</span></summary>
 <ul>${items}</ul>
 </details>
 </div>`;

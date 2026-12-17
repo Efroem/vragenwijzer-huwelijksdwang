@@ -1,20 +1,20 @@
 # Testrapport
 
-Stand: 15 december 2026 (versie 0.2.0, alleen Nederlands: met kennisbank en oefencasussen).
+Stand: 17 december 2026 (versie 0.3.0: Nederlands, Engels en Arabisch volledig; Turks en Dari/Farsi de kernpagina's).
 
 ## Automatische tests
 
 | Test | Hoe | Resultaat |
 |---|---|---|
-| Beslisregels en data | `npm test` (node:test) | 33 van 33 geslaagd |
-| E2e Chromium, desktop | `npm run test:e2e` (Playwright 1.66 + axe-core 4.14) | 55 van 55 geslaagd |
-| E2e Firefox, desktop | idem | 52 geslaagd, 3 overgeslagen |
-| E2e Chromium, mobiel (Pixel 7) | idem | 52 geslaagd, 3 overgeslagen |
+| Beslisregels, data en vertalingen | `npm test` (node:test) | 40 van 40 geslaagd |
+| E2e Chromium, desktop | `npm run test:e2e` (Playwright 1.66 + axe-core 4.14) | 195 van 195 geslaagd |
+| E2e Firefox, desktop | idem | 192 geslaagd, 3 overgeslagen |
+| E2e Chromium, mobiel (Pixel 7) | idem | 192 geslaagd, 3 overgeslagen |
 
 Overgeslagen tests draaien bewust maar in één browser (Chromium): de linkcontrole en de twee tests op 320 px.
 
 **De e2e-tests controleren:**
-- **Per pagina:**
+- **Per pagina** (alle 155 pagina's in vijf talen):
   - geen fouten in de console;
   - geen externe verzoeken bij het laden;
   - geen cookies, localStorage of sessionStorage;
@@ -45,12 +45,36 @@ Overgeslagen tests draaien bewust maar in één browser (Chromium): de linkcontr
   - zonder JavaScript is het zoekveld verborgen en staan alle onderwerpen er;
   - een onderwerp toont laag 1 en 2; laag 3 is ingeklapt en heeft bronverwijzingen.
 - **Oefencasussen:** vijf casussen, waarvan twee met het label "Testcasus"; de uitwerking is ingeklapt en elke casus linkt naar de vragenwijzer.
+- **Talen:**
+  - per taal: `lang` en `dir` (van rechts naar links in het Arabisch en Dari/Farsi), het label "Automatisch vertaald", geen horizontaal schuiven, geen externe verzoeken en geen fouten;
+  - de taalkeuze opent dezelfde pagina in de andere taal;
+  - Engels en Arabisch: de vragenwijzer is vertaald, en testcasus 2 en 3 geven de verwachte uitkomst, zonder axe-fouten;
+  - Turks en Dari/Farsi: een kennisbankonderwerp toont laag 1 en 2 en linkt voor de volledige uitleg naar het Nederlands, Engels en Arabisch; een pagina die nog niet vertaald is, toont een melding met links naar die talen;
+  - zoeken in de kennisbank werkt ook in het Arabisch.
+- **Overdracht:** de losse vragenwijzer in `overdracht/vragenwijzer/` heeft alleen stijlen binnen `.vw`. Via file:// geven testcasus 2 en 3 de verwachte uitkomst, zonder externe verzoeken, fouten of axe-fouten.
+
+**De vertaalcontrole** (bij elke build en in `npm test`):
+- bronverwijzingen (met hun tekst), links, componenten, ankers, markeringen en getallen zijn in elke vertaling gelijk aan het Nederlands;
+- een vertaling van een Nederlandse tekst die daarna is gewijzigd, wordt niet getoond: dan staat er Nederlands;
+- elke taal heeft alle vaste teksten (menu, knoppen, voettekst), met dezelfde invulplekken.
+
+## Controle van de vertalingen
+
+De kernpagina's, testcasus 2 en 3, de organisaties, de hulpwijzer en (in het Engels en Arabisch) de vragen, uitkomsten en vervolgstappen van de vragenwijzer zijn terugvertaald naar het Nederlands en vergeleken met de brontekst. Gevonden en verbeterd:
+- "mag" en "kan" door elkaar in een gespreksvraag (Arabisch);
+- vertaalde citaten zonder de vermelding "eigen vertaling" (Arabisch);
+- termen die afweken van de woordenlijst, zoals "aile içi şiddet" voor huiselijk geweld (Turks) en de term voor achterlating (Dari/Farsi);
+- de mannelijke vorm waar de bron "kind" of "partner" zegt (Arabisch);
+- grammatica en spelling, zoals "abroad and legally" in plaats van "in law" (Engels).
+
+Afwijkingen in betekenis, ontkenningen, getallen, telefoonnummers of tijden zijn niet gevonden. Op "Veilig gebruiken" staat in het Arabisch, Turks en Dari/Farsi bij elke menunaam van de browser ook de Nederlandse naam, omdat de menu's afhangen van de taal van de browser.
 
 ## Handmatig gecontroleerd
 
 - **Screenshots op 1280 px en mobiel:** home, zelf hulp, professional en de vragenwijzer (start, vooraf, uitkomst). Ook de vaste kop bij scrollen op 1024 en 1280 px.
 - **Op 320 px, alle pagina's met uitklapblokken open:** geen tekst steekt buiten zijn kaart of blok.
 - **15 december, screenshots op 375 en 1280 px:** de kennisbank (met en zonder zoekterm), de oefencasussen, casus 3 met de uitwerking open en de homepage met "Meer weten?".
+- **17 december, screenshots op 375 en 1280 px:** in het Arabisch de homepage, zelf hulp, de kennisbank en de uitkomst van testcasus 2; in het Dari/Farsi de homepage, zelf hulp en een kennisbankonderwerp (375 px) en de professionalpagina (1280 px); in het Turks de homepage (1280 px). De opmaak spiegelt van rechts naar links, de lettertypen laden, de pijlen wijzen de goede kant op en de knop "Website sluiten" staat in de hoek.
 
 ## Gevonden en opgelost
 
@@ -60,6 +84,10 @@ Overgeslagen tests draaien bewust maar in één browser (Chromium): de linkcontr
 - **Kaarttitels op de professionalpagina** stonden midden in de beschrijving; nu op een eigen regel.
 - **Focus onder de knop "Website sluiten":** een element met focus komt niet meer onder de vaste knop (`scroll-padding`).
 - **404-pagina:** gebruikt absolute paden, omdat die pagina op elk pad kan verschijnen. De linkcontrole houdt daar rekening mee.
+- **Taalkeuze (axe "label-content-name-mismatch"):** de toegankelijke naam begon niet met de zichtbare naam van de taal. Nu wel (WCAG 2.5.3).
+- **Zoeken in Arabisch en Perzisch schrift:** een woord werd niet gevonden als het anders geschreven was, bijvoorbeeld met of zonder klinkertekens, met een andere vorm van de ya of de kaf, of met een halve spatie. Het zoekveld maakt die vormen nu gelijk.
+- **Maandnamen in de printweergave** stonden in elke taal in het Nederlands. Nu vertaald.
+- **axe "target-size" in Firefox (af en toe, bij de tabs in de kop):** de meting liep soms terwijl de lettertypen nog laadden. De test wacht nu tot de lettertypen geladen zijn.
 
 ## Testomgeving
 
@@ -73,3 +101,4 @@ Overgeslagen tests draaien bewust maar in één browser (Chromium): de linkcontr
 - **Inhoud:**
   - een controle van de beweringen tegen de bronnen door een tweede lezer;
   - een controle op spelling en B1.
+- **Vertalingen:** laten nakijken door moedertaalsprekers. Ga daarbij ook na of de menunamen van de browsers op "Veilig gebruiken" kloppen in een browser in die taal.

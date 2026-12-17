@@ -9,9 +9,11 @@
     "serve": "node scripts/serve.js",
     "test": "node --test \"tests/unit/*.test.js\"",
     "test:e2e": "playwright test",
-    "check": "node scripts/build.js && node --test \"tests/unit/*.test.js\" && playwright test",
+    "check": "node scripts/build.js && node scripts/overdracht.js && node --test \"tests/unit/*.test.js\" && playwright test",
     "punten": "node scripts/punten.js",
-    "fonts": "node scripts/fonts.js"
+    "fonts": "node scripts/fonts.js",
+    "overdracht": "node scripts/overdracht.js",
+    "vertalingen": "node scripts/vertalingen.js controle"
   },
   "engines": {
     "node": ">=20"

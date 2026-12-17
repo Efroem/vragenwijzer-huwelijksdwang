@@ -30,8 +30,8 @@ module.exports = {
   quickExitUrl: 'https://www.knmi.nl/nederland-nu/weer/verwachtingen',
 
   // Versie en datum (staan in de voettekst en op "Over dit project").
-  versie: '0.2.0',
-  datum: '2026-12-15',
+  versie: '0.3.0',
+  datum: '2026-12-17',
 
   // Adres van de live site (voor de link in documenten; de site zelf gebruikt relatieve links).
   basisUrl: 'https://efroem.github.io/vragenwijzer-huwelijksdwang/',
@@ -41,10 +41,10 @@ module.exports = {
   // volledig: false = alleen de kernpagina's (de overige pagina's tonen een korte melding).
   talen: {
     nl: { naam: 'Nederlands', dir: 'ltr', status: 'bron', actief: true, volledig: true },
-    en: { naam: 'English', dir: 'ltr', status: 'automatisch', actief: false, volledig: true },
-    ar: { naam: 'العربية', dir: 'rtl', status: 'automatisch', actief: false, volledig: true },
-    tr: { naam: 'Türkçe', dir: 'ltr', status: 'automatisch', actief: false, volledig: false },
-    fa: { naam: 'دری / فارسی', dir: 'rtl', status: 'automatisch', actief: false, volledig: false }
+    en: { naam: 'English', dir: 'ltr', status: 'automatisch', actief: true, volledig: true },
+    ar: { naam: 'العربية', dir: 'rtl', status: 'automatisch', actief: true, volledig: true },
+    tr: { naam: 'Türkçe', dir: 'ltr', status: 'automatisch', actief: true, volledig: false },
+    fa: { naam: 'دری / فارسی', dir: 'rtl', status: 'automatisch', actief: true, volledig: false }
   },
 
   // Namen van de groep op "Over dit project". Standaard leeg: alleen vullen als iedereen akkoord is.

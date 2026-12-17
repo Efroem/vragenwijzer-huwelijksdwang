@@ -1,0 +1,427 @@
+{
+  "_uitleg": "Vul per pad \"vertaling\" in. Laat \"nl\" staan: daaraan ziet de build of de vertaling nog klopt. Zie docs/BEHEER.md.",
+  "organisaties": {
+    "[112].kort": {
+      "nl": "Bij direct gevaar",
+      "vertaling": "Acil tehlike durumunda"
+    },
+    "[112].wat": {
+      "nl": "Bel 112 als het levensgevaarlijk is of als er op dit moment een misdrijf gebeurt. Is het geen spoed? Bel dan de politie: 0900-8844.",
+      "vertaling": "Hayati tehlike varsa veya şu anda bir suç işleniyorsa 112'yi ara. Acil bir durum değil mi? O zaman polisi ara: 0900-8844."
+    },
+    "[112].contact[112NL-app].toelichting": {
+      "nl": "Voor als bellen lastig is, bijvoorbeeld omdat je doof of slechthorend bent of moeilijk spreekt. De meldkamer begint dan een chat met je. Vul na het downloaden eerst je gegevens in.",
+      "vertaling": "Telefonla aramanın zor olduğu durumlar için, örneğin sağır veya işitme engelli olduğun ya da konuşmakta zorlandığın zaman. Acil çağrı merkezi o zaman seninle sohbet başlatır. Uygulamayı indirdikten sonra önce bilgilerini gir."
+    },
+    "[112].alsJeBelt": {
+      "nl": "Je vertelt wat er is gebeurd, waar hulp nodig is en welke hulpdienst je nodig hebt. De medewerker verbindt je door.",
+      "vertaling": "Ne olduğunu, nerede yardım gerektiğini ve hangi acil yardım hizmetine ihtiyacın olduğunu anlatırsın. Görevli seni ilgili hizmete bağlar."
+    },
+    "[veilig-thuis].kort": {
+      "nl": "Advies en hulp bij geweld thuis en in de familie",
+      "vertaling": "Evde ve ailede şiddet konusunda danışma ve yardım"
+    },
+    "[veilig-thuis].wat": {
+      "nl": "Advies- en meldpunt voor huiselijk geweld en kindermishandeling. Veilig Thuis noemt een gedwongen huwelijk als signaal bij geweld in naam van de eer.",
+      "vertaling": "Aile içi şiddet ve çocuk istismarı için danışma ve bildirim noktası. Veilig Thuis, zorla evliliği namus adına yapılan şiddette bir belirti olarak görür."
+    },
+    "[veilig-thuis].voorWie": {
+      "nl": "Voor wie zelf geweld meemaakt, voor wie zich zorgen maakt om iemand anders en voor professionals.",
+      "vertaling": "Kendisi şiddet yaşayanlar, başka birisi için endişelenenler ve profesyoneller için."
+    },
+    "[veilig-thuis].contact[0800-2000].toelichting": {
+      "nl": "Gratis en anoniem. Dag en nacht bereikbaar.",
+      "vertaling": "Ücretsiz ve anonim. Gece gündüz ulaşılabilir."
+    },
+    "[veilig-thuis].contact[Chat via veiligthuis.nl].toelichting": {
+      "nl": "Anoniem.",
+      "vertaling": "Anonim."
+    },
+    "[veilig-thuis].anoniem": {
+      "nl": "\"Je kunt advies vragen of een melding doen zonder je naam te noemen.\" (Veilig Thuis)",
+      "vertaling": "\"Adını söylemeden danışabilir veya bildirimde bulunabilirsin.\" (Veilig Thuis, çevirimiz)"
+    },
+    "[veilig-thuis].alsJeBelt": {
+      "nl": "Je krijgt een medewerker die luistert, meedenkt en advies geeft. Je hoeft geen melding te doen, maar het mag wel. Na een melding kijkt Veilig Thuis wat er aan de hand is, overlegt met andere organisaties en zet zo nodig hulp in.",
+      "vertaling": "Seni dinleyen, seninle birlikte düşünen ve tavsiye veren bir görevliyle konuşursun. Bildirimde bulunman gerekmez, ama istersen bulunabilirsin. Bildirimden sonra Veilig Thuis neler olduğuna bakar, başka kuruluşlarla görüşür ve gerekirse yardım sağlar."
+    },
+    "[lkha].kort": {
+      "nl": "Hulp bij huwelijksdwang en achterlating, ook in het buitenland",
+      "vertaling": "Zorla evlilik ve yurt dışında bırakılma konusunda yardım, yurt dışında da"
+    },
+    "[lkha].wat": {
+      "nl": "Landelijk expertisepunt voor huwelijksdwang en achterlating, onderdeel van Veilig Thuis Haaglanden. Het LKHA luistert, geeft advies en denkt mee over wat je kunt doen. Samen met het ministerie van Buitenlandse Zaken helpt het LKHA slachtoffers in het buitenland om veilig terug te komen naar Nederland.",
+      "vertaling": "Zorla evlilik ve yurt dışında bırakılma için ulusal uzmanlık merkezi; Veilig Thuis Haaglanden'in bir parçasıdır. LKHA seni dinler, tavsiye verir ve neler yapabileceğin konusunda seninle birlikte düşünür. LKHA, Dışişleri Bakanlığı ile birlikte yurt dışındaki mağdurların güvenli bir şekilde Hollanda'ya dönmesine yardım eder."
+    },
+    "[lkha].voorWie": {
+      "nl": "Voor slachtoffers in Nederland en in het buitenland, voor naasten en voor professionals. Iemand die je vertrouwt, mag ook namens jou contact opnemen.",
+      "vertaling": "Hollanda'daki ve yurt dışındaki mağdurlar, yakınları ve profesyoneller için. Güvendiğin biri de senin adına iletişime geçebilir."
+    },
+    "[lkha].voorProfessionals": {
+      "nl": "Advies en overleg over een casus, hulp bij het inschatten van de veiligheid, een kennisbank en trainingen. Professionals kunnen ook een melding doen; het LKHA raadt aan om eerst te bellen.",
+      "vertaling": "Bir vaka hakkında tavsiye ve görüşme, güvenliği değerlendirmede yardım, bir bilgi bankası ve eğitimler. Profesyoneller bildirimde de bulunabilir; LKHA önce telefon etmeyi önerir."
+    },
+    "[lkha].contact[070-3454319].toelichting": {
+      "nl": "Niet gratis. Na 17.00 uur kom je bij een ander nummer uit; het LKHA neemt dan de volgende werkdag contact met je op.",
+      "vertaling": "Ücretsiz değil. Saat 17.00'den sonra başka bir numaraya yönlendirilirsin; LKHA bir sonraki iş gününde seninle iletişime geçer."
+    },
+    "[lkha].letOp": {
+      "nl": "Het LKHA heeft geen chat of WhatsApp.",
+      "vertaling": "LKHA'nın sohbet veya WhatsApp hizmeti yoktur."
+    },
+    "[lkha].anoniem": {
+      "nl": "\"Je hoeft niet te zeggen wie je bent of waar je woont.\" Het LKHA doet niets zonder overleg met jou. (LKHA)",
+      "vertaling": "\"Kim olduğunu veya nerede yaşadığını söylemek zorunda değilsin.\" LKHA, seninle görüşmeden hiçbir şey yapmaz. (LKHA, çevirimiz)"
+    },
+    "[lkha].alsJeBelt": {
+      "nl": "Je spreekt direct met een medewerker.",
+      "vertaling": "Doğrudan bir görevliyle konuşursun."
+    },
+    "[nederland-wereldwijd].kort": {
+      "nl": "Hulp als je in het buitenland bent",
+      "vertaling": "Yurt dışındayken yardım"
+    },
+    "[nederland-wereldwijd].wat": {
+      "nl": "Hulp voor Nederlanders in het buitenland. Bij huwelijksdwang of achterlating helpt Buitenlandse Zaken samen met het LKHA bij de terugkeer naar Nederland, met tijdelijk onderdak en met reisdocumenten.",
+      "vertaling": "Yurt dışındaki Hollandalılar için yardım. Zorla evlilik veya yurt dışında bırakılma durumunda Dışişleri Bakanlığı, LKHA ile birlikte Hollanda'ya dönüşte, geçici barınmada ve seyahat belgelerinde yardımcı olur."
+    },
+    "[nederland-wereldwijd].contact[+31 247 247 247].toelichting": {
+      "nl": "24 uur per dag, 7 dagen per week. Vanuit Nederland en de EU betaal je het lokale tarief. Je kunt ook een ambassade in de buurt bellen; die verbindt je door.",
+      "vertaling": "Günde 24 saat, haftada 7 gün. Hollanda'dan ve AB'den yerel tarife ödersin. Yakındaki bir büyükelçiliği de arayabilirsin; seni bağlarlar."
+    },
+    "[nederland-wereldwijd].contact[+31 85 773 7400].toelichting": {
+      "nl": "Alleen voor berichten, niet om te bellen. Stuur geen BSN of kopie van je paspoort.",
+      "vertaling": "Yalnızca mesaj için, aramak için değil. BSN numaranı veya pasaportunun kopyasını gönderme."
+    },
+    "[comensha].kort": {
+      "nl": "Landelijk coördinatiecentrum tegen mensenhandel",
+      "vertaling": "İnsan ticaretiyle mücadele için ulusal koordinasyon merkezi"
+    },
+    "[comensha].wat": {
+      "nl": "Landelijk coördinatiecentrum tegen mensenhandel. CoMensha regelt samen met de zorgcoördinatoren in de regio de eerste opvang en hulp voor (vermoedelijke) slachtoffers en registreert hen.",
+      "vertaling": "İnsan ticaretiyle mücadele için ulusal koordinasyon merkezi. CoMensha, bölgelerdeki bakım koordinatörleriyle birlikte (olası) mağdurlar için ilk barınmayı ve yardımı düzenler ve onları kaydeder."
+    },
+    "[comensha].voorWie": {
+      "nl": "Voor professionals die een (vermoedelijk) slachtoffer willen aanmelden, en voor iedereen met vragen of vermoedens over mensenhandel.",
+      "vertaling": "Bir (olası) mağduru bildirmek isteyen profesyoneller için ve insan ticareti hakkında soruları veya şüpheleri olan herkes için."
+    },
+    "[comensha].voorProfessionals": {
+      "nl": "Je kunt eerst telefonisch overleggen, ook anoniem. Aanmelden doe je daarna met het online aanmeldformulier. De zorgcoördinator mensenhandel in je regio vind je op de site van CoMensha.",
+      "vertaling": "Önce telefonla görüşebilirsin, anonim olarak da. Bildirimi bundan sonra çevrimiçi bildirim formuyla yaparsın. Bölgendeki insan ticareti bakım koordinatörünü CoMensha'nın sitesinde bulursun."
+    },
+    "[comensha].contact[085 112 0600].toelichting": {
+      "nl": "Maandag tot en met vrijdag van 9.00 tot 17.00 uur. Ook anoniem.",
+      "vertaling": "Pazartesiden cumaya kadar 9.00-17.00 saatleri arasında. Anonim olarak da."
+    },
+    "[femmes-for-freedom].kort": {
+      "nl": "Voor vrouwen die vastzitten in een huwelijk of thuis",
+      "vertaling": "Evlilikte veya evde mahsur kalmış kadınlar için"
+    },
+    "[femmes-for-freedom].wat": {
+      "nl": "Komt op voor de rechten van biculturele meisjes en vrouwen. De hulppagina gaat over huwelijksdwang, gedwongen achterlating, huwelijkse gevangenschap, thuis opgesloten zijn en polygamie. Femmes for Freedom geeft ook trainingen.",
+      "vertaling": "Çok kültürlü kız ve kadınların haklarını savunur. Yardım sayfası zorla evlilik, zorla yurt dışında bırakılma, evlilik esareti, evde kilit altında tutulma ve çok eşlilik hakkındadır. Femmes for Freedom eğitimler de verir."
+    },
+    "[femmes-for-freedom].contact[070 362 6506].toelichting": {
+      "nl": "Voor een afspraak op kantoor of een telefonische afspraak.",
+      "vertaling": "Ofiste randevu veya telefonla randevu için."
+    },
+    "[fier].kort": {
+      "nl": "Anoniem chatten over geweld, uitbuiting en eer",
+      "vertaling": "Şiddet, sömürü ve namus konusunda anonim sohbet"
+    },
+    "[fier].wat": {
+      "nl": "Landelijk expertisecentrum voor (seksueel) geweld, uitbuiting en eerkwesties. Fier biedt behandeling, een veilige verblijfplek en hulp bij uitbuiting.",
+      "vertaling": "(Cinsel) şiddet, sömürü ve namus konuları için ulusal uzmanlık merkezi. Fier tedavi, güvenli bir kalacak yer ve sömürü durumunda yardım sunar."
+    },
+    "[fier].voorWie": {
+      "nl": "Voor iedereen, van elke leeftijd. Ook als je je zorgen maakt om iemand anders. Druk vanuit de familie om te trouwen is een van de onderwerpen.",
+      "vertaling": "Herkes için, her yaştan. Başka birisi için endişeleniyorsan da. Aileden gelen evlenme baskısı konulardan biridir."
+    },
+    "[fier].contact[fier.nl/chat].toelichting": {
+      "nl": "Maandag tot en met vrijdag van 16.00 tot 03.00 uur. Zaterdag, zondag en feestdagen van 20.00 tot 03.00 uur.",
+      "vertaling": "Pazartesiden cumaya kadar 16.00-03.00 saatleri arasında. Cumartesi, pazar ve resmi tatillerde 20.00-03.00 saatleri arasında."
+    },
+    "[fier].contact[088-208 00 00].toelichting": {
+      "nl": "Voor advies en aanmelding.",
+      "vertaling": "Tavsiye ve başvuru için."
+    },
+    "[fier].anoniem": {
+      "nl": "Over de chat: \"Wij weten dan niet wie je bent en kunnen daar ook niet achter komen.\" (Fier)",
+      "vertaling": "Sohbet hakkında: \"O zaman kim olduğunu bilmeyiz ve bunu öğrenemeyiz de.\" (Fier, çevirimiz)"
+    },
+    "[fier].alsJeBelt": {
+      "nl": "In de chat luisteren medewerkers, ze geven informatie en helpen je als je dat wilt.",
+      "vertaling": "Sohbette görevliler seni dinler, bilgi verir ve istersen sana yardım eder."
+    },
+    "[slachtofferhulp].kort": {
+      "nl": "Hulp na een misdrijf",
+      "vertaling": "Bir suçtan sonra yardım"
+    },
+    "[slachtofferhulp].wat": {
+      "nl": "Hulp na een misdrijf, een verkeersongeval of een andere ingrijpende gebeurtenis, voor slachtoffers en nabestaanden. De hulp is altijd gratis.",
+      "vertaling": "Bir suçtan, trafik kazasından veya başka sarsıcı bir olaydan sonra mağdurlar ve geride kalanlar için yardım. Yardım her zaman ücretsizdir."
+    },
+    "[slachtofferhulp].contact[0900-0101].toelichting": {
+      "nl": "Standaard belkosten. Maandag tot en met vrijdag van 8.00 tot 20.00 uur, zaterdag van 10.00 tot 17.00 uur.",
+      "vertaling": "Standart arama ücreti. Pazartesiden cumaya kadar 8.00-20.00, cumartesi 10.00-17.00 saatleri arasında."
+    },
+    "[slachtofferhulp].contact[088-746 00 00].toelichting": {
+      "nl": "Als je geen 0900-nummer kunt bellen.",
+      "vertaling": "0900 ile başlayan bir numarayı arayamıyorsan."
+    },
+    "[slachtofferhulp].contact[Chat via slachtofferhulp.nl].toelichting": {
+      "nl": "Anoniem, via de chatknop op de website.",
+      "vertaling": "Anonim, web sitesindeki sohbet düğmesi üzerinden."
+    },
+    "[slachtofferhulp].anoniem": {
+      "nl": "\"Als je wilt blijf je anoniem. Soms hebben we gegevens van je nodig.\" (Slachtofferhulp Nederland)",
+      "vertaling": "\"İstersen anonim kalırsın. Bazen senden bilgi gerekir.\" (Slachtofferhulp Nederland, çevirimiz)"
+    },
+    "[kindertelefoon].kort": {
+      "nl": "Voor kinderen en jongeren van 8 tot 18 jaar",
+      "vertaling": "8 ile 18 yaş arasındaki çocuklar ve gençler için"
+    },
+    "[kindertelefoon].wat": {
+      "nl": "Voor kinderen en jongeren van 8 tot 18 jaar.",
+      "vertaling": "8 ile 18 yaş arasındaki çocuklar ve gençler için."
+    },
+    "[kindertelefoon].contact[0800-0432].toelichting": {
+      "nl": "Gratis. Het nummer staat niet op de telefoonrekening. Elke dag van 11.00 tot 21.00 uur.",
+      "vertaling": "Ücretsiz. Numara telefon faturasında görünmez. Her gün 11.00-21.00 saatleri arasında."
+    },
+    "[kindertelefoon].contact[Chat via kindertelefoon.nl].toelichting": {
+      "nl": "Elke dag van 11.00 tot 21.00 uur.",
+      "vertaling": "Her gün 11.00-21.00 saatleri arasında."
+    },
+    "[kindertelefoon].anoniem": {
+      "nl": "\"Je hoeft niet je echte naam te zeggen.\" (De Kindertelefoon)",
+      "vertaling": "\"Gerçek adını söylemek zorunda değilsin.\" (De Kindertelefoon, çevirimiz)"
+    },
+    "[kindertelefoon].alsJeBelt": {
+      "nl": "Je krijgt een vrijwilliger aan de lijn. Het gesprek gaat op jouw tempo.",
+      "vertaling": "Hattın başında bir gönüllü olur. Görüşme senin hızında ilerler."
+    },
+    "[politie].kort": {
+      "nl": "Als het geen spoed is",
+      "vertaling": "Acil bir durum değilse"
+    },
+    "[politie].wat": {
+      "nl": "Voor contact met de politie als het geen spoed is. Mensenhandel melden: bel 0900-8844 en vraag naar het Team Migratiecriminaliteit en Mensenhandel, of gebruik het online meldformulier.",
+      "vertaling": "Acil bir durum olmadığında polisle iletişim için. İnsan ticaretini bildirmek için 0900-8844'ü ara ve Team Migratiecriminaliteit en Mensenhandel (Göç Suçları ve İnsan Ticareti Ekibi) ile görüşmek istediğini söyle, ya da çevrimiçi bildirim formunu kullan."
+    },
+    "[politie].contact[0900-8844].toelichting": {
+      "nl": "2 cent per minuut plus je gewone belkosten.",
+      "vertaling": "Dakikası 2 sent artı normal arama ücretin."
+    },
+    "[meld-misdaad-anoniem].kort": {
+      "nl": "Anoniem informatie over een misdrijf doorgeven",
+      "vertaling": "Bir suç hakkında anonim bilgi vermek için"
+    },
+    "[meld-misdaad-anoniem].wat": {
+      "nl": "Onafhankelijk meldpunt, los van de politie. Je geeft anoniem informatie door over een misdrijf, ook over mensenhandel. M. stuurt de informatie door naar de politie, de gemeente of een opsporingsdienst.",
+      "vertaling": "Polisten bağımsız bir bildirim noktası. Bir suç hakkında, insan ticareti hakkında da, anonim olarak bilgi verirsin. M. bilgiyi polise, belediyeye veya bir soruşturma kurumuna iletir."
+    },
+    "[meld-misdaad-anoniem].contact[0800-7000].toelichting": {
+      "nl": "Werkdagen van 8.00 tot 22.00 uur, weekend van 9.00 tot 17.00 uur. Online melden kan altijd.",
+      "vertaling": "İş günlerinde 8.00-22.00, hafta sonu 9.00-17.00 saatleri arasında. Çevrimiçi bildirim her zaman yapılabilir."
+    },
+    "[meld-misdaad-anoniem].anoniem": {
+      "nl": "M. ziet geen telefoonnummer of IP-adres, neemt geen gesprekken op en slaat geen gegevens op. (Meld Misdaad Anoniem)",
+      "vertaling": "M. telefon numaranı veya IP adresini görmez, görüşmeleri kaydetmez ve hiçbir bilgiyi saklamaz. (Meld Misdaad Anoniem, çevirimiz)"
+    },
+    "[meld-misdaad-anoniem].letOp": {
+      "nl": "Ben je zelf het enige slachtoffer en zijn er geen getuigen? Dan kun je hier niet melden. Ga dan naar de politie.",
+      "vertaling": "Tek mağdur sensin ve tanık yok mu? O zaman buradan bildirimde bulunamazsın. Bu durumda polise git."
+    },
+    "[emm].kort": {
+      "nl": "Analyse van signalen; geen meldpunt",
+      "vertaling": "Belirtilerin analizi; bildirim noktası değil"
+    },
+    "[emm].wat": {
+      "nl": "Samenwerkingsverband van politie, Koninklijke Marechaussee, Nederlandse Arbeidsinspectie, IND en Openbaar Ministerie. Het EMM verwerkt signalen over mensenhandel en mensensmokkel tot analyses.",
+      "vertaling": "Polis, Koninklijke Marechaussee (Kraliyet Jandarması), Nederlandse Arbeidsinspectie (Hollanda Çalışma Denetimi), IND (Göçmenlik ve Vatandaşlık Dairesi) ve Openbaar Ministerie (Savcılık) arasındaki iş birliği. EMM, insan ticareti ve insan kaçakçılığı hakkındaki belirtileri analizlere dönüştürür."
+    },
+    "[emm].letOp": {
+      "nl": "Het EMM is geen meldpunt. Melden doe je bij de politie (0900-8844), bij acuut gevaar via 112, of anoniem bij Meld Misdaad Anoniem (0800-7000).",
+      "vertaling": "EMM bir bildirim noktası değildir. Bildirimi polise (0900-8844), acil tehlikede 112'ye veya anonim olarak Meld Misdaad Anoniem'e (0800-7000) yaparsın."
+    },
+    "[humanitas-essm].kort": {
+      "nl": "Meld- en adviespunt mensenhandel in de regio Rotterdam",
+      "vertaling": "Rotterdam bölgesinde insan ticareti bildirim ve danışma noktası"
+    },
+    "[humanitas-essm].wat": {
+      "nl": "Expertisecentrum Seksualiteit, Sekswerk en Mensenhandel van Stichting Humanitas. Humanitas heeft een meld-, advies- en registratiepunt voor mensenhandel en coördineert de zorg voor slachtoffers in de regio Rotterdam.",
+      "vertaling": "Stichting Humanitas'ın Cinsellik, Seks İşçiliği ve İnsan Ticareti Uzmanlık Merkezi. Humanitas'ın insan ticareti için bir bildirim, danışma ve kayıt noktası vardır ve Rotterdam bölgesindeki mağdurlar için bakımı koordine eder."
+    },
+    "[humanitas-essm].voorWie": {
+      "nl": "Voor slachtoffers, voor mensen met een vermoeden (ook als je het niet zeker weet) en voor professionals.",
+      "vertaling": "Mağdurlar, şüphesi olanlar (emin olmasan da) ve profesyoneller için."
+    },
+    "[humanitas-essm].contact[010-236 52 56].toelichting": {
+      "nl": "Meldnummer. Elke dag van 8.30 tot 22.00 uur, ook in het weekend.",
+      "vertaling": "Bildirim numarası. Hafta sonu dahil her gün 8.30-22.00 saatleri arasında."
+    },
+    "[humanitas-essm].contact[010-27 13 777].toelichting": {
+      "nl": "Verwijslijn voor professionals. Werkdagen van 9.00 tot 17.00 uur.",
+      "vertaling": "Profesyoneller için yönlendirme hattı. İş günlerinde 9.00-17.00 saatleri arasında."
+    },
+    "[humanitas-essm].contact[pmw@stichtinghumanitas.nl].toelichting": {
+      "nl": "Voor minder dringende zaken.",
+      "vertaling": "Daha az acil konular için."
+    },
+    "[humanitas-essm].anoniem": {
+      "nl": "\"U kunt ook anoniem uw zorgen met ons delen.\" (Stichting Humanitas)",
+      "vertaling": "\"Endişelerinizi bizimle anonim olarak da paylaşabilirsiniz.\" (Stichting Humanitas, çevirimiz)"
+    },
+    "[humanitas-essm].alsJeBelt": {
+      "nl": "Een maatschappelijk werker loopt de signalen met je door en geeft advies.",
+      "vertaling": "Bir sosyal hizmet uzmanı belirtileri seninle birlikte gözden geçirir ve tavsiye verir."
+    },
+    "[humanitas-essm].letOp": {
+      "nl": "Werkt in de regio Rotterdam. Voor andere regio's: zie de zorgcoördinatoren mensenhandel van CoMensha.",
+      "vertaling": "Rotterdam bölgesinde çalışır. Diğer bölgeler için: CoMensha'nın insan ticareti bakım koordinatörlerine bak."
+    },
+    "[rijksoverheid-meldcode].kort": {
+      "nl": "De vijf stappen en het afwegingskader",
+      "vertaling": "Beş adım ve değerlendirme çerçevesi"
+    },
+    "[rijksoverheid-meldcode].wat": {
+      "nl": "Uitleg over de meldcode: vijf stappen bij een vermoeden van huiselijk geweld of kindermishandeling, met een afwegingskader bij de laatste stap.",
+      "vertaling": "Bildirim protokolü (meldcode) hakkında açıklama: aile içi şiddet veya çocuk istismarı şüphesinde beş adım; son adımda bir değerlendirme çerçevesi."
+    },
+    "[rijksoverheid-huwelijksdwang].kort": {
+      "nl": "Informatie over huwelijksdwang",
+      "vertaling": "Zorla evlilik hakkında bilgi"
+    },
+    "[rijksoverheid-huwelijksdwang].wat": {
+      "nl": "Informatie van de overheid over huwelijksdwang, met verwijzingen naar het LKHA en Nederland Wereldwijd.",
+      "vertaling": "Hükümetten zorla evlilik hakkında bilgi; LKHA'ya ve Nederland Wereldwijd'e yönlendirmelerle."
+    }
+  },
+  "hulpwijzer": {
+    "zelf.vragen[gevaar].vraag": {
+      "nl": "Ben je nu in gevaar?",
+      "vertaling": "Şu anda tehlikede misin?"
+    },
+    "zelf.vragen[gevaar].opties[ja].label": {
+      "nl": "Ja",
+      "vertaling": "Evet"
+    },
+    "zelf.vragen[gevaar].opties[nee].label": {
+      "nl": "Nee",
+      "vertaling": "Hayır"
+    },
+    "zelf.vragen[gevaar].opties[weetniet].label": {
+      "nl": "Weet ik niet",
+      "vertaling": "Bilmiyorum"
+    },
+    "zelf.vragen[waar].vraag": {
+      "nl": "Waar ben je nu?",
+      "vertaling": "Şu anda neredesin?"
+    },
+    "zelf.vragen[waar].opties[nl].label": {
+      "nl": "In Nederland",
+      "vertaling": "Hollanda'dayım"
+    },
+    "zelf.vragen[waar].opties[reis].label": {
+      "nl": "In Nederland, maar ik moet binnenkort op reis",
+      "vertaling": "Hollanda'dayım, ama yakında bir yolculuğa çıkmam gerekiyor"
+    },
+    "zelf.vragen[waar].opties[buitenland].label": {
+      "nl": "In het buitenland",
+      "vertaling": "Yurt dışındayım"
+    },
+    "zelf.vragen[leeftijd].vraag": {
+      "nl": "Ben je jonger dan 18 jaar?",
+      "vertaling": "18 yaşından küçük müsün?"
+    },
+    "zelf.vragen[herken].vraag": {
+      "nl": "Herken je dit? Kies wat bij jou past.",
+      "vertaling": "Bunu tanıyor musun? Sana uyanı seç."
+    },
+    "zelf.vragen[herken].opties[trouwen].label": {
+      "nl": "Ik moet trouwen met iemand die ik niet zelf heb gekozen.",
+      "vertaling": "Kendi seçmediğim biriyle evlenmem gerekiyor."
+    },
+    "zelf.vragen[herken].opties[vast].label": {
+      "nl": "Ik mag niet scheiden of weggaan.",
+      "vertaling": "Boşanmama veya ayrılmama izin verilmiyor."
+    },
+    "zelf.vragen[herken].opties[spullen].label": {
+      "nl": "Iemand anders heeft mijn paspoort, geld of telefoon.",
+      "vertaling": "Pasaportum, param veya telefonum başka birinde."
+    },
+    "zelf.vragen[herken].opties[werk].label": {
+      "nl": "Ik moet veel werken voor mijn partner of familie en ik krijg er niets voor.",
+      "vertaling": "Eşim veya ailem için çok çalışmam gerekiyor ve karşılığında hiçbir şey almıyorum."
+    },
+    "zelf.vragen[herken].opties[bang].label": {
+      "nl": "Ik ben bang voor wat er gebeurt als ik nee zeg of wegga.",
+      "vertaling": "Hayır dersem veya gidersem ne olacağından korkuyorum."
+    },
+    "zelf.vragen[herken].opties[buitenland].label": {
+      "nl": "Ik ben bang dat ik in het buitenland moet blijven of daar moet trouwen.",
+      "vertaling": "Yurt dışında kalmak zorunda kalmaktan veya orada evlenmek zorunda kalmaktan korkuyorum."
+    },
+    "zorgen.vragen[gevaar].vraag": {
+      "nl": "Is de persoon nu in gevaar?",
+      "vertaling": "Kişi şu anda tehlikede mi?"
+    },
+    "zorgen.vragen[waar].vraag": {
+      "nl": "Waar is de persoon nu?",
+      "vertaling": "Kişi şu anda nerede?"
+    },
+    "zorgen.vragen[waar].opties[nl].label": {
+      "nl": "In Nederland",
+      "vertaling": "Hollanda'da"
+    },
+    "zorgen.vragen[waar].opties[reis].label": {
+      "nl": "In Nederland, maar de persoon gaat binnenkort op reis",
+      "vertaling": "Hollanda'da, ama kişi yakında bir yolculuğa çıkacak"
+    },
+    "zorgen.vragen[waar].opties[buitenland].label": {
+      "nl": "In het buitenland",
+      "vertaling": "Yurt dışında"
+    },
+    "zorgen.vragen[leeftijd].vraag": {
+      "nl": "Hoe oud is de persoon?",
+      "vertaling": "Kişi kaç yaşında?"
+    },
+    "zorgen.vragen[leeftijd].opties[jong].label": {
+      "nl": "Jonger dan 18 jaar",
+      "vertaling": "18 yaşından küçük"
+    },
+    "zorgen.vragen[leeftijd].opties[volwassen].label": {
+      "nl": "18 jaar of ouder",
+      "vertaling": "18 yaş veya daha büyük"
+    },
+    "zorgen.vragen[zie].vraag": {
+      "nl": "Wat zie of hoor je? Kies wat past.",
+      "vertaling": "Ne görüyorsun veya duyuyorsun? Uyanı seç."
+    },
+    "zorgen.vragen[zie].opties[trouwen].label": {
+      "nl": "De persoon moet trouwen, of is getrouwd met iemand die zij of hij niet zelf koos.",
+      "vertaling": "Kişinin, kendi seçmediği biriyle evlenmesi gerekiyor ya da onunla evli."
+    },
+    "zorgen.vragen[zie].opties[vast].label": {
+      "nl": "De persoon mag niet scheiden of weggaan.",
+      "vertaling": "Kişinin boşanmasına veya ayrılmasına izin verilmiyor."
+    },
+    "zorgen.vragen[zie].opties[spullen].label": {
+      "nl": "Iemand anders heeft het paspoort, het geld of de telefoon van de persoon.",
+      "vertaling": "Kişinin pasaportu, parası veya telefonu başka birinde."
+    },
+    "zorgen.vragen[zie].opties[werk].label": {
+      "nl": "De persoon moet veel werken voor partner of familie en krijgt er niets voor.",
+      "vertaling": "Kişinin eşi veya ailesi için çok çalışması gerekiyor ve karşılığında hiçbir şey almıyor."
+    },
+    "zorgen.vragen[zie].opties[bang].label": {
+      "nl": "De persoon is bang voor wat er gebeurt bij nee zeggen of weggaan.",
+      "vertaling": "Kişi, hayır derse veya giderse ne olacağından korkuyor."
+    },
+    "zorgen.vragen[zie].opties[buitenland].label": {
+      "nl": "Er is een reis naar het buitenland, en ik ben bang dat de persoon daar moet blijven of trouwen.",
+      "vertaling": "Yurt dışına bir yolculuk var ve kişinin orada kalmak zorunda kalmasından veya evlenmesinden korkuyorum."
+    }
+  }
+}

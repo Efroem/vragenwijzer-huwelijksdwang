@@ -1,0 +1,50 @@
+---
+vertaaldVan: c18cffe756
+titel: Route and next steps
+kort: Route
+intro: What to do in case of immediate danger, a threatened trip or abandonment abroad, a suspicion of forced marriage and possible human trafficking.
+beschrijving: Next steps for professionals: immediate danger, the reporting code (meldcode), the LKHA, CoMensha and the human trafficking care coordinator.
+---
+
+## Immediate danger
+
+**Call [112](tel:112).** In case of an acute threat, contact the police straight away ([Bakker & Storms, 2020](bron:bakker-storms-2020); [LKHA, 2022](bron:lkha-2022)).
+
+## A trip or abandonment abroad
+
+- Is the person abroad? Then contact the LKHA straight away ([LKHA, 2022](bron:lkha-2022)). Nederland Wereldwijd (help abroad from the Dutch Ministry of Foreign Affairs) can be reached 24 hours a day.
+- Do not talk to the parents, partner or family if someone has been abandoned abroad ([LKHA, 2022](bron:lkha-2022)).
+- Luring someone abroad or to the Netherlands in order to force them into a marriage is a criminal offence ([*Wetboek van Strafrecht*, 1881, Artikel 285c](bron:wvsr)).
+
+## If you suspect forced marriage: the reporting code
+
+Forced marriage is a form of domestic violence ([Rijksoverheid, z.d.](bron:rijksoverheid-huwelijksdwang)). Do you work in a sector where the reporting code (meldcode) for domestic violence and child abuse is mandatory? Then you follow the five steps ([Rijksoverheid, 2025](bron:rijksoverheid-meldcode)):
+
+[[meldcode]]
+
+At step 5 you ask two questions: is it (also) possible to provide or arrange help, and is it necessary to make a report to Veilig Thuis? You report in case of acute or structural unsafety ([Rijksoverheid, 2025](bron:rijksoverheid-meldcode)).
+
+In case of (suspected) honour-based violence, you always consult an expert from Veilig Thuis or the police. In case of forced marriage or abandonment abroad, this can also be the LKHA ([Bakker & Storms, 2020](bron:bakker-storms-2020)).
+
+## What applies in your field of work?
+
+[[werkvelden]]
+
+## In case of possible exploitation or human trafficking
+
+- **Consult CoMensha.** You can first call for consultation, also anonymously. Afterwards you can report a suspected victim using the form for professionals.
+- **Find the human trafficking care coordinator** in your region. The CoMensha website has an overview. In the Rotterdam region this is Humanitas ESSM.
+- **Not sure?** CoMensha says: report even if you are not sure ([CoMensha, z.d.-a](bron:comensha-zd-a)).
+- **You can report to the police** on 0900-8844. Ask for the Team Migratiecriminaliteit en Mensenhandel (migration crime and human trafficking team).
+
+[[orgs: comensha, humanitas-essm, politie, meld-misdaad-anoniem, emm, +professional]]
+
+## Minors
+
+- Follow the reporting code. Never talk to the parents without consulting an expert and without an action plan ([Bakker & Storms, 2020](bron:bakker-storms-2020)).
+- For minors, no means is needed for human trafficking. There must, however, be an intention to exploit ([*Wetboek van Strafrecht*, 1881, Artikel 273f](bron:wvsr)).
+- The young person can call or chat with the Kindertelefoon (children's helpline) themselves (0800-0432, free of charge).
+
+## Advice and consultation
+
+[[orgs-kort: 112, veilig-thuis, lkha, nederland-wereldwijd]]

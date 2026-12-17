@@ -26,10 +26,25 @@ function zoektekst(o) {
     .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1') // [tekst](link) → tekst
     .replace(/\[(AANVULLEN|CONTROLEREN)[^\]]*\]/g, ' ')
     .replace(/\{#[\w-]+\}/g, ' ')
-    .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
     .toLowerCase();
-  const woorden = plat.match(/[\p{L}\p{N}]+(?:[-'][\p{L}\p{N}]+)*/gu) || [];
+  const woorden = zoekPlat(plat).match(/[\p{L}\p{N}]+(?:[-'][\p{L}\p{N}]+)*/gu) || [];
   return Array.from(new Set(woorden)).join(' ');
+}
+
+/**
+ * Maakt tekst vergelijkbaar voor het zoeken. Moet precies gelijk zijn aan "plat" in src/assets/js/site.js:
+ * accenten en Arabische klinkertekens en hamza weg, halve spatie (ZWNJ) en tatweel weg,
+ * Arabische en Perzische varianten van ya, kaf en ta marbuta gelijk, Turkse ı als i.
+ */
+function zoekPlat(s) {
+  return String(s || '')
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f\u064b-\u065f\u0670\u06d6-\u06ed\u200c\u200d\u0640]/g, '')
+    .replace(/[\u064a\u0649]/g, '\u06cc')
+    .replace(/\u0643/g, '\u06a9')
+    .replace(/\u0629/g, '\u0647')
+    .replace(/\u0131/g, 'i');
 }
 
 function orgPerId(ctx, id) {
@@ -271,7 +286,7 @@ ${v.waarom ? `<p class="vl-waarom"><strong>${escapeHtml(t(vw.ui.waarom))}</stron
 <h2 class="kb-item__vraag"><a href="${o.url}">${escapeHtml(o.meta.titel)}</a></h2>
 <p class="kb-item__kern"><strong>${ctx.inline(o.meta.kernzin || '')}</strong></p>
 <ul class="kb-item__punten">${(o.meta.laag2 || []).map((z) => `<li>${ctx.inline(z)}</li>`).join('')}</ul>
-<p class="kb-item__meer"><a href="${o.url}">${escapeHtml(ctx.ui.leesVolledig)}<span class="sr-only">: ${escapeHtml(o.meta.titel)}</span></a></p>
+<p class="kb-item__meer"><a href="${o.url}">${escapeHtml(o.body && o.body.trim() ? ctx.ui.leesVolledig : ctx.ui.kbNaarOnderwerp)}<span class="sr-only">: ${escapeHtml(o.meta.titel)}</span></a></p>
 </article>`).join('\n')}\n</div>`;
   },
 

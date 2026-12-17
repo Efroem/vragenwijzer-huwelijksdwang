@@ -1,6 +1,6 @@
 # Beheer van de website
 
-Korte handleiding voor wie de site onderhoudt. Een uitgebreide versie volgt bij de oplevering, met samenvoegen met WordPress via `overdracht/`.
+Handleiding voor wie de site onderhoudt: bouwen, teksten wijzigen, vertalen, samenvoegen met WordPress en publiceren. Dezelfde inhoud staat in de Beheerhandleiding website (Word) bij de oplevering.
 
 ## Bouwen en bekijken
 
@@ -39,6 +39,32 @@ Je kunt `dist/index.html` ook direct openen in de browser (offline).
   2. `docs/beslisregels.md` bijwerken;
   3. de juridisch expert laten meekijken.
 
+## Vertalingen
+
+De site is in het Nederlands geschreven. Engels en Arabisch zijn volledig vertaald; Turks en Dari/Farsi alleen de kernpagina's. De regels en de woordenlijst staan in `docs/vertalen.md`. Elke vertaalde pagina toont het label "Automatisch vertaald, nog niet nagekeken door een moedertaalspreker" zolang de taal in `config/site.config.js` de status `automatisch` heeft. Na controle door een moedertaalspreker: zet de status op `nagekeken`.
+
+**Waar staan de vertalingen?**
+- Pagina's, kennisbank en oefencasussen: `src/content/<taal>/`, met dezelfde bestandsnamen als het Nederlands.
+- Teksten uit de data (vragenwijzer, organisaties, hulpwijzer): `src/vertalingen/<taal>.json`. Per tekst staan daar het Nederlands en de vertaling.
+- Vaste teksten (menu, knoppen, voettekst): `src/i18n/<taal>.js`.
+
+**Na een wijziging in het Nederlands**
+1. Draai `node scripts/vertalingen.js controle`. Je ziet per taal wat ontbreekt, wat verouderd is en wat afwijkt. De build geeft dezelfde waarschuwingen.
+2. **Data:** draai `node scripts/vertalingen.js data` (alle talen). Gewijzigde teksten krijgen een lege vertaling en de oude vertaling in `vorigeVertaling`. Vul `vertaling` opnieuw in. Tot dan toont de site op die plek het Nederlands; zo staat er nooit een vertaling van oude inhoud.
+3. **Pagina's:** pas de vertaling aan. Draai daarna `node scripts/vertalingen.js stempel <taal> <bestand>`, bijvoorbeeld `stempel en kennisbank/signalen.md`. Dat zet in de kopgegevens `vertaaldVan`: de vingerafdruk van het Nederlandse bestand. Stempel alleen als de vertaling echt bij het huidige Nederlands past.
+4. Draai `npm run build` en `npm test`.
+
+**Wat de controle bewaakt:** bronverwijzingen (met hun tekst), links, componenten, ankers, markeringen en getallen moeten in de vertaling gelijk zijn aan het Nederlands. Wijkt iets af, dan meldt de build dat.
+
+## Samenvoegen met WordPress (`overdracht/`)
+
+`npm run overdracht` (na `npm run build`) maakt de map `overdracht/` voor het webbureau van het LKHA:
+- `paginas/<taal>/`: per pagina schone HTML (koppen, alinea's, lijsten, uitklapblokken, links), zonder kop, menu, voettekst en stijlen van deze site, te plakken in WordPress-blokken. `paginas/overzicht.md` zegt welke pagina in welk bestand staat.
+- `vragenwijzer/`: de vragenwijzer als losse widget: `vragenwijzer.js` (data, beslisregels en code in één bestand), `vragenwijzer.css` (alle stijlen binnen `.vw`, geen globale stijlen), per taal `blok-<taal>.html` voor een blok "Aangepaste HTML", en `voorbeeld.html` om de widget los te bekijken.
+- `LEESMIJ.md`: de instructie voor het webbureau (links omzetten, kaders, wat er niet in zit, privacy).
+
+Maak de map opnieuw na elke wijziging in de inhoud of de vragenwijzer, en commit hem mee. `npm run check` doet dat ook en test de losse widget (`tests/e2e/overdracht.spec.js`).
+
 ## Open punten
 
 `npm run punten` toont alle `[AANVULLEN: …]` en `[CONTROLEREN: …]`. Op de site staan ze als gemarkeerde tekst.
@@ -53,4 +79,5 @@ Een push naar `main` bouwt en publiceert de site via GitHub Actions (`.github/wo
 - [ ] Schriftelijk akkoord van het LKHA. Pas daarna `brand: "lkha"` in de config.
 - [ ] `noindex: false` en `testMode: false`.
 - [ ] Contactgegevens opnieuw gecontroleerd, met nieuwe datums.
+- [ ] Vertalingen nagekeken door moedertaalsprekers; per taal de status `nagekeken` in de config.
 - [ ] Repository en GitHub Pages overgedragen of geëxporteerd.

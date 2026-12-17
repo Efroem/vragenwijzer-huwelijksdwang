@@ -179,13 +179,19 @@
   if (kbZoek && kbItems.length) {
     var kbVeld = kbZoek.querySelector('input');
     var kbStatus = kbZoek.querySelector('[data-kb-zoekstatus]');
+    // Moet precies gelijk zijn aan zoekPlat() in src/templates/componenten.js
     var plat = function (s) {
       s = String(s || '').toLowerCase();
-      if (s.normalize) s = s.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
-      return s;
+      if (s.normalize) s = s.normalize('NFD');
+      return s
+        .replace(/[\u0300-\u036f\u064b-\u065f\u0670\u06d6-\u06ed\u200c\u200d\u0640]/g, '')
+        .replace(/[\u064a\u0649]/g, '\u06cc')
+        .replace(/\u0643/g, '\u06a9')
+        .replace(/\u0629/g, '\u0647')
+        .replace(/\u0131/g, 'i');
     };
     var filter = function () {
-      var woorden = plat(kbVeld.value).split(/[^0-9a-z\u00c0-\uffff'-]+/).filter(function (w) { return w; });
+      var woorden = plat(kbVeld.value).split(/[^0-9a-z\u00c0-\uffff'-]+|[\u060c\u061b\u061f\u066a-\u066d\u06d4\u2000-\u206f]+/).filter(function (w) { return w; });
       var aantal = 0;
       for (var q = 0; q < kbItems.length; q++) {
         var tekst = ' ' + (kbItems[q].getAttribute('data-zoektekst') || '') + ' ';

@@ -1,0 +1,50 @@
+---
+vertaaldVan: 2a38d0db73
+titel: How the question guide works
+kort: How it works
+intro: Which questions the question guide asks, how the result is reached and what the limits are. The decision rules are a draft and are still to be reviewed by a legal expert.
+beschrijving: The decision rules of the question guide in plain language, and all questions in one overview (also for printing).
+---
+
+::: blok blok--let
+**Draft, to be reviewed by a legal expert.** The question guide is a tool for the conversation and for consulting an expert. It is not a legal judgement. Legal position: 14 December 2026.
+:::
+
+## How the question guide is built
+
+1. **Beforehand:** is there danger now, which field of work do you work in, and how old is the person? If there is danger, you first see who you can call. Is the person younger than 18, or do you not know? Then you first see what is different for minors.
+2. **Part A: the marriage.** Are there indications of (threatened) forced marriage?
+3. **Part B: exploitation.** Five parts: work and services, control, dependence, benefit and leaving.
+4. **Result:** an indication for part A and part B, the answers that led to that indication, what you do not know yet, next steps for your field of work and contact details.
+
+For each question you can choose **Yes**, **No** and **I don't know (yet)**. "I don't know (yet)" never counts as no. A question without an answer also counts as unknown. These questions appear in the result under "You still know too little about this", with a conversation question.
+
+## What the questions are based on
+
+**Forced marriage.** Forcing someone into a marriage is a criminal offence ([*Wetboek van Strafrecht*, 1881, Artikel 284](bron:wvsr)). This also applies to forcing someone into a religious marriage ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)). Part A is about signs of such a marriage.
+
+**Human trafficking.** Human trafficking is about the combination of an act (such as recruiting, transporting or housing), a means (such as violence, threats or abuse of a vulnerable position) and the purpose: exploitation ([CoMensha, z.d.-b](bron:comensha-zd-b); [*Wetboek van Strafrecht*, 1881, Artikel 273f](bron:wvsr)). For adults there must be coercion or deception. For children under 18, no means of coercion is needed ([CoMensha, z.d.-b](bron:comensha-zd-b)).
+
+**Exploitation.** Whether something is exploitation is assessed by the court, among other things, on the basis of the nature and duration of the work, the restrictions it places on the person and the financial benefit to another person ([Hoge Raad, 2009](bron:hr-2009)). For minors, this assessment can turn out differently ([Hoge Raad, 2016](bron:hr-2016)).
+
+**Exploitation around a marriage.** Exploitation can take place after the marriage, for example if the partner forces someone to do a lot of housework combined with restrictions on their freedom, or to have sex. Exploitation can also be closely linked to entering into the marriage, for example if parents force their child to marry and receive a large sum of money for it ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)). The European directive against human trafficking also names exploitation of a forced marriage as a form of exploitation ([Richtlijn (EU) 2024/1712, 2024](bron:richtlijn-2024-1712)).
+
+**Signs.** A single sign does not always mean something. Signs that need not mean anything on their own can together be a strong indication of exploitation ([CoMensha, z.d.-a](bron:comensha-zd-a)). That is why the question guide looks at combinations.
+
+## The decision rules
+
+[[beslisregels]]
+
+## Choices and limits
+
+- **The act is not asked about separately.** The questions are about what you can see and hear as a professional: the marriage, the work, the means and the benefit. Whether there is also an act (such as recruiting, transferring or housing) is assessed by the police and the judiciary. [CONTROLEREN: deze keuze laten toetsen door de juridisch expert]
+- **Every kind of marriage counts.** The questions apply to an official marriage, a religious or informal marriage and a planned marriage. Bill 36 835 names exploitation within a marriage or registered partnership. Similar relationships are only named in the explanatory memorandum ([*Kamerstukken II, 36835, nr. 31*, 2026](bron:kst-36835-31)). The bill is still with the Senate.
+- **Also without a forced marriage.** Exploitation within a marriage can also be human trafficking if the marriage was entered into voluntarily ([Hoge Raad, 2020](bron:hr-2020); [*Handelingen I 2026/27, nr. 01*, 2026](bron:handelingen-ek-2026-01)). The result says so.
+- **Minors.** Is the person younger than 18, or do you not know the age? Then the question guide uses the rules for minors: no means is needed.
+- **Nothing is stored.** The answers are only in your browser while the page is open. With "Start again" you clear everything.
+
+## All questions in one overview {#vragenlijst}
+
+Below are all the questions, with the conversation question and the reason why we ask the question. You can also print this list and use it on paper, for example if the question guide does not work.
+
+[[vragenlijst]]

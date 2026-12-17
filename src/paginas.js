@@ -22,7 +22,7 @@ module.exports = [
   { id: 'kennisbank', pad: 'kennisbank/', ouder: 'home', kern: true, collectie: 'kennisbank' },
   { id: 'hulp', pad: 'hulp-en-contact/', ouder: 'home', kern: true },
   { id: 'veilig', pad: 'veilig-gebruiken/', ouder: 'home', kern: true },
-  { id: 'bronnen', pad: 'bronnen/', ouder: 'home' },
+  { id: 'bronnen', pad: 'bronnen/', ouder: 'home', kern: true }, // kern: bronverwijzingen op de kernpagina's linken hierheen
   { id: 'over', pad: 'over-dit-project/', ouder: 'home' },
   { id: 'testen', pad: 'testen/', ouder: 'home', alleenTestMode: true }
 ];

@@ -1,7 +1,12 @@
 /*
  * Vaste teksten van de site (menu, knoppen, voettekst) per taal.
- * Een nieuwe taal: kopieer het blok "nl", vertaal de teksten en zet de taal aan in config/site.config.js.
+ * Het Nederlands staat hieronder; de andere talen staan in src/i18n/<taal>.js, met dezelfde sleutels.
+ * Een nieuwe taal: kopieer het blok "nl" naar src/i18n/<taal>.js, vertaal de teksten en zet de taal aan in
+ * config/site.config.js. Ontbreekt een tekst, dan toont de site het Nederlands.
  */
+const fs = require('fs');
+const path = require('path');
+
 module.exports = {
   nl: {
     skiplink: 'Naar de inhoud',
@@ -49,6 +54,8 @@ module.exports = {
     leesMeer: 'Lees meer',
     inHetKort: 'In het kort',
     leesVolledig: 'Lees de volledige uitleg',
+    kbNaarOnderwerp: 'Naar dit onderwerp',
+    kbVolledigElders: 'De volledige uitleg is nog niet vertaald. Lees hem in een andere taal:',
     vorigOnderwerp: 'Vorig onderwerp:',
     volgendOnderwerp: 'Volgend onderwerp:',
     alleOnderwerpen: 'Alle onderwerpen in de kennisbank',
@@ -93,3 +100,7 @@ module.exports = {
     }
   }
 };
+
+for (const taal of ['en', 'ar', 'tr', 'fa']) {
+  if (fs.existsSync(path.join(__dirname, taal + '.js'))) module.exports[taal] = require('./' + taal);
+}

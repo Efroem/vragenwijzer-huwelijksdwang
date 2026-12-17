@@ -25,6 +25,7 @@ const { componenten } = require('../src/templates/componenten');
 const layout = require('../src/templates/layout');
 const { relatief, kiesTaal, escapeHtml } = require('../src/templates/helpers');
 const { bronnenAlsHtml } = require('./lib/bronnen');
+const vertalingen = require('./lib/vertalingen');
 
 const LETTERTYPE = { nl: 'latin', en: 'latin', tr: 'latin-ext', ar: 'arabic', fa: 'farsi' };
 
@@ -55,6 +56,18 @@ function kopieerMap(van, naar) {
 const actieveTalen = Object.keys(config.talen).filter((t) => config.talen[t].actief);
 const registry = paginas.filter((p) => !p.alleenTestMode || config.testMode);
 
+// Vertalingen van de data (src/vertalingen/<taal>.json). Een verouderde vertaling wordt niet gebruikt:
+// dan staat er Nederlands. Talen met alleen kernpagina's hebben de vragenwijzer niet nodig.
+for (const taal of actieveTalen.filter((t) => t !== 'nl')) {
+  const sets = { organisaties: data.organisaties, hulpwijzer: data.hulpwijzer };
+  if (config.talen[taal].volledig) sets.vragenwijzer = data.vragenwijzer;
+  const r = vertalingen.pasDataToe(src, sets, taal);
+  if (r.ontbreekt.length) waarschuwingen.push(`${taal}: ${r.ontbreekt.length} teksten in de data zonder vertaling; daar staat Nederlands (zie: node scripts/vertalingen.js controle ${taal})`);
+  for (const x of r.verouderd) waarschuwingen.push(`${taal}: vertaling verouderd, het Nederlands is veranderd: ${x}`);
+  for (const x of r.onbekend) waarschuwingen.push(`${taal}: vertaling voor een tekst die niet (meer) bestaat: ${x}`);
+  for (const x of r.afwijkend) waarschuwingen.push(`${taal}: vertaling wijkt af: ${x}`);
+}
+
 /** inventaris[taal][id] = { bestand, meta, collectie: { slug: {bestand, meta} } } */
 const inventaris = {};
 for (const taal of actieveTalen) {
@@ -64,7 +77,13 @@ for (const taal of actieveTalen) {
     let item = null;
     if (fs.existsSync(bestand)) {
       const { meta, body } = leesFrontmatter(lees(bestand));
-      item = { bestand, meta, body, vertaald: true };
+      if (!config.talen[taal].volledig && !p.kern && !body.trim()) {
+        // Taal met alleen kernpagina's: dit bestand geeft alleen de titel (voor het menu); de pagina toont een melding
+        item = { bestand, meta, body: null, vertaald: false };
+      } else {
+        item = { bestand, meta, body, vertaald: true };
+        controleerVertaling(taal, p.id + '.md');
+      }
     } else if (!config.talen[taal].volledig && !p.kern) {
       // Taal met alleen kernpagina's: korte melding met links naar NL, EN en AR
       item = { bestand: null, meta: { titel: titelUitNl(p.id) }, body: null, vertaald: false };
@@ -76,11 +95,22 @@ for (const taal of actieveTalen) {
         for (const f of fs.readdirSync(map).filter((f) => f.endsWith('.md')).sort()) {
           const { meta, body } = leesFrontmatter(lees(path.join(map, f)));
           item.collectie[f.replace(/\.md$/, '')] = { bestand: path.join(map, f), meta, body };
+          controleerVertaling(taal, `${p.collectie}/${f}`);
         }
       }
     }
     if (item) inventaris[taal][p.id] = item;
   }
+}
+
+/** Waarschuwingen bij een vertaald inhoudsbestand: verouderd, of links, bronnen of getallen wijken af. */
+function controleerVertaling(taal, rel) {
+  if (taal === 'nl') return;
+  if (!fs.existsSync(path.join(src, 'content', 'nl', rel))) {
+    fouten.push(`${taal}/${rel}: er is geen Nederlands bestand met deze naam`);
+    return;
+  }
+  for (const m of vertalingen.controleerBestand(path.join(src, 'content'), taal, rel)) waarschuwingen.push(`${taal}/${rel}: ${m}`);
 }
 
 function titelUitNl(id) {
@@ -202,6 +232,15 @@ function kennisbankOnderwerp(ctx, item, slug) {
   delen.push(`<section class="kb-kort" aria-labelledby="kb-kort-kop">\n<h2 id="kb-kort-kop">${escapeHtml(ui.inHetKort)}</h2>\n<ul>${punten.map((z) => `<li>${ctx.inline(z)}</li>`).join('')}</ul>\n</section>`);
   if (item.body && item.body.trim()) {
     delen.push(`<details class="uitklap kb-lang">\n<summary>${escapeHtml(ui.leesVolledig)}</summary>\n<div class="uitklap__inhoud">\n${md.render(item.body, ctx.md)}\n</div>\n</details>`);
+  } else if (!config.talen[ctx.taal].volledig) {
+    // Alleen laag 1 en 2 vertaald: verwijs naar de volledige uitleg in een andere taal
+    const links = ['nl', 'en', 'ar']
+      .filter((tl) => tl !== ctx.taal && ctx.bestaat('kennisbank', tl, slug))
+      .map((tl) => `<li><a href="${ctx.paginaUrl('kennisbank', tl, slug)}" lang="${tl}" hreflang="${tl}">${escapeHtml(config.talen[tl].naam)}</a></li>`)
+      .join('');
+    delen.push(`<section class="kb-elders blok blok--let">\n<p>${escapeHtml(ui.kbVolledigElders)}</p>\n<ul>${links}</ul>\n</section>`);
+  } else {
+    fouten.push(`${plek}: de volledige uitleg (laag 3) ontbreekt`);
   }
   const alle = ctx.collectie('kennisbank');
   const i = alle.findIndex((o) => o.slug === slug);
@@ -282,8 +321,12 @@ renderPagina('nl', home, inventaris.nl.home, 'index.html');
 kopieerMap(path.join(src, 'assets', 'css'), path.join(dist, 'assets', 'css'));
 kopieerMap(path.join(src, 'assets', 'js'), path.join(dist, 'assets', 'js'));
 kopieerMap(path.join(src, 'assets', 'img'), path.join(dist, 'assets', 'img'));
-fs.copyFileSync(path.join(src, 'data', 'organisaties.js'), path.join(dist, 'assets', 'js', 'organisaties.js'));
-fs.copyFileSync(path.join(src, 'data', 'vragenwijzer.js'), path.join(dist, 'assets', 'js', 'vragenwijzer-data.js'));
+// De data voor de browser, met de vertalingen erin (zie scripts/lib/vertalingen.js)
+function dataBestand(bron, globaal, waarde) {
+  return `/* Gemaakt door scripts/build.js uit src/data/${bron} en src/vertalingen/. Wijzig die bestanden, niet dit bestand. */\n(function (root) {\n  var data = ${JSON.stringify(waarde)};\n  if (typeof module === 'object' && module.exports) module.exports = data;\n  else root.${globaal} = data;\n})(typeof self !== 'undefined' ? self : this);\n`;
+}
+schrijf('assets/js/organisaties.js', dataBestand('organisaties.js', 'VW_ORGANISATIES', data.organisaties));
+schrijf('assets/js/vragenwijzer-data.js', dataBestand('vragenwijzer.js', 'VW_DATA', data.vragenwijzer));
 
 // Instellingen die de browser nodig heeft
 const browserConfig = {

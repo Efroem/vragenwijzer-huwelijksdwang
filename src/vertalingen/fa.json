@@ -1,0 +1,427 @@
+{
+  "_uitleg": "Vul per pad \"vertaling\" in. Laat \"nl\" staan: daaraan ziet de build of de vertaling nog klopt. Zie docs/BEHEER.md.",
+  "organisaties": {
+    "[112].kort": {
+      "nl": "Bij direct gevaar",
+      "vertaling": "در خطر فوری"
+    },
+    "[112].wat": {
+      "nl": "Bel 112 als het levensgevaarlijk is of als er op dit moment een misdrijf gebeurt. Is het geen spoed? Bel dan de politie: 0900-8844.",
+      "vertaling": "اگر جان کسی در خطر است یا همین حالا جرمی در حال وقوع است، به 112 زنگ بزن. اگر فوری نیست، به پلیس زنگ بزن: 0900-8844."
+    },
+    "[112].contact[112NL-app].toelichting": {
+      "nl": "Voor als bellen lastig is, bijvoorbeeld omdat je doof of slechthorend bent of moeilijk spreekt. De meldkamer begint dan een chat met je. Vul na het downloaden eerst je gegevens in.",
+      "vertaling": "برای وقتی که تماس تلفنی سخت است، مثلاً چون ناشنوا یا کم‌شنوا هستی یا به سختی صحبت می‌کنی. مرکز اضطراری آن‌وقت یک گفتگو (چت) با تو شروع می‌کند. بعد از دانلود، اول اطلاعات خودت را وارد کن."
+    },
+    "[112].alsJeBelt": {
+      "nl": "Je vertelt wat er is gebeurd, waar hulp nodig is en welke hulpdienst je nodig hebt. De medewerker verbindt je door.",
+      "vertaling": "تو می‌گویی چه اتفاقی افتاده، کمک در کجا لازم است و به کدام خدمات اضطراری نیاز داری. کارمند تو را وصل می‌کند."
+    },
+    "[veilig-thuis].kort": {
+      "nl": "Advies en hulp bij geweld thuis en in de familie",
+      "vertaling": "مشاوره و کمک در مورد خشونت در خانه و در خانواده"
+    },
+    "[veilig-thuis].wat": {
+      "nl": "Advies- en meldpunt voor huiselijk geweld en kindermishandeling. Veilig Thuis noemt een gedwongen huwelijk als signaal bij geweld in naam van de eer.",
+      "vertaling": "مرکز مشاوره و گزارش برای خشونت خانگی و کودک‌آزاری. Veilig Thuis ازدواج اجباری را نشانه‌ای از خشونت به نام ناموس می‌داند."
+    },
+    "[veilig-thuis].voorWie": {
+      "nl": "Voor wie zelf geweld meemaakt, voor wie zich zorgen maakt om iemand anders en voor professionals.",
+      "vertaling": "برای کسی که خودش خشونت را تجربه می‌کند، برای کسی که نگران شخص دیگری است و برای متخصصان."
+    },
+    "[veilig-thuis].contact[0800-2000].toelichting": {
+      "nl": "Gratis en anoniem. Dag en nacht bereikbaar.",
+      "vertaling": "رایگان و ناشناس. شبانه‌روز در دسترس."
+    },
+    "[veilig-thuis].contact[Chat via veiligthuis.nl].toelichting": {
+      "nl": "Anoniem.",
+      "vertaling": "ناشناس."
+    },
+    "[veilig-thuis].anoniem": {
+      "nl": "\"Je kunt advies vragen of een melding doen zonder je naam te noemen.\" (Veilig Thuis)",
+      "vertaling": "«می‌توانی بدون گفتن نامت مشورت بگیری یا گزارش بدهی.» (Veilig Thuis، ترجمه ما)"
+    },
+    "[veilig-thuis].alsJeBelt": {
+      "nl": "Je krijgt een medewerker die luistert, meedenkt en advies geeft. Je hoeft geen melding te doen, maar het mag wel. Na een melding kijkt Veilig Thuis wat er aan de hand is, overlegt met andere organisaties en zet zo nodig hulp in.",
+      "vertaling": "با کارمندی صحبت می‌کنی که گوش می‌دهد، با تو فکر می‌کند و مشورت می‌دهد. لازم نیست گزارش بدهی، ولی می‌توانی. بعد از گزارش، Veilig Thuis بررسی می‌کند که چه خبر است، با سازمان‌های دیگر مشورت می‌کند و در صورت لزوم کمک فراهم می‌کند."
+    },
+    "[lkha].kort": {
+      "nl": "Hulp bij huwelijksdwang en achterlating, ook in het buitenland",
+      "vertaling": "کمک در مورد ازدواج اجباری و رها شدن، در خارج از کشور هم"
+    },
+    "[lkha].wat": {
+      "nl": "Landelijk expertisepunt voor huwelijksdwang en achterlating, onderdeel van Veilig Thuis Haaglanden. Het LKHA luistert, geeft advies en denkt mee over wat je kunt doen. Samen met het ministerie van Buitenlandse Zaken helpt het LKHA slachtoffers in het buitenland om veilig terug te komen naar Nederland.",
+      "vertaling": "مرکز تخصصی ملی برای ازدواج اجباری و رها شدن در خارج از کشور، بخشی از Veilig Thuis Haaglanden. LKHA گوش می‌دهد، مشورت می‌دهد و با تو فکر می‌کند که چه کاری می‌توانی انجام بدهی. LKHA همراه با وزارت امور خارجه به قربانیان در خارج از کشور کمک می‌کند تا با امنیت به هلند برگردند."
+    },
+    "[lkha].voorWie": {
+      "nl": "Voor slachtoffers in Nederland en in het buitenland, voor naasten en voor professionals. Iemand die je vertrouwt, mag ook namens jou contact opnemen.",
+      "vertaling": "برای قربانیان در هلند و در خارج از کشور، برای نزدیکان و برای متخصصان. کسی که به او اعتماد داری هم می‌تواند از طرف تو تماس بگیرد."
+    },
+    "[lkha].voorProfessionals": {
+      "nl": "Advies en overleg over een casus, hulp bij het inschatten van de veiligheid, een kennisbank en trainingen. Professionals kunnen ook een melding doen; het LKHA raadt aan om eerst te bellen.",
+      "vertaling": "مشاوره و گفتگو درباره یک پرونده، کمک در ارزیابی امنیت، یک پایگاه دانش و آموزش‌ها. متخصصان می‌توانند گزارش هم بدهند؛ LKHA توصیه می‌کند اول تماس تلفنی بگیرند."
+    },
+    "[lkha].contact[070-3454319].toelichting": {
+      "nl": "Niet gratis. Na 17.00 uur kom je bij een ander nummer uit; het LKHA neemt dan de volgende werkdag contact met je op.",
+      "vertaling": "رایگان نیست. بعد از ساعت 17.00 به شماره دیگری وصل می‌شوی؛ LKHA در روز کاری بعد با تو تماس می‌گیرد."
+    },
+    "[lkha].letOp": {
+      "nl": "Het LKHA heeft geen chat of WhatsApp.",
+      "vertaling": "LKHA گفتگوی آنلاین (چت) یا واتس‌اپ ندارد."
+    },
+    "[lkha].anoniem": {
+      "nl": "\"Je hoeft niet te zeggen wie je bent of waar je woont.\" Het LKHA doet niets zonder overleg met jou. (LKHA)",
+      "vertaling": "«لازم نیست بگویی کی هستی یا کجا زندگی می‌کنی.» LKHA بدون مشورت با تو هیچ کاری نمی‌کند. (LKHA، ترجمه ما)"
+    },
+    "[lkha].alsJeBelt": {
+      "nl": "Je spreekt direct met een medewerker.",
+      "vertaling": "مستقیماً با یک کارمند صحبت می‌کنی."
+    },
+    "[nederland-wereldwijd].kort": {
+      "nl": "Hulp als je in het buitenland bent",
+      "vertaling": "کمک وقتی در خارج از کشور هستی"
+    },
+    "[nederland-wereldwijd].wat": {
+      "nl": "Hulp voor Nederlanders in het buitenland. Bij huwelijksdwang of achterlating helpt Buitenlandse Zaken samen met het LKHA bij de terugkeer naar Nederland, met tijdelijk onderdak en met reisdocumenten.",
+      "vertaling": "کمک برای هلندی‌ها در خارج از کشور. در مورد ازدواج اجباری یا رها شدن، وزارت امور خارجه همراه با LKHA در بازگشت به هلند، محل اقامت موقت و مدارک سفر کمک می‌کند."
+    },
+    "[nederland-wereldwijd].contact[+31 247 247 247].toelichting": {
+      "nl": "24 uur per dag, 7 dagen per week. Vanuit Nederland en de EU betaal je het lokale tarief. Je kunt ook een ambassade in de buurt bellen; die verbindt je door.",
+      "vertaling": "24 ساعت شبانه‌روز، 7 روز هفته. از هلند و اتحادیه اروپا هزینه تماس محلی را می‌پردازی. می‌توانی به سفارتی در نزدیکی خودت هم زنگ بزنی؛ آن‌ها تو را وصل می‌کنند."
+    },
+    "[nederland-wereldwijd].contact[+31 85 773 7400].toelichting": {
+      "nl": "Alleen voor berichten, niet om te bellen. Stuur geen BSN of kopie van je paspoort.",
+      "vertaling": "فقط برای پیام، نه برای تماس. شماره BSN یا کپی پاسپورتت را نفرست."
+    },
+    "[comensha].kort": {
+      "nl": "Landelijk coördinatiecentrum tegen mensenhandel",
+      "vertaling": "مرکز هماهنگی ملی مبارزه با قاچاق انسان"
+    },
+    "[comensha].wat": {
+      "nl": "Landelijk coördinatiecentrum tegen mensenhandel. CoMensha regelt samen met de zorgcoördinatoren in de regio de eerste opvang en hulp voor (vermoedelijke) slachtoffers en registreert hen.",
+      "vertaling": "مرکز هماهنگی ملی مبارزه با قاچاق انسان. CoMensha همراه با هماهنگ‌کنندگان مراقبت در منطقه، پذیرش اولیه و کمک برای قربانیان (احتمالی) را ترتیب می‌دهد و آن‌ها را ثبت می‌کند."
+    },
+    "[comensha].voorWie": {
+      "nl": "Voor professionals die een (vermoedelijk) slachtoffer willen aanmelden, en voor iedereen met vragen of vermoedens over mensenhandel.",
+      "vertaling": "برای متخصصانی که می‌خواهند یک قربانی (احتمالی) را معرفی کنند، و برای هر کسی که درباره قاچاق انسان پرسش یا شک دارد."
+    },
+    "[comensha].voorProfessionals": {
+      "nl": "Je kunt eerst telefonisch overleggen, ook anoniem. Aanmelden doe je daarna met het online aanmeldformulier. De zorgcoördinator mensenhandel in je regio vind je op de site van CoMensha.",
+      "vertaling": "می‌توانی اول تلفنی مشورت کنی، حتی ناشناس. بعد از آن معرفی را با فرم آنلاین انجام می‌دهی. هماهنگ‌کننده مراقبت در زمینه قاچاق انسان در منطقه خودت را در سایت CoMensha پیدا می‌کنی."
+    },
+    "[comensha].contact[085 112 0600].toelichting": {
+      "nl": "Maandag tot en met vrijdag van 9.00 tot 17.00 uur. Ook anoniem.",
+      "vertaling": "دوشنبه تا جمعه از ساعت 9.00 تا 17.00. حتی ناشناس."
+    },
+    "[femmes-for-freedom].kort": {
+      "nl": "Voor vrouwen die vastzitten in een huwelijk of thuis",
+      "vertaling": "برای زنانی که در ازدواج یا در خانه گیر افتاده‌اند"
+    },
+    "[femmes-for-freedom].wat": {
+      "nl": "Komt op voor de rechten van biculturele meisjes en vrouwen. De hulppagina gaat over huwelijksdwang, gedwongen achterlating, huwelijkse gevangenschap, thuis opgesloten zijn en polygamie. Femmes for Freedom geeft ook trainingen.",
+      "vertaling": "از حقوق دختران و زنان دوفرهنگی دفاع می‌کند. صفحه کمک آن درباره ازدواج اجباری، رها شدن اجباری در خارج از کشور، اسارت در ازدواج، زندانی بودن در خانه و چندهمسری است. Femmes for Freedom آموزش هم می‌دهد."
+    },
+    "[femmes-for-freedom].contact[070 362 6506].toelichting": {
+      "nl": "Voor een afspraak op kantoor of een telefonische afspraak.",
+      "vertaling": "برای قرار ملاقات در دفتر یا قرار تلفنی."
+    },
+    "[fier].kort": {
+      "nl": "Anoniem chatten over geweld, uitbuiting en eer",
+      "vertaling": "گفتگوی آنلاین ناشناس درباره خشونت، بهره‌کشی و ناموس"
+    },
+    "[fier].wat": {
+      "nl": "Landelijk expertisecentrum voor (seksueel) geweld, uitbuiting en eerkwesties. Fier biedt behandeling, een veilige verblijfplek en hulp bij uitbuiting.",
+      "vertaling": "مرکز تخصصی ملی برای خشونت (جنسی)، بهره‌کشی و مسائل ناموسی. Fier درمان، یک جای امن برای ماندن و کمک در مورد بهره‌کشی ارائه می‌کند."
+    },
+    "[fier].voorWie": {
+      "nl": "Voor iedereen, van elke leeftijd. Ook als je je zorgen maakt om iemand anders. Druk vanuit de familie om te trouwen is een van de onderwerpen.",
+      "vertaling": "برای همه، در هر سنی. حتی اگر نگران شخص دیگری هستی. فشار خانواده برای ازدواج یکی از موضوع‌هاست."
+    },
+    "[fier].contact[fier.nl/chat].toelichting": {
+      "nl": "Maandag tot en met vrijdag van 16.00 tot 03.00 uur. Zaterdag, zondag en feestdagen van 20.00 tot 03.00 uur.",
+      "vertaling": "دوشنبه تا جمعه از ساعت 16.00 تا 03.00. شنبه، یکشنبه و روزهای تعطیل از ساعت 20.00 تا 03.00."
+    },
+    "[fier].contact[088-208 00 00].toelichting": {
+      "nl": "Voor advies en aanmelding.",
+      "vertaling": "برای مشاوره و معرفی."
+    },
+    "[fier].anoniem": {
+      "nl": "Over de chat: \"Wij weten dan niet wie je bent en kunnen daar ook niet achter komen.\" (Fier)",
+      "vertaling": "درباره گفتگو: «ما آن‌وقت نمی‌دانیم تو کی هستی و نمی‌توانیم هم بفهمیم.» (Fier، ترجمه ما)"
+    },
+    "[fier].alsJeBelt": {
+      "nl": "In de chat luisteren medewerkers, ze geven informatie en helpen je als je dat wilt.",
+      "vertaling": "در گفتگو، کارمندان گوش می‌دهند، اطلاعات می‌دهند و اگر بخواهی به تو کمک می‌کنند."
+    },
+    "[slachtofferhulp].kort": {
+      "nl": "Hulp na een misdrijf",
+      "vertaling": "کمک بعد از یک جرم"
+    },
+    "[slachtofferhulp].wat": {
+      "nl": "Hulp na een misdrijf, een verkeersongeval of een andere ingrijpende gebeurtenis, voor slachtoffers en nabestaanden. De hulp is altijd gratis.",
+      "vertaling": "کمک بعد از یک جرم، یک تصادف رانندگی یا رویداد سنگین دیگر، برای قربانیان و بازماندگان. این کمک همیشه رایگان است."
+    },
+    "[slachtofferhulp].contact[0900-0101].toelichting": {
+      "nl": "Standaard belkosten. Maandag tot en met vrijdag van 8.00 tot 20.00 uur, zaterdag van 10.00 tot 17.00 uur.",
+      "vertaling": "هزینه تماس معمولی. دوشنبه تا جمعه از ساعت 8.00 تا 20.00، شنبه از ساعت 10.00 تا 17.00."
+    },
+    "[slachtofferhulp].contact[088-746 00 00].toelichting": {
+      "nl": "Als je geen 0900-nummer kunt bellen.",
+      "vertaling": "اگر نمی‌توانی با شماره 0900 تماس بگیری."
+    },
+    "[slachtofferhulp].contact[Chat via slachtofferhulp.nl].toelichting": {
+      "nl": "Anoniem, via de chatknop op de website.",
+      "vertaling": "ناشناس، با دکمه گفتگو در وب‌سایت."
+    },
+    "[slachtofferhulp].anoniem": {
+      "nl": "\"Als je wilt blijf je anoniem. Soms hebben we gegevens van je nodig.\" (Slachtofferhulp Nederland)",
+      "vertaling": "«اگر بخواهی، ناشناس می‌مانی. گاهی به اطلاعات تو نیاز داریم.» (Slachtofferhulp Nederland، ترجمه ما)"
+    },
+    "[kindertelefoon].kort": {
+      "nl": "Voor kinderen en jongeren van 8 tot 18 jaar",
+      "vertaling": "برای کودکان و جوانان 8 تا 18 ساله"
+    },
+    "[kindertelefoon].wat": {
+      "nl": "Voor kinderen en jongeren van 8 tot 18 jaar.",
+      "vertaling": "برای کودکان و جوانان 8 تا 18 ساله."
+    },
+    "[kindertelefoon].contact[0800-0432].toelichting": {
+      "nl": "Gratis. Het nummer staat niet op de telefoonrekening. Elke dag van 11.00 tot 21.00 uur.",
+      "vertaling": "رایگان. این شماره در صورت‌حساب تلفن نمی‌آید. هر روز از ساعت 11.00 تا 21.00."
+    },
+    "[kindertelefoon].contact[Chat via kindertelefoon.nl].toelichting": {
+      "nl": "Elke dag van 11.00 tot 21.00 uur.",
+      "vertaling": "هر روز از ساعت 11.00 تا 21.00."
+    },
+    "[kindertelefoon].anoniem": {
+      "nl": "\"Je hoeft niet je echte naam te zeggen.\" (De Kindertelefoon)",
+      "vertaling": "«لازم نیست نام واقعی‌ات را بگویی.» (De Kindertelefoon، ترجمه ما)"
+    },
+    "[kindertelefoon].alsJeBelt": {
+      "nl": "Je krijgt een vrijwilliger aan de lijn. Het gesprek gaat op jouw tempo.",
+      "vertaling": "یک داوطلب پای تلفن است. گفتگو با سرعت خودت پیش می‌رود."
+    },
+    "[politie].kort": {
+      "nl": "Als het geen spoed is",
+      "vertaling": "وقتی فوری نیست"
+    },
+    "[politie].wat": {
+      "nl": "Voor contact met de politie als het geen spoed is. Mensenhandel melden: bel 0900-8844 en vraag naar het Team Migratiecriminaliteit en Mensenhandel, of gebruik het online meldformulier.",
+      "vertaling": "برای تماس با پلیس وقتی فوری نیست. برای گزارش قاچاق انسان: به 0900-8844 زنگ بزن و Team Migratiecriminaliteit en Mensenhandel را بخواه، یا از فرم گزارش آنلاین استفاده کن."
+    },
+    "[politie].contact[0900-8844].toelichting": {
+      "nl": "2 cent per minuut plus je gewone belkosten.",
+      "vertaling": "2 سنت برای هر دقیقه به‌علاوه هزینه تماس معمولی تو."
+    },
+    "[meld-misdaad-anoniem].kort": {
+      "nl": "Anoniem informatie over een misdrijf doorgeven",
+      "vertaling": "اطلاعات درباره یک جرم را ناشناس بده"
+    },
+    "[meld-misdaad-anoniem].wat": {
+      "nl": "Onafhankelijk meldpunt, los van de politie. Je geeft anoniem informatie door over een misdrijf, ook over mensenhandel. M. stuurt de informatie door naar de politie, de gemeente of een opsporingsdienst.",
+      "vertaling": "مرکز گزارش مستقل، جدا از پلیس. تو اطلاعات درباره یک جرم را ناشناس می‌دهی، از جمله درباره قاچاق انسان. M. اطلاعات را به پلیس، شهرداری یا یک نهاد تحقیقاتی می‌فرستد."
+    },
+    "[meld-misdaad-anoniem].contact[0800-7000].toelichting": {
+      "nl": "Werkdagen van 8.00 tot 22.00 uur, weekend van 9.00 tot 17.00 uur. Online melden kan altijd.",
+      "vertaling": "روزهای کاری از ساعت 8.00 تا 22.00، آخر هفته از ساعت 9.00 تا 17.00. گزارش آنلاین همیشه ممکن است."
+    },
+    "[meld-misdaad-anoniem].anoniem": {
+      "nl": "M. ziet geen telefoonnummer of IP-adres, neemt geen gesprekken op en slaat geen gegevens op. (Meld Misdaad Anoniem)",
+      "vertaling": "M. شماره تلفن یا آدرس IP را نمی‌بیند، تماس‌ها را ضبط نمی‌کند و هیچ اطلاعاتی ذخیره نمی‌کند. (Meld Misdaad Anoniem)"
+    },
+    "[meld-misdaad-anoniem].letOp": {
+      "nl": "Ben je zelf het enige slachtoffer en zijn er geen getuigen? Dan kun je hier niet melden. Ga dan naar de politie.",
+      "vertaling": "خودت تنها قربانی هستی و شاهدی وجود ندارد؟ پس اینجا نمی‌توانی گزارش بدهی. در این حالت به پلیس برو."
+    },
+    "[emm].kort": {
+      "nl": "Analyse van signalen; geen meldpunt",
+      "vertaling": "تحلیل نشانه‌ها؛ مرکز گزارش نیست"
+    },
+    "[emm].wat": {
+      "nl": "Samenwerkingsverband van politie, Koninklijke Marechaussee, Nederlandse Arbeidsinspectie, IND en Openbaar Ministerie. Het EMM verwerkt signalen over mensenhandel en mensensmokkel tot analyses.",
+      "vertaling": "همکاری مشترک پلیس، Koninklijke Marechaussee، Nederlandse Arbeidsinspectie، IND و دادستانی (Openbaar Ministerie). EMM نشانه‌های مربوط به قاچاق انسان و قاچاق مهاجران را به تحلیل تبدیل می‌کند."
+    },
+    "[emm].letOp": {
+      "nl": "Het EMM is geen meldpunt. Melden doe je bij de politie (0900-8844), bij acuut gevaar via 112, of anoniem bij Meld Misdaad Anoniem (0800-7000).",
+      "vertaling": "EMM مرکز گزارش نیست. گزارش را به پلیس بده (0900-8844)، در خطر فوری از طریق 112، یا ناشناس به Meld Misdaad Anoniem (0800-7000)."
+    },
+    "[humanitas-essm].kort": {
+      "nl": "Meld- en adviespunt mensenhandel in de regio Rotterdam",
+      "vertaling": "مرکز گزارش و مشاوره قاچاق انسان در منطقه Rotterdam"
+    },
+    "[humanitas-essm].wat": {
+      "nl": "Expertisecentrum Seksualiteit, Sekswerk en Mensenhandel van Stichting Humanitas. Humanitas heeft een meld-, advies- en registratiepunt voor mensenhandel en coördineert de zorg voor slachtoffers in de regio Rotterdam.",
+      "vertaling": "Expertisecentrum Seksualiteit, Sekswerk en Mensenhandel از Stichting Humanitas. Humanitas یک مرکز گزارش، مشاوره و ثبت برای قاچاق انسان دارد و مراقبت از قربانیان در منطقه Rotterdam را هماهنگ می‌کند."
+    },
+    "[humanitas-essm].voorWie": {
+      "nl": "Voor slachtoffers, voor mensen met een vermoeden (ook als je het niet zeker weet) en voor professionals.",
+      "vertaling": "برای قربانیان، برای کسانی که شک دارند (حتی اگر مطمئن نیستی) و برای متخصصان."
+    },
+    "[humanitas-essm].contact[010-236 52 56].toelichting": {
+      "nl": "Meldnummer. Elke dag van 8.30 tot 22.00 uur, ook in het weekend.",
+      "vertaling": "شماره گزارش. هر روز از ساعت 8.30 تا 22.00، در آخر هفته هم."
+    },
+    "[humanitas-essm].contact[010-27 13 777].toelichting": {
+      "nl": "Verwijslijn voor professionals. Werkdagen van 9.00 tot 17.00 uur.",
+      "vertaling": "خط ارجاع برای متخصصان. روزهای کاری از ساعت 9.00 تا 17.00."
+    },
+    "[humanitas-essm].contact[pmw@stichtinghumanitas.nl].toelichting": {
+      "nl": "Voor minder dringende zaken.",
+      "vertaling": "برای موارد کمتر فوری."
+    },
+    "[humanitas-essm].anoniem": {
+      "nl": "\"U kunt ook anoniem uw zorgen met ons delen.\" (Stichting Humanitas)",
+      "vertaling": "«شما می‌توانید نگرانی‌های خود را ناشناس هم با ما در میان بگذارید.» (Stichting Humanitas، ترجمه ما)"
+    },
+    "[humanitas-essm].alsJeBelt": {
+      "nl": "Een maatschappelijk werker loopt de signalen met je door en geeft advies.",
+      "vertaling": "یک مددکار اجتماعی نشانه‌ها را با تو مرور می‌کند و مشورت می‌دهد."
+    },
+    "[humanitas-essm].letOp": {
+      "nl": "Werkt in de regio Rotterdam. Voor andere regio's: zie de zorgcoördinatoren mensenhandel van CoMensha.",
+      "vertaling": "در منطقه Rotterdam کار می‌کند. برای مناطق دیگر: به هماهنگ‌کنندگان مراقبت در زمینه قاچاق انسان CoMensha نگاه کن."
+    },
+    "[rijksoverheid-meldcode].kort": {
+      "nl": "De vijf stappen en het afwegingskader",
+      "vertaling": "پنج مرحله و چارچوب سنجش"
+    },
+    "[rijksoverheid-meldcode].wat": {
+      "nl": "Uitleg over de meldcode: vijf stappen bij een vermoeden van huiselijk geweld of kindermishandeling, met een afwegingskader bij de laatste stap.",
+      "vertaling": "توضیح درباره پروتکل گزارش‌دهی (meldcode): پنج مرحله هنگام شک به خشونت خانگی یا کودک‌آزاری، با یک چارچوب سنجش در مرحله آخر."
+    },
+    "[rijksoverheid-huwelijksdwang].kort": {
+      "nl": "Informatie over huwelijksdwang",
+      "vertaling": "اطلاعات درباره ازدواج اجباری"
+    },
+    "[rijksoverheid-huwelijksdwang].wat": {
+      "nl": "Informatie van de overheid over huwelijksdwang, met verwijzingen naar het LKHA en Nederland Wereldwijd.",
+      "vertaling": "اطلاعات دولت درباره ازدواج اجباری، با ارجاع به LKHA و Nederland Wereldwijd."
+    }
+  },
+  "hulpwijzer": {
+    "zelf.vragen[gevaar].vraag": {
+      "nl": "Ben je nu in gevaar?",
+      "vertaling": "آیا همین حالا در خطر هستی؟"
+    },
+    "zelf.vragen[gevaar].opties[ja].label": {
+      "nl": "Ja",
+      "vertaling": "بله"
+    },
+    "zelf.vragen[gevaar].opties[nee].label": {
+      "nl": "Nee",
+      "vertaling": "نه"
+    },
+    "zelf.vragen[gevaar].opties[weetniet].label": {
+      "nl": "Weet ik niet",
+      "vertaling": "نمی‌دانم"
+    },
+    "zelf.vragen[waar].vraag": {
+      "nl": "Waar ben je nu?",
+      "vertaling": "همین حالا کجا هستی؟"
+    },
+    "zelf.vragen[waar].opties[nl].label": {
+      "nl": "In Nederland",
+      "vertaling": "در هلند"
+    },
+    "zelf.vragen[waar].opties[reis].label": {
+      "nl": "In Nederland, maar ik moet binnenkort op reis",
+      "vertaling": "در هلند، ولی به‌زودی باید سفر کنم"
+    },
+    "zelf.vragen[waar].opties[buitenland].label": {
+      "nl": "In het buitenland",
+      "vertaling": "در خارج از کشور"
+    },
+    "zelf.vragen[leeftijd].vraag": {
+      "nl": "Ben je jonger dan 18 jaar?",
+      "vertaling": "آیا کمتر از 18 سال داری؟"
+    },
+    "zelf.vragen[herken].vraag": {
+      "nl": "Herken je dit? Kies wat bij jou past.",
+      "vertaling": "این را می‌شناسی؟ آنچه با وضعیت تو می‌خواند را انتخاب کن."
+    },
+    "zelf.vragen[herken].opties[trouwen].label": {
+      "nl": "Ik moet trouwen met iemand die ik niet zelf heb gekozen.",
+      "vertaling": "باید با کسی ازدواج کنم که خودم انتخاب نکرده‌ام."
+    },
+    "zelf.vragen[herken].opties[vast].label": {
+      "nl": "Ik mag niet scheiden of weggaan.",
+      "vertaling": "اجازه ندارم طلاق بگیرم یا بروم."
+    },
+    "zelf.vragen[herken].opties[spullen].label": {
+      "nl": "Iemand anders heeft mijn paspoort, geld of telefoon.",
+      "vertaling": "یک نفر دیگر پاسپورت، پول یا تلفن من را دارد."
+    },
+    "zelf.vragen[herken].opties[werk].label": {
+      "nl": "Ik moet veel werken voor mijn partner of familie en ik krijg er niets voor.",
+      "vertaling": "باید برای همسرم یا خانواده‌ام زیاد کار کنم و در برابر آن چیزی نمی‌گیرم."
+    },
+    "zelf.vragen[herken].opties[bang].label": {
+      "nl": "Ik ben bang voor wat er gebeurt als ik nee zeg of wegga.",
+      "vertaling": "می‌ترسم اگر نه بگویم یا بروم چه اتفاقی بیفتد."
+    },
+    "zelf.vragen[herken].opties[buitenland].label": {
+      "nl": "Ik ben bang dat ik in het buitenland moet blijven of daar moet trouwen.",
+      "vertaling": "می‌ترسم مجبور شوم در خارج از کشور بمانم یا آنجا ازدواج کنم."
+    },
+    "zorgen.vragen[gevaar].vraag": {
+      "nl": "Is de persoon nu in gevaar?",
+      "vertaling": "آیا این شخص همین حالا در خطر است؟"
+    },
+    "zorgen.vragen[waar].vraag": {
+      "nl": "Waar is de persoon nu?",
+      "vertaling": "این شخص همین حالا کجاست؟"
+    },
+    "zorgen.vragen[waar].opties[nl].label": {
+      "nl": "In Nederland",
+      "vertaling": "در هلند"
+    },
+    "zorgen.vragen[waar].opties[reis].label": {
+      "nl": "In Nederland, maar de persoon gaat binnenkort op reis",
+      "vertaling": "در هلند، ولی این شخص به‌زودی سفر می‌کند"
+    },
+    "zorgen.vragen[waar].opties[buitenland].label": {
+      "nl": "In het buitenland",
+      "vertaling": "در خارج از کشور"
+    },
+    "zorgen.vragen[leeftijd].vraag": {
+      "nl": "Hoe oud is de persoon?",
+      "vertaling": "این شخص چند سال دارد؟"
+    },
+    "zorgen.vragen[leeftijd].opties[jong].label": {
+      "nl": "Jonger dan 18 jaar",
+      "vertaling": "کمتر از 18 سال"
+    },
+    "zorgen.vragen[leeftijd].opties[volwassen].label": {
+      "nl": "18 jaar of ouder",
+      "vertaling": "18 سال یا بیشتر"
+    },
+    "zorgen.vragen[zie].vraag": {
+      "nl": "Wat zie of hoor je? Kies wat past.",
+      "vertaling": "چه می‌بینی یا می‌شنوی؟ آنچه می‌خواند را انتخاب کن."
+    },
+    "zorgen.vragen[zie].opties[trouwen].label": {
+      "nl": "De persoon moet trouwen, of is getrouwd met iemand die zij of hij niet zelf koos.",
+      "vertaling": "این شخص باید ازدواج کند یا با کسی ازدواج کرده که خودش انتخاب نکرده است."
+    },
+    "zorgen.vragen[zie].opties[vast].label": {
+      "nl": "De persoon mag niet scheiden of weggaan.",
+      "vertaling": "این شخص اجازه ندارد طلاق بگیرد یا برود."
+    },
+    "zorgen.vragen[zie].opties[spullen].label": {
+      "nl": "Iemand anders heeft het paspoort, het geld of de telefoon van de persoon.",
+      "vertaling": "یک نفر دیگر پاسپورت، پول یا تلفن این شخص را دارد."
+    },
+    "zorgen.vragen[zie].opties[werk].label": {
+      "nl": "De persoon moet veel werken voor partner of familie en krijgt er niets voor.",
+      "vertaling": "این شخص باید برای همسر یا خانواده زیاد کار کند و در برابر آن چیزی نمی‌گیرد."
+    },
+    "zorgen.vragen[zie].opties[bang].label": {
+      "nl": "De persoon is bang voor wat er gebeurt bij nee zeggen of weggaan.",
+      "vertaling": "این شخص می‌ترسد اگر نه بگوید یا برود چه اتفاقی بیفتد."
+    },
+    "zorgen.vragen[zie].opties[buitenland].label": {
+      "nl": "Er is een reis naar het buitenland, en ik ben bang dat de persoon daar moet blijven of trouwen.",
+      "vertaling": "سفری به خارج از کشور در پیش است و می‌ترسم این شخص مجبور شود آنجا بماند یا ازدواج کند."
+    }
+  }
+}

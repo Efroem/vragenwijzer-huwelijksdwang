@@ -13,7 +13,8 @@
     "punten": "node scripts/punten.js",
     "fonts": "node scripts/fonts.js",
     "overdracht": "node scripts/overdracht.js",
-    "vertalingen": "node scripts/vertalingen.js controle"
+    "vertalingen": "node scripts/vertalingen.js controle",
+    "word": "node scripts/word.js"
   },
   "engines": {
     "node": ">=20"

@@ -1,6 +1,6 @@
 # Beheer van de website
 
-Handleiding voor wie de site onderhoudt: bouwen, teksten wijzigen, vertalen, samenvoegen met WordPress en publiceren. Dezelfde inhoud staat in de Beheerhandleiding website (Word) bij de oplevering.
+Handleiding voor wie de site onderhoudt: bouwen, teksten wijzigen, vertalen, samenvoegen met WordPress en publiceren. Dezelfde inhoud staat in de repository (`docs/BEHEER.md`) en als Word-bestand (Beheerhandleiding website) bij de oplevering.
 
 ## Opbouw
 
@@ -16,7 +16,7 @@ De site is statisch: een script maakt van teksten en gegevens gewone HTML-pagina
 | `src/vertalingen/` | Per taal de vertaling van de teksten uit `src/data/`. |
 | `src/templates/` | De opbouw van de pagina's (`layout.js`) en de componenten (`componenten.js`). |
 | `src/assets/` | Stijlen (`css/`), scripts (`js/`, met de beslisregels in `beslisregels.js`), lettertypen (`fonts/`, met licentie) en afbeeldingen (`img/`). |
-| `scripts/` | Bouwen (`build.js`), vertaalcontrole (`vertalingen.js`), overdracht (`overdracht.js`), open punten (`punten.js`), lokale server (`serve.js`) en lettertypen bijwerken (`fonts.js`). |
+| `scripts/` | Bouwen (`build.js`), vertaalcontrole (`vertalingen.js`), overdracht (`overdracht.js`), open punten (`punten.js`), lokale server (`serve.js`), lettertypen bijwerken (`fonts.js`) en de Word-documenten (`word.js`). |
 | `tests/` | Unit-tests (`unit/`), browsertests (`e2e/`) en de antwoorden van de oefencasussen (`casussen.js`). |
 | `docs/` | Deze handleiding, de beslisregels, de designkeuzes, de vertaalrichtlijn en het testrapport. |
 | `overdracht/` | Voor het webbureau: schone HTML per pagina en de losse vragenwijzer (zie "Samenvoegen met WordPress"). |
@@ -107,6 +107,18 @@ Maak de map opnieuw na elke wijziging in de inhoud of de vragenwijzer, en commit
 ## Open punten
 
 `npm run punten` toont alle `[AANVULLEN: …]` en `[CONTROLEREN: …]`. Op de site staan ze als gemarkeerde tekst.
+
+## Word-documenten
+
+`npm run word` maakt drie Word-bestanden (Calibri 11) in de map `oplevering/` naast de repository; een andere map geef je mee: `node scripts/word.js <map>`.
+
+| Bestand | Gemaakt uit |
+|---|---|
+| Handleiding voor de beroepsgroep (concept).docx | `docs/handleiding-beroepsgroep.md` |
+| Beheerhandleiding website.docx | `docs/BEHEER.md` (deze handleiding) |
+| Literatuurlijst (APA).docx | `src/data/bronnen.js`: dezelfde lijst als de bronnenpagina |
+
+Pas de tekst dus aan in het Markdown-bestand en maak de Word-bestanden daarna opnieuw. Bronverwijzingen (`bron:`) worden gewone tekst en de bronnen komen in de literatuurlijst achteraan; links naar pagina's (`pagina:`) wijzen naar de live site (`basisUrl`). Open elk bestand daarna in Word, klik met de rechtermuisknop op de inhoudsopgave en kies **Veld bijwerken** → **In zijn geheel bijwerken**, en sla het op.
 
 ## Publiceren
 

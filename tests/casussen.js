@@ -3,8 +3,12 @@
  * De vijf oefencasussen als antwoorden voor de vragenwijzer, met de verwachte uitkomst.
  * Gebruikt door de e2e-tests. De antwoorden komen overeen met de uitwerking op de pagina's
  * src/content/nl/oefencasussen/casus-1.md … casus-5.md: pas ze altijd samen aan.
- * Niet genoemde ja/nee-vragen zijn "nee".
+ * Niet genoemde ja/nee-vragen zijn "nee". De casussen noemen de signalen (W1–W4, C1–C5, D1–D4, G1–G2);
+ * de overkoepelende vragen (W0, C0, D0, G0) volgen daaruit: ja als een signaal ja is,
+ * anders "weet ik niet" als een signaal onbekend is, anders nee.
  */
+const data = require('../src/data/vragenwijzer');
+
 const NEE = ['A1', 'A2', 'A3', 'A4', 'A5', 'A6', 'W1', 'W2', 'W3', 'W4', 'W5', 'W6', 'C1', 'C2', 'C3', 'C4', 'C5', 'D1', 'D2', 'D3', 'D4', 'V1', 'V2', 'V3', 'G1', 'G2'];
 
 function antwoorden(basis, ja = [], onbekend = []) {
@@ -12,6 +16,11 @@ function antwoorden(basis, ja = [], onbekend = []) {
   for (const id of NEE) a[id] = 'nee';
   for (const id of ja) a[id] = 'ja';
   for (const id of onbekend) a[id] = 'onbekend';
+  for (const [id, v] of Object.entries(data.vragen)) {
+    if (!v.signalen || a[id] !== undefined) continue;
+    const s = v.signalen.map((x) => a[x]);
+    a[id] = s.includes('ja') ? 'ja' : s.includes('onbekend') ? 'onbekend' : 'nee';
+  }
   return a;
 }
 

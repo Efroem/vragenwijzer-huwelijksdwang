@@ -68,23 +68,28 @@ De site is er in het Nederlands, Engels en Arabisch. De belangrijkste pagina's z
 
 Open de [vragenwijzer](pagina:vragenwijzer) en lees het startscherm. Dat zegt: dit is een hulpmiddel voor het gesprek, geen juridisch oordeel; er wordt niets opgeslagen of verstuurd; vul geen namen in. Kies daarna "Begin met de vragen".
 
+De vragenwijzer werkt als een stroomschema. Je krijgt steeds één vraag. Klik op je antwoord; dan volgt de volgende vraag. Welke vraag dat is, hangt af van je antwoorden. Vragen die de uitkomst niet meer kunnen veranderen, slaat de vragenwijzer over. Zo hoef je niet de hele vragenwijzer in te vullen om advies te krijgen. Bij de oefencasussen zijn het 11 tot 17 vragen. De route staat op [Zo werkt de vragenwijzer](pagina:zo-werkt-het).
+
 ## Bij elke vraag
 
 - Je kiest uit **Ja**, **Nee** en **Weet ik (nog) niet**. "Ja" betekent steeds: dit signaal is er.
-- **"Weet ik (nog) niet" telt nooit als nee.** Een vraag zonder antwoord telt ook als onbekend. Deze vragen komen in de uitkomst terug onder "Hierover weet je nog te weinig".
-- Onder "Waarom vragen we dit?" staat in een paar zinnen waarom de vraag ertoe doet, met de bron.
+- **"Weet ik (nog) niet" telt nooit als nee.** Een "weet ik niet" laat ook geen vragen wegvallen die er nog toe kunnen doen. Deze vragen komen in het advies terug onder "Hierover weet je nog te weinig".
+- Bij werk en diensten, controle, afhankelijkheid en weggaan is er één overkoepelende vraag, met de signalen erbij ("Denk aan deze vragen"). Kies ja als minstens één signaal klopt, en nee als geen enkel signaal klopt.
+- Onder "Waarom vragen we dit?" staat in een paar zinnen waarom de vraag ertoe doet, met de bron. Onder "Over dit onderdeel" staat wat het onderdeel juridisch betekent.
 - Bij elke vraag staat een **gespreksvraag**: een open vraag die je aan de persoon kunt stellen.
-- Met "Vorige" en "Volgende" ga je door de stappen. De voortgangsbalk laat zien waar je bent. Je kunt een antwoord altijd aanpassen.
+- Boven de vraag zie je de onderdelen: welke klaar zijn, waar je nu bent en welke niet nodig zijn.
+- Met "Vorige vraag" ga je terug. Onder "Je antwoorden tot nu toe" kun je elk antwoord wijzigen.
+- Met "Stop en bekijk het advies" zie je op elk moment het advies. Vragen die je nog niet hebt beantwoord, tellen dan als "weet ik (nog) niet". Met "Verder met de vragen" ga je daarna verder waar je was.
 
 ## Vooraf: drie vragen
 
-1. **Is er nu acuut gevaar?** Bij "ja" of "weet ik (nog) niet" zie je eerst wie je kunt bellen: 112, Veilig Thuis, het LKHA en, bij een reis of als de persoon in het buitenland is, Nederland Wereldwijd. Daarna kun je verder met de vragen.
+1. **Is er nu acuut gevaar?** Bij "ja" of "weet ik (nog) niet" zie je eerst wie je kunt bellen: 112, Veilig Thuis, het LKHA en, bij een reis of als de persoon in het buitenland is, Nederland Wereldwijd. Daarna kies je "Verder met de vragen" of "Bekijk het advies".
 2. **In welk werkveld werk je?** Je keuze bepaalt welke vervolgstappen je in de uitkomst ziet, bijvoorbeeld of de meldcode voor jou verplicht is.
 3. **Hoe oud is de persoon?** Kies je "Jonger dan 18" of "Weet ik niet", dan zie je eerst wat er anders is bij minderjarigen. Met "Toch de vragen doorlopen" ga je daarna verder. De uitkomst gebruikt dan de regels voor minderjarigen.
 
 ## Deel A: het huwelijk
 
-Deel A gaat over aanwijzingen voor (dreigende) huwelijksdwang. Eerst vraagt de vragenwijzer om wat voor huwelijk het gaat: een officieel huwelijk, een religieus of informeel huwelijk, of een huwelijk dat nog gepland is. Dat telt niet mee in de uitkomst; de vragen gelden voor elk soort huwelijk. Daarna volgen zes vragen (A1 tot en met A6): over druk om te trouwen, angst voor de gevolgen van weigeren, dreigementen of geweld, niet mogen scheiden, een reis naar het buitenland en een huwelijk onder de 18.
+Deel A gaat over aanwijzingen voor (dreigende) huwelijksdwang. Eerst vraagt de vragenwijzer om wat voor huwelijk het gaat: een officieel huwelijk, een religieus of informeel huwelijk, of een huwelijk dat nog gepland is. Dat telt niet mee in de uitkomst; de vragen gelden voor elk soort huwelijk. Daarna volgen ten hoogste zes vragen (A1 tot en met A6): over druk om te trouwen, dreigementen of geweld, angst voor de gevolgen van weigeren, niet mogen scheiden, een huwelijk onder de 18 en een reis naar het buitenland. De vraag over dreigementen of geweld komt alleen als er druk is of als je dat niet weet. Zijn er al sterke aanwijzingen voor huwelijksdwang, dan krijg je alleen nog de vraag over een reis naar het buitenland.
 
 ## Deel B: uitbuiting
 
@@ -92,17 +97,17 @@ Deel B gaat over aanwijzingen voor uitbuiting, in vijf onderdelen:
 
 | Onderdeel | Waar het om gaat |
 |---|---|
-| B1. Werk en diensten | Huishoudelijk werk of zorg, werk buitenshuis zonder eigen loon, gedwongen seks, bedelen of strafbare feiten; hoeveel en hoe lang; en of de persoon kan weigeren. |
-| B2. Controle | Wie paspoort, geld en telefoon beheert, of de persoon alleen naar buiten mag, en dreiging of geweld. |
-| B3. Afhankelijkheid | Verblijfsrecht, inkomen, contact met de kinderen en isolement. |
-| B4. Voordeel voor een ander | Wie aan het werk of aan het huwelijk verdient, en of er bij het huwelijk geld is betaald. |
+| B1. Werk en diensten | Huishoudelijk werk of zorg, werk buitenshuis zonder eigen loon, gedwongen seks, bedelen of strafbare feiten; of de persoon kan weigeren; hoeveel en hoe lang. |
+| B2. Voordeel voor een ander | Wie aan het werk of aan het huwelijk verdient, en of er bij het huwelijk geld is betaald. |
+| B3. Controle | Wie paspoort, geld en telefoon beheert, of de persoon alleen naar buiten mag, en dreiging of geweld. |
+| B4. Afhankelijkheid | Verblijfsrecht, inkomen, contact met de kinderen en isolement. |
 | B5. Weggaan | Angst voor de gevolgen van weggaan of hulp zoeken, en of dat eerder is tegengehouden. |
 
-De vragen naar hoeveel iemand werkt en of iemand kan weigeren, verschijnen alleen als er een vorm van werk of diensten is, of als je dat nog niet weet.
+De vragen naar of iemand kan weigeren en hoeveel iemand werkt, komen alleen als er werk of diensten zijn, of als je dat nog niet weet. Onderdelen die de uitkomst niet kunnen veranderen, vallen weg. Zijn er bijvoorbeeld geen werk of diensten en is bij voordeel niets onbekend, dan komen controle, afhankelijkheid en weggaan niet aan bod. Zulke signalen blijven belangrijk voor je gesprek en de meldcode, ook als de vragenwijzer ze niet vraagt.
 
 ## Na de laatste vraag
 
-Kies "Bekijk de uitkomst". Met "Antwoorden aanpassen" ga je terug. Met "Afdrukken of opslaan als pdf" maak je een verslag (zie "Privacy en veiligheid"). Met "Opnieuw beginnen" wis je alle antwoorden.
+Na de laatste vraag zie je meteen het advies. Met "Wijzig" bij een antwoord ga je terug naar die vraag. Met "Afdrukken of opslaan als pdf" maak je een verslag (zie "Privacy en veiligheid"). Met "Opnieuw beginnen" wis je alle antwoorden.
 
 Werkt de vragenwijzer niet, of werk je liever op papier? Op de pagina [Zo werkt de vragenwijzer](pagina:zo-werkt-het) staan alle vragen op een rij, met de gespreksvraag en de reden, om te printen.
 
@@ -113,6 +118,7 @@ De uitkomst is **een indicatie voor het gesprek en je vervolgstappen**. Het is g
 - een indicatie voor deel A en voor deel B;
 - welke antwoorden tot die indicatie leidden, met het criterium en de bron;
 - "Hierover weet je nog te weinig": de vragen die nog open staan, met hun gespreksvraag;
+- welke onderdelen niet nodig waren ("Niet nodig") en, als je eerder bent gestopt, hoeveel vragen nog geen antwoord hebben;
 - de vervolgstappen voor jouw werkveld en de contactgegevens.
 
 ## Deel A: (dreigende) huwelijksdwang
@@ -131,7 +137,7 @@ De uitkomst is **een indicatie voor het gesprek en je vervolgstappen**. Het is g
 | Mogelijk uitbuiting: vraag verder uit en overleg | Een aanwijzing bij werk en diensten die niet sterk is; of bij twee of meer onderdelen te veel onbekend, waaronder werk en diensten of voordeel; of sterke aanwijzingen voor huwelijksdwang én geld of iets anders betaald bij het huwelijk; of er is werk of zijn diensten, maar het is onbekend of de persoon kan weigeren, en er is een aanwijzing bij een ander onderdeel. | Vraag verder uit met de gespreksvragen bij "Hierover weet je nog te weinig" en overleg met een deskundige. |
 | Geen duidelijke aanwijzingen voor uitbuiting | In alle andere gevallen. | Dat betekent niet dat er niets aan de hand is. Het kan wel om huwelijksdwang of huiselijk geweld gaan. Volg de meldcode en vraag advies aan Veilig Thuis of het LKHA. |
 
-Een aanwijzing bij werk en diensten betekent: er is een vorm van werk of diensten, en de persoon moet het doen, ook als hij of zij dat niet wil. Veel huishoudelijk werk is op zich nog geen uitbuiting; een ongelijke taakverdeling valt er niet onder ([*Kamerstukken II, 36835, nr. 31*, 2026](bron:kst-36835-31)). Of iemand kan weigeren, zegt iets over dwang en over de beperkingen die het werk meebrengt ([Hoge Raad, 2009](bron:hr-2009)).
+Een aanwijzing bij werk en diensten betekent: er is werk of er zijn diensten, en de persoon moet het doen, ook als hij of zij dat niet wil. Veel huishoudelijk werk is op zich nog geen uitbuiting; een ongelijke taakverdeling valt er niet onder ([*Kamerstukken II, 36835, nr. 31*, 2026](bron:kst-36835-31)). Of iemand kan weigeren, zegt iets over dwang en over de beperkingen die het werk meebrengt ([Hoge Raad, 2009](bron:hr-2009)).
 
 **Jonger dan 18.** Bij mensenhandel van een minderjarige hoeft er geen dwangmiddel te zijn. Het oogmerk van uitbuiting is genoeg ([*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 1](bron:wvsr)). Daarom wegen controle, afhankelijkheid en weggaan bij minderjarigen niet mee voor "sterk": een aanwijzing bij werk en diensten plus voordeel of de ernst van het werk is genoeg.
 

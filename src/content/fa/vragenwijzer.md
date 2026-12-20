@@ -1,4 +1,4 @@
 ---
-vertaaldVan: 5a36a6d7b0
+vertaaldVan: df189f7d64
 titel: راهنمای پرسش‌ها
 ---

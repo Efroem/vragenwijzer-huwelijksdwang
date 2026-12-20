@@ -1,9 +1,9 @@
 ---
-vertaaldVan: 3cd93b843f
+vertaaldVan: abdb5fe6c6
 titel: How the question guide works
 kort: How it works
-intro: Which questions the question guide asks, how the result is reached and what the limits are. The decision rules are a draft and are still to be reviewed by a legal expert.
-beschrijving: The decision rules of the question guide in plain language, and all questions in one overview (also for printing).
+intro: Which questions the question guide asks, in which order, how the result is reached and what the limits are. The decision rules are a draft and are still to be reviewed by a legal expert.
+beschrijving: The route and the decision rules of the question guide in plain language, and all questions in one overview (also for printing).
 ---
 
 ::: blok blok--let
@@ -12,12 +12,18 @@ beschrijving: The decision rules of the question guide in plain language, and al
 
 ## How the question guide is built
 
+The question guide works like a flowchart. You get one question at a time. You click your answer and then the next question follows. Which question that is depends on your answers. The question guide skips questions that can no longer change the outcome. You can stop at any time and view the advice.
+
 1. **Beforehand:** is there danger now, which field of work do you work in, and how old is the person? If there is danger, you first see who you can call. Is the person younger than 18, or do you not know? Then you first see what is different for minors.
 2. **Part A: the marriage.** Are there indications of (threatened) forced marriage?
-3. **Part B: exploitation.** Five parts: work and services, control, dependence, benefit and leaving.
-4. **Result:** an indication for part A and part B, the answers that led to that indication, what you do not know yet, next steps for your field of work and contact details.
+3. **Part B: exploitation.** Five parts: work and services, benefit to someone else, control, dependence and leaving. For work and services, control, dependence and leaving there is one overarching question, with the signs listed with it. You choose yes if at least one sign applies.
+4. **Advice:** an indication for part A and part B, the answers that led to that indication, what you do not know yet, next steps for your field of work and contact details.
 
-For each question you can choose **Yes**, **No** and **I don't know (yet)**. "I don't know (yet)" never counts as no. A question without an answer also counts as unknown. These questions appear in the result under "You still know too little about this", with a conversation question.
+For each question you can choose **Yes**, **No** and **I don't know (yet)**. "I don't know (yet)" never counts as no. Did you stop before all the questions came up? Then the questions without an answer count as unknown. These questions appear in the advice under "You still know too little about this", with a conversation question. Do you know more later? Then change your answer; the question guide continues from that question.
+
+## The route through the questions
+
+[[stroomschema]]
 
 ## What the questions are based on
 
@@ -37,6 +43,8 @@ For each question you can choose **Yes**, **No** and **I don't know (yet)**. "I 
 
 ## Choices and limits
 
+- **A shorter route, the same outcome.** A question is only dropped if no answer to that question can change the outcome any more, not even if you later learn more about questions you answered with "I don't know (yet)". This has been checked for all combinations of answers in part B. With a shorter route, you do see fewer signs in the advice. A skipped section appears in the advice as "Not needed".
+- **One question per section, with the signs listed with it.** That way you do not have to answer each sign separately. The signs are shown with the question, and in the advice if you choose "I don't know (yet)".
 - **The act is not asked about separately.** The questions are about what you can see and hear as a professional: the marriage, the work, the means and the benefit. Whether there is also an act (such as recruiting, transferring or housing) is assessed by the police and the judiciary. [CONTROLEREN: deze keuze laten toetsen door de juridisch expert]
 - **Every kind of marriage counts.** The questions apply to an official marriage, a religious or informal marriage and a planned marriage. Bill 36 835 names exploitation within a marriage or registered partnership. Similar relationships are only named in the explanatory memorandum ([*Kamerstukken II, 36835, nr. 31*, 2026](bron:kst-36835-31)). The bill is still with the Senate.
 - **Also without a forced marriage.** Exploitation within a marriage can also be human trafficking if the marriage was entered into voluntarily. The minister said this in the Senate ([*Handelingen I 2026/27, nr. 01*, 2026](bron:handelingen-ek-2026-01)). The Hoge Raad had already confirmed human trafficking within a marriage earlier ([Hoge Raad, 2020](bron:hr-2020)). The result says so.
@@ -45,6 +53,6 @@ For each question you can choose **Yes**, **No** and **I don't know (yet)**. "I 
 
 ## All questions in one overview {#vragenlijst}
 
-Below are all the questions, with the conversation question and the reason why we ask the question. You can also print this list and use it on paper, for example if the question guide does not work.
+Below are all the questions, with the conversation question and the reason why we ask the question. You can also print this list and use it on paper, for example if the question guide does not work. Then follow the route above: each question with a condition says when to ask it.
 
 [[vragenlijst]]

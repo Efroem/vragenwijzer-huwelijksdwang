@@ -30,8 +30,8 @@ module.exports = {
   quickExitUrl: 'https://www.knmi.nl/nederland-nu/weer/verwachtingen',
 
   // Versie en datum (staan in de voettekst en op "Over dit project").
-  versie: '1.0.0',
-  datum: '2026-12-17',
+  versie: '1.1.0',
+  datum: '2026-12-21',
 
   // Adres van de live site (voor de link in documenten; de site zelf gebruikt relatieve links).
   basisUrl: 'https://efroem.github.io/vragenwijzer-huwelijksdwang/',

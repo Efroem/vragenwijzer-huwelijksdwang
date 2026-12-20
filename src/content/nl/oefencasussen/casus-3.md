@@ -46,13 +46,15 @@ Doorloop de [vragenwijzer](pagina:vragenwijzer) met deze situatie in gedachten. 
 
 ### De antwoorden
 
-- **Vooraf:** geen acuut gevaar; je eigen werkveld; 18 jaar of ouder.
-- **Deel A:** een officieel huwelijk. **Ja** bij A1 (onder druk gezet om te trouwen) en A2 (bang voor wat er gebeurt bij weigeren). Nee bij de andere vragen.
-- **Werk en diensten:** **ja** bij W1 (huishouden en zorg voor de schoonouders). Nee bij W2, W3 en W4. **Weet ik (nog) niet** bij W5 (uren en duur) en W6 (kan ze weigeren?).
-- **Controle:** **ja** bij C1 (paspoort) en C2 (bankrekening). Nee bij C3, C4 en C5.
-- **Afhankelijkheid:** **weet ik (nog) niet** bij D1, D2, D3 en D4.
-- **Voordeel:** nee bij V2 (geen geld betaald). **Weet ik (nog) niet** bij V1 en V3.
-- **Weggaan:** **weet ik (nog) niet** bij G1 en G2.
+De vragenwijzer stelt je bij deze casus 17 vragen. Omdat je veel nog niet weet, vallen er weinig vragen weg.
+
+- **Vooraf:** geen acuut gevaar (P1); je eigen werkveld (P2); 18 jaar of ouder (P3).
+- **Deel A:** een officieel huwelijk (A0). **Ja** bij A1 (onder druk gezet om te trouwen). Nee bij A3. **Ja** bij A2 (bang voor wat er gebeurt bij weigeren). Nu is deel A sterk. Daarna krijg je alleen nog A5: nee.
+- **Werk en diensten:** **ja** bij W0 (huishouden en zorg voor de schoonouders). **Weet ik (nog) niet** bij W6 (kan ze weigeren?) en W5 (uren en duur).
+- **Voordeel:** nee bij V2 (geen geld betaald). **Weet ik (nog) niet** bij V3 en V1.
+- **Controle:** **ja** bij C0 (paspoort en bankrekening).
+- **Afhankelijkheid:** **weet ik (nog) niet** bij D0.
+- **Weggaan:** **weet ik (nog) niet** bij G0.
 
 ### Waarom deze uitkomst?
 

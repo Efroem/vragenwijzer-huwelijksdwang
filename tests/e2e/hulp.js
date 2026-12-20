@@ -44,25 +44,26 @@ async function axeFouten(page) {
   return r.violations.map((v) => `${v.id} (${v.impact}): ${v.nodes.slice(0, 5).map((n) => n.target.join(' ')).join(' | ')}`);
 }
 
-/** Vult de vragenwijzer in met de gegeven antwoorden; geeft de bezochte stappen terug. */
+/**
+ * Doorloopt de vragenwijzer (één vraag per scherm) met de gegeven antwoorden.
+ * Geeft de bezochte schermen terug: vraagcodes en "nood", "kortpad", "uitkomst".
+ */
 async function vulIn(page, antwoorden) {
   const scherm = page.locator('.vw-scherm');
   const bezocht = [];
-  await scherm.locator('[data-actie="volgende"]').click();
-  for (let i = 0; i < 25; i++) {
+  await scherm.locator('[data-actie="begin"]').click();
+  for (let i = 0; i < 40; i++) {
     const stap = await scherm.getAttribute('data-stap');
+    if (stap === 'vraag') {
+      const id = await scherm.getAttribute('data-vw-vraag');
+      bezocht.push(id);
+      if (antwoorden[id] === undefined) throw new Error(`Geen antwoord voor ${id} (${bezocht.join(' > ')})`);
+      await scherm.locator(`[data-antwoord="${antwoorden[id]}"]`).click();
+      continue;
+    }
     bezocht.push(stap);
     if (stap === 'uitkomst') return bezocht;
-    const blokken = scherm.locator('[data-vw-vraag]');
-    const n = await blokken.count();
-    for (let k = 0; k < n; k++) {
-      const blok = blokken.nth(k);
-      if (await blok.isHidden()) continue;
-      const id = await blok.getAttribute('data-vw-vraag');
-      if (antwoorden[id] === undefined) continue;
-      await blok.locator(`input[value="${antwoorden[id]}"]`).check();
-    }
-    await scherm.locator('.vw-nav [data-actie="volgende"]').click();
+    await scherm.locator('[data-actie="verder"]').click();
   }
   throw new Error('Uitkomst niet bereikt: ' + bezocht.join(' > '));
 }

@@ -1,5 +1,5 @@
 ---
-vertaaldVan: 73f72cf4ce
+vertaaldVan: 5847966b76
 titel: "Case 4: a pupil is afraid of the summer trip"
 samenvatting: A pupil of 16 tells her mentor that she is afraid of a long trip to relatives abroad. At home people say she is going to get married there.
 volgorde: 4
@@ -37,13 +37,13 @@ Go through the [question guide](pagina:vragenwijzer). For field of work, choose 
 
 ### The answers
 
-- **Beforehand:** **I don't know (yet)** to immediate danger; field of work education and youth care; younger than 18.
-- **Part A:** not yet married. **Yes** to A1 (pressured to marry), A2 (afraid of what happens if she refuses), A5 (trip abroad with a chance of a marriage) and A6 (younger than 18). No to A3 and A4.
-- **Work and services:** no to W1 to W4.
-- **Control:** **yes** to C3 (phone). No to the other questions.
-- **Dependence:** **I don't know (yet)** to D2 (income of her own). No to the other questions.
-- **Benefit:** no to V1, V2 and V3.
-- **Leaving:** **yes** to G1 (afraid of what happens if she seeks help). No to G2.
+The question guide asks you 11 questions for this case. Questions that can no longer change the outcome are dropped.
+
+- **Up front:** **I don't know (yet)** to acute danger (P1): you first see whom you can call. Field of work education and youth care (P2). Younger than 18 (P3): you first see what is different for minors.
+- **Part A:** not married yet (A0). **Yes** to A1 (pressured to marry). No to A3. **Yes** to A2 (afraid of what happens if she refuses). Now part A is strong. After that you only get A5: **yes** (trip abroad with a chance of a marriage).
+- **Work and services:** no to W0.
+- **Benefit:** no to V2 and V3.
+- **Control, dependence and leaving:** not needed. Without work or services and without anything unknown about benefit, they cannot change the outcome of part B. The checking of her phone and her fear of seeking help are still important signs for your conversation and your consultation.
 
 ### Why this result?
 
@@ -54,7 +54,7 @@ Go through the [question guide](pagina:vragenwijzer). For field of work, choose 
 
 ### Did you get a different result?
 
-Did you choose "I don't know (yet)" to V2 or V3? Then part B becomes "possible exploitation". In that case something is still unknown for two parts, and one of those two is benefit. That is also a good result: keep asking. What you need to do stays the same.
+Did you choose "I don't know (yet)" to V2 or V3? Then part B becomes "possible exploitation". Then you also get the questions about control, dependence and leaving. In that case something is still unknown for two parts (benefit and dependence), and one of those two is benefit. That is also a good result: keep asking. What you need to do stays the same.
 
 ### What do you do?
 

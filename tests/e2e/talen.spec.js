@@ -40,8 +40,8 @@ for (const taal of volledig.filter((t) => t !== 'nl')) {
       const w = bewaak(page, String(baseURL));
       await page.goto(`${taal}/professional/vragenwijzer/index.html`);
       // De vragen staan in de taal van de pagina, niet in het Nederlands
-      await page.locator('.vw-scherm [data-actie="volgende"]').click();
-      const eersteVraag = await page.locator('.vw-scherm [data-vw-vraag="P1"] legend').first().innerText();
+      await page.locator('.vw-scherm [data-actie="begin"]').click();
+      const eersteVraag = await page.locator('.vw-scherm[data-vw-vraag="P1"] .vw-vraagtitel').innerText();
       expect(eersteVraag).not.toContain('Is er nu acuut gevaar?');
       await page.goto(`${taal}/professional/vragenwijzer/index.html`);
       await vulIn(page, c.antwoorden);

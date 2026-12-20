@@ -1,5 +1,5 @@
 ---
-vertaaldVan: 3849c04285
+vertaaldVan: ae693eae87
 titel: "Case 2: working every day for the in-laws"
 samenvatting: A woman of 27 came to the Netherlands after a marriage she did not choose herself. She works every day at home and in her in-laws' shop, without pay.
 volgorde: 2
@@ -34,21 +34,23 @@ Go through the [question guide](pagina:vragenwijzer) with this situation in mind
 
 ### The answers
 
-- **Beforehand:** no immediate danger; your own field of work; 18 years or older.
-- **Part A:** an official marriage. **Yes** to A1 (pressured to marry) and A4 (not allowed to divorce). No to the other questions.
-- **Work and services:** **yes** to W1 (housework for the family), W2 (work in the shop without pay), W5 (many hours, every day, for two years) and W6 (has to do it, even if she does not want to). No to W3 and W4.
-- **Control:** **yes** to C4 (not allowed to go out alone). No to the other questions.
-- **Dependence:** **yes** to D1 (residence right depends on her husband), D2 (no income of her own) and D4 (no network of her own). No to D3.
-- **Benefit:** **yes** to V1 (the in-laws benefit from her work). No to V2 and V3.
-- **Leaving:** **yes** to G1 (afraid of the consequences of leaving). No to G2.
+The question guide asks you 14 questions for this case. Questions that can no longer change the outcome are dropped.
+
+- **Up front:** no acute danger (P1); your own field of work (P2); 18 years or older (P3).
+- **Part A:** an official marriage (A0). **Yes** to A1 (pressured to marry). No to A3 and A2. **Yes** to A4 (not allowed to divorce). Now part A is strong. After that you only get A5: no.
+- **Work and services:** **yes** to W0 (housework for the family and work in the shop without pay), W6 (has to do it, even if she does not want to) and W5 (many hours, every day, for two years).
+- **Benefit:** not needed. There is work she cannot refuse and it involves many hours: then benefit does not change the outcome. The in-laws do benefit from her work.
+- **Control:** **yes** to C0 (not allowed to go out alone).
+- **Dependence:** **yes** to D0 (residence right depends on her husband, no income of her own, no network of her own).
+- **Leaving:** not needed. With indications for control and dependence, the outcome is already settled. She is afraid of the consequences of leaving, though.
 
 ### Why this result?
 
 - **Part A is strong:** she could not choose freely to marry, and she is not allowed to divorce. The latter is called marital captivity: someone wants to end the marriage, but is in practice or legally prevented from doing so ([Van Breevoort et al., 2026](bron:van-breevoort-2026)).
 - **Part B is strong**, because all three conditions of the question guide apply:
   - **work and services:** she has to do a lot of work and cannot refuse. It is not only about how much work someone does, but also whether someone can refuse. An unequal division of tasks alone is not exploitation ([*Kamerstukken II, 36835, nr. 31*, 2026](bron:kst-36835-31));
-  - **at least two of control, dependence and leaving:** she is not allowed to go out alone, her residence right depends on her husband and she is afraid of the consequences of leaving;
-  - **benefit or seriousness:** the in-laws benefit from her work, and it involves long days, for two years now.
+  - **at least two of control, dependence and leaving:** she is not allowed to go out alone and her residence right depends on her husband. She is also afraid of the consequences of leaving;
+  - **benefit or seriousness:** it involves long days, for two years now. The in-laws also benefit from her work.
 - This fits the criteria of the Supreme Court of the Netherlands: the nature and duration of the work, the restrictions on the person and the financial benefit to another person ([Hoge Raad, 2009](bron:hr-2009)). It also fits the second situation named by the government: after the marriage someone is forced to do a great deal of housework, combined with imposed restrictions on their freedom ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)).
 - The question guide does not decide whether this is legally human trafficking. The result means: consult an expert straight away.
 

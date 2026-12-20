@@ -36,13 +36,13 @@ Doorloop de [vragenwijzer](pagina:vragenwijzer). Kies bij het werkveld "Onderwij
 
 ### De antwoorden
 
-- **Vooraf:** **weet ik (nog) niet** bij acuut gevaar; werkveld onderwijs en jeugdhulp; jonger dan 18.
-- **Deel A:** nog niet getrouwd. **Ja** bij A1 (onder druk gezet om te trouwen), A2 (bang voor wat er gebeurt bij weigeren), A5 (reis naar het buitenland met kans op een huwelijk) en A6 (jonger dan 18). Nee bij A3 en A4.
-- **Werk en diensten:** nee bij W1 tot en met W4.
-- **Controle:** **ja** bij C3 (telefoon). Nee bij de andere vragen.
-- **Afhankelijkheid:** **weet ik (nog) niet** bij D2 (eigen inkomen). Nee bij de andere vragen.
-- **Voordeel:** nee bij V1, V2 en V3.
-- **Weggaan:** **ja** bij G1 (bang voor wat er gebeurt als ze hulp zoekt). Nee bij G2.
+De vragenwijzer stelt je bij deze casus 11 vragen. Vragen die de uitkomst niet meer kunnen veranderen, vallen weg.
+
+- **Vooraf:** **weet ik (nog) niet** bij acuut gevaar (P1): je ziet eerst wie je kunt bellen. Werkveld onderwijs en jeugdhulp (P2). Jonger dan 18 (P3): je ziet eerst wat er anders is bij minderjarigen.
+- **Deel A:** nog niet getrouwd (A0). **Ja** bij A1 (onder druk gezet om te trouwen). Nee bij A3. **Ja** bij A2 (bang voor wat er gebeurt bij weigeren). Nu is deel A sterk. Daarna krijg je alleen nog A5: **ja** (reis naar het buitenland met kans op een huwelijk).
+- **Werk en diensten:** nee bij W0.
+- **Voordeel:** nee bij V2 en V3.
+- **Controle, afhankelijkheid en weggaan:** niet nodig. Zonder werk of diensten en zonder onbekend voordeel kunnen ze de uitkomst van deel B niet veranderen. De controle van haar telefoon en haar angst om hulp te zoeken zijn wel belangrijke signalen voor je gesprek en je overleg.
 
 ### Waarom deze uitkomst?
 
@@ -53,7 +53,7 @@ Doorloop de [vragenwijzer](pagina:vragenwijzer). Kies bij het werkveld "Onderwij
 
 ### Kreeg je een andere uitkomst?
 
-Koos je bij V2 of V3 "weet ik (nog) niet"? Dan wordt deel B "mogelijk uitbuiting". Er is dan bij twee onderdelen nog iets onbekend, en een van die twee is voordeel. Dat is ook een goede uitkomst: vraag dan door. Wat je moet doen, blijft hetzelfde.
+Koos je bij V2 of V3 "weet ik (nog) niet"? Dan wordt deel B "mogelijk uitbuiting". Dan krijg je ook de vragen over controle, afhankelijkheid en weggaan. Er is dan bij twee onderdelen nog iets onbekend (voordeel en afhankelijkheid), en een van die twee is voordeel. Dat is ook een goede uitkomst: vraag dan door. Wat je moet doen, blijft hetzelfde.
 
 ### Wat doe je?
 

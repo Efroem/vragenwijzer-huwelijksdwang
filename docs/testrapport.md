@@ -1,15 +1,15 @@
 # Testrapport
 
-Stand: 17 december 2026 (versie 1.0.0: Nederlands, Engels en Arabisch volledig; Turks en Dari/Farsi de kernpagina's).
+Stand: 21 december 2026 (versie 1.1.0, vragenwijzer 0.2 als stroomschema: Nederlands, Engels en Arabisch volledig; Turks en Dari/Farsi de kernpagina's).
 
 ## Automatische tests
 
 | Test | Hoe | Resultaat |
 |---|---|---|
-| Beslisregels, data en vertalingen | `npm test` (node:test) | 40 van 40 geslaagd |
-| E2e Chromium, desktop | `npm run test:e2e` (Playwright 1.66 + axe-core 4.14) | 195 van 195 geslaagd |
-| E2e Firefox, desktop | idem | 192 geslaagd, 3 overgeslagen |
-| E2e Chromium, mobiel (Pixel 7) | idem | 192 geslaagd, 3 overgeslagen |
+| Beslisregels, route, data en vertalingen | `npm test` (node:test) | 56 van 56 geslaagd |
+| E2e Chromium, desktop | `npm run test:e2e` (Playwright 1.66 + axe-core 4.14) | 197 van 197 geslaagd |
+| E2e Firefox, desktop | idem | 194 geslaagd, 3 overgeslagen |
+| E2e Chromium, mobiel (Pixel 7) | idem | 194 geslaagd, 3 overgeslagen |
 
 Overgeslagen tests draaien bewust maar in één browser (Chromium): de linkcontrole en de twee tests op 320 px.
 
@@ -31,11 +31,13 @@ Overgeslagen tests draaien bewust maar in één browser (Chromium): de linkcontr
   - links eindigen op `index.html`;
   - externe links hebben `rel="noopener noreferrer"`.
 - **Vragenwijzer:**
-  - de vijf casussen geven de verwachte uitkomst (zie `beslisregels.md`), ook op 320 px zonder horizontaal schuiven;
+  - de vijf casussen geven de verwachte uitkomst (zie `beslisregels.md`) met het verwachte aantal vragen, ook op 320 px zonder horizontaal schuiven;
   - het korte pad verschijnt alleen bij minderjarigen;
-  - het noodblok verschijnt bij gevaar;
-  - W5 en W6 zijn voorwaardelijk;
-  - niets ingevuld geeft "mogelijk", niet "geen";
+  - het noodscherm verschijnt bij gevaar;
+  - het stappenoverzicht toont welke onderdelen niet nodig zijn; Wijzig gaat terug naar een vraag en de route past zich aan;
+  - "Stop en bekijk het advies" toont het advies met het aantal open vragen, en "Verder met de vragen" gaat door waar je was;
+  - meteen stoppen geeft "mogelijk", niet "geen";
+  - de vragenwijzer werkt met alleen het toetsenbord;
   - "Opnieuw beginnen" wist alles;
   - de printweergave klopt;
   - axe vindt geen fouten op de vraag- en uitkomstschermen.
@@ -52,6 +54,8 @@ Overgeslagen tests draaien bewust maar in één browser (Chromium): de linkcontr
   - Turks en Dari/Farsi: een kennisbankonderwerp toont laag 1 en 2 en linkt voor de volledige uitleg naar het Nederlands, Engels en Arabisch; een pagina die nog niet vertaald is, toont een melding met links naar die talen;
   - zoeken in de kennisbank werkt ook in het Arabisch.
 - **Overdracht:** de losse vragenwijzer in `overdracht/vragenwijzer/` heeft alleen stijlen binnen `.vw`. Via file:// geven testcasus 2 en 3 de verwachte uitkomst, zonder externe verzoeken, fouten of axe-fouten.
+
+**De route** (`tests/unit/route.test.js`): voor alle combinaties van antwoorden in deel B (ja, nee of weet ik niet bij negen vragen), bij vier situaties in deel A en drie leeftijden, geeft de kortere route dezelfde uitkomst voor deel A en deel B en dezelfde meldingen als wanneer elke vraag gesteld zou worden. Ook met alleen de antwoorden op de route.
 
 **De vertaalcontrole** (bij elke build en in `npm test`):
 - bronverwijzingen (met hun tekst), links, componenten, ankers, markeringen en getallen zijn in elke vertaling gelijk aan het Nederlands;
@@ -88,6 +92,7 @@ Afwijkingen in betekenis, ontkenningen, getallen, telefoonnummers of tijden zijn
 - **Op 320 px, alle pagina's met uitklapblokken open:** geen tekst steekt buiten zijn kaart of blok.
 - **15 december, screenshots op 375 en 1280 px:** de kennisbank (met en zonder zoekterm), de oefencasussen, casus 3 met de uitwerking open en de homepage met "Meer weten?".
 - **17 december, de offline zip:** uitgepakt met Windows (Alles uitpakken) en via file:// geopend in Chromium, Chrome en Firefox: de homepage, de vragenwijzer (gestart), de Arabische homepage, een Dari/Farsi-pagina en de Engelse kennisbank. Geen fouten, geen externe verzoeken, de lettertypen laden.
+- **21 december, de offline zip van versie 1.1:** uitgepakt en via file:// testcasus 2 doorlopen in Chromium, Chrome en Firefox: 14 vragen, de verwachte uitkomst, geen fouten en geen externe verzoeken.
 - **17 december, de Word-documenten** (als pdf): titelpagina, inhoudsopgave, koppen, lijsten, tabellen, voettekst en de literatuurlijst (APA, hangende inspringing, dubbele regelafstand).
 - **17 december, screenshots op 375 en 1280 px:** in het Arabisch de homepage, zelf hulp, de kennisbank en de uitkomst van testcasus 2; in het Dari/Farsi de homepage, zelf hulp en een kennisbankonderwerp (375 px) en de professionalpagina (1280 px); in het Turks de homepage (1280 px). De opmaak spiegelt van rechts naar links, de lettertypen laden, de pijlen wijzen de goede kant op en de knop "Website sluiten" staat in de hoek.
 

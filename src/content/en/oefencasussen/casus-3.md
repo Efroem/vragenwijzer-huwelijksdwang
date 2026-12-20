@@ -1,5 +1,5 @@
 ---
-vertaaldVan: a1759201b6
+vertaaldVan: 01028100c7
 titel: "Case 3: the housework and caring for the in-laws"
 samenvatting: A woman of 31 married under pressure. She does all the housework and looks after her parents-in-law. Her husband has her passport and bank card. You do not know much yet.
 volgorde: 3
@@ -47,13 +47,15 @@ Go through the [question guide](pagina:vragenwijzer) with this situation in mind
 
 ### The answers
 
-- **Beforehand:** no immediate danger; your own field of work; 18 years or older.
-- **Part A:** an official marriage. **Yes** to A1 (pressured to marry) and A2 (afraid of what happens if she refuses). No to the other questions.
-- **Work and services:** **yes** to W1 (housework and care for the in-laws). No to W2, W3 and W4. **I don't know (yet)** to W5 (hours and duration) and W6 (can she refuse?).
-- **Control:** **yes** to C1 (passport) and C2 (bank account). No to C3, C4 and C5.
-- **Dependence:** **I don't know (yet)** to D1, D2, D3 and D4.
-- **Benefit:** no to V2 (no money paid). **I don't know (yet)** to V1 and V3.
-- **Leaving:** **I don't know (yet)** to G1 and G2.
+The question guide asks you 17 questions for this case. Because you do not know much yet, few questions are dropped.
+
+- **Up front:** no acute danger (P1); your own field of work (P2); 18 years or older (P3).
+- **Part A:** an official marriage (A0). **Yes** to A1 (pressured to marry). No to A3. **Yes** to A2 (afraid of what happens if she refuses). Now part A is strong. After that you only get A5: no.
+- **Work and services:** **yes** to W0 (housework and care for her parents-in-law). **I don't know (yet)** to W6 (can she refuse?) and W5 (hours and duration).
+- **Benefit:** no to V2 (no money paid). **I don't know (yet)** to V3 and V1.
+- **Control:** **yes** to C0 (passport and bank account).
+- **Dependence:** **I don't know (yet)** to D0.
+- **Leaving:** **I don't know (yet)** to G0.
 
 ### Why this result?
 

@@ -33,21 +33,23 @@ Doorloop de [vragenwijzer](pagina:vragenwijzer) met deze situatie in gedachten. 
 
 ### De antwoorden
 
-- **Vooraf:** geen acuut gevaar; je eigen werkveld; 18 jaar of ouder.
-- **Deel A:** een officieel huwelijk. **Ja** bij A1 (onder druk gezet om te trouwen) en A4 (mag niet scheiden). Nee bij de andere vragen.
-- **Werk en diensten:** **ja** bij W1 (huishouden voor de familie), W2 (werk in de winkel zonder loon), W5 (veel uren, elke dag, al twee jaar) en W6 (moet het doen, ook als ze niet wil). Nee bij W3 en W4.
-- **Controle:** **ja** bij C4 (mag niet alleen naar buiten). Nee bij de andere vragen.
-- **Afhankelijkheid:** **ja** bij D1 (verblijfsrecht hangt af van haar man), D2 (geen eigen inkomen) en D4 (geen eigen netwerk). Nee bij D3.
-- **Voordeel:** **ja** bij V1 (de schoonfamilie heeft voordeel van haar werk). Nee bij V2 en V3.
-- **Weggaan:** **ja** bij G1 (bang voor de gevolgen van weggaan). Nee bij G2.
+De vragenwijzer stelt je bij deze casus 14 vragen. Vragen die de uitkomst niet meer kunnen veranderen, vallen weg.
+
+- **Vooraf:** geen acuut gevaar (P1); je eigen werkveld (P2); 18 jaar of ouder (P3).
+- **Deel A:** een officieel huwelijk (A0). **Ja** bij A1 (onder druk gezet om te trouwen). Nee bij A3 en A2. **Ja** bij A4 (mag niet scheiden). Nu is deel A sterk. Daarna krijg je alleen nog A5: nee.
+- **Werk en diensten:** **ja** bij W0 (huishouden voor de familie en werk in de winkel zonder loon), W6 (moet het doen, ook als ze niet wil) en W5 (veel uren, elke dag, al twee jaar).
+- **Voordeel:** niet nodig. Er is werk dat ze niet kan weigeren en het gaat om veel uren: dan verandert voordeel de uitkomst niet. De schoonfamilie heeft wel voordeel van haar werk.
+- **Controle:** **ja** bij C0 (mag niet alleen naar buiten).
+- **Afhankelijkheid:** **ja** bij D0 (verblijfsrecht hangt af van haar man, geen eigen inkomen, geen eigen netwerk).
+- **Weggaan:** niet nodig. Met aanwijzingen bij controle en afhankelijkheid staat de uitkomst al vast. Ze is wel bang voor de gevolgen van weggaan.
 
 ### Waarom deze uitkomst?
 
 - **Deel A is sterk:** ze kon niet vrij kiezen voor het huwelijk, en ze mag niet scheiden. Dat laatste heet huwelijkse gevangenschap: iemand wil het huwelijk beëindigen, maar wordt daarin feitelijk of juridisch tegengehouden ([Van Breevoort et al., 2026](bron:van-breevoort-2026)).
 - **Deel B is sterk**, omdat alle drie de voorwaarden van de vragenwijzer gelden:
   - **werk en diensten:** ze moet veel werk doen en kan het niet weigeren. Het gaat niet alleen om hoeveel werk iemand doet, maar ook of iemand kan weigeren. Een ongelijke taakverdeling alleen is geen uitbuiting ([*Kamerstukken II, 36835, nr. 31*, 2026](bron:kst-36835-31));
-  - **minstens twee van controle, afhankelijkheid en weggaan:** ze mag niet alleen naar buiten, haar verblijfsrecht hangt af van haar man en ze is bang voor de gevolgen van weggaan;
-  - **voordeel of ernst:** de schoonfamilie heeft voordeel van haar werk, en het gaat om lange dagen, al twee jaar.
+  - **minstens twee van controle, afhankelijkheid en weggaan:** ze mag niet alleen naar buiten en haar verblijfsrecht hangt af van haar man. Ze is ook bang voor de gevolgen van weggaan;
+  - **voordeel of ernst:** het gaat om lange dagen, al twee jaar. De schoonfamilie heeft ook voordeel van haar werk.
 - Dit past bij de criteria van de Hoge Raad: de aard en duur van het werk, de beperkingen voor de persoon en het economisch voordeel voor een ander ([Hoge Raad, 2009](bron:hr-2009)). Het past ook bij de tweede situatie die de regering noemt: na het huwelijk wordt iemand gedwongen tot een veelheid aan huishoudelijk werk, in combinatie met opgelegde vrijheidsbeperkingen ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)).
 - Of het juridisch mensenhandel is, beslist de vragenwijzer niet. De uitkomst betekent: overleg direct met een deskundige.
 

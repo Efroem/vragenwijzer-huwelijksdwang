@@ -74,10 +74,10 @@ test('Werkt offline via file:// (homepage → vragenwijzer)', async ({ page }) =
   await expect(page.locator('h1')).toBeVisible();
   await page.locator('.kaarten a', { hasText: 'Vragenwijzer' }).first().click();
   await expect(page).toHaveURL(/professional\/vragenwijzer\/index\.html$/);
-  await page.locator('.vw-scherm [data-actie="volgende"]').click();
-  await expect(page.locator('.vw-scherm')).toHaveAttribute('data-stap', 'vooraf');
-  await page.locator('input[name="vw-P1"][value="ja"]').check();
-  await expect(page.locator('[data-vw-nood] .vw-nood')).toBeVisible();
+  await page.locator('.vw-scherm [data-actie="begin"]').click();
+  await expect(page.locator('.vw-scherm')).toHaveAttribute('data-vw-vraag', 'P1');
+  await page.locator('.vw-scherm [data-antwoord="ja"]').click();
+  await expect(page.locator('.vw-scherm')).toHaveAttribute('data-stap', 'nood');
   expect(w.extern).toEqual([]);
   expect(w.fouten).toEqual([]);
 });

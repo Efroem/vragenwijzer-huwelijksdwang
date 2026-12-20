@@ -63,9 +63,9 @@ npm run check       # alles: build, overdracht, unit-tests en browsertests
 - **Vaste teksten** (menu, knoppen, voettekst): `src/i18n/ui.js`.
 - **Organisaties:** `src/data/organisaties.js`. Neem gegevens alleen over van de eigen website van de organisatie. Zet de datum van controle in `config/site.config.js` (`controleDatums`).
 - **Bronnen:** `src/data/bronnen.js`, in APA 7 volgens de HR-verwijswijzer. De build meldt bronnen die niet bestaan of niet gebruikt worden.
-- **Vragenwijzer:** `src/data/vragenwijzer.js` bevat alle vragen, teksten en drempels. Na een wijziging van de regels:
-  1. `npm test` draaien;
-  2. `docs/beslisregels.md` bijwerken;
+- **Vragenwijzer:** `src/data/vragenwijzer.js` bevat alle vragen, teksten en drempels, en de volgorde van de vragen (`stappen`). De vragenwijzer is een stroomschema: welke vraag volgt, rekent `route()` in `src/assets/js/beslisregels.js` uit (zie `docs/beslisregels.md`, "De route"). Met `alleenAls` zet je een voorwaarde op een vraag; die moet naar een eerdere vraag verwijzen. Signalen bij een overkoepelende vraag staan in `signalen` en worden niet los gesteld. Na een wijziging van de vragen of de regels:
+  1. `npm test` draaien. `tests/unit/route.test.js` controleert voor alle combinaties van antwoorden in deel B dat de kortere route dezelfde uitkomst geeft als alle vragen. Beide lezen de vragen van deel B uit de stappen met `onderdeel`. Elke extra vraag in deel B maakt de test drie keer zo lang;
+  2. `docs/beslisregels.md` bijwerken, en de antwoorden in de oefencasussen (de volgorde en het aantal vragen);
   3. de juridisch expert laten meekijken.
 
 ## Vertalingen

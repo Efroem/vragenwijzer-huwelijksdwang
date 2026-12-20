@@ -4,6 +4,8 @@ const casussen = require('../casussen');
 const { bewaak, axeFouten, vulIn, overloop } = require('./hulp');
 
 const PAD = 'nl/professional/vragenwijzer/index.html';
+const scherm = (page) => page.locator('.vw-scherm');
+const antwoord = (page, a) => scherm(page).locator(`[data-antwoord="${a}"]`).click();
 
 for (const c of casussen) {
   test(`Casus ${c.id}${c.test ? ' (testcasus)' : ''}: deel A ${c.verwacht.deelA}, deel B ${c.verwacht.deelB}`, async ({ page, baseURL }) => {
@@ -15,7 +17,10 @@ for (const c of casussen) {
     await expect(res.nth(1)).toHaveClass(new RegExp(`vw-resultaat--${c.verwacht.deelB}(\\s|$)`));
     if (c.verwacht.minderjarig) expect(bezocht).toContain('kortpad');
     else expect(bezocht).not.toContain('kortpad');
+    expect(bezocht.includes('nood')).toBe(!!c.verwacht.gevaar);
     await expect(page.locator('.vw-scherm .vw-nood')).toHaveCount(c.verwacht.gevaar ? 1 : 0);
+    // Alle vragen beantwoord: geen melding dat je gestopt bent
+    await expect(page.locator('.vw-gestopt')).toHaveCount(0);
     expect(await axeFouten(page)).toEqual([]);
     expect(await overloop(page)).toBeLessThanOrEqual(0);
     expect(w.extern).toEqual([]);
@@ -25,38 +30,76 @@ for (const c of casussen) {
   });
 }
 
-test('Vooraf: noodblok bij gevaar, kort pad bij een minderjarige, axe zonder fouten', async ({ page }) => {
+test('Vooraf: noodscherm bij gevaar, kort pad bij een minderjarige, axe zonder fouten', async ({ page }) => {
   await page.goto(PAD);
   expect(await axeFouten(page)).toEqual([]);
-  await page.locator('.vw-scherm [data-actie="volgende"]').click();
-  await expect(page.locator('[data-vw-nood] .vw-nood')).toHaveCount(0);
-  await page.locator('input[name="vw-P1"][value="onbekend"]').check();
-  await expect(page.locator('[data-vw-nood] .vw-nood')).toBeVisible();
-  await page.locator('input[name="vw-P1"][value="nee"]').check();
-  await expect(page.locator('[data-vw-nood] .vw-nood')).toHaveCount(0);
-  await page.locator('input[name="vw-P3"][value="minderjarig"]').check();
+  await scherm(page).locator('[data-actie="begin"]').click();
+  await expect(scherm(page)).toHaveAttribute('data-vw-vraag', 'P1');
+  await expect(page.locator('.vw-vraagtitel')).toBeFocused();
   expect(await axeFouten(page)).toEqual([]);
-  await page.locator('.vw-nav [data-actie="volgende"]').click();
-  await expect(page.locator('.vw-scherm')).toHaveAttribute('data-stap', 'kortpad');
+  await antwoord(page, 'onbekend');
+  await expect(scherm(page)).toHaveAttribute('data-stap', 'nood');
   expect(await axeFouten(page)).toEqual([]);
+  // Terug en nee kiezen: geen noodscherm
+  await scherm(page).locator('[data-actie="vorige"]').click();
+  await expect(scherm(page).locator('[data-antwoord="onbekend"]')).toHaveAttribute('aria-pressed', 'true');
+  await antwoord(page, 'nee');
+  await expect(scherm(page)).toHaveAttribute('data-vw-vraag', 'P2');
+  await antwoord(page, 'zorg');
+  await antwoord(page, 'minderjarig');
+  await expect(scherm(page)).toHaveAttribute('data-stap', 'kortpad');
+  expect(await axeFouten(page)).toEqual([]);
+  await scherm(page).locator('[data-actie="verder"]').click();
+  await expect(scherm(page)).toHaveAttribute('data-vw-vraag', 'A0');
 });
 
-test('W5 en W6 verschijnen pas bij ja of "weet ik niet" bij W1–W4', async ({ page }) => {
+test('Stroomschema: W6 en W5 alleen na ja bij W0; zonder werk vallen B3–B5 weg', async ({ page }) => {
   await page.goto(PAD);
-  await page.locator('.vw-scherm [data-actie="volgende"]').click();
-  await page.locator('.vw-stappen-nav [data-naar="werk"]').click();
-  await expect(page.locator('[data-vw-vraag="W6"]')).toBeHidden();
-  await page.locator('input[name="vw-W2"][value="onbekend"]').check();
-  await expect(page.locator('[data-vw-vraag="W6"]')).toBeVisible();
-  await page.locator('input[name="vw-W2"][value="nee"]').check();
-  await expect(page.locator('[data-vw-vraag="W6"]')).toBeHidden();
+  await vulIn(page, { ...casussen[0].antwoorden });
+  // Casus 1: geen werk en geen voordeel, dus controle, afhankelijkheid en weggaan zijn niet nodig
+  await expect(page.locator('.vw-status--overgeslagen')).toHaveCount(3);
+  await expect(page.locator('.vw-stappen .vw-stap--overgeslagen')).toHaveCount(3);
+  // Wijzig W0 naar ja: dan volgt W6
+  await page.locator('[data-wijzig="W0"]').click();
+  await expect(scherm(page)).toHaveAttribute('data-vw-vraag', 'W0');
+  await antwoord(page, 'ja');
+  await expect(scherm(page)).toHaveAttribute('data-vw-vraag', 'W6');
+  await expect(page.locator('.vw-pad summary')).toContainText('(9)');
+});
+
+test('Stoppen: het advies met de open vragen, en verder waar je was', async ({ page }) => {
+  await page.goto(PAD);
+  await scherm(page).locator('[data-actie="begin"]').click();
+  await antwoord(page, 'nee');
+  await antwoord(page, 'zorg');
+  await antwoord(page, 'volwassen');
+  await scherm(page).locator('[data-actie="advies"]').click();
+  await expect(scherm(page)).toHaveAttribute('data-stap', 'uitkomst');
+  await expect(page.locator('.vw-gestopt')).toBeVisible();
+  await expect(page.locator('.vw-scherm .vw-resultaat').nth(1)).toHaveClass(/vw-resultaat--mogelijk/);
+  expect(await axeFouten(page)).toEqual([]);
+  await page.locator('[data-actie="verder-vragen"]').click();
+  await expect(scherm(page)).toHaveAttribute('data-vw-vraag', 'A0');
 });
 
 test('Niets ingevuld: alles is onbekend, geen "nee"', async ({ page }) => {
   await page.goto(PAD);
-  await vulIn(page, {});
+  await scherm(page).locator('[data-actie="begin"]').click();
+  await scherm(page).locator('[data-actie="advies"]').click();
   await expect(page.locator('.vw-scherm .vw-resultaat').nth(1)).toHaveClass(/vw-resultaat--mogelijk/);
   await expect(page.locator('.vw-scherm .vw-nood').first()).toBeVisible();
+});
+
+test('Toetsenbord: antwoorden met Tab en Enter', async ({ page }) => {
+  await page.goto(PAD);
+  await scherm(page).locator('[data-actie="begin"]').focus();
+  await page.keyboard.press('Enter');
+  await expect(page.locator('.vw-vraagtitel')).toBeFocused();
+  await page.keyboard.press('Tab');
+  await expect(scherm(page).locator('[data-antwoord="ja"]')).toBeFocused();
+  await page.keyboard.press('Tab');
+  await page.keyboard.press('Enter');
+  await expect(scherm(page)).toHaveAttribute('data-vw-vraag', 'P2');
 });
 
 test('Opnieuw beginnen wist alle antwoorden', async ({ page }) => {
@@ -65,10 +108,10 @@ test('Opnieuw beginnen wist alle antwoorden', async ({ page }) => {
   await page.locator('[data-actie="opnieuw"]').click();
   await expect(page.locator('#vw-bevestig')).toBeVisible();
   await page.locator('[data-actie="wis"]').click();
-  await expect(page.locator('.vw-scherm')).toHaveAttribute('data-stap', 'start');
-  await page.locator('.vw-scherm [data-actie="volgende"]').click();
-  await expect(page.locator('input[name="vw-P1"]:checked')).toHaveCount(0);
-  await expect(page.locator('input[name="vw-P2"]:checked')).toHaveCount(0);
+  await expect(scherm(page)).toHaveAttribute('data-stap', 'start');
+  await scherm(page).locator('[data-actie="begin"]').click();
+  await expect(scherm(page).locator('[aria-pressed="true"]')).toHaveCount(0);
+  await expect(page.locator('.vw-pad')).toHaveCount(0);
 });
 
 test('Printweergave van de uitkomst', async ({ page }) => {
@@ -80,6 +123,7 @@ test('Printweergave van de uitkomst', async ({ page }) => {
   await expect(page.locator('.vw-printkop')).toBeVisible();
   await expect(page.locator('.vw-stappen-nav')).toBeHidden();
   await expect(page.locator('.vw-acties').first()).toBeHidden();
+  await expect(page.locator('.vw-wijzig').first()).toBeHidden();
   await expect(page.locator('.snelweg__knop')).toBeHidden();
 });
 
@@ -87,6 +131,9 @@ test('Smal scherm (320 px, WCAG 1.4.10): vragen en uitkomst schuiven niet horizo
   test.skip(testInfo.project.name !== 'chromium', 'Eén keer is genoeg');
   await page.setViewportSize({ width: 320, height: 800 });
   for (const c of casussen) {
+    await page.goto(PAD);
+    await scherm(page).locator('[data-actie="begin"]').click();
+    expect(await overloop(page), `casus ${c.id}, eerste vraag`).toBeLessThanOrEqual(0);
     await page.goto(PAD);
     await vulIn(page, c.antwoorden);
     expect(await overloop(page), `casus ${c.id}`).toBeLessThanOrEqual(0);

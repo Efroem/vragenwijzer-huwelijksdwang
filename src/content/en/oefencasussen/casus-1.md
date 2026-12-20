@@ -1,5 +1,5 @@
 ---
-vertaaldVan: 05ec477921
+vertaaldVan: 46d8c898aa
 titel: "Case 1: married under pressure from the family"
 samenvatting: A woman of 24 got married under pressure from her family. Her husband looks at her phone and does not want her to go out alone.
 volgorde: 1
@@ -35,11 +35,13 @@ Go through the [question guide](pagina:vragenwijzer) with this situation in mind
 
 ### The answers
 
-- **Beforehand:** no immediate danger; field of work healthcare; 18 years or older.
-- **Part A:** an official marriage. **Yes** to A1 (pressured to marry) and A2 (afraid of what happens if she refuses). No to the other questions: no threats or violence were used (A3) and she is allowed to divorce (A4).
-- **Work and services:** no to W1 to W4. She works for herself and the housework is shared.
-- **Control:** **yes** to C3 (phone checked) and C4 (not allowed to go out alone). No to C1, C2 and C5.
-- **Dependence, benefit and leaving:** no to all questions.
+The question guide asks you 11 questions for this case. Questions that can no longer change the outcome are dropped.
+
+- **Up front:** no acute danger (P1); field of work healthcare (P2); 18 years or older (P3).
+- **Part A:** an official marriage (A0). **Yes** to A1 (pressured to marry). No to A3: no threats or violence were used. **Yes** to A2 (afraid of what happens if she refuses). Now part A is strong. After that you only get A5 (travel abroad): no.
+- **Work and services:** no to W0. She works for herself and the housework is shared. W6 and W5 are dropped.
+- **Benefit:** no to V2 and V3. V1 is dropped, because there is no work.
+- **Control, dependence and leaving:** not needed. Without work or services and without anything unknown about benefit, they cannot change the outcome of part B. The control by her husband (phone, not going out alone) is still a worrying sign. Take it into your conversation and your consultation.
 
 ### Why this result?
 

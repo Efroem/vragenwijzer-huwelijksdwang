@@ -1,5 +1,5 @@
 ---
-vertaaldVan: 0fddfa6ac4
+vertaaldVan: fafe71afe6
 titel: "Case 5: married voluntarily, but working every day without pay"
 samenvatting: A woman of 35 married of her own free will. She works every day in her husband's business, without pay. Her residence permit depends on him.
 volgorde: 5
@@ -34,23 +34,25 @@ Go through the [question guide](pagina:vragenwijzer) with this situation in mind
 
 ### The answers
 
-- **Beforehand:** no immediate danger; your own field of work; 18 years or older.
-- **Part A:** an official marriage. No to A1 to A6.
-- **Work and services:** **yes** to W2 (work in the business without pay), W5 (every day, long days, for three years) and W6 (has to do it, even if she does not want to). No to W1, W3 and W4.
-- **Control:** **yes** to C2 (no access to money). No to the other questions.
-- **Dependence:** **yes** to D1 (residence right depends on her husband) and D2 (no income of her own). No to D3 and D4.
-- **Benefit:** **yes** to V1 (the business does not have to pay as much staff). No to V2 and V3.
-- **Leaving:** **yes** to G1 (afraid of losing her residence permit). No to G2.
+The question guide asks you 14 questions for this case. Questions that can no longer change the outcome are dropped.
+
+- **Up front:** no acute danger (P1); your own field of work (P2); 18 years or older (P3).
+- **Part A:** an official marriage (A0). No to A1, A2, A4, A6 and A5. A3 is dropped, because A1 is no.
+- **Work and services:** **yes** to W0 (work in the business without pay), W6 (has to do it, even if she does not want to) and W5 (every day, long days, for three years).
+- **Benefit:** not needed. There is work she cannot refuse and it involves many hours: then benefit does not change the outcome. Her husband does benefit from the work.
+- **Control:** **yes** to C0 (no access to money).
+- **Dependence:** **yes** to D0 (residence right depends on her husband, no income of her own).
+- **Leaving:** not needed. With indications for control and dependence, the outcome is already settled. She is afraid of losing her residence permit, though.
 
 ### Why this result?
 
 - **Part A is "none"**, because she freely chose the marriage.
-- **Part B is strong**, because all three conditions apply: she has to work and cannot refuse; there are indications for control, dependence and leaving; her husband benefits from the work, and it involves long days, for three years now. This fits the criteria of the Supreme Court of the Netherlands: the nature and duration of the work, the restrictions on the person and the financial benefit to another person ([Hoge Raad, 2009](bron:hr-2009)).
+- **Part B is strong**, because all three conditions apply: she has to work and cannot refuse; there are indications for control and dependence (and she is afraid to leave); it involves long days, for three years now (and her husband benefits from the work). This fits the criteria of the Supreme Court of the Netherlands: the nature and duration of the work, the restrictions on the person and the financial benefit to another person ([Hoge Raad, 2009](bron:hr-2009)).
 - **This can be human trafficking even without a forced marriage.** The Supreme Court confirmed human trafficking within a marriage ([Hoge Raad, 2020](bron:hr-2020)). Read more in [When is a forced marriage human trafficking?](pagina:kennisbank/wanneer-mensenhandel)
 
 ### Did you get a different result?
 
-Did you choose "yes" to A4 because she is afraid to leave? Then part A gives "some indications". Part B stays strong, and the explanation about exploitation without a forced marriage also stays. A4 is about divorce; her fear of leaving falls under G1.
+Did you choose "yes" to A4 because she is afraid to leave? Then part A gives "some indications". Part B stays strong, and the explanation about exploitation without a forced marriage also stays. A4 is about divorce; her fear of leaving falls under G0.
 
 ### What else would you ask?
 

@@ -211,6 +211,14 @@ ${sjablonen}
     return `<div class="regels-blok">\n${onderdelen}\n${deelA}\n${deelB}\n${minder}\n</div>`;
   },
 
+  /** [[stroomschema]]: de route door de vragen, als blokken met pijlen (uit de data van de vragenwijzer). */
+  stroomschema(args, ctx) {
+    const r = ctx.data.vragenwijzer.regelsUitleg;
+    const t = (x) => kiesTaal(x, ctx.taal);
+    const stappen = r.route.map((s) => `<li class="stroom__stap"><p class="stroom__naam">${escapeHtml(t(s.stap))}</p><p>${ctx.inline(t(s.tekst))}</p></li>`);
+    return `<div class="stroom"><p>${ctx.inline(t(r.routeIntro))}</p>\n<ol class="stroom__lijst" aria-label="${escapeHtml(t(r.routeTitel))}">${stappen.join('\n')}</ol></div>`;
+  },
+
   /** Alle vragen van de vragenwijzer als lijst (ook te printen, werkt zonder JavaScript). */
   vragenlijst(args, ctx) {
     const vw = ctx.data.vragenwijzer;
@@ -228,6 +236,7 @@ ${sjablonen}
         html.push(`<li id="vraag-${escapeHtml(vid)}"><p class="vl-vraag"><span class="vl-code">${escapeHtml(vid)}</span> ${escapeHtml(t(v.vraag))}</p>
 ${v.hint ? `<p class="vl-hint">${ctx.inline(t(v.hint))}</p>` : ''}
 <p class="vl-opties">${opties}</p>
+${v.signalen ? `<div class="vl-signalen"><p>${escapeHtml(t(vw.ui.signalenKop))}</p><ul>${v.signalen.map((s) => `<li id="vraag-${escapeHtml(s)}"><span class="vl-code">${escapeHtml(s)}</span> ${escapeHtml(t(vw.vragen[s].vraag))}</li>`).join('')}</ul><p>${ctx.inline(t(vw.ui.kiesJa))}</p></div>` : ''}
 ${v.alleenAls ? `<p class="vl-voorwaarde">${escapeHtml(t(v.alleenAlsTekst))}</p>` : ''}
 ${v.gespreksvraag ? `<p class="vl-gesprek"><strong>${escapeHtml(t(vw.ui.gespreksvraag))}:</strong> ${ctx.inline(t(v.gespreksvraag))}</p>` : ''}
 ${v.waarom ? `<p class="vl-waarom"><strong>${escapeHtml(t(vw.ui.waarom))}</strong> ${ctx.inline(t(v.waarom))}</p>` : ''}</li>`);
@@ -244,7 +253,10 @@ ${v.waarom ? `<p class="vl-waarom"><strong>${escapeHtml(t(vw.ui.waarom))}</stron
     const delen = [];
     for (const stap of vw.stappen) {
       if (!stap.vragen) continue;
-      const items = stap.vragen.map((vid) => vw.vragen[vid]).filter((v) => v.gespreksvraag).map((v) => `<li>${ctx.inline(t(v.gespreksvraag))}</li>`);
+      // De overkoepelende vraag en daarna de gespreksvragen bij de signalen (zonder dubbele)
+      const vragen = stap.vragen.flatMap((vid) => [vid, ...(vw.vragen[vid].signalen || [])]).map((vid) => vw.vragen[vid]);
+      const teksten = [...new Set(vragen.filter((v) => v.gespreksvraag).map((v) => t(v.gespreksvraag)))];
+      const items = teksten.map((x) => `<li>${ctx.inline(x)}</li>`);
       if (items.length) delen.push(`<h3>${escapeHtml(t(stap.titel))}</h3>\n<ul class="gespreksvragen">${items.join('')}</ul>`);
     }
     return delen.join('\n');

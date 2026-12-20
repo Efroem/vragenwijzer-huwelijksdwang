@@ -443,6 +443,24 @@ mark.open-punt { background: var(--kleur-markering); color: var(--kleur-tekst); 
 .vl-opties { color: var(--kleur-grijs); margin-block-end: .25rem; }
 .vl-gesprek, .vl-waarom, .vl-voorwaarde, .vl-element { font-size: .9375rem; margin-block-end: .25rem; }
 .vl-element { color: var(--kleur-grijs); font-style: italic; }
+.vl-signalen { font-size: .9375rem; background: var(--kleur-tab); padding: .5rem .75rem; margin-block: .25rem .5rem; }
+.vl-signalen p, .vl-signalen ul { margin-block: 0 .25rem; }
+.vl-signalen ul { padding-inline-start: 1.25rem; }
+
+/* Stroomschema van de vragenwijzer: blokken onder elkaar, met een pijl ertussen */
+.stroom__lijst { list-style: none; padding: 0; margin: var(--ruimte-2) 0 var(--ruimte-3); counter-reset: stroom; }
+.stroom__stap {
+  position: relative; margin: 0 0 2.25rem; padding: .75rem 1rem;
+  background: #fff; border: 1px solid var(--kleur-rand); border-inline-start: 6px solid var(--kleur-goud);
+}
+.stroom__stap:last-child { margin-block-end: 0; border-inline-start-color: var(--kleur-blauw); background: var(--kleur-tab); }
+.stroom__stap::after {
+  content: ""; position: absolute; inset-inline-start: 2rem; inset-block-start: calc(100% + .5rem);
+  border-inline: .6rem solid transparent; border-block-start: 1rem solid var(--kleur-goud);
+}
+.stroom__stap:last-child::after { display: none; }
+.stroom__naam { font-weight: 600; margin-block: 0 .25rem; color: var(--kleur-navy); }
+.stroom__stap > p:last-child { margin-block-end: 0; }
 
 /* ---------- Voet ---------- */
 .voet { background: var(--kleur-navy); color: #fff; padding-block: var(--ruimte-4) 6rem; }
@@ -470,4 +488,8 @@ mark.open-punt { background: var(--kleur-markering); color: var(--kleur-tekst); 
   details.uitklap > summary::after { display: none; }
   .nood { background: none; color: inherit; border: 1px solid #000; }
   .nood__kop, .nood__meer a { color: inherit; }
+}
+
+@media (forced-colors: active) {
+  .stroom__stap::after { forced-color-adjust: none; border-block-start-color: CanvasText; }
 }

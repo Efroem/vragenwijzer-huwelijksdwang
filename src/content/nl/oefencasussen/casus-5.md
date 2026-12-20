@@ -33,23 +33,25 @@ Doorloop de [vragenwijzer](pagina:vragenwijzer) met deze situatie in gedachten. 
 
 ### De antwoorden
 
-- **Vooraf:** geen acuut gevaar; je eigen werkveld; 18 jaar of ouder.
-- **Deel A:** een officieel huwelijk. Nee bij A1 tot en met A6.
-- **Werk en diensten:** **ja** bij W2 (werk in het bedrijf zonder loon), W5 (elke dag, lange dagen, al drie jaar) en W6 (moet het doen, ook als ze niet wil). Nee bij W1, W3 en W4.
-- **Controle:** **ja** bij C2 (geen toegang tot geld). Nee bij de andere vragen.
-- **Afhankelijkheid:** **ja** bij D1 (verblijfsrecht hangt af van haar man) en D2 (geen eigen inkomen). Nee bij D3 en D4.
-- **Voordeel:** **ja** bij V1 (het bedrijf hoeft minder personeel te betalen). Nee bij V2 en V3.
-- **Weggaan:** **ja** bij G1 (bang haar verblijfsvergunning te verliezen). Nee bij G2.
+De vragenwijzer stelt je bij deze casus 14 vragen. Vragen die de uitkomst niet meer kunnen veranderen, vallen weg.
+
+- **Vooraf:** geen acuut gevaar (P1); je eigen werkveld (P2); 18 jaar of ouder (P3).
+- **Deel A:** een officieel huwelijk (A0). Nee bij A1, A2, A4, A6 en A5. A3 valt weg, want bij A1 staat nee.
+- **Werk en diensten:** **ja** bij W0 (werk in het bedrijf zonder loon), W6 (moet het doen, ook als ze niet wil) en W5 (elke dag, lange dagen, al drie jaar).
+- **Voordeel:** niet nodig. Er is werk dat ze niet kan weigeren en het gaat om veel uren: dan verandert voordeel de uitkomst niet. Haar man heeft wel voordeel van het werk.
+- **Controle:** **ja** bij C0 (geen toegang tot geld).
+- **Afhankelijkheid:** **ja** bij D0 (verblijfsrecht hangt af van haar man, geen eigen inkomen).
+- **Weggaan:** niet nodig. Met aanwijzingen bij controle en afhankelijkheid staat de uitkomst al vast. Ze is wel bang haar verblijfsvergunning te verliezen.
 
 ### Waarom deze uitkomst?
 
 - **Deel A is "geen"**, omdat ze vrij koos voor het huwelijk.
-- **Deel B is sterk**, omdat alle drie de voorwaarden gelden: ze moet werken en kan niet weigeren; er zijn aanwijzingen bij controle, afhankelijkheid en weggaan; haar man heeft voordeel van het werk, en het gaat om lange dagen, al drie jaar. Dit past bij de criteria van de Hoge Raad: de aard en duur van het werk, de beperkingen voor de persoon en het economisch voordeel voor een ander ([Hoge Raad, 2009](bron:hr-2009)).
+- **Deel B is sterk**, omdat alle drie de voorwaarden gelden: ze moet werken en kan niet weigeren; er zijn aanwijzingen bij controle en afhankelijkheid (en ze is bang om weg te gaan); het gaat om lange dagen, al drie jaar (en haar man heeft voordeel van het werk). Dit past bij de criteria van de Hoge Raad: de aard en duur van het werk, de beperkingen voor de persoon en het economisch voordeel voor een ander ([Hoge Raad, 2009](bron:hr-2009)).
 - **Ook zonder gedwongen huwelijk kan dit mensenhandel zijn.** De Hoge Raad bevestigde mensenhandel binnen een huwelijk ([Hoge Raad, 2020](bron:hr-2020)). Lees meer in [Wanneer is een gedwongen huwelijk mensenhandel?](pagina:kennisbank/wanneer-mensenhandel)
 
 ### Kreeg je een andere uitkomst?
 
-Koos je bij A4 "ja", omdat ze bang is om weg te gaan? Dan geeft deel A "enkele aanwijzingen". Deel B blijft sterk, en ook de uitleg over uitbuiting zonder gedwongen huwelijk blijft staan. A4 gaat over scheiden; haar angst om weg te gaan valt onder G1.
+Koos je bij A4 "ja", omdat ze bang is om weg te gaan? Dan geeft deel A "enkele aanwijzingen". Deel B blijft sterk, en ook de uitleg over uitbuiting zonder gedwongen huwelijk blijft staan. A4 gaat over scheiden; haar angst om weg te gaan valt onder G0.
 
 ### Wat zou je nog vragen?
 

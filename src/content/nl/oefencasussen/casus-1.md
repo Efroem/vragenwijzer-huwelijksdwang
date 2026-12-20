@@ -34,11 +34,13 @@ Doorloop de [vragenwijzer](pagina:vragenwijzer) met deze situatie in gedachten. 
 
 ### De antwoorden
 
-- **Vooraf:** geen acuut gevaar; werkveld zorg; 18 jaar of ouder.
-- **Deel A:** een officieel huwelijk. **Ja** bij A1 (onder druk gezet om te trouwen) en A2 (bang voor wat er gebeurt bij weigeren). Nee bij de andere vragen: er zijn geen dreigementen of geweld gebruikt (A3) en ze mag scheiden (A4).
-- **Werk en diensten:** nee bij W1 tot en met W4. Ze werkt voor zichzelf en het huishouden is gedeeld.
-- **Controle:** **ja** bij C3 (telefoon gecontroleerd) en C4 (mag niet alleen naar buiten). Nee bij C1, C2 en C5.
-- **Afhankelijkheid, voordeel en weggaan:** nee bij alle vragen.
+De vragenwijzer stelt je bij deze casus 11 vragen. Vragen die de uitkomst niet meer kunnen veranderen, vallen weg.
+
+- **Vooraf:** geen acuut gevaar (P1); werkveld zorg (P2); 18 jaar of ouder (P3).
+- **Deel A:** een officieel huwelijk (A0). **Ja** bij A1 (onder druk gezet om te trouwen). Nee bij A3: er zijn geen dreigementen of geweld gebruikt. **Ja** bij A2 (bang voor wat er gebeurt bij weigeren). Nu is deel A sterk. Daarna krijg je alleen nog A5 (reis naar het buitenland): nee.
+- **Werk en diensten:** nee bij W0. Ze werkt voor zichzelf en het huishouden is gedeeld. W6 en W5 vallen weg.
+- **Voordeel:** nee bij V2 en V3. V1 valt weg, want er is geen werk.
+- **Controle, afhankelijkheid en weggaan:** niet nodig. Zonder werk of diensten en zonder onbekend voordeel kunnen ze de uitkomst van deel B niet veranderen. De controle door haar man (telefoon, niet alleen naar buiten) blijft wel een zorgelijk signaal. Neem het mee in je gesprek en je overleg.
 
 ### Waarom deze uitkomst?
 

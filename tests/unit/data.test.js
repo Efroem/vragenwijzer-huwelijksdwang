@@ -13,9 +13,29 @@ const { gesorteerd } = require('../../scripts/lib/bronnen');
 const vraagIds = Object.keys(vw.vragen);
 const inStappen = vw.stappen.flatMap((s) => s.vragen || []);
 
-test('Elke vraag staat in precies één stap, en elke stap verwijst naar bestaande vragen', () => {
+const signalen = Object.values(vw.vragen).flatMap((v) => v.signalen || []);
+
+test('Elke vraag staat in precies één stap of is een signaal bij precies één overkoepelende vraag', () => {
   for (const id of inStappen) assert.ok(vw.vragen[id], `stap verwijst naar onbekende vraag ${id}`);
-  for (const id of vraagIds) assert.equal(inStappen.filter((x) => x === id).length, 1, `vraag ${id}`);
+  for (const id of signalen) assert.ok(vw.vragen[id], `signaal verwijst naar onbekende vraag ${id}`);
+  for (const id of vraagIds) {
+    const n = inStappen.filter((x) => x === id).length + signalen.filter((x) => x === id).length;
+    assert.equal(n, 1, `vraag ${id}`);
+  }
+  // Een signaal is zelf geen overkoepelende vraag en heeft geen voorwaarde
+  for (const id of signalen) assert.ok(!vw.vragen[id].signalen && !vw.vragen[id].alleenAls, id);
+});
+
+test('Route: een voorwaarde verwijst naar een vraag die eerder op de route staat', () => {
+  for (const [id, v] of Object.entries(vw.vragen)) {
+    if (!v.alleenAls) continue;
+    for (const q of v.alleenAls.vragen) assert.ok(inStappen.indexOf(q) < inStappen.indexOf(id), `${id} na ${q}`);
+  }
+  const deelA = vw.stappen.find((s) => s.stopBijSterk);
+  assert.ok(deelA && deelA.vragen.includes(vw.regels.buitenland), 'stap met stopBijSterk');
+  assert.equal(vw.vragen[vw.regels.buitenland].nietOverslaan, true, 'de vraag over het buitenland valt nooit weg');
+  // De rekensom van de route gaat uit van ja/nee-vragen in deel B
+  for (const s of vw.stappen.filter((x) => x.onderdeel)) for (const id of s.vragen) assert.ok(!vw.vragen[id].opties, id);
 });
 
 test('Antwoordopties en voorwaarden verwijzen naar bestaande opties en vragen', () => {

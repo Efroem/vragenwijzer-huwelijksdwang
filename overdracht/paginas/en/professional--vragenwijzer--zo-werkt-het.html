@@ -2,24 +2,33 @@
   Pagina: How the question guide works
   Taal: English (en, van links naar rechts)
   Adres op de studentensite: /en/professional/vragenwijzer/zo-werkt-het/
-  Beschrijving (voor zoekmachines): The decision rules of the question guide in plain language, and all questions in one overview (also for printing).
+  Beschrijving (voor zoekmachines): The route and the decision rules of the question guide in plain language, and all questions in one overview (also for printing).
   Let op: automatisch vertaald, nog niet nagekeken door een moedertaalspreker.
-  Gemaakt door scripts/overdracht.js uit versie 1.0.0 van 17 december 2026.
+  Gemaakt door scripts/overdracht.js uit versie 1.1.0 van 21 december 2026.
 -->
 <div lang="en" dir="ltr">
 <h1>How the question guide works</h1>
-<p>Which questions the question guide asks, how the result is reached and what the limits are. The decision rules are a draft and are still to be reviewed by a legal expert.</p>
+<p>Which questions the question guide asks, in which order, how the result is reached and what the limits are. The decision rules are a draft and are still to be reviewed by a legal expert.</p>
 <div class="kader">
 <p><strong>Draft, to be reviewed by a legal expert.</strong> The question guide is a tool for the conversation and for consulting an expert. It is not a legal judgement. Legal position: 14 December 2026.</p>
 </div>
 <h2 id="how-the-question-guide-is-built">How the question guide is built</h2>
+<p>The question guide works like a flowchart. You get one question at a time. You click your answer and then the next question follows. Which question that is depends on your answers. The question guide skips questions that can no longer change the outcome. You can stop at any time and view the advice.</p>
 <ol>
 <li><strong>Beforehand:</strong> is there danger now, which field of work do you work in, and how old is the person? If there is danger, you first see who you can call. Is the person younger than 18, or do you not know? Then you first see what is different for minors.</li>
 <li><strong>Part A: the marriage.</strong> Are there indications of (threatened) forced marriage?</li>
-<li><strong>Part B: exploitation.</strong> Five parts: work and services, control, dependence, benefit and leaving.</li>
-<li><strong>Result:</strong> an indication for part A and part B, the answers that led to that indication, what you do not know yet, next steps for your field of work and contact details.</li>
+<li><strong>Part B: exploitation.</strong> Five parts: work and services, benefit to someone else, control, dependence and leaving. For work and services, control, dependence and leaving there is one overarching question, with the signs listed with it. You choose yes if at least one sign applies.</li>
+<li><strong>Advice:</strong> an indication for part A and part B, the answers that led to that indication, what you do not know yet, next steps for your field of work and contact details.</li>
 </ol>
-<p>For each question you can choose <strong>Yes</strong>, <strong>No</strong> and <strong>I don't know (yet)</strong>. "I don't know (yet)" never counts as no. A question without an answer also counts as unknown. These questions appear in the result under "You still know too little about this", with a conversation question.</p>
+<p>For each question you can choose <strong>Yes</strong>, <strong>No</strong> and <strong>I don't know (yet)</strong>. "I don't know (yet)" never counts as no. Did you stop before all the questions came up? Then the questions without an answer count as unknown. These questions appear in the advice under "You still know too little about this", with a conversation question. Do you know more later? Then change your answer; the question guide continues from that question.</p>
+<h2 id="the-route-through-the-questions">The route through the questions</h2>
+<p>You get one question at a time. Your answer determines the next question. A question is dropped if no answer can change the outcome any more, not even if you later learn more about questions you answered with "I don't know (yet)". You can stop at any time and view the advice. Questions that have no answer by then count as "I don't know (yet)".</p>
+<ol aria-label="The route through the questions"><li><p>Up front</p><p>P1: is there acute danger now? If yes or "I don't know", you first see whom you can call. Then P2 (field of work) and P3 (age). If younger than 18 or "I don't know", you first see what is different for minors.</p></li>
+<li><p>Part A. The marriage</p><p>A0 and A1. A3 only if A1 is yes or "I don't know". Then A2, A4 and A6, until there are strong indications of forced marriage. You always get A5 (travel abroad).</p></li>
+<li><p>B1. Work and services</p><p>W0. If that is no, W6 and W5 are dropped. Otherwise W6 (can the person refuse?) and W5 (many hours, every day, a long time) follow. For an adult, W5 is dropped if W6 is no.</p></li>
+<li><p>B2. Benefit to someone else</p><p>V2, V3 and V1 (V1 only if there may be work or services). After the first yes, the other questions are dropped. The whole section is dropped if it cannot change the outcome, for example if there is an indication in work and services and W5 is yes.</p></li>
+<li><p>B3–B5. Control, dependence and leaving</p><p>C0, D0 and G0, only if they can change the outcome. They are dropped, for example, if there is no work and there are no services and nothing is unknown about benefit, for a minor with an indication in work and services, or if the outcome is already settled.</p></li>
+<li><p>Advice</p><p>The indication for part A and part B, what you do not know yet, the next steps for your field of work and whom you can call.</p></li></ol>
 <h2 id="what-the-questions-are-based-on">What the questions are based on</h2>
 <p><strong>Forced marriage.</strong> Forcing someone into a marriage is a criminal offence (<a href="/en/bronnen/#bron-wvsr"><em>Wetboek van Strafrecht</em>, 1881, Artikel 284</a>). This also applies to forcing someone into a religious marriage (<a href="/en/bronnen/#bron-kst-36835-3"><em>Kamerstukken II, 36835, nr. 3</em>, 2025</a>). Part A is about signs of such a marriage.</p>
 <p><strong>Human trafficking.</strong> Human trafficking is about the combination of an act (such as recruiting, transporting or housing), a means (such as violence, threats or abuse of a vulnerable position) and the purpose: exploitation (<a href="/en/bronnen/#bron-comensha-zd-b">CoMensha, z.d.-b</a>; <a href="/en/bronnen/#bron-wvsr"><em>Wetboek van Strafrecht</em>, 1881, Artikel 273f</a>). For adults there must be coercion or deception. For children under 18, no means of coercion is needed (<a href="/en/bronnen/#bron-comensha-zd-b">CoMensha, z.d.-b</a>).</p>
@@ -30,11 +39,11 @@
 <table>
 <caption>Part B: status per section</caption>
 <thead><tr><th scope="col">Section</th><th scope="col">Indication if …</th><th scope="col">Not yet known if …</th><th scope="col">Element and criterion</th></tr></thead>
-<tbody><tr><th scope="row">Work and services (W1–W6)</th><td>there is some form of work or services (yes for W1, W2, W3 or W4) and the person has to do it, even if they do not want to (yes for W6). For minors: yes for W6 or W5.</td><td>there is some form, but it is unknown whether the person can refuse; or if W1–W4 have no yes, but do have &quot;I don't know (yet)&quot;.</td><td>Intent to exploit; the nature and duration of the work (Hoge Raad, 2009). Yes for W5 counts as a serious nature or scale.</td></tr>
-<tr><th scope="row">Control (C1–C5)</th><td>there is at least one yes.</td><td>there is no yes, but there is at least one &quot;I don't know (yet)&quot; or a question without an answer.</td><td>Means (coercion, violence, threats); the restrictions placed on the person (Hoge Raad, 2009).</td></tr>
-<tr><th scope="row">Dependence (D1–D4)</th><td>there is at least one yes.</td><td>there is no yes, but there is at least one &quot;I don't know (yet)&quot; or a question without an answer.</td><td>Means: abuse of a vulnerable position (article 273f of the Dutch Criminal Code).</td></tr>
+<tbody><tr><th scope="row">Work and services (W0, W5, W6)</th><td>there is work or there are services (yes for W0) and the person has to do it, even if they do not want to (yes for W6). For minors: yes for W6 or W5.</td><td>there is work or there are services, but it is unknown whether the person can refuse; or if W0 is &quot;I don't know (yet)&quot;.</td><td>Intent to exploit; the nature and duration of the work (Hoge Raad, 2009). Yes for W5 counts as a serious nature or scale.</td></tr>
+<tr><th scope="row">Control (C0)</th><td>C0 is yes (at least one of the signs applies).</td><td>C0 is &quot;I don't know (yet)&quot;, or the question has no answer yet.</td><td>Means (coercion, violence, threats); the restrictions placed on the person (Hoge Raad, 2009).</td></tr>
+<tr><th scope="row">Dependence (D0)</th><td>D0 is yes (at least one of the signs applies).</td><td>D0 is &quot;I don't know (yet)&quot;, or the question has no answer yet.</td><td>Means: abuse of a vulnerable position (article 273f of the Dutch Criminal Code).</td></tr>
 <tr><th scope="row">Benefit (V1–V3)</th><td>there is at least one yes.</td><td>there is no yes, but there is at least one &quot;I don't know (yet)&quot; or a question without an answer.</td><td>Intent to exploit; the economic benefit for the other person (Hoge Raad, 2009).</td></tr>
-<tr><th scope="row">Leaving (G1–G2)</th><td>there is at least one yes.</td><td>there is no yes, but there is at least one &quot;I don't know (yet)&quot; or a question without an answer.</td><td>Means; the restrictions placed on the person (Hoge Raad, 2009).</td></tr></tbody></table>
+<tr><th scope="row">Leaving (G0)</th><td>G0 is yes (at least one of the signs applies).</td><td>G0 is &quot;I don't know (yet)&quot;, or the question has no answer yet.</td><td>Means; the restrictions placed on the person (Hoge Raad, 2009).</td></tr></tbody></table>
 <table>
 <caption>Part A: (threatened) forced marriage</caption>
 <thead><tr><th scope="col">Outcome</th><th scope="col">Rule</th></tr></thead>
@@ -45,16 +54,18 @@
 <caption>Part B: exploitation (18 or older)</caption>
 <thead><tr><th scope="col">Outcome</th><th scope="col">Rule</th></tr></thead>
 <tbody><tr><th scope="row">Strong indications of exploitation and possible human trafficking: consult immediately</th><td>Indication in work and services, plus indication in at least two of control, dependence and leaving, plus indication in benefit or yes for W5 (serious nature or scale).</td></tr>
-<tr><th scope="row">Possible exploitation: ask more questions and consult</th><td>(a) Indication in work and services, but not strong. Or (b) unknown for two or more of the five sections, including work and services or benefit. Or (c) strong indications in part A and yes for V2 (money or something else paid at the marriage). Or (d) work and services is unknown while there is some form (yes for W1–W4), and there is an indication in benefit, control, dependence or leaving.</td></tr>
+<tr><th scope="row">Possible exploitation: ask more questions and consult</th><td>(a) Indication in work and services, but not strong. Or (b) unknown for two or more of the five sections, including work and services or benefit. Or (c) strong indications in part A and yes for V2 (money or something else paid at the marriage). Or (d) work and services is unknown while there is work or there are services (yes for W0), and there is an indication in benefit, control, dependence or leaving.</td></tr>
 <tr><th scope="row">No clear indications of exploitation</th><td>None of the rules above. The outcome always adds that it may still be forced marriage or domestic violence, and points to the reporting code (meldcode).</td></tr></tbody></table>
 <table>
 <caption>Part B: younger than 18 or age unknown</caption>
 <thead><tr><th scope="col">Outcome</th><th scope="col">Rule</th></tr></thead>
-<tbody><tr><th scope="row">Strong indications of exploitation and possible human trafficking: consult immediately</th><td>Indication in work and services (a form with yes, plus yes for W6 or W5), plus indication in benefit or yes for W5. A means (control, dependence, leaving) is not needed for minors.</td></tr>
+<tbody><tr><th scope="row">Strong indications of exploitation and possible human trafficking: consult immediately</th><td>Indication in work and services (yes for W0, plus yes for W6 or W5), plus indication in benefit or yes for W5. A means (control, dependence, leaving) is not needed for minors.</td></tr>
 <tr><th scope="row">Possible exploitation: ask more questions and consult</th><td>Indication in work and services, but not strong; or rule (b), (c) or (d) for adults.</td></tr>
 <tr><th scope="row">No clear indications of exploitation</th><td>None of the rules above. The outcome always shows the route for minors.</td></tr></tbody></table>
 <h2 id="choices-and-limits">Choices and limits</h2>
 <ul>
+<li><strong>A shorter route, the same outcome.</strong> A question is only dropped if no answer to that question can change the outcome any more, not even if you later learn more about questions you answered with "I don't know (yet)". This has been checked for all combinations of answers in part B. With a shorter route, you do see fewer signs in the advice. A skipped section appears in the advice as "Not needed".</li>
+<li><strong>One question per section, with the signs listed with it.</strong> That way you do not have to answer each sign separately. The signs are shown with the question, and in the advice if you choose "I don't know (yet)".</li>
 <li><strong>The act is not asked about separately.</strong> The questions are about what you can see and hear as a professional: the marriage, the work, the means and the benefit. Whether there is also an act (such as recruiting, transferring or housing) is assessed by the police and the judiciary. <mark>[CONTROLEREN: deze keuze laten toetsen door de juridisch expert]</mark></li>
 <li><strong>Every kind of marriage counts.</strong> The questions apply to an official marriage, a religious or informal marriage and a planned marriage. Bill 36 835 names exploitation within a marriage or registered partnership. Similar relationships are only named in the explanatory memorandum (<a href="/en/bronnen/#bron-kst-36835-31"><em>Kamerstukken II, 36835, nr. 31</em>, 2026</a>). The bill is still with the Senate.</li>
 <li><strong>Also without a forced marriage.</strong> Exploitation within a marriage can also be human trafficking if the marriage was entered into voluntarily. The minister said this in the Senate (<a href="/en/bronnen/#bron-handelingen-ek-2026-01"><em>Handelingen I 2026/27, nr. 01</em>, 2026</a>). The Hoge Raad had already confirmed human trafficking within a marriage earlier (<a href="/en/bronnen/#bron-hr-2020">Hoge Raad, 2020</a>). The result says so.</li>
@@ -62,7 +73,7 @@
 <li><strong>Nothing is stored.</strong> The answers are only in your browser while the page is open. With "Start again" you clear everything.</li>
 </ul>
 <h2 id="vragenlijst">All questions in one overview</h2>
-<p>Below are all the questions, with the conversation question and the reason why we ask the question. You can also print this list and use it on paper, for example if the question guide does not work.</p>
+<p>Below are all the questions, with the conversation question and the reason why we ask the question. You can also print this list and use it on paper, for example if the question guide does not work. Then follow the route above: each question with a condition says when to ask it.</p>
 <section><h3>Up front</h3>
 <ol>
 <li id="vraag-P1"><p>P1 Is there immediate danger now?</p>
@@ -89,113 +100,54 @@
 <p>Yes / No / I don't know (yet)</p>
 <p><strong>Conversation question:</strong> Could you say no to this marriage?</p>
 <p><strong>Why do we ask this?</strong> There is no real consent if someone only agrees under pressure, or if refusing is not an option in practice. This pressure is not always visible, for example in the case of social isolation, economic dependence, emotional manipulation, shame or family honour (<a href="/en/bronnen/#bron-van-breevoort-2026">Van Breevoort et al., 2026</a>).</p></li>
+<li id="vraag-A3"><p>A3 Were threats, violence or blackmail used to make the person marry, for example by appealing to family honour?</p>
+<p>Yes / No / I don't know (yet)</p>
+<p>Only if A1 is &quot;yes&quot; or &quot;I don't know (yet)&quot;: a threat to make someone marry is always pressure.</p>
+<p><strong>Conversation question:</strong> Who pressured you, and how?</p>
+<p><strong>Why do we ask this?</strong> Forcing someone to do something with violence or threats is a criminal offence as coercion (<a href="/en/bronnen/#bron-wvsr"><em>Wetboek van Strafrecht</em>, 1881, Artikel 284</a>). That is why this sign weighs more heavily in the outcome than the others.</p></li>
 <li id="vraag-A2"><p>A2 Is the person afraid of what will happen if they refuse?</p>
 <p>Yes / No / I don't know (yet)</p>
 <p><strong>Conversation question:</strong> What would have happened if you had refused?</p>
 <p><strong>Why do we ask this?</strong> Formal consent does not automatically mean a free choice. That is why you ask about the consequences of a "no", such as being cast out, damage to reputation or losing contact with the family (<a href="/en/bronnen/#bron-van-breevoort-2026">Van Breevoort et al., 2026</a>).</p></li>
-<li id="vraag-A3"><p>A3 Were threats, violence or blackmail used to make the person marry, for example by appealing to family honour?</p>
-<p>Yes / No / I don't know (yet)</p>
-<p><strong>Conversation question:</strong> Who pressured you, and how?</p>
-<p><strong>Why do we ask this?</strong> Forcing someone to do something with violence or threats is a criminal offence as coercion (<a href="/en/bronnen/#bron-wvsr"><em>Wetboek van Strafrecht</em>, 1881, Artikel 284</a>). That is why this sign weighs more heavily in the outcome than the others.</p></li>
 <li id="vraag-A4"><p>A4 Is the person not allowed to divorce, or does the partner or family not cooperate with a (religious) divorce?</p>
 <p>Yes / No / I don't know (yet)</p>
 <p><strong>Conversation question:</strong> What happens if you want a divorce?</p>
 <p><strong>Why do we ask this?</strong> This is called marital captivity: someone wants to end the marriage but is held back in practice or legally, for example by religious rules, social pressure or an (ex-)partner who does not cooperate (<a href="/en/bronnen/#bron-van-breevoort-2026">Van Breevoort et al., 2026</a>).</p></li>
-<li id="vraag-A5"><p>A5 Is or was a trip abroad planned, with a risk of marriage or abandonment?</p>
-<p>Yes / No / I don't know (yet)</p>
-<p><strong>Conversation question:</strong> Are you going on a trip? Where to, why, for how long and with whom? Do you keep your own passport?</p>
-<p><strong>Why do we ask this?</strong> Abandonment can look like a family visit or a holiday. Travel documents are often taken and contact is restricted (<a href="/en/bronnen/#bron-van-breevoort-2026">Van Breevoort et al., 2026</a>). Luring someone outside the Netherlands in order to coerce him or her is a criminal offence (<a href="/en/bronnen/#bron-wvsr"><em>Wetboek van Strafrecht</em>, 1881, Artikel 285c</a>).</p></li>
 <li id="vraag-A6"><p>A6 Was or is the person younger than 18 at the time of the marriage?</p>
 <p>This also applies to a planned marriage and to a religious or informal marriage.</p>
 <p>Yes / No / I don't know (yet)</p>
 <p><strong>Conversation question:</strong> How old were you when you married? Or: when is the marriage supposed to take place?</p>
 <p><strong>Why do we ask this?</strong> In the Netherlands both partners must be at least 18 to marry. The government sees a marriage between minors abroad as a child marriage; it is only recognised once both partners are 18 (<a href="/en/bronnen/#bron-rijksoverheid-huwelijksdwang">Rijksoverheid, z.d.</a>).</p></li>
+<li id="vraag-A5"><p>A5 Is or was a trip abroad planned, with a risk of marriage or abandonment?</p>
+<p>Yes / No / I don't know (yet)</p>
+<p><strong>Conversation question:</strong> Are you going on a trip? Where to, why, for how long and with whom? Do you keep your own passport?</p>
+<p><strong>Why do we ask this?</strong> Abandonment can look like a family visit or a holiday. Travel documents are often taken and contact is restricted (<a href="/en/bronnen/#bron-van-breevoort-2026">Van Breevoort et al., 2026</a>). Luring someone outside the Netherlands in order to coerce him or her is a criminal offence (<a href="/en/bronnen/#bron-wvsr"><em>Wetboek van Strafrecht</em>, 1881, Artikel 285c</a>).</p></li>
 </ol></section>
 <section><h3>Part B1. Work and services</h3>
 <p>Part B is about exploitation. A forced marriage is not automatically human trafficking (<a href="/en/bronnen/#bron-comensha-2025">CoMensha, 2025</a>). It is about exploitation that is closely linked to entering the marriage, or exploitation after the marriage (<a href="/en/bronnen/#bron-kst-36835-3"><em>Kamerstukken II, 36835, nr. 3</em>, 2025</a>). Ordinary disagreement in a marriage or an unequal division of tasks does not fall under this (<a href="/en/bronnen/#bron-kst-36835-31"><em>Kamerstukken II, 36835, nr. 31</em>, 2026</a>).</p>
 <p>Element: intent to exploit. The court looks, among other things, at the nature and duration of the work (<a href="/en/bronnen/#bron-hr-2009">Hoge Raad, 2009</a>).</p>
 <ol>
-<li id="vraag-W1"><p>W1 Does the person have to do a lot of housework or care tasks for the partner or the (in-law) family?</p>
+<li id="vraag-W0"><p>W0 Does the person have to do work or provide services for the partner or the (in-law) family?</p>
 <p>Yes / No / I don't know (yet)</p>
-<p><strong>Conversation question:</strong> What do you have to do in the house or for the family?</p>
-<p><strong>Why do we ask this?</strong> As an example of exploitation after the marriage, the government names the partner forcing the victim to do a lot of housework, with restrictions on their freedom (<a href="/en/bronnen/#bron-kst-36835-3"><em>Kamerstukken II, 36835, nr. 3</em>, 2025</a>). Ordinary housework or an unequal division of tasks is not exploitation (<a href="/en/bronnen/#bron-kst-36835-31"><em>Kamerstukken II, 36835, nr. 31</em>, 2026</a>).</p></li>
-<li id="vraag-W2"><p>W2 Does the person have to work outside the home, for example in a business of the partner or the family, without receiving the pay themselves?</p>
-<p>Yes / No / I don't know (yet)</p>
-<p><strong>Conversation question:</strong> Do you also work outside the home? Who gets the money you earn?</p>
-<p><strong>Why do we ask this?</strong> Forced or compulsory labour is a form of exploitation in the law (<a href="/en/bronnen/#bron-wvsr"><em>Wetboek van Strafrecht</em>, 1881, Artikel 273f, lid 2</a>). The court looks, among other things, at the nature and duration of the work and the economic benefit for the other person (<a href="/en/bronnen/#bron-hr-2009">Hoge Raad, 2009</a>).</p></li>
-<li id="vraag-W3"><p>W3 Is the person forced to have sex with others (for example prostitution), or to have sex with the partner while the person has so little freedom that the partner treats them as property?</p>
-<p>Yes / No / I don't know (yet)</p>
-<p><strong>Conversation question:</strong> Can you refuse sex? Do you also have to have sex with other people?</p>
-<p><strong>Why do we ask this?</strong> Sexual exploitation is a form of exploitation in the law (<a href="/en/bronnen/#bron-wvsr"><em>Wetboek van Strafrecht</em>, 1881, Artikel 273f, lid 2</a>). The Supreme Court confirmed human trafficking within a marriage: a man forced his wife to hand over her earnings from prostitution to him (<a href="/en/bronnen/#bron-hr-2020">Hoge Raad, 2020</a>). Sex with the partner themselves can also be exploitation, if the restrictions on freedom mean that the person is treated as a "sex slave" (<a href="/en/bronnen/#bron-kst-36835-3"><em>Kamerstukken II, 36835, nr. 3</em>, 2025</a>).</p></li>
-<li id="vraag-W4"><p>W4 Does the person have to beg or commit criminal offences for the partner or the family?</p>
-<p>Yes / No / I don't know (yet)</p>
-<p><strong>Conversation question:</strong> Do you have to collect money for your partner or family, or do things that are not allowed?</p>
-<p><strong>Why do we ask this?</strong> Forced begging and exploitation of criminal activities are forms of exploitation in the law (<a href="/en/bronnen/#bron-wvsr"><em>Wetboek van Strafrecht</em>, 1881, Artikel 273f, lid 2</a>).</p></li>
-<li id="vraag-W5"><p>W5 Does it involve many hours, (almost) every day, and for a long time already?</p>
-<p>Yes / No / I don't know (yet)</p>
-<p>Only if W1 to W4 contain at least one &quot;yes&quot; or &quot;I don't know (yet)&quot;.</p>
-<p><strong>Conversation question:</strong> How many hours a day do you spend on this? Since when?</p>
-<p><strong>Why do we ask this?</strong> The court looks at the nature and duration of the work (<a href="/en/bronnen/#bron-hr-2009">Hoge Raad, 2009</a>). In the question guide this counts as a serious nature or scale of the work.</p></li>
+<p>Think of these questions:</p><ul><li id="vraag-W1">W1 Does the person have to do a lot of housework or care tasks for the partner or the (in-law) family?</li><li id="vraag-W2">W2 Does the person have to work outside the home, for example in a business of the partner or the family, without receiving the pay themselves?</li><li id="vraag-W3">W3 Is the person forced to have sex with others (for example prostitution), or to have sex with the partner while the person has so little freedom that the partner treats them as property?</li><li id="vraag-W4">W4 Does the person have to beg or commit criminal offences for the partner or the family?</li></ul><p>Choose <strong>yes</strong> if the answer to at least one of these questions is yes, and <strong>no</strong> if the answer to all of them is no.</p>
+<p><strong>Conversation question:</strong> What do you have to do: at home, for the family or outside the home?</p>
+<p><strong>Why do we ask this?</strong> Exploitation is about work or services that someone has to perform. The law mentions, among other things, forced or compulsory labour, sexual exploitation, forced begging and the exploitation of criminal activities (<a href="/en/bronnen/#bron-wvsr"><em>Wetboek van Strafrecht</em>, 1881, Artikel 273f, lid 2</a>). Ordinary housework or an unequal division of tasks is not exploitation (<a href="/en/bronnen/#bron-kst-36835-31"><em>Kamerstukken II, 36835, nr. 31</em>, 2026</a>).</p></li>
 <li id="vraag-W6"><p>W6 Does the person have to do this work or these services, even if the person does not want to?</p>
 <p>"Yes" means: refusing is not possible, or has consequences.</p>
 <p>Yes / No / I don't know (yet)</p>
-<p>Only if W1 to W4 contain at least one &quot;yes&quot; or &quot;I don't know (yet)&quot;.</p>
+<p>Only if W0 is &quot;yes&quot; or &quot;I don't know (yet)&quot;.</p>
 <p><strong>Conversation question:</strong> Can you refuse this work or sex? What happens if you say no?</p>
 <p><strong>Why do we ask this?</strong> An unequal division of tasks at home is not exploitation. Whether someone can refuse says something about coercion and about the restrictions that come with the work (<a href="/en/bronnen/#bron-hr-2009">Hoge Raad, 2009</a>; <a href="/en/bronnen/#bron-kst-36835-31"><em>Kamerstukken II, 36835, nr. 31</em>, 2026</a>).</p></li>
+<li id="vraag-W5"><p>W5 Does it involve many hours, (almost) every day, and for a long time already?</p>
+<p>Yes / No / I don't know (yet)</p>
+<p>Only if W0 is &quot;yes&quot; or &quot;I don't know (yet)&quot;, and only if W5 can change the outcome (for an adult: if W6 is not &quot;no&quot;).</p>
+<p><strong>Conversation question:</strong> How many hours a day do you spend on this? Since when?</p>
+<p><strong>Why do we ask this?</strong> The court looks at the nature and duration of the work (<a href="/en/bronnen/#bron-hr-2009">Hoge Raad, 2009</a>). In the question guide this counts as a serious nature or scale of the work.</p></li>
 </ol></section>
-<section><h3>Part B2. Control</h3>
-<p>Element: means, such as coercion, violence or threats. The court looks at the restrictions placed on the person (<a href="/en/bronnen/#bron-hr-2009">Hoge Raad, 2009</a>).</p>
-<ol>
-<li id="vraag-C1"><p>C1 Does someone else hold the person's passport or other documents?</p>
-<p>Yes / No / I don't know (yet)</p>
-<p><strong>Conversation question:</strong> Who keeps your passport and your residence card?</p>
-<p><strong>Why do we ask this?</strong> No longer having control over your identity documents is on the list of signs that together can point to honour-based violence (<a href="/en/bronnen/#bron-bakker-storms-2020">Bakker &amp; Storms, 2020</a>). In cases of abandonment, travel documents are often taken (<a href="/en/bronnen/#bron-van-breevoort-2026">Van Breevoort et al., 2026</a>).</p></li>
-<li id="vraag-C2"><p>C2 Does the person have no access to their own money or their own bank account?</p>
-<p>Yes / No / I don't know (yet)</p>
-<p><strong>Conversation question:</strong> Who manages your money and your bank card?</p>
-<p><strong>Why do we ask this?</strong> Economic dependence can undermine the room for your own choices (<a href="/en/bronnen/#bron-van-breevoort-2026">Van Breevoort et al., 2026</a>). Having no income of your own is a risk factor for forced marriage (<a href="/en/bronnen/#bron-lkha-2022">LKHA, 2022</a>).</p></li>
-<li id="vraag-C3"><p>C3 Is the phone or contact with family and friends checked or restricted?</p>
-<p>Yes / No / I don't know (yet)</p>
-<p><strong>Conversation question:</strong> Can you call and meet up with whoever you want?</p>
-<p><strong>Why do we ask this?</strong> Control by family members and cutting you off from social contacts are signs of forced marriage (<a href="/en/bronnen/#bron-lkha-2022">LKHA, 2022</a>). The court takes the restrictions placed on the person into account (<a href="/en/bronnen/#bron-hr-2009">Hoge Raad, 2009</a>).</p></li>
-<li id="vraag-C4"><p>C4 Is the person not allowed to go outside alone?</p>
-<p>Yes / No / I don't know (yet)</p>
-<p><strong>Conversation question:</strong> Are you allowed to go outside alone?</p>
-<p><strong>Why do we ask this?</strong> The government names exploitation in which the victim's freedom is restricted as an example (<a href="/en/bronnen/#bron-kst-36835-3"><em>Kamerstukken II, 36835, nr. 3</em>, 2025</a>). The court takes such restrictions into account (<a href="/en/bronnen/#bron-hr-2009">Hoge Raad, 2009</a>).</p></li>
-<li id="vraag-C5"><p>C5 Is there any threat, intimidation or (sexual) violence?</p>
-<p>Yes / No / I don't know (yet)</p>
-<p><strong>Conversation question:</strong> Are you ever afraid of your partner or your family? What happens then?</p>
-<p><strong>Why do we ask this?</strong> Violence and threats are means in the description of human trafficking (<a href="/en/bronnen/#bron-wvsr"><em>Wetboek van Strafrecht</em>, 1881, Artikel 273f, lid 1</a>). Signs of abuse or violence are also signs of forced marriage (<a href="/en/bronnen/#bron-lkha-2022">LKHA, 2022</a>).</p></li>
-</ol></section>
-<section><h3>Part B3. Dependence</h3>
-<p>Dependence alone is not yet exploitation. It becomes important when someone uses that dependence to make the person work or perform services.</p>
-<p>Element: means, namely abuse of a vulnerable position (<a href="/en/bronnen/#bron-wvsr"><em>Wetboek van Strafrecht</em>, 1881, Artikel 273f, lid 1</a>).</p>
-<ol>
-<li id="vraag-D1"><p>D1 Does the person's right of residence depend on the partner?</p>
-<p>Yes / No / I don't know (yet)</p>
-<p><strong>Conversation question:</strong> Does your residence permit depend on your partner?</p>
-<p><strong>Why do we ask this?</strong> A dependent residence permit is a risk factor for forced marriage (<a href="/en/bronnen/#bron-lkha-2022">LKHA, 2022</a>). Residence status also determines how freely someone can choose (<a href="/en/bronnen/#bron-van-breevoort-2026">Van Breevoort et al., 2026</a>).</p></li>
-<li id="vraag-D2"><p>D2 Does the person have no income of their own, or is the person not allowed to work?</p>
-<p>Yes / No / I don't know (yet)</p>
-<p><strong>Conversation question:</strong> Do you have an income of your own? Are you allowed to work if you want to?</p>
-<p><strong>Why do we ask this?</strong> Having no income of your own is a highly dependent position and a risk factor for forced marriage (<a href="/en/bronnen/#bron-lkha-2022">LKHA, 2022</a>).</p></li>
-<li id="vraag-D3"><p>D3 Does contact with the children depend on the partner or the family?</p>
-<p>Yes / No / I don't know (yet)</p>
-<p><strong>Conversation question:</strong> Are you afraid of losing contact with your children if you leave?</p>
-<p><strong>Why do we ask this?</strong> Someone who is afraid of losing contact with their children may stay in a situation they do not want. Abuse of such a vulnerable position is a means in the description of human trafficking (<a href="/en/bronnen/#bron-wvsr"><em>Wetboek van Strafrecht</em>, 1881, Artikel 273f, lid 1</a>).</p></li>
-<li id="vraag-D4"><p>D4 Does the person have no network of their own outside the partner and the family?</p>
-<p>Yes / No / I don't know (yet)</p>
-<p><strong>Conversation question:</strong> What do you want, and who can help you?</p>
-<p><strong>Why do we ask this?</strong> Having no network outside the family makes someone highly dependent (<a href="/en/bronnen/#bron-lkha-2022">LKHA, 2022</a>) and makes it harder to seek help (<a href="/en/bronnen/#bron-van-breevoort-2026">Van Breevoort et al., 2026</a>).</p></li>
-</ol></section>
-<section><h3>Part B4. Benefit to someone else</h3>
+<section><h3>Part B2. Benefit to someone else</h3>
 <p>In a survey of professionals, most respondents thought that human trafficking must in any case involve financial gain. There was also reluctance to see forced marriages as human trafficking (<a href="/en/bronnen/#bron-emm-2024">Expertisecentrum Mensenhandel en Mensensmokkel, 2024</a>). So keep asking questions even if you do not (yet) see any money.</p>
 <p>Element: intent to exploit. The court looks at the economic benefit for the other person (<a href="/en/bronnen/#bron-hr-2009">Hoge Raad, 2009</a>).</p>
 <ol>
-<li id="vraag-V1"><p>V1 Does someone else benefit from the work or services, such as money, free labour or sex?</p>
-<p>Yes / No / I don't know (yet)</p>
-<p><strong>Conversation question:</strong> Who earns money from your work?</p>
-<p><strong>Why do we ask this?</strong> The court looks at the economic benefit that someone else gains (<a href="/en/bronnen/#bron-hr-2009">Hoge Raad, 2009</a>). Someone who forces another person to hand over the proceeds of sex can also be exploiting that person (<a href="/en/bronnen/#bron-hr-2020">Hoge Raad, 2020</a>).</p></li>
 <li id="vraag-V2"><p>V2 At the time of the marriage, was money or anything else paid to the parents, the family or an intermediary?</p>
 <p>Yes / No / I don't know (yet)</p>
 <p><strong>Conversation question:</strong> Was money paid at the marriage? To whom, and what was expected of you in return?</p>
@@ -204,17 +156,38 @@
 <p>Yes / No / I don't know (yet)</p>
 <p><strong>Conversation question:</strong> Why is your family pushing for this marriage?</p>
 <p><strong>Why do we ask this?</strong> An economic marriage is about interests such as income, property, family wealth, status or financial security. It is forced marriage if someone cannot freely refuse (<a href="/en/bronnen/#bron-van-breevoort-2026">Van Breevoort et al., 2026</a>).</p></li>
+<li id="vraag-V1"><p>V1 Does someone else benefit from the work or services, such as money, free labour or sex?</p>
+<p>Yes / No / I don't know (yet)</p>
+<p>Only if W0 is &quot;yes&quot; or &quot;I don't know (yet)&quot;.</p>
+<p><strong>Conversation question:</strong> Who earns money from your work?</p>
+<p><strong>Why do we ask this?</strong> The court looks at the economic benefit that someone else gains (<a href="/en/bronnen/#bron-hr-2009">Hoge Raad, 2009</a>). Someone who forces another person to hand over the proceeds of sex can also be exploiting that person (<a href="/en/bronnen/#bron-hr-2020">Hoge Raad, 2020</a>).</p></li>
+</ol></section>
+<section><h3>Part B3. Control</h3>
+<p>Element: means, such as coercion, violence or threats. The court looks at the restrictions placed on the person (<a href="/en/bronnen/#bron-hr-2009">Hoge Raad, 2009</a>).</p>
+<ol>
+<li id="vraag-C0"><p>C0 Is the person being controlled or restricted in their freedom?</p>
+<p>Yes / No / I don't know (yet)</p>
+<p>Think of these questions:</p><ul><li id="vraag-C1">C1 Does someone else hold the person's passport or other documents?</li><li id="vraag-C2">C2 Does the person have no access to their own money or their own bank account?</li><li id="vraag-C3">C3 Is the phone or contact with family and friends checked or restricted?</li><li id="vraag-C4">C4 Is the person not allowed to go outside alone?</li><li id="vraag-C5">C5 Is there any threat, intimidation or (sexual) violence?</li></ul><p>Choose <strong>yes</strong> if the answer to at least one of these questions is yes, and <strong>no</strong> if the answer to all of them is no.</p>
+<p><strong>Conversation question:</strong> Who manages your passport, your money and your phone? Are you allowed to go outside alone?</p>
+<p><strong>Why do we ask this?</strong> Control can be a means, such as coercion, violence or threats. The court looks at the restrictions for the person (<a href="/en/bronnen/#bron-hr-2009">Hoge Raad, 2009</a>). Control by family members and being cut off from social contacts are also signs of forced marriage (<a href="/en/bronnen/#bron-lkha-2022">LKHA, 2022</a>).</p></li>
+</ol></section>
+<section><h3>Part B4. Dependence</h3>
+<p>Dependence alone is not yet exploitation. It becomes important when someone uses that dependence to make the person work or perform services.</p>
+<p>Element: means, namely abuse of a vulnerable position (<a href="/en/bronnen/#bron-wvsr"><em>Wetboek van Strafrecht</em>, 1881, Artikel 273f, lid 1</a>).</p>
+<ol>
+<li id="vraag-D0"><p>D0 Is the person dependent on the partner or the family, for example for their right of residence, money, the children or contacts?</p>
+<p>Yes / No / I don't know (yet)</p>
+<p>Think of these questions:</p><ul><li id="vraag-D1">D1 Does the person's right of residence depend on the partner?</li><li id="vraag-D2">D2 Does the person have no income of their own, or is the person not allowed to work?</li><li id="vraag-D3">D3 Does contact with the children depend on the partner or the family?</li><li id="vraag-D4">D4 Does the person have no network of their own outside the partner and the family?</li></ul><p>Choose <strong>yes</strong> if the answer to at least one of these questions is yes, and <strong>no</strong> if the answer to all of them is no.</p>
+<p><strong>Conversation question:</strong> Does your right of residence, your income or contact with your children depend on your partner?</p>
+<p><strong>Why do we ask this?</strong> Abuse of a vulnerable position is a means in the definition of human trafficking (<a href="/en/bronnen/#bron-wvsr"><em>Wetboek van Strafrecht</em>, 1881, Artikel 273f, lid 1</a>). A dependent residence permit and having no income of one's own are risk factors for forced marriage (<a href="/en/bronnen/#bron-lkha-2022">LKHA, 2022</a>).</p></li>
 </ol></section>
 <section><h3>Part B5. Leaving</h3>
 <p>Element: means. Can the person really leave the situation? The court looks at the restrictions placed on the person (<a href="/en/bronnen/#bron-hr-2009">Hoge Raad, 2009</a>).</p>
 <ol>
-<li id="vraag-G1"><p>G1 Is the person afraid of the consequences of leaving or seeking help, such as threats, being cast out, or losing the right of residence or the children?</p>
+<li id="vraag-G0"><p>G0 Is the person afraid to leave or to seek help, or has this been prevented before?</p>
 <p>Yes / No / I don't know (yet)</p>
+<p>Think of these questions:</p><ul><li id="vraag-G1">G1 Is the person afraid of the consequences of leaving or seeking help, such as threats, being cast out, or losing the right of residence or the children?</li><li id="vraag-G2">G2 Has leaving or seeking help been prevented before?</li></ul><p>Choose <strong>yes</strong> if the answer to at least one of these questions is yes, and <strong>no</strong> if the answer to all of them is no.</p>
 <p><strong>Conversation question:</strong> What happens if you want to leave or ask for help?</p>
-<p><strong>Why do we ask this?</strong> Consequences such as being cast out or losing contact with the family can weigh heavily and limit freedom of choice (<a href="/en/bronnen/#bron-van-breevoort-2026">Van Breevoort et al., 2026</a>). Loyalty to parents and family also plays a part; discuss it (<a href="/en/bronnen/#bron-lkha-zd-b">LKHA, z.d.-b</a>).</p></li>
-<li id="vraag-G2"><p>G2 Has leaving or seeking help been prevented before?</p>
-<p>Yes / No / I don't know (yet)</p>
-<p><strong>Conversation question:</strong> Have you tried before to leave or ask for help? What happened then?</p>
-<p><strong>Why do we ask this?</strong> Being held back is a restriction of freedom, which the court takes into account (<a href="/en/bronnen/#bron-hr-2009">Hoge Raad, 2009</a>). Exploitation within a marriage can also take the form of marital captivity (<a href="/en/bronnen/#bron-kst-36835-31"><em>Kamerstukken II, 36835, nr. 31</em>, 2026</a>).</p></li>
+<p><strong>Why do we ask this?</strong> Can the person really leave the situation? Being prevented from leaving is a restriction of freedom that the court takes into account (<a href="/en/bronnen/#bron-hr-2009">Hoge Raad, 2009</a>). Consequences such as being disowned or losing contact with the family can weigh heavily and limit freedom of choice (<a href="/en/bronnen/#bron-van-breevoort-2026">Van Breevoort et al., 2026</a>).</p></li>
 </ol></section>
 </div>

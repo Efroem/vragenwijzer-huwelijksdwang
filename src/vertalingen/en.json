@@ -513,53 +513,13 @@
       "nl": "Begin met de vragen",
       "vertaling": "Start the questions"
     },
-    "ui.volgende": {
-      "nl": "Volgende",
-      "vertaling": "Next"
-    },
-    "ui.vorige": {
-      "nl": "Vorige",
-      "vertaling": "Previous"
-    },
-    "ui.naarUitkomst": {
-      "nl": "Bekijk de uitkomst",
-      "vertaling": "View the outcome"
-    },
     "ui.opnieuw": {
       "nl": "Opnieuw beginnen",
       "vertaling": "Start again"
     },
-    "ui.opnieuwUitleg": {
-      "nl": "Alle antwoorden worden gewist.",
-      "vertaling": "All answers will be deleted."
-    },
-    "ui.aanpassen": {
-      "nl": "Antwoorden aanpassen",
-      "vertaling": "Change answers"
-    },
     "ui.afdrukken": {
       "nl": "Afdrukken of opslaan als pdf",
       "vertaling": "Print or save as PDF"
-    },
-    "ui.stap": {
-      "nl": "Stap {n} van {totaal}",
-      "vertaling": "Step {n} of {totaal}"
-    },
-    "ui.beantwoord": {
-      "nl": "{n} van {totaal} vragen beantwoord",
-      "vertaling": "{n} of {totaal} questions answered"
-    },
-    "ui.voortgang": {
-      "nl": "Voortgang",
-      "vertaling": "Progress"
-    },
-    "ui.onderdelen": {
-      "nl": "Onderdelen van de vragenwijzer",
-      "vertaling": "Parts of the question guide"
-    },
-    "ui.nietBeantwoordMelding": {
-      "nl": "Je hoeft niet alles te beantwoorden. Een vraag zonder antwoord telt als \"weet ik (nog) niet\".",
-      "vertaling": "You do not have to answer everything. A question without an answer counts as \"I don't know (yet)\"."
     },
     "ui.verderMetVragen": {
       "nl": "Toch de vragen doorlopen",
@@ -617,21 +577,9 @@
       "nl": "Stappen van de vragenwijzer",
       "vertaling": "Steps of the question guide"
     },
-    "ui.huidigeStap": {
-      "nl": "(huidige stap)",
-      "vertaling": "(current step)"
-    },
     "ui.kolomStatus": {
       "nl": "Status",
       "vertaling": "Status"
-    },
-    "ui.vragenErbij": {
-      "nl": "Er zijn vragen bijgekomen: {ids}.",
-      "vertaling": "Questions have been added: {ids}."
-    },
-    "ui.vragenWeg": {
-      "nl": "Deze vragen zijn niet meer nodig: {ids}.",
-      "vertaling": "These questions are no longer needed: {ids}."
     },
     "ui.gecontroleerd": {
       "nl": "Gegevens gecontroleerd op",
@@ -681,10 +629,6 @@
       "nl": "Ja bij",
       "vertaling": "Yes for"
     },
-    "ui.onbekendBij": {
-      "nl": "Onbekend bij",
-      "vertaling": "Unknown for"
-    },
     "ui.criterium": {
       "nl": "Bestanddeel en criterium",
       "vertaling": "Element and criterion"
@@ -696,10 +640,6 @@
     "ui.nietBeantwoord": {
       "nl": "Niet beantwoord (telt als \"weet ik (nog) niet\")",
       "vertaling": "Not answered (counts as \"I don't know (yet)\")"
-    },
-    "ui.nietGesteld": {
-      "nl": "Niet gesteld",
-      "vertaling": "Not asked"
     },
     "ui.printKop": {
       "nl": "Vragenwijzer huwelijksdwang en uitbuiting: uitkomst",
@@ -736,6 +676,74 @@
     "ui.antwoord": {
       "nl": "Antwoord",
       "vertaling": "Answer"
+    },
+    "ui.vraagNummer": {
+      "nl": "Vraag {n}",
+      "vertaling": "Question {n}"
+    },
+    "ui.signalenKop": {
+      "nl": "Denk aan deze vragen:",
+      "vertaling": "Think of these questions:"
+    },
+    "ui.kiesJa": {
+      "nl": "Kies **ja** als het antwoord op minstens één van deze vragen ja is, en **nee** als het op alle vragen nee is.",
+      "vertaling": "Choose **yes** if the answer to at least one of these questions is yes, and **no** if the answer to all of them is no."
+    },
+    "ui.vorigeVraag": {
+      "nl": "Vorige vraag",
+      "vertaling": "Previous question"
+    },
+    "ui.adviesNu": {
+      "nl": "Stop en bekijk het advies",
+      "vertaling": "Stop and view the advice"
+    },
+    "ui.bekijkAdvies": {
+      "nl": "Bekijk het advies",
+      "vertaling": "View the advice"
+    },
+    "ui.verderVragen": {
+      "nl": "Verder met de vragen",
+      "vertaling": "Continue with the questions"
+    },
+    "ui.routeKop": {
+      "nl": "Je antwoorden tot nu toe",
+      "vertaling": "Your answers so far"
+    },
+    "ui.wijzig": {
+      "nl": "Wijzig",
+      "vertaling": "Change"
+    },
+    "ui.overgeslagen": {
+      "nl": "Niet nodig",
+      "vertaling": "Not needed"
+    },
+    "ui.overgeslagenUitleg": {
+      "nl": "Overgeslagen: dit onderdeel kan de uitkomst niet veranderen.",
+      "vertaling": "Skipped: this section cannot change the outcome."
+    },
+    "ui.stappenWeg": {
+      "nl": "Niet nodig voor de uitkomst: {stappen}.",
+      "vertaling": "Not needed for the outcome: {stappen}."
+    },
+    "ui.overDitOnderdeel": {
+      "nl": "Over dit onderdeel",
+      "vertaling": "About this section"
+    },
+    "ui.stapStatus.klaar": {
+      "nl": "klaar",
+      "vertaling": "done"
+    },
+    "ui.stapStatus.huidig": {
+      "nl": "nu bezig",
+      "vertaling": "current"
+    },
+    "ui.stapStatus.overgeslagen": {
+      "nl": "niet nodig",
+      "vertaling": "not needed"
+    },
+    "ui.stapStatus.open": {
+      "nl": "nog niet aan bod",
+      "vertaling": "not reached yet"
     },
     "ui.maanden": {
       "nl": [
@@ -780,14 +788,18 @@
       "vertaling": "Answer the questions about the person you are worried about. \"Yes\" always means: this sign is present. Do you not know (yet)? Then choose \"I don't know (yet)\". That never counts as \"no\"."
     },
     "start.tekst[2]": {
-      "nl": "Eerst zijn er drie vragen vooraf. Daarna volgen deel A over het huwelijk en deel B over uitbuiting, in vijf onderdelen. Bij elke vraag staat een gespreksvraag die je aan de persoon kunt stellen.",
-      "vertaling": "First there are three questions up front. After that come part A on the marriage and part B on exploitation, in five sections. Each question comes with a conversation question that you can ask the person."
+      "nl": "Je krijgt steeds één vraag. Klik op je antwoord; dan volgt de volgende vraag. Vragen die de uitkomst niet meer kunnen veranderen, slaat de vragenwijzer over. Je kunt op elk moment stoppen en het advies bekijken.",
+      "vertaling": "You get one question at a time. Click your answer; then the next question follows. The question guide skips questions that can no longer change the outcome. You can stop at any time and view the advice."
     },
     "start.tekst[3]": {
+      "nl": "Eerst zijn er drie vragen vooraf. Daarna volgen deel A over het huwelijk en deel B over uitbuiting. Bij elke vraag staat een gespreksvraag die je aan de persoon kunt stellen.",
+      "vertaling": "First there are three questions up front. After that come part A on the marriage and part B on exploitation. Each question comes with a conversation question that you can ask the person."
+    },
+    "start.tekst[4]": {
       "nl": "Eén signaal zegt weinig. Het gaat om het totaalbeeld: er is niet één kenmerk waaraan je huwelijksdwang herkent ([LKHA, z.d.-a](bron:lkha-zd-a); [Raad voor de Kinderbescherming, z.d.](bron:rvdk-zd)).",
       "vertaling": "One sign says little. What matters is the overall picture: there is not one characteristic by which you recognise forced marriage ([LKHA, z.d.-a](bron:lkha-zd-a); [Raad voor de Kinderbescherming, z.d.](bron:rvdk-zd))."
     },
-    "start.tekst[4]": {
+    "start.tekst[5]": {
       "nl": "De beslisregels zijn een concept en worden nog getoetst door een juridisch expert.",
       "vertaling": "The decision rules are a draft and are still to be reviewed by a legal expert."
     },
@@ -835,41 +847,13 @@
       "nl": "Bestanddeel: oogmerk van uitbuiting. De rechter kijkt onder meer naar de aard en duur van het werk ([Hoge Raad, 2009](bron:hr-2009)).",
       "vertaling": "Element: intent to exploit. The court looks, among other things, at the nature and duration of the work ([Hoge Raad, 2009](bron:hr-2009))."
     },
-    "stappen[controle].titel": {
-      "nl": "Deel B2. Controle",
-      "vertaling": "Part B2. Control"
-    },
-    "stappen[controle].kort": {
-      "nl": "B2. Controle",
-      "vertaling": "B2. Control"
-    },
-    "stappen[controle].element": {
-      "nl": "Bestanddeel: middel, zoals dwang, geweld of dreiging. De rechter kijkt naar de beperkingen voor de persoon ([Hoge Raad, 2009](bron:hr-2009)).",
-      "vertaling": "Element: means, such as coercion, violence or threats. The court looks at the restrictions placed on the person ([Hoge Raad, 2009](bron:hr-2009))."
-    },
-    "stappen[afhankelijkheid].titel": {
-      "nl": "Deel B3. Afhankelijkheid",
-      "vertaling": "Part B3. Dependence"
-    },
-    "stappen[afhankelijkheid].kort": {
-      "nl": "B3. Afhankelijkheid",
-      "vertaling": "B3. Dependence"
-    },
-    "stappen[afhankelijkheid].intro": {
-      "nl": "Afhankelijkheid alleen is nog geen uitbuiting. Het wordt belangrijk als iemand die afhankelijkheid gebruikt om de persoon te laten werken of diensten te laten verrichten.",
-      "vertaling": "Dependence alone is not yet exploitation. It becomes important when someone uses that dependence to make the person work or perform services."
-    },
-    "stappen[afhankelijkheid].element": {
-      "nl": "Bestanddeel: middel, namelijk misbruik van een kwetsbare positie ([*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 1](bron:wvsr)).",
-      "vertaling": "Element: means, namely abuse of a vulnerable position ([*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 1](bron:wvsr))."
-    },
     "stappen[voordeel].titel": {
-      "nl": "Deel B4. Voordeel voor een ander",
-      "vertaling": "Part B4. Benefit to someone else"
+      "nl": "Deel B2. Voordeel voor een ander",
+      "vertaling": "Part B2. Benefit to someone else"
     },
     "stappen[voordeel].kort": {
-      "nl": "B4. Voordeel",
-      "vertaling": "B4. Benefit"
+      "nl": "B2. Voordeel",
+      "vertaling": "B2. Benefit"
     },
     "stappen[voordeel].intro": {
       "nl": "In een onderzoek onder professionals vonden de meeste respondenten dat er voor mensenhandel in elk geval financieel gewin moet zijn. Er was ook terughoudendheid om gedwongen huwelijken als mensenhandel te zien ([Expertisecentrum Mensenhandel en Mensensmokkel, 2024](bron:emm-2024)). Vraag daarom ook door als je (nog) geen geld ziet.",
@@ -878,6 +862,34 @@
     "stappen[voordeel].element": {
       "nl": "Bestanddeel: oogmerk van uitbuiting. De rechter kijkt naar het economisch voordeel voor de ander ([Hoge Raad, 2009](bron:hr-2009)).",
       "vertaling": "Element: intent to exploit. The court looks at the economic benefit for the other person ([Hoge Raad, 2009](bron:hr-2009))."
+    },
+    "stappen[controle].titel": {
+      "nl": "Deel B3. Controle",
+      "vertaling": "Part B3. Control"
+    },
+    "stappen[controle].kort": {
+      "nl": "B3. Controle",
+      "vertaling": "B3. Control"
+    },
+    "stappen[controle].element": {
+      "nl": "Bestanddeel: middel, zoals dwang, geweld of dreiging. De rechter kijkt naar de beperkingen voor de persoon ([Hoge Raad, 2009](bron:hr-2009)).",
+      "vertaling": "Element: means, such as coercion, violence or threats. The court looks at the restrictions placed on the person ([Hoge Raad, 2009](bron:hr-2009))."
+    },
+    "stappen[afhankelijkheid].titel": {
+      "nl": "Deel B4. Afhankelijkheid",
+      "vertaling": "Part B4. Dependence"
+    },
+    "stappen[afhankelijkheid].kort": {
+      "nl": "B4. Afhankelijkheid",
+      "vertaling": "B4. Dependence"
+    },
+    "stappen[afhankelijkheid].intro": {
+      "nl": "Afhankelijkheid alleen is nog geen uitbuiting. Het wordt belangrijk als iemand die afhankelijkheid gebruikt om de persoon te laten werken of diensten te laten verrichten.",
+      "vertaling": "Dependence alone is not yet exploitation. It becomes important when someone uses that dependence to make the person work or perform services."
+    },
+    "stappen[afhankelijkheid].element": {
+      "nl": "Bestanddeel: middel, namelijk misbruik van een kwetsbare positie ([*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 1](bron:wvsr)).",
+      "vertaling": "Element: means, namely abuse of a vulnerable position ([*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 1](bron:wvsr))."
     },
     "stappen[weggaan].titel": {
       "nl": "Deel B5. Weggaan",
@@ -892,12 +904,12 @@
       "vertaling": "Element: means. Can the person really leave the situation? The court looks at the restrictions placed on the person ([Hoge Raad, 2009](bron:hr-2009))."
     },
     "stappen[uitkomst].titel": {
-      "nl": "Uitkomst",
-      "vertaling": "Outcome"
+      "nl": "Advies",
+      "vertaling": "Advice"
     },
     "stappen[uitkomst].kort": {
-      "nl": "Uitkomst",
-      "vertaling": "Outcome"
+      "nl": "Advies",
+      "vertaling": "Advice"
     },
     "vragen.P1.vraag": {
       "nl": "Is er nu acuut gevaar?",
@@ -1003,6 +1015,10 @@
       "nl": "dreigementen, geweld of chantage",
       "vertaling": "threats, violence or blackmail"
     },
+    "vragen.A3.alleenAlsTekst": {
+      "nl": "Alleen als bij A1 \"ja\" of \"weet ik (nog) niet\" staat: dreiging om iemand te laten trouwen is altijd druk.",
+      "vertaling": "Only if A1 is \"yes\" or \"I don't know (yet)\": a threat to make someone marry is always pressure."
+    },
     "vragen.A3.gespreksvraag": {
       "nl": "Wie zette je onder druk, en hoe?",
       "vertaling": "Who pressured you, and how?"
@@ -1062,6 +1078,22 @@
     "vragen.A6.waarom": {
       "nl": "In Nederland moeten beide partners minstens 18 jaar zijn om te trouwen. Een huwelijk tussen minderjarigen in het buitenland ziet de overheid als kindhuwelijk; het wordt pas erkend als beide partners 18 zijn ([Rijksoverheid, z.d.](bron:rijksoverheid-huwelijksdwang)).",
       "vertaling": "In the Netherlands both partners must be at least 18 to marry. The government sees a marriage between minors abroad as a child marriage; it is only recognised once both partners are 18 ([Rijksoverheid, z.d.](bron:rijksoverheid-huwelijksdwang))."
+    },
+    "vragen.W0.vraag": {
+      "nl": "Moet de persoon werk doen of diensten verlenen voor de partner of de (schoon)familie?",
+      "vertaling": "Does the person have to do work or provide services for the partner or the (in-law) family?"
+    },
+    "vragen.W0.kort": {
+      "nl": "werk of diensten voor de partner of de familie",
+      "vertaling": "work or services for the partner or the family"
+    },
+    "vragen.W0.gespreksvraag": {
+      "nl": "Wat moet je allemaal doen: in huis, voor de familie of buitenshuis?",
+      "vertaling": "What do you have to do: at home, for the family or outside the home?"
+    },
+    "vragen.W0.waarom": {
+      "nl": "Bij uitbuiting gaat het om werk of diensten die iemand moet verrichten. De wet noemt onder meer gedwongen of verplichte arbeid, seksuele uitbuiting, gedwongen bedelen en uitbuiting van strafbare activiteiten ([*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 2](bron:wvsr)). Gewoon huishoudelijk werk of een ongelijke taakverdeling is geen uitbuiting ([*Kamerstukken II, 36835, nr. 31*, 2026](bron:kst-36835-31)).",
+      "vertaling": "Exploitation is about work or services that someone has to perform. The law mentions, among other things, forced or compulsory labour, sexual exploitation, forced begging and the exploitation of criminal activities ([*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 2](bron:wvsr)). Ordinary housework or an unequal division of tasks is not exploitation ([*Kamerstukken II, 36835, nr. 31*, 2026](bron:kst-36835-31))."
     },
     "vragen.W1.vraag": {
       "nl": "Moet de persoon veel huishoudelijk werk of zorgtaken doen voor de partner of de (schoon)familie?",
@@ -1136,8 +1168,8 @@
       "vertaling": "many hours, every day, a long time"
     },
     "vragen.W5.alleenAlsTekst": {
-      "nl": "Alleen als bij W1 tot en met W4 minstens één keer \"ja\" of \"weet ik (nog) niet\" staat.",
-      "vertaling": "Only if W1 to W4 contain at least one \"yes\" or \"I don't know (yet)\"."
+      "nl": "Alleen als bij W0 \"ja\" of \"weet ik (nog) niet\" staat, en alleen als W5 de uitkomst kan veranderen (bij een volwassene als bij W6 niet \"nee\" staat).",
+      "vertaling": "Only if W0 is \"yes\" or \"I don't know (yet)\", and only if W5 can change the outcome (for an adult: if W6 is not \"no\")."
     },
     "vragen.W5.gespreksvraag": {
       "nl": "Hoeveel uur per dag ben je hiermee bezig? Sinds wanneer?",
@@ -1160,8 +1192,8 @@
       "vertaling": "cannot refuse the work or services"
     },
     "vragen.W6.alleenAlsTekst": {
-      "nl": "Alleen als bij W1 tot en met W4 minstens één keer \"ja\" of \"weet ik (nog) niet\" staat.",
-      "vertaling": "Only if W1 to W4 contain at least one \"yes\" or \"I don't know (yet)\"."
+      "nl": "Alleen als bij W0 \"ja\" of \"weet ik (nog) niet\" staat.",
+      "vertaling": "Only if W0 is \"yes\" or \"I don't know (yet)\"."
     },
     "vragen.W6.gespreksvraag": {
       "nl": "Kun je dit werk of seks weigeren? Wat gebeurt er als je nee zegt?",
@@ -1170,6 +1202,22 @@
     "vragen.W6.waarom": {
       "nl": "Een ongelijke taakverdeling in huis is geen uitbuiting. Of iemand kan weigeren, zegt iets over dwang en over de beperkingen die het werk meebrengt ([Hoge Raad, 2009](bron:hr-2009); [*Kamerstukken II, 36835, nr. 31*, 2026](bron:kst-36835-31)).",
       "vertaling": "An unequal division of tasks at home is not exploitation. Whether someone can refuse says something about coercion and about the restrictions that come with the work ([Hoge Raad, 2009](bron:hr-2009); [*Kamerstukken II, 36835, nr. 31*, 2026](bron:kst-36835-31))."
+    },
+    "vragen.C0.vraag": {
+      "nl": "Wordt de persoon gecontroleerd of in zijn of haar vrijheid beperkt?",
+      "vertaling": "Is the person being controlled or restricted in their freedom?"
+    },
+    "vragen.C0.kort": {
+      "nl": "controle of beperking van de vrijheid",
+      "vertaling": "control or restriction of freedom"
+    },
+    "vragen.C0.gespreksvraag": {
+      "nl": "Wie beheert je paspoort, je geld en je telefoon? Mag je alleen naar buiten?",
+      "vertaling": "Who manages your passport, your money and your phone? Are you allowed to go outside alone?"
+    },
+    "vragen.C0.waarom": {
+      "nl": "Controle kan een middel zijn, zoals dwang, geweld of dreiging. De rechter kijkt naar de beperkingen voor de persoon ([Hoge Raad, 2009](bron:hr-2009)). Controle door familieleden en je afsluiten voor sociale contacten zijn ook signalen van huwelijksdwang ([LKHA, 2022](bron:lkha-2022)).",
+      "vertaling": "Control can be a means, such as coercion, violence or threats. The court looks at the restrictions for the person ([Hoge Raad, 2009](bron:hr-2009)). Control by family members and being cut off from social contacts are also signs of forced marriage ([LKHA, 2022](bron:lkha-2022))."
     },
     "vragen.C1.vraag": {
       "nl": "Heeft iemand anders het paspoort of andere documenten van de persoon in handen?",
@@ -1251,6 +1299,22 @@
       "nl": "Geweld en bedreiging zijn middelen in de omschrijving van mensenhandel ([*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 1](bron:wvsr)). Tekenen van mishandeling of geweld zijn ook signalen van huwelijksdwang ([LKHA, 2022](bron:lkha-2022)).",
       "vertaling": "Violence and threats are means in the description of human trafficking ([*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 1](bron:wvsr)). Signs of abuse or violence are also signs of forced marriage ([LKHA, 2022](bron:lkha-2022))."
     },
+    "vragen.D0.vraag": {
+      "nl": "Is de persoon afhankelijk van de partner of de familie, bijvoorbeeld voor het verblijfsrecht, geld, de kinderen of contacten?",
+      "vertaling": "Is the person dependent on the partner or the family, for example for their right of residence, money, the children or contacts?"
+    },
+    "vragen.D0.kort": {
+      "nl": "afhankelijk van de partner of de familie",
+      "vertaling": "dependent on the partner or the family"
+    },
+    "vragen.D0.gespreksvraag": {
+      "nl": "Hangt je verblijfsrecht, je inkomen of het contact met je kinderen af van je partner?",
+      "vertaling": "Does your right of residence, your income or contact with your children depend on your partner?"
+    },
+    "vragen.D0.waarom": {
+      "nl": "Misbruik van een kwetsbare positie is een middel in de omschrijving van mensenhandel ([*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 1](bron:wvsr)). Een afhankelijke verblijfsvergunning en geen eigen inkomen zijn risicofactoren bij huwelijksdwang ([LKHA, 2022](bron:lkha-2022)).",
+      "vertaling": "Abuse of a vulnerable position is a means in the definition of human trafficking ([*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 1](bron:wvsr)). A dependent residence permit and having no income of one's own are risk factors for forced marriage ([LKHA, 2022](bron:lkha-2022))."
+    },
     "vragen.D1.vraag": {
       "nl": "Hangt het verblijfsrecht van de persoon af van de partner?",
       "vertaling": "Does the person's right of residence depend on the partner?"
@@ -1323,6 +1387,10 @@
       "nl": "een ander heeft voordeel van het werk",
       "vertaling": "someone else benefits from the work"
     },
+    "vragen.V1.alleenAlsTekst": {
+      "nl": "Alleen als bij W0 \"ja\" of \"weet ik (nog) niet\" staat.",
+      "vertaling": "Only if W0 is \"yes\" or \"I don't know (yet)\"."
+    },
     "vragen.V1.gespreksvraag": {
       "nl": "Wie verdient er aan jouw werk?",
       "vertaling": "Who earns money from your work?"
@@ -1362,6 +1430,22 @@
     "vragen.V3.waarom": {
       "nl": "Bij een economisch huwelijk gaat het om belangen zoals inkomen, bezit, familievermogen, status of bestaanszekerheid. Het is huwelijksdwang als iemand niet vrij kan weigeren ([Van Breevoort et al., 2026](bron:van-breevoort-2026)).",
       "vertaling": "An economic marriage is about interests such as income, property, family wealth, status or financial security. It is forced marriage if someone cannot freely refuse ([Van Breevoort et al., 2026](bron:van-breevoort-2026))."
+    },
+    "vragen.G0.vraag": {
+      "nl": "Is de persoon bang om weg te gaan of hulp te zoeken, of is dat eerder tegengehouden?",
+      "vertaling": "Is the person afraid to leave or to seek help, or has this been prevented before?"
+    },
+    "vragen.G0.kort": {
+      "nl": "bang om weg te gaan, of eerder tegengehouden",
+      "vertaling": "afraid to leave, or prevented before"
+    },
+    "vragen.G0.gespreksvraag": {
+      "nl": "Wat gebeurt er als je weg wilt of om hulp vraagt?",
+      "vertaling": "What happens if you want to leave or ask for help?"
+    },
+    "vragen.G0.waarom": {
+      "nl": "Kan de persoon de situatie echt verlaten? Tegengehouden worden is een beperking van de vrijheid, die de rechter meeweegt ([Hoge Raad, 2009](bron:hr-2009)). Gevolgen zoals verstoting of het verlies van contact met de familie kunnen zwaar wegen en de keuzevrijheid beperken ([Van Breevoort et al., 2026](bron:van-breevoort-2026)).",
+      "vertaling": "Can the person really leave the situation? Being prevented from leaving is a restriction of freedom that the court takes into account ([Hoge Raad, 2009](bron:hr-2009)). Consequences such as being disowned or losing contact with the family can weigh heavily and limit freedom of choice ([Van Breevoort et al., 2026](bron:van-breevoort-2026))."
     },
     "vragen.G1.vraag": {
       "nl": "Is de persoon bang voor de gevolgen van weggaan of hulp zoeken, zoals bedreiging, verstoting of het verlies van het verblijfsrecht of van de kinderen?",
@@ -1456,8 +1540,8 @@
       "vertaling": "Is there danger right now? Call 112. After that, ask Veilig Thuis or the LKHA for advice. Is the person going abroad, or already there? Then also contact Nederland Wereldwijd. After that you can continue with the questions."
     },
     "uitkomst.titel": {
-      "nl": "Uitkomst",
-      "vertaling": "Outcome"
+      "nl": "Uitkomst en advies",
+      "vertaling": "Outcome and advice"
     },
     "uitkomst.intro": {
       "nl": "Dit is een indicatie voor het gesprek en je vervolgstappen. Het is geen juridisch oordeel.",
@@ -1580,8 +1664,8 @@
       "vertaling": "Has the person already been abandoned abroad? Then do not talk to the parents, partner or family, but contact the LKHA straight away ([LKHA, 2022](bron:lkha-2022)). Nederland Wereldwijd of the Ministry of Foreign Affairs is available 24 hours a day."
     },
     "uitkomst.onbeantwoord": {
-      "nl": "Je hebt {n} vragen niet beantwoord. Die tellen als \"weet ik (nog) niet\".",
-      "vertaling": "You did not answer {n} questions. They count as \"I don't know (yet)\"."
+      "nl": "Je bent gestopt voordat alle vragen aan bod kwamen. {n} vragen hebben nog geen antwoord; die tellen als \"weet ik (nog) niet\". Met meer antwoorden wordt het advies preciezer.",
+      "vertaling": "You stopped before all the questions came up. {n} questions do not have an answer yet; they count as \"I don't know (yet)\". With more answers, the advice becomes more precise."
     },
     "uitkomst.waaromKop": {
       "nl": "Waarom deze uitkomst?",
@@ -1764,48 +1848,48 @@
       "vertaling": "Element and criterion"
     },
     "regelsUitleg.onderdelen[0].naam": {
-      "nl": "Werk en diensten (W1–W6)",
-      "vertaling": "Work and services (W1–W6)"
+      "nl": "Werk en diensten (W0, W5, W6)",
+      "vertaling": "Work and services (W0, W5, W6)"
     },
     "regelsUitleg.onderdelen[0].aanwijzing": {
-      "nl": "er een vorm van werk of diensten is (ja bij W1, W2, W3 of W4) én de persoon het moet doen, ook als hij of zij dat niet wil (ja bij W6). Bij minderjarigen: ja bij W6 of W5.",
-      "vertaling": "there is some form of work or services (yes for W1, W2, W3 or W4) and the person has to do it, even if they do not want to (yes for W6). For minors: yes for W6 or W5."
+      "nl": "er werk of diensten zijn (ja bij W0) én de persoon het moet doen, ook als hij of zij dat niet wil (ja bij W6). Bij minderjarigen: ja bij W6 of W5.",
+      "vertaling": "there is work or there are services (yes for W0) and the person has to do it, even if they do not want to (yes for W6). For minors: yes for W6 or W5."
     },
     "regelsUitleg.onderdelen[0].onbekend": {
-      "nl": "er een vorm is, maar onbekend is of de persoon kan weigeren; of als bij W1–W4 geen ja staat, maar wel \"weet ik (nog) niet\".",
-      "vertaling": "there is some form, but it is unknown whether the person can refuse; or if W1–W4 have no yes, but do have \"I don't know (yet)\"."
+      "nl": "er werk of diensten zijn, maar onbekend is of de persoon kan weigeren; of als bij W0 \"weet ik (nog) niet\" staat.",
+      "vertaling": "there is work or there are services, but it is unknown whether the person can refuse; or if W0 is \"I don't know (yet)\"."
     },
     "regelsUitleg.onderdelen[0].element": {
       "nl": "Oogmerk van uitbuiting; de aard en duur van het werk (Hoge Raad, 2009). Ja bij W5 telt als ernstige aard of omvang.",
       "vertaling": "Intent to exploit; the nature and duration of the work (Hoge Raad, 2009). Yes for W5 counts as a serious nature or scale."
     },
     "regelsUitleg.onderdelen[1].naam": {
-      "nl": "Controle (C1–C5)",
-      "vertaling": "Control (C1–C5)"
+      "nl": "Controle (C0)",
+      "vertaling": "Control (C0)"
     },
     "regelsUitleg.onderdelen[1].aanwijzing": {
-      "nl": "er minstens één keer ja staat.",
-      "vertaling": "there is at least one yes."
+      "nl": "bij C0 ja staat (minstens één van de signalen klopt).",
+      "vertaling": "C0 is yes (at least one of the signs applies)."
     },
     "regelsUitleg.onderdelen[1].onbekend": {
-      "nl": "er geen ja staat, maar wel minstens één keer \"weet ik (nog) niet\" of een vraag zonder antwoord.",
-      "vertaling": "there is no yes, but there is at least one \"I don't know (yet)\" or a question without an answer."
+      "nl": "bij C0 \"weet ik (nog) niet\" staat, of de vraag nog geen antwoord heeft.",
+      "vertaling": "C0 is \"I don't know (yet)\", or the question has no answer yet."
     },
     "regelsUitleg.onderdelen[1].element": {
       "nl": "Middel (dwang, geweld, dreiging); de beperkingen voor de persoon (Hoge Raad, 2009).",
       "vertaling": "Means (coercion, violence, threats); the restrictions placed on the person (Hoge Raad, 2009)."
     },
     "regelsUitleg.onderdelen[2].naam": {
-      "nl": "Afhankelijkheid (D1–D4)",
-      "vertaling": "Dependence (D1–D4)"
+      "nl": "Afhankelijkheid (D0)",
+      "vertaling": "Dependence (D0)"
     },
     "regelsUitleg.onderdelen[2].aanwijzing": {
-      "nl": "er minstens één keer ja staat.",
-      "vertaling": "there is at least one yes."
+      "nl": "bij D0 ja staat (minstens één van de signalen klopt).",
+      "vertaling": "D0 is yes (at least one of the signs applies)."
     },
     "regelsUitleg.onderdelen[2].onbekend": {
-      "nl": "er geen ja staat, maar wel minstens één keer \"weet ik (nog) niet\" of een vraag zonder antwoord.",
-      "vertaling": "there is no yes, but there is at least one \"I don't know (yet)\" or a question without an answer."
+      "nl": "bij D0 \"weet ik (nog) niet\" staat, of de vraag nog geen antwoord heeft.",
+      "vertaling": "D0 is \"I don't know (yet)\", or the question has no answer yet."
     },
     "regelsUitleg.onderdelen[2].element": {
       "nl": "Middel: misbruik van een kwetsbare positie (artikel 273f Wetboek van Strafrecht).",
@@ -1828,16 +1912,16 @@
       "vertaling": "Intent to exploit; the economic benefit for the other person (Hoge Raad, 2009)."
     },
     "regelsUitleg.onderdelen[4].naam": {
-      "nl": "Weggaan (G1–G2)",
-      "vertaling": "Leaving (G1–G2)"
+      "nl": "Weggaan (G0)",
+      "vertaling": "Leaving (G0)"
     },
     "regelsUitleg.onderdelen[4].aanwijzing": {
-      "nl": "er minstens één keer ja staat.",
-      "vertaling": "there is at least one yes."
+      "nl": "bij G0 ja staat (minstens één van de signalen klopt).",
+      "vertaling": "G0 is yes (at least one of the signs applies)."
     },
     "regelsUitleg.onderdelen[4].onbekend": {
-      "nl": "er geen ja staat, maar wel minstens één keer \"weet ik (nog) niet\" of een vraag zonder antwoord.",
-      "vertaling": "there is no yes, but there is at least one \"I don't know (yet)\" or a question without an answer."
+      "nl": "bij G0 \"weet ik (nog) niet\" staat, of de vraag nog geen antwoord heeft.",
+      "vertaling": "G0 is \"I don't know (yet)\", or the question has no answer yet."
     },
     "regelsUitleg.onderdelen[4].element": {
       "nl": "Middel; de beperkingen voor de persoon (Hoge Raad, 2009).",
@@ -1888,8 +1972,8 @@
       "vertaling": "Possible exploitation: ask more questions and consult"
     },
     "regelsUitleg.deelB[1].regel": {
-      "nl": "(a) Aanwijzing bij werk en diensten, maar niet sterk. Of (b) onbekend bij twee of meer van de vijf onderdelen, waaronder werk en diensten of voordeel. Of (c) sterke aanwijzingen bij deel A én ja bij V2 (geld of iets anders betaald bij het huwelijk). Of (d) werk en diensten is onbekend terwijl er wel een vorm is (ja bij W1–W4), en er is een aanwijzing bij voordeel, controle, afhankelijkheid of weggaan.",
-      "vertaling": "(a) Indication in work and services, but not strong. Or (b) unknown for two or more of the five sections, including work and services or benefit. Or (c) strong indications in part A and yes for V2 (money or something else paid at the marriage). Or (d) work and services is unknown while there is some form (yes for W1–W4), and there is an indication in benefit, control, dependence or leaving."
+      "nl": "(a) Aanwijzing bij werk en diensten, maar niet sterk. Of (b) onbekend bij twee of meer van de vijf onderdelen, waaronder werk en diensten of voordeel. Of (c) sterke aanwijzingen bij deel A én ja bij V2 (geld of iets anders betaald bij het huwelijk). Of (d) werk en diensten is onbekend terwijl er wel werk of diensten zijn (ja bij W0), en er is een aanwijzing bij voordeel, controle, afhankelijkheid of weggaan.",
+      "vertaling": "(a) Indication in work and services, but not strong. Or (b) unknown for two or more of the five sections, including work and services or benefit. Or (c) strong indications in part A and yes for V2 (money or something else paid at the marriage). Or (d) work and services is unknown while there is work or there are services (yes for W0), and there is an indication in benefit, control, dependence or leaving."
     },
     "regelsUitleg.deelB[2].uitkomst": {
       "nl": "Geen duidelijke aanwijzingen voor uitbuiting",
@@ -1908,8 +1992,8 @@
       "vertaling": "Strong indications of exploitation and possible human trafficking: consult immediately"
     },
     "regelsUitleg.minderjarig[0].regel": {
-      "nl": "Aanwijzing bij werk en diensten (een vorm met ja, plus ja bij W6 of W5), plus aanwijzing bij voordeel of ja bij W5. Een middel (controle, afhankelijkheid, weggaan) is bij minderjarigen niet nodig.",
-      "vertaling": "Indication in work and services (a form with yes, plus yes for W6 or W5), plus indication in benefit or yes for W5. A means (control, dependence, leaving) is not needed for minors."
+      "nl": "Aanwijzing bij werk en diensten (ja bij W0, plus ja bij W6 of W5), plus aanwijzing bij voordeel of ja bij W5. Een middel (controle, afhankelijkheid, weggaan) is bij minderjarigen niet nodig.",
+      "vertaling": "Indication in work and services (yes for W0, plus yes for W6 or W5), plus indication in benefit or yes for W5. A means (control, dependence, leaving) is not needed for minors."
     },
     "regelsUitleg.minderjarig[1].uitkomst": {
       "nl": "Mogelijk uitbuiting: vraag verder uit en overleg",
@@ -1934,6 +2018,62 @@
     "regelsUitleg.kolomRegel": {
       "nl": "Regel",
       "vertaling": "Rule"
+    },
+    "regelsUitleg.routeTitel": {
+      "nl": "De route door de vragen",
+      "vertaling": "The route through the questions"
+    },
+    "regelsUitleg.routeIntro": {
+      "nl": "Je krijgt steeds één vraag. Je antwoord bepaalt de volgende vraag. Een vraag valt weg als geen enkel antwoord de uitkomst nog kan veranderen, ook niet als je later meer te weten komt over vragen waarop je \"weet ik (nog) niet\" hebt geantwoord. Je kunt op elk moment stoppen en het advies bekijken. Vragen die dan nog geen antwoord hebben, tellen als \"weet ik (nog) niet\".",
+      "vertaling": "You get one question at a time. Your answer determines the next question. A question is dropped if no answer can change the outcome any more, not even if you later learn more about questions you answered with \"I don't know (yet)\". You can stop at any time and view the advice. Questions that have no answer by then count as \"I don't know (yet)\"."
+    },
+    "regelsUitleg.route[0].stap": {
+      "nl": "Vooraf",
+      "vertaling": "Up front"
+    },
+    "regelsUitleg.route[0].tekst": {
+      "nl": "P1: is er nu acuut gevaar? Bij ja of \"weet ik niet\" zie je eerst wie je kunt bellen. Daarna P2 (werkveld) en P3 (leeftijd). Bij jonger dan 18 of \"weet ik niet\" zie je eerst wat er anders is bij minderjarigen.",
+      "vertaling": "P1: is there acute danger now? If yes or \"I don't know\", you first see whom you can call. Then P2 (field of work) and P3 (age). If younger than 18 or \"I don't know\", you first see what is different for minors."
+    },
+    "regelsUitleg.route[1].stap": {
+      "nl": "Deel A. Het huwelijk",
+      "vertaling": "Part A. The marriage"
+    },
+    "regelsUitleg.route[1].tekst": {
+      "nl": "A0 en A1. A3 alleen als bij A1 ja of \"weet ik niet\" staat. Daarna A2, A4 en A6, tot er sterke aanwijzingen zijn voor huwelijksdwang. A5 (reis naar het buitenland) krijg je altijd.",
+      "vertaling": "A0 and A1. A3 only if A1 is yes or \"I don't know\". Then A2, A4 and A6, until there are strong indications of forced marriage. You always get A5 (travel abroad)."
+    },
+    "regelsUitleg.route[2].stap": {
+      "nl": "B1. Werk en diensten",
+      "vertaling": "B1. Work and services"
+    },
+    "regelsUitleg.route[2].tekst": {
+      "nl": "W0. Staat daar nee, dan vallen W6 en W5 weg. Anders volgen W6 (kan de persoon weigeren?) en W5 (veel uren, elke dag, lange tijd). Bij een volwassene valt W5 weg als bij W6 nee staat.",
+      "vertaling": "W0. If that is no, W6 and W5 are dropped. Otherwise W6 (can the person refuse?) and W5 (many hours, every day, a long time) follow. For an adult, W5 is dropped if W6 is no."
+    },
+    "regelsUitleg.route[3].stap": {
+      "nl": "B2. Voordeel voor een ander",
+      "vertaling": "B2. Benefit to someone else"
+    },
+    "regelsUitleg.route[3].tekst": {
+      "nl": "V2, V3 en V1 (V1 alleen als er werk of diensten kunnen zijn). Na het eerste ja vallen de andere vragen weg. Het hele onderdeel valt weg als het de uitkomst niet kan veranderen, bijvoorbeeld als er een aanwijzing is bij werk en diensten en bij W5 ja staat.",
+      "vertaling": "V2, V3 and V1 (V1 only if there may be work or services). After the first yes, the other questions are dropped. The whole section is dropped if it cannot change the outcome, for example if there is an indication in work and services and W5 is yes."
+    },
+    "regelsUitleg.route[4].stap": {
+      "nl": "B3–B5. Controle, afhankelijkheid en weggaan",
+      "vertaling": "B3–B5. Control, dependence and leaving"
+    },
+    "regelsUitleg.route[4].tekst": {
+      "nl": "C0, D0 en G0, alleen als ze de uitkomst kunnen veranderen. Ze vallen bijvoorbeeld weg als er geen werk of diensten zijn en bij voordeel niets onbekend is, bij een minderjarige met een aanwijzing bij werk en diensten, of als de uitkomst al vaststaat.",
+      "vertaling": "C0, D0 and G0, only if they can change the outcome. They are dropped, for example, if there is no work and there are no services and nothing is unknown about benefit, for a minor with an indication in work and services, or if the outcome is already settled."
+    },
+    "regelsUitleg.route[5].stap": {
+      "nl": "Advies",
+      "vertaling": "Advice"
+    },
+    "regelsUitleg.route[5].tekst": {
+      "nl": "De indicatie voor deel A en deel B, wat je nog niet weet, de vervolgstappen voor jouw werkveld en wie je kunt bellen.",
+      "vertaling": "The indication for part A and part B, what you do not know yet, the next steps for your field of work and whom you can call."
     }
   }
 }

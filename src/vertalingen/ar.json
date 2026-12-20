@@ -513,53 +513,13 @@
       "nl": "Begin met de vragen",
       "vertaling": "ابدأ بالأسئلة"
     },
-    "ui.volgende": {
-      "nl": "Volgende",
-      "vertaling": "التالي"
-    },
-    "ui.vorige": {
-      "nl": "Vorige",
-      "vertaling": "السابق"
-    },
-    "ui.naarUitkomst": {
-      "nl": "Bekijk de uitkomst",
-      "vertaling": "اعرض النتيجة"
-    },
     "ui.opnieuw": {
       "nl": "Opnieuw beginnen",
       "vertaling": "ابدأ من جديد"
     },
-    "ui.opnieuwUitleg": {
-      "nl": "Alle antwoorden worden gewist.",
-      "vertaling": "ستُمسح كل الإجابات."
-    },
-    "ui.aanpassen": {
-      "nl": "Antwoorden aanpassen",
-      "vertaling": "تعديل الإجابات"
-    },
     "ui.afdrukken": {
       "nl": "Afdrukken of opslaan als pdf",
       "vertaling": "طباعة أو حفظ بصيغة PDF"
-    },
-    "ui.stap": {
-      "nl": "Stap {n} van {totaal}",
-      "vertaling": "الخطوة {n} من {totaal}"
-    },
-    "ui.beantwoord": {
-      "nl": "{n} van {totaal} vragen beantwoord",
-      "vertaling": "تمت الإجابة عن {n} من {totaal} أسئلة"
-    },
-    "ui.voortgang": {
-      "nl": "Voortgang",
-      "vertaling": "التقدم"
-    },
-    "ui.onderdelen": {
-      "nl": "Onderdelen van de vragenwijzer",
-      "vertaling": "أجزاء دليل الأسئلة"
-    },
-    "ui.nietBeantwoordMelding": {
-      "nl": "Je hoeft niet alles te beantwoorden. Een vraag zonder antwoord telt als \"weet ik (nog) niet\".",
-      "vertaling": "لست مضطرًا إلى الإجابة عن كل شيء. السؤال بلا إجابة يُعدّ \"لا أعرف (بعد)\"."
     },
     "ui.verderMetVragen": {
       "nl": "Toch de vragen doorlopen",
@@ -617,21 +577,9 @@
       "nl": "Stappen van de vragenwijzer",
       "vertaling": "خطوات دليل الأسئلة"
     },
-    "ui.huidigeStap": {
-      "nl": "(huidige stap)",
-      "vertaling": "(الخطوة الحالية)"
-    },
     "ui.kolomStatus": {
       "nl": "Status",
       "vertaling": "الحالة"
-    },
-    "ui.vragenErbij": {
-      "nl": "Er zijn vragen bijgekomen: {ids}.",
-      "vertaling": "أُضيفت أسئلة: {ids}."
-    },
-    "ui.vragenWeg": {
-      "nl": "Deze vragen zijn niet meer nodig: {ids}.",
-      "vertaling": "لم تعد هذه الأسئلة لازمة: {ids}."
     },
     "ui.gecontroleerd": {
       "nl": "Gegevens gecontroleerd op",
@@ -681,10 +629,6 @@
       "nl": "Ja bij",
       "vertaling": "نعم في"
     },
-    "ui.onbekendBij": {
-      "nl": "Onbekend bij",
-      "vertaling": "غير معروف في"
-    },
     "ui.criterium": {
       "nl": "Bestanddeel en criterium",
       "vertaling": "العنصر والمعيار"
@@ -696,10 +640,6 @@
     "ui.nietBeantwoord": {
       "nl": "Niet beantwoord (telt als \"weet ik (nog) niet\")",
       "vertaling": "لم تتم الإجابة (تُعدّ \"لا أعرف (بعد)\")"
-    },
-    "ui.nietGesteld": {
-      "nl": "Niet gesteld",
-      "vertaling": "لم يُطرح"
     },
     "ui.printKop": {
       "nl": "Vragenwijzer huwelijksdwang en uitbuiting: uitkomst",
@@ -736,6 +676,74 @@
     "ui.antwoord": {
       "nl": "Antwoord",
       "vertaling": "الإجابة"
+    },
+    "ui.vraagNummer": {
+      "nl": "Vraag {n}",
+      "vertaling": "السؤال {n}"
+    },
+    "ui.signalenKop": {
+      "nl": "Denk aan deze vragen:",
+      "vertaling": "فكّر في هذه الأسئلة:"
+    },
+    "ui.kiesJa": {
+      "nl": "Kies **ja** als het antwoord op minstens één van deze vragen ja is, en **nee** als het op alle vragen nee is.",
+      "vertaling": "اختر **نعم** إذا كانت الإجابة عن سؤال واحد على الأقل من هذه الأسئلة نعم، واختر **لا** إذا كانت الإجابة عن كل الأسئلة لا."
+    },
+    "ui.vorigeVraag": {
+      "nl": "Vorige vraag",
+      "vertaling": "السؤال السابق"
+    },
+    "ui.adviesNu": {
+      "nl": "Stop en bekijk het advies",
+      "vertaling": "توقّف واعرض المشورة"
+    },
+    "ui.bekijkAdvies": {
+      "nl": "Bekijk het advies",
+      "vertaling": "اعرض المشورة"
+    },
+    "ui.verderVragen": {
+      "nl": "Verder met de vragen",
+      "vertaling": "تابع الأسئلة"
+    },
+    "ui.routeKop": {
+      "nl": "Je antwoorden tot nu toe",
+      "vertaling": "إجاباتك حتى الآن"
+    },
+    "ui.wijzig": {
+      "nl": "Wijzig",
+      "vertaling": "تغيير"
+    },
+    "ui.overgeslagen": {
+      "nl": "Niet nodig",
+      "vertaling": "غير ضروري"
+    },
+    "ui.overgeslagenUitleg": {
+      "nl": "Overgeslagen: dit onderdeel kan de uitkomst niet veranderen.",
+      "vertaling": "تم تخطيه: لا يمكن لهذا القسم أن يغيّر النتيجة."
+    },
+    "ui.stappenWeg": {
+      "nl": "Niet nodig voor de uitkomst: {stappen}.",
+      "vertaling": "غير ضروري للنتيجة: {stappen}."
+    },
+    "ui.overDitOnderdeel": {
+      "nl": "Over dit onderdeel",
+      "vertaling": "عن هذا القسم"
+    },
+    "ui.stapStatus.klaar": {
+      "nl": "klaar",
+      "vertaling": "تم"
+    },
+    "ui.stapStatus.huidig": {
+      "nl": "nu bezig",
+      "vertaling": "الآن"
+    },
+    "ui.stapStatus.overgeslagen": {
+      "nl": "niet nodig",
+      "vertaling": "غير ضروري"
+    },
+    "ui.stapStatus.open": {
+      "nl": "nog niet aan bod",
+      "vertaling": "لم يحن بعد"
     },
     "ui.maanden": {
       "nl": [
@@ -780,14 +788,18 @@
       "vertaling": "أجب عن الأسئلة حول الشخص الذي تقلق عليه. \"نعم\" تعني دائمًا: هذه العلامة موجودة. لا تعرف (بعد)؟ اختر إذن \"لا أعرف (بعد)\". ولا يُعدّ هذا أبدًا \"لا\"."
     },
     "start.tekst[2]": {
-      "nl": "Eerst zijn er drie vragen vooraf. Daarna volgen deel A over het huwelijk en deel B over uitbuiting, in vijf onderdelen. Bij elke vraag staat een gespreksvraag die je aan de persoon kunt stellen.",
-      "vertaling": "في البداية ثلاثة أسئلة تمهيدية. بعد ذلك الجزء A عن الزواج والجزء B عن الاستغلال، في خمسة أقسام. مع كل سؤال يوجد سؤال للمحادثة يمكنك أن تطرحه على الشخص."
+      "nl": "Je krijgt steeds één vraag. Klik op je antwoord; dan volgt de volgende vraag. Vragen die de uitkomst niet meer kunnen veranderen, slaat de vragenwijzer over. Je kunt op elk moment stoppen en het advies bekijken.",
+      "vertaling": "تحصل على سؤال واحد في كل مرة. انقر على إجابتك؛ فيأتي السؤال التالي. يتخطى دليل الأسئلة الأسئلة التي لم تعد قادرة على تغيير النتيجة. يمكنك أن تتوقف في أي وقت وتعرض المشورة."
     },
     "start.tekst[3]": {
+      "nl": "Eerst zijn er drie vragen vooraf. Daarna volgen deel A over het huwelijk en deel B over uitbuiting. Bij elke vraag staat een gespreksvraag die je aan de persoon kunt stellen.",
+      "vertaling": "في البداية ثلاثة أسئلة تمهيدية. بعد ذلك الجزء A عن الزواج والجزء B عن الاستغلال. مع كل سؤال يوجد سؤال للمحادثة يمكنك أن تطرحه على الشخص."
+    },
+    "start.tekst[4]": {
       "nl": "Eén signaal zegt weinig. Het gaat om het totaalbeeld: er is niet één kenmerk waaraan je huwelijksdwang herkent ([LKHA, z.d.-a](bron:lkha-zd-a); [Raad voor de Kinderbescherming, z.d.](bron:rvdk-zd)).",
       "vertaling": "علامة واحدة تعني القليل. المهم هو الصورة الكاملة: لا توجد سمة واحدة تتعرف بها على الزواج القسري ([LKHA, z.d.-a](bron:lkha-zd-a); [Raad voor de Kinderbescherming, z.d.](bron:rvdk-zd))."
     },
-    "start.tekst[4]": {
+    "start.tekst[5]": {
       "nl": "De beslisregels zijn een concept en worden nog getoetst door een juridisch expert.",
       "vertaling": "قواعد القرار مسودة، وسيراجعها خبير قانوني لاحقًا."
     },
@@ -835,41 +847,13 @@
       "nl": "Bestanddeel: oogmerk van uitbuiting. De rechter kijkt onder meer naar de aard en duur van het werk ([Hoge Raad, 2009](bron:hr-2009)).",
       "vertaling": "العنصر: قصد الاستغلال. ينظر القاضي، من بين أمور أخرى، في طبيعة العمل ومدته ([Hoge Raad, 2009](bron:hr-2009))."
     },
-    "stappen[controle].titel": {
-      "nl": "Deel B2. Controle",
-      "vertaling": "الجزء B2. السيطرة"
-    },
-    "stappen[controle].kort": {
-      "nl": "B2. Controle",
-      "vertaling": "B2. السيطرة"
-    },
-    "stappen[controle].element": {
-      "nl": "Bestanddeel: middel, zoals dwang, geweld of dreiging. De rechter kijkt naar de beperkingen voor de persoon ([Hoge Raad, 2009](bron:hr-2009)).",
-      "vertaling": "العنصر: الوسيلة، مثل الإكراه أو العنف أو التهديد. ينظر القاضي في القيود المفروضة على الشخص ([Hoge Raad, 2009](bron:hr-2009))."
-    },
-    "stappen[afhankelijkheid].titel": {
-      "nl": "Deel B3. Afhankelijkheid",
-      "vertaling": "الجزء B3. التبعية"
-    },
-    "stappen[afhankelijkheid].kort": {
-      "nl": "B3. Afhankelijkheid",
-      "vertaling": "B3. التبعية"
-    },
-    "stappen[afhankelijkheid].intro": {
-      "nl": "Afhankelijkheid alleen is nog geen uitbuiting. Het wordt belangrijk als iemand die afhankelijkheid gebruikt om de persoon te laten werken of diensten te laten verrichten.",
-      "vertaling": "التبعية وحدها ليست استغلالًا بعد. وتصبح مهمة عندما يستخدم شخص هذه التبعية ليجعل الشخص يعمل أو يؤدي خدمات."
-    },
-    "stappen[afhankelijkheid].element": {
-      "nl": "Bestanddeel: middel, namelijk misbruik van een kwetsbare positie ([*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 1](bron:wvsr)).",
-      "vertaling": "العنصر: الوسيلة، وهي إساءة استغلال وضع ضعف ([*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 1](bron:wvsr))."
-    },
     "stappen[voordeel].titel": {
-      "nl": "Deel B4. Voordeel voor een ander",
-      "vertaling": "الجزء B4. منفعة لشخص آخر"
+      "nl": "Deel B2. Voordeel voor een ander",
+      "vertaling": "الجزء B2. منفعة لشخص آخر"
     },
     "stappen[voordeel].kort": {
-      "nl": "B4. Voordeel",
-      "vertaling": "B4. المنفعة"
+      "nl": "B2. Voordeel",
+      "vertaling": "B2. المنفعة"
     },
     "stappen[voordeel].intro": {
       "nl": "In een onderzoek onder professionals vonden de meeste respondenten dat er voor mensenhandel in elk geval financieel gewin moet zijn. Er was ook terughoudendheid om gedwongen huwelijken als mensenhandel te zien ([Expertisecentrum Mensenhandel en Mensensmokkel, 2024](bron:emm-2024)). Vraag daarom ook door als je (nog) geen geld ziet.",
@@ -878,6 +862,34 @@
     "stappen[voordeel].element": {
       "nl": "Bestanddeel: oogmerk van uitbuiting. De rechter kijkt naar het economisch voordeel voor de ander ([Hoge Raad, 2009](bron:hr-2009)).",
       "vertaling": "العنصر: قصد الاستغلال. ينظر القاضي في المنفعة الاقتصادية للشخص الآخر ([Hoge Raad, 2009](bron:hr-2009))."
+    },
+    "stappen[controle].titel": {
+      "nl": "Deel B3. Controle",
+      "vertaling": "الجزء B3. السيطرة"
+    },
+    "stappen[controle].kort": {
+      "nl": "B3. Controle",
+      "vertaling": "B3. السيطرة"
+    },
+    "stappen[controle].element": {
+      "nl": "Bestanddeel: middel, zoals dwang, geweld of dreiging. De rechter kijkt naar de beperkingen voor de persoon ([Hoge Raad, 2009](bron:hr-2009)).",
+      "vertaling": "العنصر: الوسيلة، مثل الإكراه أو العنف أو التهديد. ينظر القاضي في القيود المفروضة على الشخص ([Hoge Raad, 2009](bron:hr-2009))."
+    },
+    "stappen[afhankelijkheid].titel": {
+      "nl": "Deel B4. Afhankelijkheid",
+      "vertaling": "الجزء B4. التبعية"
+    },
+    "stappen[afhankelijkheid].kort": {
+      "nl": "B4. Afhankelijkheid",
+      "vertaling": "B4. التبعية"
+    },
+    "stappen[afhankelijkheid].intro": {
+      "nl": "Afhankelijkheid alleen is nog geen uitbuiting. Het wordt belangrijk als iemand die afhankelijkheid gebruikt om de persoon te laten werken of diensten te laten verrichten.",
+      "vertaling": "التبعية وحدها ليست استغلالًا بعد. وتصبح مهمة عندما يستخدم شخص هذه التبعية ليجعل الشخص يعمل أو يؤدي خدمات."
+    },
+    "stappen[afhankelijkheid].element": {
+      "nl": "Bestanddeel: middel, namelijk misbruik van een kwetsbare positie ([*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 1](bron:wvsr)).",
+      "vertaling": "العنصر: الوسيلة، وهي إساءة استغلال وضع ضعف ([*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 1](bron:wvsr))."
     },
     "stappen[weggaan].titel": {
       "nl": "Deel B5. Weggaan",
@@ -892,12 +904,12 @@
       "vertaling": "العنصر: الوسيلة. هل يستطيع الشخص فعلًا مغادرة الوضع؟ ينظر القاضي في القيود المفروضة على الشخص ([Hoge Raad, 2009](bron:hr-2009))."
     },
     "stappen[uitkomst].titel": {
-      "nl": "Uitkomst",
-      "vertaling": "النتيجة"
+      "nl": "Advies",
+      "vertaling": "المشورة"
     },
     "stappen[uitkomst].kort": {
-      "nl": "Uitkomst",
-      "vertaling": "النتيجة"
+      "nl": "Advies",
+      "vertaling": "المشورة"
     },
     "vragen.P1.vraag": {
       "nl": "Is er nu acuut gevaar?",
@@ -1003,6 +1015,10 @@
       "nl": "dreigementen, geweld of chantage",
       "vertaling": "تهديدات أو عنف أو ابتزاز"
     },
+    "vragen.A3.alleenAlsTekst": {
+      "nl": "Alleen als bij A1 \"ja\" of \"weet ik (nog) niet\" staat: dreiging om iemand te laten trouwen is altijd druk.",
+      "vertaling": "فقط إذا كانت الإجابة في A1 \"نعم\" أو \"لا أعرف (بعد)\": التهديد لإجبار شخص على الزواج هو دائمًا ضغط."
+    },
     "vragen.A3.gespreksvraag": {
       "nl": "Wie zette je onder druk, en hoe?",
       "vertaling": "من ضغط عليك، وكيف؟"
@@ -1062,6 +1078,22 @@
     "vragen.A6.waarom": {
       "nl": "In Nederland moeten beide partners minstens 18 jaar zijn om te trouwen. Een huwelijk tussen minderjarigen in het buitenland ziet de overheid als kindhuwelijk; het wordt pas erkend als beide partners 18 zijn ([Rijksoverheid, z.d.](bron:rijksoverheid-huwelijksdwang)).",
       "vertaling": "في هولندا يجب أن يبلغ الشريكان 18 سنة على الأقل ليتزوجا. وتعدّ الحكومة الزواج بين قاصرين في الخارج زواج أطفال؛ ولا يُعترف به إلا عندما يبلغ الشريكان 18 سنة ([Rijksoverheid, z.d.](bron:rijksoverheid-huwelijksdwang))."
+    },
+    "vragen.W0.vraag": {
+      "nl": "Moet de persoon werk doen of diensten verlenen voor de partner of de (schoon)familie?",
+      "vertaling": "هل يجب على الشخص أن يقوم بعمل أو يقدّم خدمات للشريك أو لعائلة الزوج/الزوجة؟"
+    },
+    "vragen.W0.kort": {
+      "nl": "werk of diensten voor de partner of de familie",
+      "vertaling": "عمل أو خدمات للشريك أو للعائلة"
+    },
+    "vragen.W0.gespreksvraag": {
+      "nl": "Wat moet je allemaal doen: in huis, voor de familie of buitenshuis?",
+      "vertaling": "ما الذي يجب عليك فعله: في البيت، أو للعائلة، أو خارج البيت؟"
+    },
+    "vragen.W0.waarom": {
+      "nl": "Bij uitbuiting gaat het om werk of diensten die iemand moet verrichten. De wet noemt onder meer gedwongen of verplichte arbeid, seksuele uitbuiting, gedwongen bedelen en uitbuiting van strafbare activiteiten ([*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 2](bron:wvsr)). Gewoon huishoudelijk werk of een ongelijke taakverdeling is geen uitbuiting ([*Kamerstukken II, 36835, nr. 31*, 2026](bron:kst-36835-31)).",
+      "vertaling": "يتعلق الاستغلال بعمل أو خدمات يجب على شخص أن يؤديها. يذكر القانون من بين أمور أخرى العمل القسري أو الإلزامي، والاستغلال الجنسي، والتسوّل القسري، واستغلال الأنشطة الإجرامية ([*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 2](bron:wvsr)). العمل المنزلي العادي أو التقسيم غير المتساوي للمهام ليس استغلالًا ([*Kamerstukken II, 36835, nr. 31*, 2026](bron:kst-36835-31))."
     },
     "vragen.W1.vraag": {
       "nl": "Moet de persoon veel huishoudelijk werk of zorgtaken doen voor de partner of de (schoon)familie?",
@@ -1136,8 +1168,8 @@
       "vertaling": "ساعات كثيرة، كل يوم، منذ وقت طويل"
     },
     "vragen.W5.alleenAlsTekst": {
-      "nl": "Alleen als bij W1 tot en met W4 minstens één keer \"ja\" of \"weet ik (nog) niet\" staat.",
-      "vertaling": "فقط إذا كانت الإجابة في الأسئلة من W1 إلى W4 \"نعم\" أو \"لا أعرف (بعد)\" مرة واحدة على الأقل."
+      "nl": "Alleen als bij W0 \"ja\" of \"weet ik (nog) niet\" staat, en alleen als W5 de uitkomst kan veranderen (bij een volwassene als bij W6 niet \"nee\" staat).",
+      "vertaling": "فقط إذا كانت الإجابة في W0 \"نعم\" أو \"لا أعرف (بعد)\"، وفقط إذا كان W5 قادرًا على تغيير النتيجة (عند البالغين: إذا لم تكن الإجابة في W6 \"لا\")."
     },
     "vragen.W5.gespreksvraag": {
       "nl": "Hoeveel uur per dag ben je hiermee bezig? Sinds wanneer?",
@@ -1160,8 +1192,8 @@
       "vertaling": "لا يستطيع رفض العمل أو الخدمات"
     },
     "vragen.W6.alleenAlsTekst": {
-      "nl": "Alleen als bij W1 tot en met W4 minstens één keer \"ja\" of \"weet ik (nog) niet\" staat.",
-      "vertaling": "فقط إذا كانت الإجابة في الأسئلة من W1 إلى W4 \"نعم\" أو \"لا أعرف (بعد)\" مرة واحدة على الأقل."
+      "nl": "Alleen als bij W0 \"ja\" of \"weet ik (nog) niet\" staat.",
+      "vertaling": "فقط إذا كانت الإجابة في W0 \"نعم\" أو \"لا أعرف (بعد)\"."
     },
     "vragen.W6.gespreksvraag": {
       "nl": "Kun je dit werk of seks weigeren? Wat gebeurt er als je nee zegt?",
@@ -1170,6 +1202,22 @@
     "vragen.W6.waarom": {
       "nl": "Een ongelijke taakverdeling in huis is geen uitbuiting. Of iemand kan weigeren, zegt iets over dwang en over de beperkingen die het werk meebrengt ([Hoge Raad, 2009](bron:hr-2009); [*Kamerstukken II, 36835, nr. 31*, 2026](bron:kst-36835-31)).",
       "vertaling": "التوزيع غير المتكافئ للمهام في البيت ليس استغلالًا. أما قدرة الشخص على الرفض فتدل على الإكراه وعلى القيود التي يفرضها العمل ([Hoge Raad, 2009](bron:hr-2009)؛ [*Kamerstukken II, 36835, nr. 31*, 2026](bron:kst-36835-31))."
+    },
+    "vragen.C0.vraag": {
+      "nl": "Wordt de persoon gecontroleerd of in zijn of haar vrijheid beperkt?",
+      "vertaling": "هل يخضع الشخص للسيطرة أو تُقيَّد حريته؟"
+    },
+    "vragen.C0.kort": {
+      "nl": "controle of beperking van de vrijheid",
+      "vertaling": "سيطرة أو تقييد للحرية"
+    },
+    "vragen.C0.gespreksvraag": {
+      "nl": "Wie beheert je paspoort, je geld en je telefoon? Mag je alleen naar buiten?",
+      "vertaling": "من يتحكم في جواز سفرك ومالك وهاتفك؟ هل يُسمح لك بالخروج وحدك؟"
+    },
+    "vragen.C0.waarom": {
+      "nl": "Controle kan een middel zijn, zoals dwang, geweld of dreiging. De rechter kijkt naar de beperkingen voor de persoon ([Hoge Raad, 2009](bron:hr-2009)). Controle door familieleden en je afsluiten voor sociale contacten zijn ook signalen van huwelijksdwang ([LKHA, 2022](bron:lkha-2022)).",
+      "vertaling": "يمكن أن تكون السيطرة وسيلة، مثل الإكراه أو العنف أو التهديد. تنظر المحكمة إلى القيود المفروضة على الشخص ([Hoge Raad, 2009](bron:hr-2009)). سيطرة أفراد العائلة والعزل عن العلاقات الاجتماعية هي أيضًا علامات على الزواج القسري ([LKHA, 2022](bron:lkha-2022))."
     },
     "vragen.C1.vraag": {
       "nl": "Heeft iemand anders het paspoort of andere documenten van de persoon in handen?",
@@ -1251,6 +1299,22 @@
       "nl": "Geweld en bedreiging zijn middelen in de omschrijving van mensenhandel ([*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 1](bron:wvsr)). Tekenen van mishandeling of geweld zijn ook signalen van huwelijksdwang ([LKHA, 2022](bron:lkha-2022)).",
       "vertaling": "العنف والتهديد من الوسائل في تعريف الاتجار بالبشر ([*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 1](bron:wvsr)). وآثار سوء المعاملة أو العنف أيضًا من علامات الزواج القسري ([LKHA, 2022](bron:lkha-2022))."
     },
+    "vragen.D0.vraag": {
+      "nl": "Is de persoon afhankelijk van de partner of de familie, bijvoorbeeld voor het verblijfsrecht, geld, de kinderen of contacten?",
+      "vertaling": "هل يعتمد الشخص على الشريك أو العائلة، مثلًا في حق الإقامة أو المال أو الأطفال أو العلاقات مع الآخرين؟"
+    },
+    "vragen.D0.kort": {
+      "nl": "afhankelijk van de partner of de familie",
+      "vertaling": "معتمد على الشريك أو العائلة"
+    },
+    "vragen.D0.gespreksvraag": {
+      "nl": "Hangt je verblijfsrecht, je inkomen of het contact met je kinderen af van je partner?",
+      "vertaling": "هل يعتمد حق إقامتك أو دخلك أو تواصلك مع أطفالك على شريكك؟"
+    },
+    "vragen.D0.waarom": {
+      "nl": "Misbruik van een kwetsbare positie is een middel in de omschrijving van mensenhandel ([*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 1](bron:wvsr)). Een afhankelijke verblijfsvergunning en geen eigen inkomen zijn risicofactoren bij huwelijksdwang ([LKHA, 2022](bron:lkha-2022)).",
+      "vertaling": "استغلال موقف ضعيف وسيلة من الوسائل في تعريف الاتجار بالبشر ([*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 1](bron:wvsr)). تصريح الإقامة التابع وعدم وجود دخل خاص من عوامل الخطر في الزواج القسري ([LKHA, 2022](bron:lkha-2022))."
+    },
     "vragen.D1.vraag": {
       "nl": "Hangt het verblijfsrecht van de persoon af van de partner?",
       "vertaling": "هل يعتمد حق إقامة الشخص على الشريك؟"
@@ -1323,6 +1387,10 @@
       "nl": "een ander heeft voordeel van het werk",
       "vertaling": "شخص آخر يستفيد من العمل"
     },
+    "vragen.V1.alleenAlsTekst": {
+      "nl": "Alleen als bij W0 \"ja\" of \"weet ik (nog) niet\" staat.",
+      "vertaling": "فقط إذا كانت الإجابة في W0 \"نعم\" أو \"لا أعرف (بعد)\"."
+    },
     "vragen.V1.gespreksvraag": {
       "nl": "Wie verdient er aan jouw werk?",
       "vertaling": "من يكسب من عملك؟"
@@ -1362,6 +1430,22 @@
     "vragen.V3.waarom": {
       "nl": "Bij een economisch huwelijk gaat het om belangen zoals inkomen, bezit, familievermogen, status of bestaanszekerheid. Het is huwelijksdwang als iemand niet vrij kan weigeren ([Van Breevoort et al., 2026](bron:van-breevoort-2026)).",
       "vertaling": "في الزواج الاقتصادي يتعلق الأمر بمصالح مثل الدخل والممتلكات وثروة العائلة والمكانة والأمان المعيشي. ويكون الزواج قسريًا إذا لم يستطع الشخص الرفض بحرية ([Van Breevoort et al., 2026](bron:van-breevoort-2026))."
+    },
+    "vragen.G0.vraag": {
+      "nl": "Is de persoon bang om weg te gaan of hulp te zoeken, of is dat eerder tegengehouden?",
+      "vertaling": "هل يخاف الشخص من الرحيل أو من طلب المساعدة، أو هل مُنع من ذلك من قبل؟"
+    },
+    "vragen.G0.kort": {
+      "nl": "bang om weg te gaan, of eerder tegengehouden",
+      "vertaling": "خائف من الرحيل، أو مُنع من قبل"
+    },
+    "vragen.G0.gespreksvraag": {
+      "nl": "Wat gebeurt er als je weg wilt of om hulp vraagt?",
+      "vertaling": "ماذا يحدث إذا أردت الرحيل أو طلبت المساعدة؟"
+    },
+    "vragen.G0.waarom": {
+      "nl": "Kan de persoon de situatie echt verlaten? Tegengehouden worden is een beperking van de vrijheid, die de rechter meeweegt ([Hoge Raad, 2009](bron:hr-2009)). Gevolgen zoals verstoting of het verlies van contact met de familie kunnen zwaar wegen en de keuzevrijheid beperken ([Van Breevoort et al., 2026](bron:van-breevoort-2026)).",
+      "vertaling": "هل يستطيع الشخص حقًا أن يترك الوضع؟ المنع من الرحيل تقييد للحرية تأخذه المحكمة في الاعتبار ([Hoge Raad, 2009](bron:hr-2009)). عواقب مثل النبذ أو فقدان الاتصال بالعائلة يمكن أن تكون ثقيلة وتحدّ من حرية الاختيار ([Van Breevoort et al., 2026](bron:van-breevoort-2026))."
     },
     "vragen.G1.vraag": {
       "nl": "Is de persoon bang voor de gevolgen van weggaan of hulp zoeken, zoals bedreiging, verstoting of het verlies van het verblijfsrecht of van de kinderen?",
@@ -1456,8 +1540,8 @@
       "vertaling": "هل يوجد خطر الآن؟ اتصل بالرقم 112. ثم اطلب المشورة من Veilig Thuis أو LKHA. هل سيسافر الشخص إلى الخارج، أو هو هناك بالفعل؟ فاتصل أيضًا بـ Nederland Wereldwijd. يمكنك بعد ذلك متابعة الأسئلة."
     },
     "uitkomst.titel": {
-      "nl": "Uitkomst",
-      "vertaling": "النتيجة"
+      "nl": "Uitkomst en advies",
+      "vertaling": "النتيجة والمشورة"
     },
     "uitkomst.intro": {
       "nl": "Dit is een indicatie voor het gesprek en je vervolgstappen. Het is geen juridisch oordeel.",
@@ -1580,8 +1664,8 @@
       "vertaling": "هل تُرك الشخص بالفعل في الخارج؟ فلا تتحدث إلى الوالدين أو الشريك أو العائلة، بل اتصل مباشرةً بـ LKHA ([LKHA, 2022](bron:lkha-2022)). وNederland Wereldwijd التابعة لوزارة الخارجية متاحة على مدار 24 ساعة."
     },
     "uitkomst.onbeantwoord": {
-      "nl": "Je hebt {n} vragen niet beantwoord. Die tellen als \"weet ik (nog) niet\".",
-      "vertaling": "لم تجب عن {n} من الأسئلة. وهي تُعدّ \"لا أعرف (بعد)\"."
+      "nl": "Je bent gestopt voordat alle vragen aan bod kwamen. {n} vragen hebben nog geen antwoord; die tellen als \"weet ik (nog) niet\". Met meer antwoorden wordt het advies preciezer.",
+      "vertaling": "توقفت قبل أن تُطرح كل الأسئلة. {n} من الأسئلة لم تُجب عنها بعد؛ وهي تُعدّ \"لا أعرف (بعد)\". كلما زادت الإجابات، صارت المشورة أدق."
     },
     "uitkomst.waaromKop": {
       "nl": "Waarom deze uitkomst?",
@@ -1764,48 +1848,48 @@
       "vertaling": "العنصر والمعيار"
     },
     "regelsUitleg.onderdelen[0].naam": {
-      "nl": "Werk en diensten (W1–W6)",
-      "vertaling": "العمل والخدمات (W1–W6)"
+      "nl": "Werk en diensten (W0, W5, W6)",
+      "vertaling": "العمل والخدمات (W0، W5، W6)"
     },
     "regelsUitleg.onderdelen[0].aanwijzing": {
-      "nl": "er een vorm van werk of diensten is (ja bij W1, W2, W3 of W4) én de persoon het moet doen, ook als hij of zij dat niet wil (ja bij W6). Bij minderjarigen: ja bij W6 of W5.",
-      "vertaling": "وُجد شكل من العمل أو الخدمات (نعم في W1 أو W2 أو W3 أو W4) وكان على الشخص القيام به حتى لو لم يرد ذلك (نعم في W6). في حالة القاصرين: نعم في W6 أو W5."
+      "nl": "er werk of diensten zijn (ja bij W0) én de persoon het moet doen, ook als hij of zij dat niet wil (ja bij W6). Bij minderjarigen: ja bij W6 of W5.",
+      "vertaling": "وُجد عمل أو خدمات (نعم في W0) وكان على الشخص القيام به حتى لو لم يرد ذلك (نعم في W6). في حالة القاصرين: نعم في W6 أو W5."
     },
     "regelsUitleg.onderdelen[0].onbekend": {
-      "nl": "er een vorm is, maar onbekend is of de persoon kan weigeren; of als bij W1–W4 geen ja staat, maar wel \"weet ik (nog) niet\".",
-      "vertaling": "وُجد شكل، لكن غير معروف ما إذا كان الشخص يستطيع الرفض؛ أو إذا لم تكن هناك \"نعم\" في W1–W4 لكن توجد \"لا أعرف (بعد)\"."
+      "nl": "er werk of diensten zijn, maar onbekend is of de persoon kan weigeren; of als bij W0 \"weet ik (nog) niet\" staat.",
+      "vertaling": "وُجد عمل أو خدمات، لكن غير معروف ما إذا كان الشخص يستطيع الرفض؛ أو إذا كانت الإجابة في W0 \"لا أعرف (بعد)\"."
     },
     "regelsUitleg.onderdelen[0].element": {
       "nl": "Oogmerk van uitbuiting; de aard en duur van het werk (Hoge Raad, 2009). Ja bij W5 telt als ernstige aard of omvang.",
       "vertaling": "قصد الاستغلال؛ طبيعة العمل ومدته (Hoge Raad, 2009). نعم في W5 تُحتسب على أنها طبيعة أو حجم خطير."
     },
     "regelsUitleg.onderdelen[1].naam": {
-      "nl": "Controle (C1–C5)",
-      "vertaling": "السيطرة (C1–C5)"
+      "nl": "Controle (C0)",
+      "vertaling": "السيطرة (C0)"
     },
     "regelsUitleg.onderdelen[1].aanwijzing": {
-      "nl": "er minstens één keer ja staat.",
-      "vertaling": "وُجدت \"نعم\" مرة واحدة على الأقل."
+      "nl": "bij C0 ja staat (minstens één van de signalen klopt).",
+      "vertaling": "الإجابة في C0 \"نعم\" (تنطبق علامة واحدة على الأقل)."
     },
     "regelsUitleg.onderdelen[1].onbekend": {
-      "nl": "er geen ja staat, maar wel minstens één keer \"weet ik (nog) niet\" of een vraag zonder antwoord.",
-      "vertaling": "لا توجد \"نعم\"، لكن توجد \"لا أعرف (بعد)\" مرة واحدة على الأقل أو سؤال بلا إجابة."
+      "nl": "bij C0 \"weet ik (nog) niet\" staat, of de vraag nog geen antwoord heeft.",
+      "vertaling": "الإجابة في C0 \"لا أعرف (بعد)\"، أو لم يُجب عن السؤال بعد."
     },
     "regelsUitleg.onderdelen[1].element": {
       "nl": "Middel (dwang, geweld, dreiging); de beperkingen voor de persoon (Hoge Raad, 2009).",
       "vertaling": "الوسيلة (إكراه، عنف، تهديد)؛ القيود المفروضة على الشخص (Hoge Raad, 2009)."
     },
     "regelsUitleg.onderdelen[2].naam": {
-      "nl": "Afhankelijkheid (D1–D4)",
-      "vertaling": "التبعية (D1–D4)"
+      "nl": "Afhankelijkheid (D0)",
+      "vertaling": "التبعية (D0)"
     },
     "regelsUitleg.onderdelen[2].aanwijzing": {
-      "nl": "er minstens één keer ja staat.",
-      "vertaling": "وُجدت \"نعم\" مرة واحدة على الأقل."
+      "nl": "bij D0 ja staat (minstens één van de signalen klopt).",
+      "vertaling": "الإجابة في D0 \"نعم\" (تنطبق علامة واحدة على الأقل)."
     },
     "regelsUitleg.onderdelen[2].onbekend": {
-      "nl": "er geen ja staat, maar wel minstens één keer \"weet ik (nog) niet\" of een vraag zonder antwoord.",
-      "vertaling": "لا توجد \"نعم\"، لكن توجد \"لا أعرف (بعد)\" مرة واحدة على الأقل أو سؤال بلا إجابة."
+      "nl": "bij D0 \"weet ik (nog) niet\" staat, of de vraag nog geen antwoord heeft.",
+      "vertaling": "الإجابة في D0 \"لا أعرف (بعد)\"، أو لم يُجب عن السؤال بعد."
     },
     "regelsUitleg.onderdelen[2].element": {
       "nl": "Middel: misbruik van een kwetsbare positie (artikel 273f Wetboek van Strafrecht).",
@@ -1828,16 +1912,16 @@
       "vertaling": "قصد الاستغلال؛ المنفعة الاقتصادية للشخص الآخر (Hoge Raad, 2009)."
     },
     "regelsUitleg.onderdelen[4].naam": {
-      "nl": "Weggaan (G1–G2)",
-      "vertaling": "الرحيل (G1–G2)"
+      "nl": "Weggaan (G0)",
+      "vertaling": "الرحيل (G0)"
     },
     "regelsUitleg.onderdelen[4].aanwijzing": {
-      "nl": "er minstens één keer ja staat.",
-      "vertaling": "وُجدت \"نعم\" مرة واحدة على الأقل."
+      "nl": "bij G0 ja staat (minstens één van de signalen klopt).",
+      "vertaling": "الإجابة في G0 \"نعم\" (تنطبق علامة واحدة على الأقل)."
     },
     "regelsUitleg.onderdelen[4].onbekend": {
-      "nl": "er geen ja staat, maar wel minstens één keer \"weet ik (nog) niet\" of een vraag zonder antwoord.",
-      "vertaling": "لا توجد \"نعم\"، لكن توجد \"لا أعرف (بعد)\" مرة واحدة على الأقل أو سؤال بلا إجابة."
+      "nl": "bij G0 \"weet ik (nog) niet\" staat, of de vraag nog geen antwoord heeft.",
+      "vertaling": "الإجابة في G0 \"لا أعرف (بعد)\"، أو لم يُجب عن السؤال بعد."
     },
     "regelsUitleg.onderdelen[4].element": {
       "nl": "Middel; de beperkingen voor de persoon (Hoge Raad, 2009).",
@@ -1888,8 +1972,8 @@
       "vertaling": "استغلال محتمل: واصل السؤال وتشاور"
     },
     "regelsUitleg.deelB[1].regel": {
-      "nl": "(a) Aanwijzing bij werk en diensten, maar niet sterk. Of (b) onbekend bij twee of meer van de vijf onderdelen, waaronder werk en diensten of voordeel. Of (c) sterke aanwijzingen bij deel A én ja bij V2 (geld of iets anders betaald bij het huwelijk). Of (d) werk en diensten is onbekend terwijl er wel een vorm is (ja bij W1–W4), en er is een aanwijzing bij voordeel, controle, afhankelijkheid of weggaan.",
-      "vertaling": "(a) مؤشر في العمل والخدمات، لكن ليس قويًا. أو (b) غير معروف في قسمين أو أكثر من الأقسام الخمسة، ومنها العمل والخدمات أو المنفعة. أو (c) مؤشرات قوية في الجزء A ونعم في V2 (دُفع مال أو شيء آخر عند الزواج). أو (d) العمل والخدمات غير معروف مع وجود شكل منه (نعم في W1–W4)، ويوجد مؤشر في المنفعة أو السيطرة أو التبعية أو الرحيل."
+      "nl": "(a) Aanwijzing bij werk en diensten, maar niet sterk. Of (b) onbekend bij twee of meer van de vijf onderdelen, waaronder werk en diensten of voordeel. Of (c) sterke aanwijzingen bij deel A én ja bij V2 (geld of iets anders betaald bij het huwelijk). Of (d) werk en diensten is onbekend terwijl er wel werk of diensten zijn (ja bij W0), en er is een aanwijzing bij voordeel, controle, afhankelijkheid of weggaan.",
+      "vertaling": "(a) مؤشر في العمل والخدمات، لكن ليس قويًا. أو (b) غير معروف في قسمين أو أكثر من الأقسام الخمسة، ومنها العمل والخدمات أو المنفعة. أو (c) مؤشرات قوية في الجزء A ونعم في V2 (دُفع مال أو شيء آخر عند الزواج). أو (d) العمل والخدمات غير معروف مع وجود عمل أو خدمات (نعم في W0)، ويوجد مؤشر في المنفعة أو السيطرة أو التبعية أو الرحيل."
     },
     "regelsUitleg.deelB[2].uitkomst": {
       "nl": "Geen duidelijke aanwijzingen voor uitbuiting",
@@ -1908,8 +1992,8 @@
       "vertaling": "مؤشرات قوية على الاستغلال وعلى احتمال الاتجار بالبشر: تشاور فورًا"
     },
     "regelsUitleg.minderjarig[0].regel": {
-      "nl": "Aanwijzing bij werk en diensten (een vorm met ja, plus ja bij W6 of W5), plus aanwijzing bij voordeel of ja bij W5. Een middel (controle, afhankelijkheid, weggaan) is bij minderjarigen niet nodig.",
-      "vertaling": "مؤشر في العمل والخدمات (شكل بإجابة نعم، إضافةً إلى نعم في W6 أو W5)، إضافةً إلى مؤشر في المنفعة أو نعم في W5. ولا حاجة إلى وسيلة (سيطرة، تبعية، رحيل) في حالة القاصرين."
+      "nl": "Aanwijzing bij werk en diensten (ja bij W0, plus ja bij W6 of W5), plus aanwijzing bij voordeel of ja bij W5. Een middel (controle, afhankelijkheid, weggaan) is bij minderjarigen niet nodig.",
+      "vertaling": "مؤشر في العمل والخدمات (نعم في W0، إضافةً إلى نعم في W6 أو W5)، إضافةً إلى مؤشر في المنفعة أو نعم في W5. ولا حاجة إلى وسيلة (سيطرة، تبعية، رحيل) في حالة القاصرين."
     },
     "regelsUitleg.minderjarig[1].uitkomst": {
       "nl": "Mogelijk uitbuiting: vraag verder uit en overleg",
@@ -1934,6 +2018,62 @@
     "regelsUitleg.kolomRegel": {
       "nl": "Regel",
       "vertaling": "القاعدة"
+    },
+    "regelsUitleg.routeTitel": {
+      "nl": "De route door de vragen",
+      "vertaling": "المسار عبر الأسئلة"
+    },
+    "regelsUitleg.routeIntro": {
+      "nl": "Je krijgt steeds één vraag. Je antwoord bepaalt de volgende vraag. Een vraag valt weg als geen enkel antwoord de uitkomst nog kan veranderen, ook niet als je later meer te weten komt over vragen waarop je \"weet ik (nog) niet\" hebt geantwoord. Je kunt op elk moment stoppen en het advies bekijken. Vragen die dan nog geen antwoord hebben, tellen als \"weet ik (nog) niet\".",
+      "vertaling": "تحصل على سؤال واحد في كل مرة. إجابتك تحدد السؤال التالي. يسقط السؤال إذا لم تعد أي إجابة قادرة على تغيير النتيجة، حتى لو عرفت لاحقًا المزيد عن الأسئلة التي أجبت عنها بـ \"لا أعرف (بعد)\". يمكنك أن تتوقف في أي وقت وتعرض المشورة. الأسئلة التي لم يُجب عنها حتى ذلك الحين تُعدّ \"لا أعرف (بعد)\"."
+    },
+    "regelsUitleg.route[0].stap": {
+      "nl": "Vooraf",
+      "vertaling": "تمهيد"
+    },
+    "regelsUitleg.route[0].tekst": {
+      "nl": "P1: is er nu acuut gevaar? Bij ja of \"weet ik niet\" zie je eerst wie je kunt bellen. Daarna P2 (werkveld) en P3 (leeftijd). Bij jonger dan 18 of \"weet ik niet\" zie je eerst wat er anders is bij minderjarigen.",
+      "vertaling": "P1: هل يوجد خطر حادّ الآن؟ إذا كانت الإجابة نعم أو \"لا أعرف\"، ترى أولًا بمن يمكنك الاتصال. بعد ذلك P2 (مجال العمل) وP3 (العمر). إذا كان العمر أقل من 18 أو \"لا أعرف\"، ترى أولًا ما الذي يختلف في حالة القاصرين."
+    },
+    "regelsUitleg.route[1].stap": {
+      "nl": "Deel A. Het huwelijk",
+      "vertaling": "الجزء A. الزواج"
+    },
+    "regelsUitleg.route[1].tekst": {
+      "nl": "A0 en A1. A3 alleen als bij A1 ja of \"weet ik niet\" staat. Daarna A2, A4 en A6, tot er sterke aanwijzingen zijn voor huwelijksdwang. A5 (reis naar het buitenland) krijg je altijd.",
+      "vertaling": "A0 وA1. A3 فقط إذا كانت الإجابة في A1 نعم أو \"لا أعرف\". بعد ذلك A2 وA4 وA6، إلى أن توجد مؤشرات قوية على الزواج القسري. السؤال A5 (السفر إلى الخارج) يُطرح دائمًا."
+    },
+    "regelsUitleg.route[2].stap": {
+      "nl": "B1. Werk en diensten",
+      "vertaling": "B1. العمل والخدمات"
+    },
+    "regelsUitleg.route[2].tekst": {
+      "nl": "W0. Staat daar nee, dan vallen W6 en W5 weg. Anders volgen W6 (kan de persoon weigeren?) en W5 (veel uren, elke dag, lange tijd). Bij een volwassene valt W5 weg als bij W6 nee staat.",
+      "vertaling": "W0. إذا كانت الإجابة لا، يسقط W6 وW5. وإلا يأتي W6 (هل يستطيع الشخص الرفض؟) وW5 (ساعات كثيرة، كل يوم، مدة طويلة). عند البالغين يسقط W5 إذا كانت الإجابة في W6 لا."
+    },
+    "regelsUitleg.route[3].stap": {
+      "nl": "B2. Voordeel voor een ander",
+      "vertaling": "B2. منفعة لشخص آخر"
+    },
+    "regelsUitleg.route[3].tekst": {
+      "nl": "V2, V3 en V1 (V1 alleen als er werk of diensten kunnen zijn). Na het eerste ja vallen de andere vragen weg. Het hele onderdeel valt weg als het de uitkomst niet kan veranderen, bijvoorbeeld als er een aanwijzing is bij werk en diensten en bij W5 ja staat.",
+      "vertaling": "V2 وV3 وV1 (V1 فقط إذا كان من الممكن وجود عمل أو خدمات). بعد أول نعم تسقط الأسئلة الأخرى. يسقط القسم كله إذا لم يكن قادرًا على تغيير النتيجة، مثلًا إذا وُجد مؤشر في العمل والخدمات وكانت الإجابة في W5 نعم."
+    },
+    "regelsUitleg.route[4].stap": {
+      "nl": "B3–B5. Controle, afhankelijkheid en weggaan",
+      "vertaling": "B3–B5. السيطرة والتبعية والرحيل"
+    },
+    "regelsUitleg.route[4].tekst": {
+      "nl": "C0, D0 en G0, alleen als ze de uitkomst kunnen veranderen. Ze vallen bijvoorbeeld weg als er geen werk of diensten zijn en bij voordeel niets onbekend is, bij een minderjarige met een aanwijzing bij werk en diensten, of als de uitkomst al vaststaat.",
+      "vertaling": "C0 وD0 وG0، فقط إذا كان بإمكانها تغيير النتيجة. تسقط مثلًا إذا لم يوجد عمل أو خدمات ولم يكن هناك شيء غير معروف في المنفعة، أو عند قاصر لديه مؤشر في العمل والخدمات، أو إذا كانت النتيجة قد تحددت بالفعل."
+    },
+    "regelsUitleg.route[5].stap": {
+      "nl": "Advies",
+      "vertaling": "المشورة"
+    },
+    "regelsUitleg.route[5].tekst": {
+      "nl": "De indicatie voor deel A en deel B, wat je nog niet weet, de vervolgstappen voor jouw werkveld en wie je kunt bellen.",
+      "vertaling": "المؤشر للجزء A والجزء B، وما لا تعرفه بعد، والخطوات التالية لمجال عملك، وبمن يمكنك الاتصال."
     }
   }
 }

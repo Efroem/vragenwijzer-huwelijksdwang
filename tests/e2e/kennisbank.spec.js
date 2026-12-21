@@ -71,6 +71,6 @@ test('Oefencasussen: vijf casussen, twee testcasussen, uitwerking ingeklapt', as
     const uitwerking = page.locator('details.uitklap', { hasText: 'Bekijk de uitwerking' });
     await expect(uitwerking).toHaveCount(1);
     await expect(uitwerking).not.toHaveAttribute('open', /.*/);
-    await expect(page.locator('a[href*="vragenwijzer/index.html"]').first()).toBeVisible();
+    await expect(page.locator('main a[href*="vragenwijzer/index.html"]').first()).toBeVisible();
   }
 });

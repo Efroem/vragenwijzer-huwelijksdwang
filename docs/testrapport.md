@@ -1,17 +1,17 @@
 # Testrapport
 
-Stand: 21 december 2026 (versie 1.1.0, vragenwijzer 0.2 als stroomschema: Nederlands, Engels en Arabisch volledig; Turks en Dari/Farsi de kernpagina's).
+Stand: 21 december 2026 (versie 1.2.0: submenu's, meer talen, testformulieren en de WordPress-plugin; vragenwijzer 0.2 als stroomschema: Nederlands, Engels en Arabisch volledig; Turks en Dari/Farsi de kernpagina's).
 
 ## Automatische tests
 
 | Test | Hoe | Resultaat |
 |---|---|---|
-| Beslisregels, route, data en vertalingen | `npm test` (node:test) | 56 van 56 geslaagd |
-| E2e Chromium, desktop | `npm run test:e2e` (Playwright 1.66 + axe-core 4.14) | 197 van 197 geslaagd |
-| E2e Firefox, desktop | idem | 194 geslaagd, 3 overgeslagen |
-| E2e Chromium, mobiel (Pixel 7) | idem | 194 geslaagd, 3 overgeslagen |
+| Beslisregels, route, data, vertalingen en overname | `npm test` (node:test) | 62 van 62 geslaagd |
+| E2e Chromium, desktop | `npm run test:e2e` (Playwright 1.66 + axe-core 4.14) | 210 van 210 geslaagd |
+| E2e Firefox, desktop | idem | 206 geslaagd, 4 overgeslagen |
+| E2e Chromium, mobiel (Pixel 7) | idem | 199 geslaagd, 11 overgeslagen |
 
-Overgeslagen tests draaien bewust maar in één browser (Chromium): de linkcontrole en de twee tests op 320 px.
+Overgeslagen tests draaien bewust niet overal: de linkcontrole en de twee tests op 320 px alleen in Chromium, en de tests van het submenu met muis en toetsenbord niet op mobiel.
 
 **De e2e-tests controleren:**
 - **Per pagina** (alle 155 pagina's in vijf talen):
@@ -40,7 +40,11 @@ Overgeslagen tests draaien bewust maar in één browser (Chromium): de linkcontr
   - de vragenwijzer werkt met alleen het toetsenbord;
   - "Opnieuw beginnen" wist alles;
   - de printweergave klopt;
-  - axe vindt geen fouten op de vraag- en uitkomstschermen.
+  - axe vindt geen fouten op de vraag- en uitkomstschermen;
+  - op 375 px staat "Waarom deze uitkomst?" als blokken onder elkaar, zonder zijwaarts schuiven in de tabel; op 1280 px is het een gewone tabel.
+- **Voorlezen** (met een nagebootste spraakfunctie, want in de testbrowsers zijn geen stemmen): "Stop met voorlezen" stopt echt, ook als de browser na het stoppen nog een "klaar" stuurt; alle stukken tekst worden achter elkaar voorgelezen; de knop toont steeds de juiste tekst en `aria-pressed`.
+- **Submenu's:** in elke taal opent elke knop zijn eigen submenu met de muis, binnen het scherm; met het toetsenbord opent het pijltje het submenu, en één keer Esc sluit het zonder de site te sluiten; op 375 px opent en sluit het pijltje; zonder JavaScript werken de knoppen als link; axe vindt geen fouten met een open submenu.
+- **Meer talen:** alle talen staan in de lijst; er gaat niets naar Google voor de klik op de knop; daarna opent dezelfde pagina in de gekozen taal.
 - **Kennisbank:**
   - het zoekveld vindt ook woorden uit laag 3, zonder accenten en hoofdletters, en meldt het aantal gevonden onderwerpen;
   - bij geen resultaat staat er een melding; met een leeg veld staan alle 13 onderwerpen er weer;
@@ -56,6 +60,8 @@ Overgeslagen tests draaien bewust maar in één browser (Chromium): de linkcontr
 - **Overdracht:** de losse vragenwijzer in `overdracht/vragenwijzer/` heeft alleen stijlen binnen `.vw`. Via file:// geven testcasus 2 en 3 de verwachte uitkomst, zonder externe verzoeken, fouten of axe-fouten.
 
 **De route** (`tests/unit/route.test.js`): voor alle combinaties van antwoorden in deel B (ja, nee of weet ik niet bij negen vragen), bij vier situaties in deel A en drie leeftijden, geeft de kortere route dezelfde uitkomst voor deel A en deel B en dezelfde meldingen als wanneer elke vraag gesteld zou worden. Ook met alleen de antwoorden op de route.
+
+**De overname** (`tests/unit/overname.test.js`): de plugin (zip) is heel en heeft het juiste versienummer; elke pagina heeft inhoud en elke link gaat naar een pagina die bestaat; elke beheeractie controleert de rechten; de knoppen en afbeeldingen in de overnamehandleiding bestaan; het script voor de testformulieren maakt twee formulieren zonder e-mailadressen, met antwoorden die gelijk zijn aan de uitkomsten van de vragenwijzer.
 
 **De vertaalcontrole** (bij elke build en in `npm test`):
 - bronverwijzingen (met hun tekst), links, componenten, ankers, markeringen en getallen zijn in elke vertaling gelijk aan het Nederlands;
@@ -93,10 +99,37 @@ Afwijkingen in betekenis, ontkenningen, getallen, telefoonnummers of tijden zijn
 - **15 december, screenshots op 375 en 1280 px:** de kennisbank (met en zonder zoekterm), de oefencasussen, casus 3 met de uitwerking open en de homepage met "Meer weten?".
 - **17 december, de offline zip:** uitgepakt met Windows (Alles uitpakken) en via file:// geopend in Chromium, Chrome en Firefox: de homepage, de vragenwijzer (gestart), de Arabische homepage, een Dari/Farsi-pagina en de Engelse kennisbank. Geen fouten, geen externe verzoeken, de lettertypen laden.
 - **21 december, de offline zip van versie 1.1:** uitgepakt en via file:// testcasus 2 doorlopen in Chromium, Chrome en Firefox: 14 vragen, de verwachte uitkomst, geen fouten en geen externe verzoeken.
+- **21 december, toegankelijkheid van de vragenwijzer** (Nederlands en Arabisch, 375 en 1280 px): focus na elk antwoord op de kop van de volgende vraag, zichtbare focusrand, geen knop of link kleiner dan 24 × 24 px, contrast van alle kleurparen berekend, en het stroomschema op "Zo werkt de vragenwijzer" in het Arabisch. Zie `toegankelijkheid.md`.
 - **17 december, de Word-documenten** (als pdf): titelpagina, inhoudsopgave, koppen, lijsten, tabellen, voettekst en de literatuurlijst (APA, hangende inspringing, dubbele regelafstand).
 - **17 december, screenshots op 375 en 1280 px:** in het Arabisch de homepage, zelf hulp, de kennisbank en de uitkomst van testcasus 2; in het Dari/Farsi de homepage, zelf hulp en een kennisbankonderwerp (375 px) en de professionalpagina (1280 px); in het Turks de homepage (1280 px). De opmaak spiegelt van rechts naar links, de lettertypen laden, de pijlen wijzen de goede kant op en de knop "Website sluiten" staat in de hoek.
 
+## De plugin op een testsite met WordPress
+
+Op 21 december, op een lege, lokale WordPress 7.2 in het Nederlands (thema Twenty Twenty-One), met PHP 8.3 en 7.4. Het menu had de drie knoppen van het LKHA, met al een pagina "Kennisbank" in het submenu.
+
+| Controle | Uitkomst |
+|---|---|
+| Zip uploaden en activeren via WordPress | gelukt |
+| Stap 1 t/m 3 doorlopen | 26 pagina's als concept, daarna online en in het submenu. Zonder het vinkje "nagekeken" komt er niets online. Een tweede keer geeft geen dubbele pagina's. |
+| Als bezoeker (niet ingelogd), 1280 en 375 px | submenu en vragenwijzer werken; geen externe verzoeken, fouten of zijwaarts schuiven |
+| Testcasus 2 en 3 | de verwachte uitkomst |
+| Alle links en ankers (63) | werken |
+| Eigen tekst toevoegen en daarna bijwerken | de eigen tekst blijft staan |
+| Telefoonnummer wijzigen op "Hulp en contact" | de vragenwijzer toont het nieuwe nummer |
+| GTranslate (de gratis plugin), Arabisch | de pagina, de vragenwijzer en de volgende vragen worden vertaald; de melding over automatische vertaling verschijnt |
+| Nieuwe zip over de oude uploaden | gelukt |
+| Plugin verwijderen | de pagina's blijven; op de vragenwijzerpagina staat dan alleen nog de tekst `[vragenwijzer]` |
+
+**Niet getest:** de website van het LKHA zelf, met het eigen thema en WP Rocket. Daarom adviseert de overnamehandleiding om eerst een testomgeving te gebruiken.
+
 ## Gevonden en opgelost
+
+**21 december (na versie 1.1.0; zie ook `toegankelijkheid.md`):**
+- **"Stop met voorlezen" stopte niet.** Na `speechSynthesis.cancel()` sturen Chrome en Edge nog een "klaar" voor de zin die werd voorgelezen. Die startte de volgende alinea. Nu krijgt elke start een eigen nummer; na een stop doen oude zinnen niets meer. Ook gaat het voorlezen niet meer af op `speechSynthesis.speaking`, dat tussen twee zinnen niet betrouwbaar is.
+- **"Waarom deze uitkomst?" op een telefoon** was een tabel van vier smalle kolommen met heel hoge rijen, waar je zijwaarts in moest schuiven (WCAG 1.4.10). Op een smal scherm staat nu elk onderdeel als blok, met de kolomnaam erboven.
+- **Rand van de antwoordknoppen** had te weinig contrast (1,5:1; WCAG 1.4.11 vraagt 3:1). Nu 5,8:1, en bij aanwijzen een blauwe rand.
+
+**Eerder:**
 
 - **axe "target-size" op de voorleesknop:** de knop lag onder de vaste kop als de pagina was gescrold. De kop staat nu alleen vast op brede schermen (vanaf 80 em), waar hij op één regel past.
 - **Uitkomst schoof horizontaal op mobiel:** in de tabel "Waarom deze uitkomst?" stond verborgen tekst voor schermlezers ("opent in een nieuw tabblad"). Die tekst viel buiten het scrollvak van de tabel. Het scrollvak heeft nu `position: relative`.
@@ -116,8 +149,12 @@ Afwijkingen in betekenis, ontkenningen, getallen, telefoonnummers of tijden zijn
 
 ## Nog te doen
 
+- **De plugin** op een testomgeving van het LKHA, met hun eigen thema.
+- **De testformulieren** na het aanmaken: elke link openen in een privévenster, zonder in te loggen.
 - **Edge:** staat niet op deze computer. De zip handmatig testen in Edge.
 - **Echte telefoon:** iPhone (Safari) en Android (Chrome), vooral de knop "Website sluiten" en voorlezen.
+- **Voorlezen met een echte stem:** Edge of Chrome op Windows met een Nederlandse stem: starten, stoppen en opnieuw starten.
+- **Schermlezer:** NVDA (Windows) en VoiceOver (iPhone), de vragenwijzer van begin tot advies en "Ik heb zelf hulp nodig".
 - **Inhoud:**
   - de juridische toets van de beslisregels en van de kennisbank-onderwerpen over de wet en de rechtspraak;
   - de toets met vijf professionals (testcasus 2 en 3).

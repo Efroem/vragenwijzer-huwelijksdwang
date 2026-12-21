@@ -1,5 +1,5 @@
 ---
-vertaaldVan: a10e8b96fc
+vertaaldVan: 3fb72bfe3e
 titel: Bu siteyi güvenle kullan
 kort: Güvenli kullanım
 intro: Biri telefonuna ya da bilgisayarına bakıyor olabilir mi? Burada bu siteyi nasıl güvenle kullanacağını okuyabilirsin.
@@ -17,6 +17,15 @@ beschrijving: Bu siteden hızlıca çıkmak, geçmişini silmek ve gizli gezinme
 Hiçbir şey. Bu site çerez kullanmaz ve siteyi kimin ziyaret ettiğini takip etmez. Yazdıkların kaydedilmez ya da gönderilmez. Sayfayı kapatırsan yanıtların silinir.
 
 Ama: tarayıcın hangi web sitelerini ziyaret ettiğini hatırlar. Buna **geçmiş** denir. Aşağıda bunu nasıl sileceğini okuyabilirsin.
+
+## Google Çeviri ile daha fazla dil
+
+Dil menüsünde **daha fazla dil** seçeneği var. Bununla Google Çeviri bu sayfayı senin dilinde açar.
+
+- O zaman Google hangi sayfaya baktığını ve sayfada ne yazdığını görür; soru rehberindeki yanıtların da buna dahildir.
+- Geçmişinde o zaman "translate.goog" içeren bir adres görünür.
+- Çeviride hatalar olabilir. Emin değil misin? [Yardım ve iletişim](pagina:hulp) sayfasındaki bir kuruluşu ara.
+- **Siteyi kapat** düğmesi o zaman da çalışır.
 
 ## Gizli gezinme
 

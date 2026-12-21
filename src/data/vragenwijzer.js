@@ -109,6 +109,7 @@
       printLeeftijd: { nl: 'Leeftijd' },
       printVersie: { nl: 'Versie van de vragenwijzer' },
       printPrivacy: { nl: 'Bewaar dit volgens de privacyregels van je organisatie.' },
+      vertaalmelding: { nl: 'Je gebruikt een vertaling, bijvoorbeeld van Google. Dan gaat de tekst op je scherm naar die vertaaldienst, ook je antwoorden. In de vertaling kunnen fouten staan.' },
       geenWerkveld: { nl: 'Niet ingevuld' },
       vraag: { nl: 'Vraag' },
       antwoord: { nl: 'Antwoord' },

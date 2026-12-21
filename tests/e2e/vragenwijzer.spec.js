@@ -139,3 +139,23 @@ test('Smal scherm (320 px, WCAG 1.4.10): vragen en uitkomst schuiven niet horizo
     expect(await overloop(page), `casus ${c.id}`).toBeLessThanOrEqual(0);
   }
 });
+
+test('Smal scherm: "Waarom deze uitkomst?" staat als blokken, zonder zijwaarts schuiven in de tabel', async ({ page }, testInfo) => {
+  test.skip(testInfo.project.name !== 'chromium', 'Eén keer is genoeg');
+  await page.setViewportSize({ width: 375, height: 800 });
+  await page.goto(PAD);
+  await vulIn(page, casussen.find((c) => c.id === 2).antwoorden);
+  const tabel = scherm(page).locator('.vw-tabel--stapel');
+  await expect(tabel).toBeVisible();
+  const maat = await tabel.evaluate((t) => {
+    const vak = t.closest('.tabel-wrapper');
+    const cel = t.querySelector('td[data-kop]');
+    return { schuif: vak.scrollWidth - vak.clientWidth, rij: getComputedStyle(t.querySelector('tbody tr')).display, label: getComputedStyle(cel, '::before').content };
+  });
+  expect(maat.schuif).toBeLessThanOrEqual(0);
+  expect(maat.rij).toBe('block');
+  expect(maat.label).not.toBe('none');
+  // Op een breed scherm blijft het een gewone tabel.
+  await page.setViewportSize({ width: 1280, height: 800 });
+  expect(await tabel.evaluate((t) => getComputedStyle(t.querySelector('tbody tr')).display)).toBe('table-row');
+});

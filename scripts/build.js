@@ -172,6 +172,12 @@ function maakCtx(taal, pagina, uitMap, slug, meta) {
         .map(([s, sub]) => ({ slug: s, meta: sub.meta, body: sub.body, url: relatief(uitMap, padVan(id, tl, s)) }))
         .sort((a, b) => (Number(a.meta.volgorde) || 999) - (Number(b.meta.volgorde) || 999) || a.slug.localeCompare(b.slug));
     },
+    /** Voor "Meer talen": het adres van de Nederlandse pagina, en de talen waarin deze pagina zelf al vertaald is. */
+    bronPad: inventaris.nl[pagina.id] ? padVan(pagina.id, 'nl', slug) : null,
+    eigenTalen: actieveTalen.filter((tl) => {
+      const item = inventaris[tl][pagina.id];
+      return item && item.vertaald !== false && item.body != null && (!slug || (item.collectie && item.collectie[slug]));
+    }),
     taalWisselUrl: (tl) => {
       if (ctx.bestaat(pagina.id, tl, slug)) return relatief(uitMap, padVan(pagina.id, tl, slug));
       if (ctx.bestaat(pagina.id, tl)) return relatief(uitMap, padVan(pagina.id, tl));
@@ -334,7 +340,9 @@ const browserConfig = {
   quickExitUrl: config.quickExitUrl,
   testMode: config.testMode,
   feedbackUrl: config.feedbackUrl,
-  versie: config.versie
+  versie: config.versie,
+  basisUrl: config.basisUrl,
+  meerTalen: config.meerTalen ? require('../src/data/meertalen') : []
 };
 schrijf('assets/js/config.js', `window.VW_CONFIG = ${JSON.stringify(browserConfig, null, 2)};\n`);
 

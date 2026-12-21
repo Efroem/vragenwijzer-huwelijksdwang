@@ -20,7 +20,8 @@ module.exports = {
   // Testfase: toont de testpagina en (als feedbackUrl gevuld is) de feedbackknop.
   testMode: true,
   // Link naar het feedbackformulier (Google Forms). Leeg = knop verborgen.
-  feedbackUrl: '',
+  feedbackUrl: '',          // formulier voor professionals
+  feedbackUrlTechniek: '',  // formulier voor testers met een technische achtergrond
 
   // Zolang dit true is, krijgt elke pagina <meta name="robots" content="noindex">.
   // robots.txt blokkeert niets, anders ziet een zoekmachine de noindex niet.
@@ -30,7 +31,7 @@ module.exports = {
   quickExitUrl: 'https://www.knmi.nl/nederland-nu/weer/verwachtingen',
 
   // Versie en datum (staan in de voettekst en op "Over dit project").
-  versie: '1.1.0',
+  versie: '1.2.0',
   datum: '2026-12-21',
 
   // Adres van de live site (voor de link in documenten; de site zelf gebruikt relatieve links).
@@ -48,6 +49,10 @@ module.exports = {
     tr: { naam: 'Türkçe', dir: 'ltr', status: 'automatisch', actief: true, volledig: false, lettertype: 'latin-ext' },
     fa: { naam: 'دری / فارسی', dir: 'rtl', status: 'automatisch', actief: true, volledig: false, lettertype: 'farsi' }
   },
+
+  // "Meer talen" in de taalkeuze: de bezoeker kan de pagina openen in Google Vertalen, in ruim 100 andere talen.
+  // De site laadt zelf niets van Google; pas na een klik gaat de bezoeker naar Google Vertalen. false = uit.
+  meerTalen: true,
 
   // Namen van de groep op "Over dit project". Standaard leeg: alleen vullen als iedereen akkoord is.
   // Voorbeeld: ['Voornaam Achternaam', 'Voornaam Achternaam']

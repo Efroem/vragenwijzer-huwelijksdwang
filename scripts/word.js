@@ -3,12 +3,13 @@
  * Maakt de Word-documenten voor de oplevering (Calibri 11):
  *   - Handleiding voor de beroepsgroep (concept).docx  ← docs/handleiding-beroepsgroep.md
  *   - Beheerhandleiding website.docx                   ← docs/BEHEER.md
+ *   - Voor het LKHA/Overnemen op de website.docx       ← docs/OVERNEMEN.md, met de WordPress-plugin (zip) ernaast
  *   - Literatuurlijst (APA).docx                       ← src/data/bronnen.js (dezelfde lijst als de bronnenpagina)
  *
  * Gebruik: node scripts/word.js [uitvoermap]   (standaard: ../oplevering)
  *
  * Markdown: koppen (#), alinea's, lijsten (-, 1., - [ ]), tabellen, **vet**, *cursief*, `code`, codeblokken,
- * links. [tekst](bron:id) wordt gewone tekst en de bron komt in de literatuurlijst achteraan;
+ * links en afbeeldingen (png, op een eigen regel). [tekst](bron:id) wordt gewone tekst en de bron komt in de literatuurlijst achteraan;
  * [tekst](pagina:id) linkt naar de live site (config.basisUrl). In de tekst worden {versie}, {datum},
  * {basisUrl} en {siteName} ingevuld.
  *
@@ -19,7 +20,7 @@ const path = require('path');
 const {
   Document, Packer, Paragraph, TextRun, ExternalHyperlink, HeadingLevel, AlignmentType, LevelFormat,
   Table, TableRow, TableCell, WidthType, ShadingType, BorderStyle, Footer, PageNumber, TabStopType,
-  TableOfContents, PageBreak
+  TableOfContents, PageBreak, ImageRun
 } = require('docx');
 
 const config = require('../config/site.config');
@@ -131,7 +132,10 @@ function blokken(md) {
       continue;
     }
     let m;
-    if ((m = r.match(/^(#{1,6})\s+(.*?)\s*(\{#[\w-]+\})?\s*$/))) {
+    if ((m = r.match(/^!\[([^\]]*)\]\(([^)\s]+\.png)\)\s*$/))) {
+      sluitAlinea();
+      uit.push({ type: 'beeld', alt: m[1], pad: m[2] });
+    } else if ((m = r.match(/^(#{1,6})\s+(.*?)\s*(\{#[\w-]+\})?\s*$/))) {
       sluitAlinea();
       uit.push({ type: 'kop', niveau: m[1].length, tekst: m[2] });
     } else if (/^\|/.test(r)) {
@@ -201,6 +205,21 @@ function tabel(rijen, ctx) {
   });
 }
 
+/** Een schermafbeelding over de volle tekstbreedte (15,9 cm), met een dunne rand. */
+function beeld(b, ctx) {
+  const data = fs.readFileSync(path.join(ctx.map, b.pad));
+  const [breed, hoog] = [data.readUInt32BE(16), data.readUInt32BE(20)]; // uit de kop van het png-bestand
+  const w = 600;
+  return new Paragraph({
+    spacing: { before: 60, after: 200 },
+    children: [new ImageRun({
+      type: 'png', data, transformation: { width: w, height: Math.round((w * hoog) / breed) },
+      altText: { name: path.basename(b.pad, '.png'), title: '', description: b.alt },
+      outline: { type: 'solidFill', solidFillType: 'rgb', value: 'B8C4CC', width: 9525 }
+    })]
+  });
+}
+
 function naarWord(lijst, ctx, verschuif = 0) {
   const uit = [];
   for (const b of lijst) {
@@ -209,6 +228,8 @@ function naarWord(lijst, ctx, verschuif = 0) {
       uit.push(new Paragraph({ heading: KOPPEN[Math.min(niveau, 4) - 1], pageBreakBefore: niveau === 1 && ctx.hoofdstukOpNieuwePagina, children: runs(b.tekst, {}, ctx) }));
     } else if (b.type === 'alinea') {
       uit.push(new Paragraph({ children: runs(b.tekst, {}, ctx) }));
+    } else if (b.type === 'beeld') {
+      uit.push(beeld(b, ctx));
     } else if (b.type === 'citaat') {
       uit.push(new Paragraph({ indent: { left: 567 }, children: runs(b.tekst, { cursief: true }, ctx) }));
     } else if (b.type === 'code') {
@@ -320,18 +341,19 @@ async function schrijf(naam, doc) {
   console.log('  ' + path.relative(process.cwd(), p));
 }
 
-/* ---------- de drie documenten ---------- */
+/* ---------- de documenten ---------- */
 
 async function handleiding(bron, naam, standaardKop) {
   const { kop: k, tekst } = leesMarkdown(bron);
   let lijst = blokken(tekst);
   const kop = { ...standaardKop, ...k };
+  if (!kop.titel) throw new Error(`${naam}: geen titel`);
   let verschuif = 0;
   if (!k.titel && lijst[0] && lijst[0].type === 'kop' && lijst[0].niveau === 1) {
     lijst = lijst.slice(1); // de eerste kop is de titel
     verschuif = 1;
   }
-  const ctx = { bronnen: new Set(), lijsten: 0, hoofdstukOpNieuwePagina: false };
+  const ctx = { bronnen: new Set(), lijsten: 0, hoofdstukOpNieuwePagina: false, map: path.dirname(bron) };
   const inhoud = naarWord(lijst, ctx, verschuif);
   const titel = kop.titel + (kop.status === 'concept' ? ' (concept)' : '');
   const kinderen = [...titelpagina(kop), ...inhoudsopgave(), ...inhoud];
@@ -359,5 +381,13 @@ async function literatuurlijst() {
   await handleiding(path.join(ROOT, 'docs', 'BEHEER.md'), 'Beheerhandleiding website.docx', {
     titel: 'Beheerhandleiding website', ondertitel: config.siteName, opleiding: 'Minor Mensenhandel, Hogeschool Rotterdam'
   });
+  // Eén map voor het LKHA: de handleiding en de plugin, meer niet.
+  fs.mkdirSync(path.join(UIT, 'Voor het LKHA'), { recursive: true });
+  await handleiding(path.join(ROOT, 'docs', 'OVERNEMEN.md'), 'Voor het LKHA/Overnemen op de website.docx', {
+    titel: 'Overnemen op de website van het LKHA', ondertitel: config.siteName, opleiding: 'Minor Mensenhandel, Hogeschool Rotterdam'
+  });
+  const plugin = 'vragenwijzer-huwelijksdwang.zip';
+  fs.copyFileSync(path.join(ROOT, 'overdracht', 'wordpress', plugin), path.join(UIT, 'Voor het LKHA', plugin));
+  console.log('  ' + path.relative(process.cwd(), path.join(UIT, 'Voor het LKHA', plugin)));
   await literatuurlijst();
 })().catch((e) => { console.error(e.message); process.exit(1); });

@@ -16,7 +16,7 @@ test('Overdracht: de CSS van de widget heeft alleen stijlen binnen .vw', () => {
   const kale = [];
   for (const m of css.matchAll(/(^|[{}])\s*([^{}@]+?)\s*\{/g)) {
     for (const sel of m[2].split(',').map((s) => s.trim())) {
-      if (!/^(\[dir="rtl"\] )?\.vw(?![\w])|^(\[dir="rtl"\] )?\.vw-/.test(sel)) kale.push(sel);
+      if (!/^((\[dir="rtl"\]|\.translated-(ltr|rtl)) )?\.vw(?![\w])|^((\[dir="rtl"\]|\.translated-(ltr|rtl)) )?\.vw-/.test(sel)) kale.push(sel);
     }
   }
   expect(kale).toEqual([]);

@@ -1,7 +1,8 @@
 /*
  * Algemene functies van de site. Gewoon JavaScript, geen modules (werkt ook via file://).
  * - Snel weg: knop "Website sluiten" en twee keer Esc → location.replace()
- * - Menu op kleine schermen
+ * - Menu op kleine schermen, en het submenu onder de drie knoppen in de kop
+ * - Meer talen: de pagina openen in Google Vertalen (pas na een klik)
  * - Voorlezen met een lokale stem (geen tekst naar een server)
  * - Hulpwijzer: hulp in passende volgorde, zonder score
  * - Kennisbank: zoeken in de onderwerpen (alleen in de pagina zelf)
@@ -41,6 +42,90 @@
       var open = menuknop.getAttribute('aria-expanded') === 'true';
       menuknop.setAttribute('aria-expanded', String(!open));
       menu.classList.toggle('is-open', !open);
+    });
+  }
+
+  /* Submenu onder de drie knoppen in de kop. Breed scherm: open met de muis erop, met het pijltje of met het
+     toetsenbord. Smal scherm: open en dicht met het pijltje. Eén keer Esc sluit het submenu. */
+  var blokken = doc.querySelectorAll('.tabblok');
+  var wacht = null;
+  function zetSubmenu(blok, open) {
+    var knop = blok.querySelector('.tabblok__meer');
+    if (!knop) return;
+    blok.classList.toggle('is-open', open);
+    knop.setAttribute('aria-expanded', String(open));
+  }
+  function sluitSubmenus(behalve) {
+    for (var b = 0; b < blokken.length; b++) if (blokken[b] !== behalve) zetSubmenu(blokken[b], false);
+  }
+  function breedScherm() {
+    return window.matchMedia('(min-width: 64em)').matches;
+  }
+  function koppelSubmenu(blok) {
+    var knop = blok.querySelector('.tabblok__meer');
+    if (!knop) return;
+    var metMuis = false;
+    knop.addEventListener('click', function () {
+      clearTimeout(wacht);
+      // Staat het submenu al open door de muis? Dan laat een klik op het pijltje het open.
+      var open = metMuis || !blok.classList.contains('is-open');
+      metMuis = false;
+      if (breedScherm()) sluitSubmenus(blok);
+      zetSubmenu(blok, open);
+    });
+    blok.addEventListener('pointerenter', function (e) {
+      if (e.pointerType !== 'mouse' || !breedScherm()) return;
+      clearTimeout(wacht);
+      // Kort wachten, zodat het submenu niet verspringt als de muis schuin over een andere knop gaat.
+      wacht = setTimeout(function () {
+        metMuis = !blok.classList.contains('is-open');
+        sluitSubmenus(blok);
+        zetSubmenu(blok, true);
+      }, doc.querySelector('.tabblok.is-open') ? 180 : 60);
+    });
+    blok.addEventListener('pointerleave', function (e) {
+      if (e.pointerType !== 'mouse' || !breedScherm()) return;
+      clearTimeout(wacht);
+      wacht = setTimeout(function () { metMuis = false; zetSubmenu(blok, false); }, 300);
+    });
+    blok.addEventListener('focusout', function (e) {
+      if (breedScherm() && e.relatedTarget && !blok.contains(e.relatedTarget)) zetSubmenu(blok, false);
+    });
+  }
+  for (var t = 0; t < blokken.length; t++) koppelSubmenu(blokken[t]);
+  if (blokken.length) {
+    doc.addEventListener('keydown', function (e) {
+      if (e.key !== 'Escape' && e.key !== 'Esc') return;
+      var open = doc.querySelector('.tabblok.is-open');
+      if (!open) return;
+      clearTimeout(wacht);
+      if (open.contains(doc.activeElement)) open.querySelector('.tabblok__meer').focus();
+      sluitSubmenus();
+    });
+    doc.addEventListener('click', function (e) {
+      if (breedScherm() && !(e.target.closest && e.target.closest('.tabblok'))) sluitSubmenus();
+    });
+  }
+
+  /* Meer talen: opent deze pagina in Google Vertalen. Pas na de klik gaat er iets naar Google. */
+  var meer = doc.querySelector('[data-meertalen]');
+  if (meer && cfg.meerTalen && cfg.meerTalen.length && cfg.basisUrl) {
+    var keuze = meer.querySelector('select');
+    var eigen = (meer.getAttribute('data-eigen') || '').split(',');
+    for (var m = 0; m < cfg.meerTalen.length; m++) {
+      if (eigen.indexOf(cfg.meerTalen[m][0]) !== -1) continue;
+      var optie = doc.createElement('option');
+      optie.value = cfg.meerTalen[m][0];
+      optie.textContent = cfg.meerTalen[m][1];
+      keuze.appendChild(optie);
+    }
+    meer.hidden = false;
+    meer.querySelector('button').addEventListener('click', function () {
+      if (!keuze.value) { keuze.focus(); return; }
+      var adres = new URL(meer.getAttribute('data-pad'), cfg.basisUrl);
+      // efroem.github.io → efroem-github-io.translate.goog (een streepje in de naam wordt twee streepjes)
+      var host = adres.hostname.replace(/-/g, '--').replace(/\./g, '-') + '.translate.goog';
+      window.location.href = 'https://' + host + adres.pathname + '?_x_tr_sl=nl&_x_tr_tl=' + encodeURIComponent(keuze.value) + '&_x_tr_hl=nl';
     });
   }
 
@@ -92,43 +177,66 @@
       return (kloon.innerText || kloon.textContent || '').replace(/\s+\n/g, '\n').trim();
     };
 
-    var zetKnop = function (knop, bezig) {
-      knop.setAttribute('aria-pressed', bezig ? 'true' : 'false');
-      var label = knop.querySelector('span');
-      if (label) label.textContent = bezig ? knop.getAttribute('data-tekst-stop') : knop.getAttribute('data-tekst-start');
+    // Alle voorleesknoppen tonen dezelfde stand.
+    var zetKnoppen = function (bezig) {
+      for (var b = 0; b < voorleesKnoppen.length; b++) {
+        var knop = voorleesKnoppen[b];
+        knop.setAttribute('aria-pressed', bezig ? 'true' : 'false');
+        var label = knop.querySelector('span');
+        if (label) label.textContent = bezig ? knop.getAttribute('data-tekst-stop') : knop.getAttribute('data-tekst-start');
+      }
     };
 
+    // Elke start krijgt een eigen nummer. Na "stop" hoort een zin bij een oude ronde:
+    // die mag niets meer doen. Chrome en Edge sturen na cancel() namelijk nog een "end"
+    // naar de zin die bezig was; zonder dit nummer begon dan de volgende zin.
+    var ronde = 0;
+    var bezig = false;
+
+    var stopVoorlezen = function () {
+      ronde++;
+      bezig = false;
+      try { window.speechSynthesis.cancel(); } catch (err) { /* negeren */ }
+      zetKnoppen(false);
+    };
+
+    var startVoorlezen = function () {
+      if (!stem) return;
+      // Lees in stukken: lange teksten worden door sommige browsers afgekapt.
+      var stukken = tekstVanPagina().split(/\n+/).filter(function (x) { return x.trim(); });
+      if (!stukken.length) return;
+      try { window.speechSynthesis.cancel(); } catch (err) { /* negeren */ }
+      var mijnRonde = ++ronde;
+      var n = 0;
+      var volgende = function () {
+        if (mijnRonde !== ronde) return;
+        if (n >= stukken.length) {
+          bezig = false;
+          zetKnoppen(false);
+          return;
+        }
+        var u = new SpeechSynthesisUtterance(stukken[n++]);
+        u.voice = stem;
+        u.lang = stem.lang;
+        u.onend = volgende;
+        u.onerror = function () {
+          if (mijnRonde === ronde) stopVoorlezen();
+        };
+        window.speechSynthesis.speak(u);
+      };
+      bezig = true;
+      zetKnoppen(true);
+      volgende();
+    };
+
+    zetKnoppen(false);
     for (var k = 0; k < voorleesKnoppen.length; k++) {
-      (function (knop) {
-        zetKnop(knop, false);
-        knop.addEventListener('click', function () {
-          if (window.speechSynthesis.speaking) {
-            window.speechSynthesis.cancel();
-            zetKnop(knop, false);
-            return;
-          }
-          if (!stem) return;
-          // Lees in stukken: lange teksten worden door sommige browsers afgekapt.
-          var stukken = tekstVanPagina().split(/\n+/).filter(function (x) { return x.trim(); });
-          var n = 0;
-          var volgende = function () {
-            if (n >= stukken.length) {
-              zetKnop(knop, false);
-              return;
-            }
-            var u = new SpeechSynthesisUtterance(stukken[n++]);
-            u.voice = stem;
-            u.lang = stem.lang;
-            u.onend = volgende;
-            u.onerror = function () { zetKnop(knop, false); };
-            window.speechSynthesis.speak(u);
-          };
-          zetKnop(knop, true);
-          volgende();
-        });
-      })(voorleesKnoppen[k]);
+      voorleesKnoppen[k].addEventListener('click', function () {
+        if (bezig) stopVoorlezen();
+        else startVoorlezen();
+      });
     }
-    window.addEventListener('pagehide', function () { window.speechSynthesis.cancel(); });
+    window.addEventListener('pagehide', stopVoorlezen);
   }
 
   /* ---------- Hulpwijzer: hulp in passende volgorde ---------- */

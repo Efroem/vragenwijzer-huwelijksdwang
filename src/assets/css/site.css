@@ -146,10 +146,11 @@ strong, b { font-weight: 600; }
 /* Alleen vast bovenaan als de kop op één regel past (breed scherm). */
 @media (min-width: 80em) {
   .kop { position: sticky; inset-block-start: 0; z-index: 50; }
-  .kop .container { max-inline-size: calc(75rem + 2 * var(--rand)); }
+  .kop .container { max-inline-size: 85rem; padding-inline: 1.25rem; }
   .logo { max-inline-size: 17rem; }
   html { scroll-padding-block-start: 9rem; }
 }
+.kop__rij { position: relative; }
 .kop__balk {
   display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.5rem;
   min-block-size: var(--kop-hoogte); padding-block: .5rem;
@@ -173,44 +174,80 @@ strong, b { font-weight: 600; }
 .hoofdmenu ul { list-style: none; margin: 0; padding: 0; }
 .hoofdmenu li + li { margin: 0; }
 .hoofdmenu__tabs { display: flex; flex-direction: column; gap: .25rem; margin-block-end: .5rem; }
+/* De drie knoppen met hun submenu, zoals bij het LKHA. Smal scherm: het pijltje klapt het submenu uit. */
+.tabblok { --tabkleur: var(--kleur-goud); display: flex; flex-wrap: wrap; background: var(--tabkleur); }
+.tabblok--zelf { --tabkleur: var(--kleur-blauw); }
+.tabblok--zorgen { --tabkleur: var(--kleur-paars); }
 .tab {
-  display: block; padding: .6rem 1rem; font-weight: 600; text-decoration: none; color: #fff;
+  flex: 1; display: flex; align-items: center; padding: .6rem 1rem; font-weight: 600; text-decoration: none; color: #fff;
   border-inline-start: 6px solid transparent;
 }
-.tab--zelf { background: var(--kleur-blauw); }
-.tab--zorgen { background: var(--kleur-paars); }
-.tab--professional { background: var(--kleur-goud); }
 .tab:hover, .tab:focus { color: #fff; text-decoration: underline; }
 .tab[aria-current] { border-inline-start-color: var(--kleur-navy); text-decoration: underline; text-decoration-thickness: 2px; }
+.tabblok__meer { display: none; align-items: center; justify-content: center; min-inline-size: 3rem; padding: 0; background: none; border: 0; color: #fff; cursor: pointer; }
+.js .tabblok__meer { display: inline-flex; }
+.tabblok__meer[aria-expanded="true"] .icoon { transform: rotate(180deg); }
+.tabblok :focus-visible { outline-color: #fff; outline-offset: -4px; }
+.submenu { display: none; flex-basis: 100%; padding-block: 0 .5rem; }
+.tabblok.is-open .submenu { display: block; }
+.submenu a { display: block; padding-block: .55rem; padding-inline: 1.75rem 1rem; color: #fff; font-weight: 600; text-decoration: none; }
+.submenu a:hover, .submenu a:focus { color: #fff; text-decoration: underline; }
+.submenu a[aria-current] { background: rgba(10, 40, 55, .35); text-decoration: underline; }
 .hoofdmenu__extra { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; padding-block: .25rem; }
 .hoofdmenu__extra a { display: inline-block; padding-block: .4rem; font-weight: 600; color: var(--kleur-navy); }
 .hoofdmenu__extra a[aria-current] { color: var(--kleur-blauw); }
 
 @media (min-width: 64em) {
   .js .menuknop { display: none; }
-  .hoofdmenu, .js .hoofdmenu { display: flex; flex-basis: auto; align-items: center; gap: 1.5rem; order: 2; }
+  .kop__balk { column-gap: 1rem; }
+  .hoofdmenu, .js .hoofdmenu { display: flex; flex-basis: 100%; align-items: center; gap: 1rem; order: 3; }
   .hoofdmenu__tabs { flex-direction: row; margin: 0; }
-  .tab { padding: .5rem .9rem; border-inline-start: 0; border-block-end: 4px solid transparent; }
-  .tab[aria-current] { border-block-end-color: var(--kleur-navy); }
-  .hoofdmenu__extra { flex-wrap: nowrap; }
-  .taalkeuze { order: 3; }
+  /* Breed scherm: lichte knoppen die de kleur van hun doelgroep krijgen, met het submenu als balk onder de kop. */
+  .tabblok { flex-wrap: nowrap; background: var(--kleur-tab); }
+  .tabblok:hover, .tabblok.is-open, .tabblok.is-huidig { background: var(--tabkleur); }
+  .tab { color: var(--kleur-blauw); padding-block: .7rem; padding-inline: .9rem .25rem; border-inline-start: 0; }
+  .tabblok__meer { color: var(--kleur-blauw); min-inline-size: 1.75rem; padding-inline-end: .35rem; }
+  .tabblok:hover > .tab, .tabblok:hover > .tabblok__meer, .tabblok.is-open > .tab, .tabblok.is-open > .tabblok__meer,
+  .tabblok.is-huidig > .tab, .tabblok.is-huidig > .tabblok__meer { color: #fff; }
+  .tabblok:not(.is-open, .is-huidig, :hover) :focus-visible { outline-color: var(--kleur-focus); }
+  .no-js .tab { padding-inline-end: .9rem; }
+  .submenu { position: absolute; z-index: 55; inset-inline: 0; inset-block-start: 100%; padding: 0 var(--rand); background: var(--tabkleur); }
+  .tabblok.is-open .submenu, .no-js .tabblok:hover .submenu, .no-js .tabblok:focus-within .submenu { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 .5rem; }
+  .submenu a { padding: .65rem .9rem; }
+  .hoofdmenu__extra { flex-wrap: nowrap; column-gap: 1rem; }
+  .taalkeuze { order: 2; position: relative; margin-inline-start: auto; }
+}
+/* Breed genoeg voor alles op één regel */
+@media (min-width: 80em) {
+  .kop__balk { flex-wrap: nowrap; }
+  .hoofdmenu, .js .hoofdmenu { flex-basis: auto; order: 2; }
+  .taalkeuze { order: 3; margin-inline-start: 0; }
   .logo { max-inline-size: 15rem; }
+  .tab, .hoofdmenu__extra a { font-size: .9375rem; }
+  .tab { padding-inline: .75rem .15rem; }
 }
 
 /* Taalkeuze */
-.taalkeuze { position: relative; }
 .taalkeuze__menu summary {
   display: inline-flex; align-items: center; gap: .35rem; min-block-size: 2.75rem; padding: .4rem .6rem;
   cursor: pointer; list-style: none; font-weight: 600; color: var(--kleur-navy); border: 1px solid var(--kleur-rand);
 }
 .taalkeuze__menu summary::-webkit-details-marker { display: none; }
-.taalkeuze__menu ul {
-  position: absolute; z-index: 60; inset-inline-end: 0; margin: .25rem 0 0; padding: .25rem 0; list-style: none;
-  min-inline-size: 12rem; background: #fff; border: 1px solid var(--kleur-rand);
+.taalkeuze__paneel {
+  position: absolute; z-index: 60; inset-inline: var(--rand); max-inline-size: 22rem; margin-block-start: .25rem;
+  background: #fff; border: 1px solid var(--kleur-rand);
 }
+.taalkeuze__menu ul { margin: 0; padding: .25rem 0; list-style: none; }
 .taalkeuze__menu li + li { margin: 0; }
 .taalkeuze__menu a { display: block; padding: .5rem 1rem; text-decoration: none; }
 .taalkeuze__menu a[aria-current] { font-weight: 600; background: var(--kleur-tab); }
+.meertalen { padding: .75rem 1rem 1rem; border-block-start: 1px solid var(--kleur-rand); background: var(--kleur-tab); }
+.meertalen label { display: block; font-weight: 600; margin-block-end: .35rem; }
+.meertalen select { inline-size: 100%; min-block-size: 2.75rem; padding: .35rem .5rem; font: inherit; color: var(--kleur-navy); background: #fff; border: 1px solid var(--kleur-grijs); }
+.meertalen__uitleg { font-size: .875rem; line-height: 1.45; margin-block: .5rem .75rem; }
+@media (min-width: 64em) {
+  .taalkeuze__paneel { inset-inline: auto 0; inline-size: 18rem; }
+}
 
 /* Subnavigatie in de sectiekleur */
 .subnav { color: #fff; }
@@ -471,6 +508,10 @@ mark.open-punt { background: var(--kleur-markering); color: var(--kleur-tekst); 
 @media (min-width: 40em) { .voet__kolommen { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .voet__onder { border-block-start: 1px solid rgba(157, 204, 219, .4); padding-block-start: var(--ruimte-2); margin-block-start: var(--ruimte-3); font-size: .9375rem; }
 .voet__studenten { font-weight: 600; }
+
+/* ---------- Vertaald door Google Vertalen of de browser ---------- */
+/* Google zet deze class op <html> bij talen van rechts naar links, maar draait de opmaak zelf niet om. */
+html.translated-rtl[dir="ltr"] body { direction: rtl; }
 
 /* ---------- Beweging en print ---------- */
 @media (prefers-reduced-motion: reduce) {

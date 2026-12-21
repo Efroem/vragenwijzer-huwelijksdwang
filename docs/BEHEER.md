@@ -1,6 +1,6 @@
 # Beheer van de website
 
-Handleiding voor wie de site onderhoudt: bouwen, teksten wijzigen, vertalen, samenvoegen met WordPress en publiceren. Dezelfde inhoud staat in de repository (`docs/BEHEER.md`) en als Word-bestand (Beheerhandleiding website) bij de oplevering.
+Technische handleiding voor wie de broncode onderhoudt: bouwen, teksten wijzigen, vertalen, de overdracht maken en publiceren. **Wil je de pagina's en de vragenwijzer alleen op de website van het LKHA zetten? Gebruik dan `docs/OVERNEMEN.md`;** daar heb je deze handleiding niet bij nodig. Dezelfde inhoud staat in de repository (`docs/BEHEER.md`) en als Word-bestand (Beheerhandleiding website) bij de oplevering.
 
 ## Opbouw
 
@@ -10,16 +10,18 @@ De site is statisch: een script maakt van teksten en gegevens gewone HTML-pagina
 |---|---|
 | `config/site.config.js` | Alle instellingen: naam, afzender (`brand`), testfase, feedbacklink, `noindex`, talen, versie en de datums van controle van de contactgegevens. |
 | `src/content/<taal>/` | De teksten per pagina, in Markdown. De kennisbank (`kennisbank/`) en de oefencasussen (`oefencasussen/`) hebben één bestand per onderwerp of casus. |
-| `src/data/` | De vragenwijzer (`vragenwijzer.js`: alle vragen, teksten en drempels), de organisaties, de hulpwijzer en de bronnen. |
+| `src/data/` | De vragenwijzer (`vragenwijzer.js`: alle vragen, teksten en drempels), de organisaties, de hulpwijzer, de bronnen en de extra talen van "Meer talen" (`meertalen.js`). |
 | `src/paginas.js` | Welke pagina's er zijn, hun adres en welke pagina's kernpagina's zijn. |
+| `src/menu.js` | Welke pagina's in het submenu van de drie knoppen staan. |
 | `src/i18n/` | Vaste teksten (menu, knoppen, voettekst): `ui.js` (Nederlands) en één bestand per andere taal. |
 | `src/vertalingen/` | Per taal de vertaling van de teksten uit `src/data/`. |
 | `src/templates/` | De opbouw van de pagina's (`layout.js`) en de componenten (`componenten.js`). |
+| `src/wordpress/` | De broncode van de WordPress-plugin. |
 | `src/assets/` | Stijlen (`css/`), scripts (`js/`, met de beslisregels in `beslisregels.js`), lettertypen (`fonts/`, met licentie) en afbeeldingen (`img/`). |
 | `scripts/` | Bouwen (`build.js`), vertaalcontrole (`vertalingen.js`), overdracht (`overdracht.js`), open punten (`punten.js`), lokale server (`serve.js`), lettertypen bijwerken (`fonts.js`), de Word-documenten (`word.js`) en de offline zip (`zip.js`). |
 | `tests/` | Unit-tests (`unit/`), browsertests (`e2e/`) en de antwoorden van de oefencasussen (`casussen.js`). |
-| `docs/` | Deze handleiding, de beslisregels, de designkeuzes, de vertaalrichtlijn en het testrapport. |
-| `overdracht/` | Voor het webbureau: schone HTML per pagina en de losse vragenwijzer (zie "Samenvoegen met WordPress"). |
+| `docs/` | De overnamehandleiding (`OVERNEMEN.md`), deze handleiding, de testformulieren, de beslisregels, de designkeuzes, de toegankelijkheidscontrole, de vertaalrichtlijn en het testrapport. |
+| `overdracht/` | Voor de overname: de WordPress-plugin, schone HTML per pagina en de losse vragenwijzer (zie "Samenvoegen met WordPress"). |
 | `dist/` | De gebouwde site. `npm run build` maakt deze map opnieuw; pas hem niet zelf aan. Hij staat niet in de repository. |
 | `.github/workflows/pages.yml` | Bouwt en publiceert de site bij elke push naar `main`. |
 
@@ -68,6 +70,12 @@ npm run check       # alles: build, overdracht, unit-tests en browsertests
   2. `docs/beslisregels.md` bijwerken, en de antwoorden in de oefencasussen (de volgorde en het aantal vragen);
   3. de juridisch expert laten meekijken.
 
+## Menu, extra talen en testformulieren
+
+- **Submenu:** `src/menu.js` heeft per knop een lijst met pagina's, in de volgorde van het submenu. Een pagina toevoegen is één regel: het id uit `src/paginas.js`, of `kennisbank/<onderwerp>`. De naam komt uit `kort` (of `titel`) van de pagina, in elke taal.
+- **Meer talen:** `src/data/meertalen.js` bevat de talen die naar Google Vertalen gaan, met taalcode en naam. De site stuurt pas iets naar Google als de bezoeker op de knop klikt. Uitzetten: `meerTalen: false` in de config. Dit werkt alleen online, op het adres in `basisUrl`.
+- **Testformulieren:** `docs/testformulieren/testformulieren.gs` maakt twee Google-formulieren (professionals en techniek). Bovenin het bestand staat hoe. Zet de links in de config bij `feedbackUrl` en `feedbackUrlTechniek`; de knoppen verschijnen dan op de testpagina. De formulieren zijn een link en geen ingebouwd venster: een ingebouwd Google-formulier haalt bij het laden al gegevens op bij Google, en dat doet deze site niet.
+
 ## Vertalingen
 
 De site is in het Nederlands geschreven. Engels en Arabisch zijn volledig vertaald; Turks en Dari/Farsi alleen de kernpagina's. De regels en de woordenlijst staan in `docs/vertalen.md`. Elke vertaalde pagina toont het label "Automatisch vertaald, nog niet nagekeken door een moedertaalspreker" zolang de taal in `config/site.config.js` de status `automatisch` heeft. Na controle door een moedertaalspreker: zet de status op `nagekeken`.
@@ -97,12 +105,13 @@ De site is in het Nederlands geschreven. Engels en Arabisch zijn volledig vertaa
 
 ## Samenvoegen met WordPress (`overdracht/`)
 
-`npm run overdracht` (na `npm run build`) maakt de map `overdracht/` voor het webbureau van het LKHA:
+`npm run overdracht` (na `npm run build`) maakt de map `overdracht/`:
+- `wordpress/vragenwijzer-huwelijksdwang.zip`: de plugin. Die maakt de Nederlandse pagina's aan als concept, zet ze na controle online en zet ze in het submenu. Hoe dat gaat, staat in `docs/OVERNEMEN.md`. Welke pagina's erin zitten, staat in `IN_PLUGIN` in `scripts/overdracht.js`; de code staat in `src/wordpress/`.
 - `paginas/<taal>/`: per pagina schone HTML (koppen, alinea's, lijsten, uitklapblokken, links), zonder kop, menu, voettekst en stijlen van deze site, te plakken in WordPress-blokken. `paginas/overzicht.md` zegt welke pagina in welk bestand staat.
 - `vragenwijzer/`: de vragenwijzer als losse widget: `vragenwijzer.js` (data, beslisregels en code in één bestand), `vragenwijzer.css` (alle stijlen binnen `.vw`, geen globale stijlen), per taal `blok-<taal>.html` voor een blok "Aangepaste HTML", en `voorbeeld.html` om de widget los te bekijken.
 - `LEESMIJ.md`: de instructie voor het webbureau (links omzetten, kaders, wat er niet in zit, privacy).
 
-Maak de map opnieuw na elke wijziging in de inhoud of de vragenwijzer, en commit hem mee. `npm run check` doet dat ook en test de losse widget (`tests/e2e/overdracht.spec.js`).
+Maak de map opnieuw na elke wijziging in de inhoud of de vragenwijzer, en commit hem mee. `npm run check` doet dat ook en test de plugin (`tests/unit/overname.test.js`) en de losse widget (`tests/e2e/overdracht.spec.js`). Verander je de code van de plugin, probeer hem dan ook op een testsite met WordPress.
 
 ## Open punten
 
@@ -114,12 +123,13 @@ Maak de map opnieuw na elke wijziging in de inhoud of de vragenwijzer, en commit
 
 ## Word-documenten
 
-`npm run word` maakt drie Word-bestanden (Calibri 11) in de map `oplevering/` naast de repository; een andere map geef je mee: `node scripts/word.js <map>`.
+`npm run word` maakt vier Word-bestanden (Calibri 11) in de map `oplevering/` naast de repository; een andere map geef je mee: `node scripts/word.js <map>`.
 
 | Bestand | Gemaakt uit |
 |---|---|
 | Handleiding voor de beroepsgroep (concept).docx | `docs/handleiding-beroepsgroep.md` |
 | Beheerhandleiding website.docx | `docs/BEHEER.md` (deze handleiding) |
+| Voor het LKHA/Overnemen op de website.docx | `docs/OVERNEMEN.md`; de plugin komt in dezelfde map |
 | Literatuurlijst (APA).docx | `src/data/bronnen.js`: dezelfde lijst als de bronnenpagina |
 
 Pas de tekst dus aan in het Markdown-bestand en maak de Word-bestanden daarna opnieuw. Bronverwijzingen (`bron:`) worden gewone tekst en de bronnen komen in de literatuurlijst achteraan; links naar pagina's (`pagina:`) wijzen naar de live site (`basisUrl`). Open elk bestand daarna in Word, klik met de rechtermuisknop op de inhoudsopgave en kies **Veld bijwerken** → **In zijn geheel bijwerken**, en sla het op.
@@ -147,7 +157,7 @@ Ging er iets mis? Draai de wijziging terug met `git revert <commit>` en push opn
 
 **Instellingen in `config/site.config.js`**
 - [ ] `brand: "lkha"` alleen na schriftelijk akkoord van het LKHA. Dan verdwijnen de studentenregel in de voettekst en het label "Prototype". Vul `lkha.logo` en `lkha.naam` alleen in met wat het LKHA zelf aanlevert.
-- [ ] `testMode: false`: de testpagina en de testbalk verdwijnen, en daarmee de feedbackknop.
+- [ ] `testMode: false`: de testpagina en de testbalk verdwijnen, en daarmee de knoppen naar de testformulieren.
 - [ ] `noindex: false`: zoekmachines mogen de site dan opnemen. Doe dit pas als de site definitief is.
 - [ ] `siteName` is de definitieve naam en `basisUrl` het nieuwe adres.
 

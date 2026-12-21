@@ -1,5 +1,5 @@
 ---
-vertaaldVan: d3b9b4c027
+vertaaldVan: 0ed1443a2d
 titel: Birlikte testler
 kort: Testler
 ---

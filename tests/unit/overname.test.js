@@ -1,0 +1,146 @@
+'use strict';
+/* De overname door het LKHA: de WordPress-plugin, de handleiding en de testformulieren. Eerst: npm run build en npm run overdracht. */
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('fs');
+const path = require('path');
+const vm = require('vm');
+const zlib = require('zlib');
+const config = require('../../config/site.config');
+
+const ROOT = path.join(__dirname, '..', '..');
+const PLUGIN = path.join(ROOT, 'overdracht', 'wordpress', 'vragenwijzer-huwelijksdwang.zip');
+const MAP = 'vragenwijzer-huwelijksdwang/';
+
+/** Leest een zip via de inhoudsopgave achteraan; controleert ook de crc. */
+function leesZip(bestand) {
+  const b = fs.readFileSync(bestand);
+  const eind = b.lastIndexOf(Buffer.from([0x50, 0x4b, 0x05, 0x06]));
+  const uit = {};
+  let p = b.readUInt32LE(eind + 16);
+  for (let i = 0; i < b.readUInt16LE(eind + 10); i++) {
+    const [crc, lengte, naamLengte] = [b.readUInt32LE(p + 16), b.readUInt32LE(p + 20), b.readUInt16LE(p + 28)];
+    const naam = b.toString('utf8', p + 46, p + 46 + naamLengte);
+    const lokaal = b.readUInt32LE(p + 42);
+    const begin = lokaal + 30 + b.readUInt16LE(lokaal + 26) + b.readUInt16LE(lokaal + 28);
+    const data = zlib.inflateRawSync(b.subarray(begin, begin + lengte));
+    assert.equal(zlib.crc32(data), crc, naam);
+    uit[naam] = data.toString('utf8');
+    p += 46 + naamLengte + b.readUInt16LE(p + 30) + b.readUInt16LE(p + 32);
+  }
+  return uit;
+}
+
+test('Plugin: één map, met de juiste versie en alle onderdelen', () => {
+  const zip = leesZip(PLUGIN);
+  for (const naam of Object.keys(zip)) assert.ok(naam.startsWith(MAP), naam);
+  const php = zip[MAP + 'vragenwijzer-huwelijksdwang.php'];
+  assert.match(php, new RegExp(`Version:\\s+${config.versie.replace(/\./g, '\\.')}`), 'Draai npm run overdracht');
+  for (const f of ['uninstall.php', 'paginas.css', 'vragenwijzer.js', 'vragenwijzer.css', 'inhoud/paginas.json', 'inhoud/vragenwijzer-nl.html']) {
+    assert.ok(zip[MAP + f], f);
+  }
+  for (const [naam, tekst] of Object.entries(zip)) assert.ok(!tekst.includes('{{VERSIE}}'), naam);
+});
+
+test('Plugin: elke pagina heeft inhoud en elke link gaat naar een pagina die bestaat', () => {
+  const zip = leesZip(PLUGIN);
+  const lijst = JSON.parse(zip[MAP + 'inhoud/paginas.json']);
+  const ids = new Set(lijst.map((p) => p.id));
+  assert.equal(ids.size, lijst.length, 'dubbele id');
+  for (const p of lijst) {
+    assert.ok(p.titel && p.slug, p.id);
+    if (p.ouder) assert.ok(ids.has(p.ouder), `${p.id}: ouder ${p.ouder}`);
+    assert.ok(zip[`${MAP}inhoud/${p.id.replace(/\//g, '--')}.html`], `${p.id}: geen inhoud`);
+  }
+  // Pagina's die bewust niet in de plugin zitten; de plugin haalt de link daarheen weg.
+  const buiten = new Set(['home', 'professional', 'over', 'testen']);
+  for (const [naam, tekst] of Object.entries(zip).filter(([n]) => n.endsWith('.html'))) {
+    for (const m of tekst.matchAll(/\{\{link:([^}]+)\}\}/g)) assert.ok(ids.has(m[1]) || buiten.has(m[1]), `${naam}: ${m[1]}`);
+    assert.doesNotMatch(tekst, /href="(\/|\.\.\/|[a-z-]+\/)[^"]*"/, `${naam}: link van de studentensite`);
+    assert.doesNotMatch(tekst, /src="https?:/, `${naam}: laadt iets van een andere server`);
+  }
+});
+
+test('Plugin: elke beheeractie controleert de rechten en de nonce', () => {
+  const php = leesZip(PLUGIN)[MAP + 'vragenwijzer-huwelijksdwang.php'];
+  const acties = [...php.matchAll(/add_action\(\s*'admin_post_(vwh_\w+)',\s*'(\w+)'/g)];
+  assert.equal(acties.length, 3);
+  for (const [, actie, functie] of acties) {
+    assert.match(php, new RegExp(`function ${functie}\\(\\) \\{\\s*vwh_controle\\( '${actie}' \\);`), actie);
+  }
+  assert.match(php, /function vwh_controle\([\s\S]{0,300}current_user_can\( 'manage_options' \)[\s\S]{0,300}check_admin_referer/);
+  assert.doesNotMatch(php, /wp_remote_|setcookie|curl_/);
+});
+
+test('Overnamehandleiding: afbeeldingen, knoppen en bestanden bestaan', () => {
+  const md = fs.readFileSync(path.join(ROOT, 'docs', 'OVERNEMEN.md'), 'utf8');
+  const php = fs.readFileSync(path.join(ROOT, 'src', 'wordpress', 'vragenwijzer-huwelijksdwang.php'), 'utf8').replace(/\\'/g, "'");
+  const beelden = [...md.matchAll(/!\[([^\]]+)\]\(([^)]+)\)/g)];
+  assert.ok(beelden.length >= 4);
+  for (const [, , pad] of beelden) assert.ok(fs.existsSync(path.join(ROOT, 'docs', pad)), pad);
+  for (const knop of ["Maak de pagina's aan als concept", 'De inhoud is nagekeken', "Zet de aangevinkte pagina's online", 'Zet in het submenu', 'Maak aan en werk bij', 'Nog in te vullen']) {
+    assert.ok(md.includes(knop), `handleiding: ${knop}`);
+    assert.ok(php.includes(knop), `plugin: ${knop}`);
+  }
+  for (const f of ['docs/BEHEER.md', 'overdracht/LEESMIJ.md', 'docs/testformulieren/testformulieren.gs']) {
+    assert.ok(md.includes(f) && fs.existsSync(path.join(ROOT, f)), f);
+  }
+});
+
+/** Voert het Apps Script uit met een nagebootste FormApp en geeft de gemaakte formulieren terug. */
+function maakFormulieren() {
+  const formulieren = [];
+  const log = [];
+  const ketting = (doel) => new Proxy(doel, {
+    get: (t, naam) => {
+      if (naam in t) return t[naam];
+      return (...args) => { t.gezet[String(naam)] = args; return t.zelf; };
+    }
+  });
+  const maak = (extra) => { const t = { gezet: {}, ...extra }; t.zelf = ketting(t); return t.zelf; };
+  const FormApp = {
+    create(titel) {
+      const items = [];
+      const nieuw = (soort) => () => { const item = maak({ soort }); items.push(item); return item; };
+      const form = maak({
+        titel, items,
+        addPageBreakItem: nieuw('pagina'), addMultipleChoiceItem: nieuw('keuze'), addCheckboxItem: nieuw('vinkjes'), addScaleItem: nieuw('schaal'),
+        addGridItem: nieuw('raster'), addParagraphTextItem: nieuw('lang'), addTextItem: nieuw('kort'),
+        getPublishedUrl: () => `https://voorbeeld.test/${formulieren.length}/viewform`, getEditUrl: () => `https://voorbeeld.test/${formulieren.length}/edit`
+      });
+      formulieren.push(form);
+      return form;
+    },
+    createTextValidation: () => maak({ build: () => 'validatie' })
+  };
+  const code = fs.readFileSync(path.join(ROOT, 'docs', 'testformulieren', 'testformulieren.gs'), 'utf8');
+  vm.runInNewContext(code + '\nmaakFormulieren();', { FormApp, Logger: { log: (t) => log.push(t) } });
+  return { formulieren, log: log.join('\n') };
+}
+
+test('Testformulieren: twee formulieren, zonder e-mailadres, met links voor de config', () => {
+  const { formulieren, log } = maakFormulieren();
+  assert.equal(formulieren.length, 2);
+  for (const f of formulieren) {
+    assert.deepEqual([...f.gezet.setCollectEmail], [false]);
+    assert.deepEqual([...f.gezet.setPublished], [true]);
+    assert.ok(f.items.length > 10);
+    for (const item of f.items.filter((i) => i.soort !== 'pagina')) assert.ok(item.gezet.setRequired, String(item.gezet.setTitle));
+  }
+  for (const sleutel of ['feedbackUrl', 'feedbackUrlTechniek']) {
+    assert.ok(sleutel in config, sleutel);
+    assert.ok(log.includes(`${sleutel}: '`), sleutel);
+  }
+});
+
+test('Testformulieren: de antwoorden zijn gelijk aan de uitkomsten van de vragenwijzer en de werkvelden', () => {
+  const code = fs.readFileSync(path.join(ROOT, 'docs', 'testformulieren', 'testformulieren.gs'), 'utf8').replace(/\\'/g, "'");
+  const data = JSON.stringify(require('../../src/data/vragenwijzer'));
+  for (const uitkomst of ['Sterke aanwijzingen voor uitbuiting en mogelijk mensenhandel', 'Mogelijk uitbuiting', 'Geen duidelijke aanwijzingen voor uitbuiting']) {
+    assert.ok(code.includes(uitkomst), `formulier: ${uitkomst}`);
+    assert.ok(data.includes(uitkomst), `vragenwijzer: ${uitkomst}`);
+  }
+  for (const pagina of ['nl/testen/index.html']) assert.ok(code.includes(pagina));
+  const testen = fs.readFileSync(path.join(ROOT, 'src', 'content', 'nl', 'testen.md'), 'utf8');
+  assert.ok(code.includes("'#techniek") && testen.includes('{#techniek}'));
+});

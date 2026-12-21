@@ -6,6 +6,7 @@
  *   overdracht/paginas/<taal>/<naam>.html    schone HTML per pagina, te plakken in WordPress-blokken
  *   overdracht/paginas/overzicht.md          welke pagina in welk bestand staat
  *   overdracht/vragenwijzer/                 de vragenwijzer als losse widget (één JS- en één CSS-bestand)
+ *   overdracht/wordpress/                    de WordPress-plugin (zip) met dezelfde inhoud: de makkelijkste weg
  *
  * Gebruik: npm run build && npm run overdracht
  * Alleen ingebouwde Node-modules.
@@ -14,6 +15,7 @@ const fs = require('fs');
 const path = require('path');
 const config = require('../config/site.config');
 const paginas = require('../src/paginas');
+const { maakZip } = require('./lib/zip');
 
 const root = path.join(__dirname, '..');
 const dist = path.join(root, 'dist');
@@ -97,7 +99,7 @@ function linksVanafHoofdmap(html, vanPad) {
 
 // ---------- 1. Schone HTML per pagina ----------
 
-const BEHOUD_ATTR = /^(id|href|hreflang|lang|dir|rel|target|title|aria-label|aria-current|aria-labelledby|aria-describedby|open|colspan|rowspan|scope|start|reversed|type|datetime)$/;
+const BEHOUD_ATTR = /^(id|href|hreflang|lang|dir|rel|target|title|aria-label|aria-current|aria-labelledby|aria-describedby|translate|open|colspan|rowspan|scope|start|reversed|type|datetime)$/;
 
 function schoon(mainHtml, vanPad) {
   let h = mainHtml;
@@ -263,7 +265,7 @@ function binnenVw(regels) {
   return regels.map((r) => {
     if (r.kop.startsWith('@media')) return `${r.kop} {\n  ${binnenVw(cssRegels(r.inhoud)).join('\n  ')}\n}`;
     if (r.kop.startsWith('@')) throw new Error(`vragenwijzer.css: onverwachte @-regel ${r.kop}`);
-    const sels = r.kop.split(',').map((x) => x.trim()).map((x) => (/^(\[dir="rtl"\]\s*)?\.vw(?![\w-])|^(\[dir="rtl"\]\s*)?\.vw-/.test(x) ? x : scoop(x)));
+    const sels = r.kop.split(',').map((x) => x.trim()).map((x) => (/^((\[dir="rtl"\]|\.translated-(ltr|rtl))\s*)?\.vw(?![\w-])|^((\[dir="rtl"\]|\.translated-(ltr|rtl))\s*)?\.vw-/.test(x) ? x : scoop(x)));
     return `${sels.join(', ')} { ${r.inhoud.replace(/\s+/g, ' ')} }`;
   });
 }
@@ -338,15 +340,118 @@ for (const taal of talen.filter((t) => config.talen[t].volledig)) {
   }
 }
 
-// ---------- 3. Instructie ----------
+// ---------- 3. De WordPress-plugin ----------
+// src/wordpress/ (de code) + inhoud/ (de Nederlandse pagina's en de vragenwijzer per taal) + de losse widget.
+// Links tussen de pagina's staan als {{link:<id>}}; de plugin maakt er het adres in WordPress van.
+
+const PLUGIN = 'vragenwijzer-huwelijksdwang';
+const GROEP = {
+  pro: 'Voor professionals',
+  uitleg: 'Uitleg en bronnen',
+  hulp: 'Hulp',
+  dubbel: 'Alleen als je website deze pagina\'s nog niet heeft'
+};
+const IN_PLUGIN = [
+  { id: 'vragenwijzer', groep: GROEP.pro, menu: true },
+  { id: 'zo-werkt-het', groep: GROEP.pro, ouder: 'vragenwijzer' },
+  { id: 'gesprek', groep: GROEP.pro, menu: true },
+  { id: 'route', groep: GROEP.pro, menu: true },
+  { id: 'oefencasussen', groep: GROEP.pro },
+  { id: 'kennisbank', groep: GROEP.uitleg, titel: 'Kennisbank huwelijksdwang en uitbuiting', slug: 'kennisbank-uitbuiting' },
+  { id: 'bronnen', groep: GROEP.uitleg },
+  { id: 'hulp', groep: GROEP.hulp },
+  { id: 'zelf', groep: GROEP.dubbel, standaard: false },
+  { id: 'zorgen', groep: GROEP.dubbel, standaard: false },
+  { id: 'veilig', groep: GROEP.dubbel, standaard: false }
+];
+
+/** Adres vanaf de hoofdmap ("/nl/kennisbank/signalen/#x") → {{link:kennisbank/signalen}}#x */
+function linkNaarId(href) {
+  const m = /^\/[a-z]{2}\/([^#]*)(#.*)?$/.exec(href);
+  if (!m) return href;
+  const p = paginas.find((x) => x.pad === m[1]) ||
+    paginas.filter((x) => x.collectie && m[1].startsWith(x.pad)).sort((a, b) => b.pad.length - a.pad.length)[0];
+  if (!p) throw new Error(`Plugin: geen pagina voor de link ${href}`);
+  const slug = m[1].slice(p.pad.length).replace(/\/$/, '');
+  return `{{link:${p.id}${slug ? '/' + slug : ''}}}${m[2] || ''}`;
+}
+
+function voorPlugin(html) {
+  return schoonVoorPlugin(html).replace(/\shref="(\/[^"]*)"/g, (m, href) => ` href="${linkNaarId(href)}"`);
+}
+function schoonVoorPlugin(html) {
+  return html
+    .replace(/<h1[^>]*>[\s\S]*?<\/h1>/, '')                  // de titel zet het thema er zelf boven
+    .replace(/<!-- VRAGENWIJZER:[\s\S]*?-->/, '<p>[vragenwijzer]</p>')
+    .replace(/<p>[^<]*<\/p>\s*<!-- HULPWIJZER:[\s\S]*?-->/, '')  // de zin over de vier vragen die hier niet staan
+    .replace(/<!--[\s\S]*?-->/g, '')
+    .replace(/<h2[^>]*>[^<]*<\/h2>\s*(?=<h2)/g, '')          // de kop boven die vragen
+    .replace(/class="kader"/g, 'class="vwh-kader"')
+    .replace(/<table>/g, '<figure class="wp-block-table"><table>').replace(/<\/table>/g, '</table></figure>')
+    .replace(/\n\s*\n+/g, '\n').trim() + '\n';
+}
+
+const pluginBestanden = [];
+const voegToe = (naam, tekst) => pluginBestanden.push({ naam: `${PLUGIN}/${naam}`, data: Buffer.from(tekst, 'utf8') });
+const pluginLijst = [];
+for (const item of IN_PLUGIN) {
+  const p = paginas.find((x) => x.id === item.id);
+  const slugs = p.collectie
+    ? alleIndexBestanden(path.join(dist, 'nl', p.pad)).filter((r) => r !== 'index.html').map((r) => r.replace(/\/index\.html$/, ''))
+    : [];
+  const volgorde = p.collectie ? require('./lib/frontmatter').leesFrontmatter : null;
+  const nr = (s) => Number(volgorde(lees(path.join(root, 'src', 'content', 'nl', p.collectie, `${s}.md`))).meta.volgorde) || 999;
+  slugs.sort((a, b) => nr(a) - nr(b) || a.localeCompare(b));
+  for (const slug of ['', ...slugs]) {
+    const id = item.id + (slug ? '/' + slug : '');
+    const pad = `${p.pad}${slug ? slug + '/' : ''}`;
+    const html = lees(path.join(dist, 'nl', pad, 'index.html'));
+    const main = /<main[^>]*>([\s\S]*)<\/main>/.exec(html)[1];
+    const titel = /<h1[^>]*>([\s\S]*?)<\/h1>/.exec(main)[1].replace(/<[^>]+>/g, '').replace(/&quot;/g, '"').replace(/&amp;/g, '&').trim();
+    pluginLijst.push({
+      id,
+      titel: (!slug && item.titel) || titel,
+      slug: slug || item.slug || pad.replace(/\/$/, '').split('/').pop(),
+      ouder: slug ? item.id : item.ouder || '',
+      groep: item.groep,
+      standaard: item.standaard !== false,
+      menu: !slug && !!item.menu,
+      volgorde: pluginLijst.length + 1,
+      beschrijving: metaUit(html, 'description').replace(/&quot;/g, '"').replace(/&amp;/g, '&')
+    });
+    voegToe(`inhoud/${id.replace(/\//g, '--')}.html`, voorPlugin(schoon(main, `nl/${pad}`)));
+  }
+}
+voegToe('inhoud/paginas.json', JSON.stringify(pluginLijst, null, 1) + '\n');
+for (const taal of blokken) {
+  const app = lees(path.join(uit, 'vragenwijzer', `blok-${taal}.html`))
+    .replace(/<!--[\s\S]*?-->\s*/, '').replace(/<link [^>]*>\s*/, '').replace(/<script [^>]*><\/script>\s*$/, '')
+    .replace(/\shref="(\/[^"]*)"/g, (m, href) => ` href="${linkNaarId(href)}"`)
+    .replace(/&quot;(\/[a-z]{2}\/[^&]*)&quot;/g, (m, href) => `&quot;${linkNaarId(href)}&quot;`);
+  voegToe(`inhoud/vragenwijzer-${taal}.html`, app);
+}
+for (const f of ['vragenwijzer.js', 'vragenwijzer.css']) voegToe(f, lees(path.join(uit, 'vragenwijzer', f)));
+for (const f of fs.readdirSync(path.join(root, 'src', 'wordpress'))) {
+  voegToe(f, lees(path.join(root, 'src', 'wordpress', f)).replace(/\{\{VERSIE\}\}/g, config.versie));
+}
+schrijf(`wordpress/${PLUGIN}.zip`, maakZip(pluginBestanden, config.datum));
+
+// ---------- 4. Instructie ----------
 schrijf('LEESMIJ.md', `# Overdracht: inhoud en vragenwijzer voor WordPress
 
-Versie ${config.versie} van ${datum}. Deze map is gemaakt met \`npm run overdracht\` (na \`npm run build\`) en is bedoeld voor het webbureau dat de inhoud in de WordPress-site van het LKHA plaatst. Zie ook \`docs/BEHEER.md\` in de repository.
+Versie ${config.versie} van ${datum}. Deze map is gemaakt met \`npm run overdracht\` (na \`npm run build\`) en is bedoeld voor wie de inhoud in de WordPress-site van het LKHA plaatst.
+
+## Makkelijkste manier: de plugin
+
+Upload \`wordpress/${PLUGIN}.zip\` in WordPress (Plugins → Plugin toevoegen → Plugin uploaden) en volg de drie stappen in het scherm **Vragenwijzer**: pagina's maken, nakijken en online zetten, in het submenu zetten. De handleiding met schermafbeeldingen is \`docs/OVERNEMEN.md\` in de repository (ook als Word-bestand: "Overnemen op de website").
+
+De rest van dit bestand heb je alleen nodig als je de pagina's of de vragenwijzer **zonder plugin** wilt plaatsen, of de vormgeving wilt aanpassen.
 
 ## Wat staat waar
 
 | Map of bestand | Inhoud |
 |---|---|
+| \`wordpress/${PLUGIN}.zip\` | De WordPress-plugin met de Nederlandse pagina's en de vragenwijzer (${blokken.join(', ')}). |
 | \`paginas/<taal>/<naam>.html\` | Per pagina de inhoud als schone HTML: koppen, alinea's, lijsten, tabellen, uitklapblokken (\`<details>\`) en links. Zonder kop, menu, voettekst, iconen en stijlen van de studentensite. |
 | \`paginas/overzicht.md\` | Welke pagina in welk bestand staat, met het adres op de studentensite. |
 | \`vragenwijzer/vragenwijzer.js\` | De vragenwijzer: vragen, beslisregels, teksten in ${blokken.length === 1 ? 'het Nederlands' : 'alle talen van de vragenwijzer (' + blokken.join(', ') + ')'} en de code, in één bestand. Gewoon JavaScript, zonder externe verzoeken, cookies of opslag. |
@@ -354,7 +459,7 @@ Versie ${config.versie} van ${datum}. Deze map is gemaakt met \`npm run overdrac
 | \`vragenwijzer/blok-<taal>.html\` | De inhoud voor een blok "Aangepaste HTML", per taal. |
 | \`vragenwijzer/voorbeeld.html\` | Open dit bestand in een browser om de widget los te zien, zonder de stijl van de studentensite. |
 
-## Pagina's plaatsen
+## Zonder plugin: pagina's plaatsen
 
 1. Maak in WordPress per pagina een pagina aan (de titel staat in de kop van het bestand) en plak de HTML in de code-editor van de blokeditor, of in een blok "Aangepaste HTML". WordPress zet koppen, alinea's en lijsten dan om in blokken.
 2. **Links.** Interne links staan als adres vanaf de hoofdmap van de studentensite, bijvoorbeeld \`/nl/kennisbank/signalen/\`. Vervang ze door het adres van die pagina in WordPress (zie \`paginas/overzicht.md\`). Bronverwijzingen linken naar de bronnenpagina met een anker, bijvoorbeeld \`/nl/bronnen/#bron-hr-2009\`; laat de \`id\`'s op de bronnenpagina staan.
@@ -364,13 +469,38 @@ Versie ${config.versie} van ${datum}. Deze map is gemaakt met \`npm run overdrac
 6. **Talen.** Elke taal heeft een eigen map. Bij Arabisch en Dari/Farsi staat de inhoud in \`<div lang="…" dir="rtl">\`. Turks en Dari/Farsi hebben alleen de kernpagina's; van de kennisbank alleen de korte uitleg (laag 1 en 2). Vertalingen met de melding "automatisch vertaald" moeten eerst door een moedertaalspreker worden nagekeken.
 7. **Contactgegevens** zijn gecontroleerd op de eigen site van elke organisatie, op de datum die bij de organisatie staat. Controleer ze opnieuw voor publicatie.
 
-## De vragenwijzer plaatsen
+## Zonder plugin: de vragenwijzer plaatsen
 
 1. Zet \`vragenwijzer.js\` en \`vragenwijzer.css\` op de server, bijvoorbeeld in \`/wp-content/uploads/vragenwijzer/\`. Of laad ze met \`wp_enqueue_script\` en \`wp_enqueue_style\` op de pagina's met de vragenwijzer.
 2. Maak op de pagina "Vragenwijzer" een blok "Aangepaste HTML" en plak de inhoud van \`blok-<taal>.html\` erin.
 3. Pas in dat blok de adressen aan: het adres van de CSS en de JS (als die ergens anders staan) en de adressen in \`data-vw-links\` (de pagina's "Zo werkt de vragenwijzer", "Gesprek voeren", "Route en vervolgstappen", "Hulp en contact", "Kennisbank" en "Bronnen").
 4. Eén vragenwijzer per pagina: de widget zoekt het element met \`id="vw-app"\`.
 5. Zonder JavaScript toont het blok een korte uitleg met een link naar "Zo werkt de vragenwijzer"; daar staan alle vragen en regels als tekst.
+
+### Gedrag en vormgeving van de widget
+
+**Kleuren en afstanden** staan als CSS-variabelen bovenaan \`vragenwijzer.css\`, binnen \`.vw\` (bijvoorbeeld \`--kleur-goud\`, \`--kleur-focus\`, \`--ruimte-2\`). Pas kleuren daar aan, niet in de losse regels. Controleer na een wijziging het contrast: tekst minstens 4,5:1, randen en focus minstens 3:1 (zie \`docs/toegankelijkheid.md\` in de repository).
+
+**Schermen.** Start → één vraag per scherm → advies. Daartussen kan het noodblok staan (bij acuut gevaar) en het korte pad voor minderjarigen. Bovenaan staan de stappen (Vooraf, A. Huwelijk, B1–B5, Advies); stappen die niet meer nodig zijn, zijn doorgestreept.
+
+**Antwoordknoppen** (\`.vw-antwoord\`):
+
+| Stand | Hoe het eruitziet | Code |
+|---|---|---|
+| Standaard | witte knop, grijze rand | |
+| Aanwijzen met de muis | blauwe rand, lichtblauw vlak | \`:hover\` |
+| Focus met het toetsenbord | rand van 3 px in navy, 2 px buiten de knop | \`:focus-visible\` |
+| Gekozen (bij terugkijken) | gouden rand, crème vlak, vinkje | \`aria-pressed="true"\` |
+
+**Smal scherm** (onder 40em, ongeveer 640 px): de antwoordknoppen staan onder elkaar, over de hele breedte. De tabel "Waarom deze uitkomst?" staat dan als blokken onder elkaar, met de kolomnaam boven elke waarde.
+
+**Laat deze dingen intact bij het inpassen** (ze zijn nodig voor de toegankelijkheid):
+- na een antwoord gaat de focus naar de kop van de volgende vraag (\`#vw-vraagtitel\`, met \`tabindex="-1"\`);
+- de live-regio (\`[data-vw-live]\`) meldt welke onderdelen wegvallen;
+- de antwoordknoppen staan in een \`role="group"\` met de vraag als label;
+- de stijlen voor hoog contrast (\`forced-colors\`) en voor afdrukken (\`@media print\`) onderaan het CSS-bestand.
+
+**Testen na het plaatsen.** Vul de vragenwijzer één keer in met alleen het toetsenbord (Tab, Enter), één keer op een telefoon of bij 320 px breed, en controleer de pagina met een toegankelijkheidscontrole (bijvoorbeeld axe DevTools). Vergelijk de uitkomst van oefencasus 2 en 3 met de uitwerking op de site.
 
 **Privacy.** De vragenwijzer slaat niets op en verstuurt niets. De antwoorden staan alleen in het geheugen van de pagina. Laat geen statistieken of formulieren meelezen op deze pagina.
 
@@ -379,4 +509,4 @@ Versie ${config.versie} van ${datum}. Deze map is gemaakt met \`npm run overdrac
 **Afzender.** Zolang de site als studentenprototype draait (\`brand: "student"\` in de config), staat er "Prototype van studenten…" in de voettekst. Plaats de inhoud alleen onder de naam van het LKHA na schriftelijk akkoord van het LKHA.
 `);
 
-console.log(`Overdracht klaar: ${overzicht.length} pagina's in ${talen.length} ${talen.length === 1 ? 'taal' : 'talen'}, vragenwijzer in ${blokken.join(', ')}. Map: overdracht/`);
+console.log(`Overdracht klaar: ${overzicht.length} pagina's in ${talen.length} ${talen.length === 1 ? 'taal' : 'talen'}, vragenwijzer in ${blokken.join(', ')}, WordPress-plugin met ${pluginLijst.length} pagina's. Map: overdracht/`);

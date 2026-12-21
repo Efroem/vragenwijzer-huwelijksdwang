@@ -17,6 +17,15 @@ Niets. Deze site gebruikt geen cookies en houdt niet bij wie de site bezoekt. Wa
 
 Maar: je browser onthoudt wel welke websites je hebt bezocht. Dat heet je **geschiedenis**. Hieronder lees je hoe je die wist.
 
+## Meer talen met Google Vertalen
+
+Bij de taalkeuze staat **Meer talen**. Daarmee opent Google Vertalen deze pagina in jouw taal.
+
+- Google ziet dan welke pagina je bekijkt en wat erop staat, ook je antwoorden in de vragenwijzer.
+- In je geschiedenis staat dan een adres met "translate.goog".
+- In de vertaling kunnen fouten staan. Twijfel je? Bel een organisatie bij [Hulp en contact](pagina:hulp).
+- De knop **Website sluiten** werkt ook dan.
+
 ## Privé browsen
 
 In een privévenster onthoudt je browser niet welke websites je bezoekt. Sluit het venster als je klaar bent.

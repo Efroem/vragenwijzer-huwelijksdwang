@@ -4,7 +4,7 @@ De vormgeving is gebaseerd op de site van het Landelijk Knooppunt Huwelijksdwang
 
 **Niet overgenomen:**
 - teksten, foto's, illustraties en logo's (ook niet die van Veilig Thuis of de Rijksoverheid);
-- cookiebanners, reCAPTCHA, vertaalwidgets, video-embeds, tracking en andere externe verzoeken.
+- cookiebanners, reCAPTCHA, vertaalwidgets, video-embeds, tracking en andere externe verzoeken bij het laden.
 
 ## Kleuren
 
@@ -27,6 +27,7 @@ De vormgeving is gebaseerd op de site van het Landelijk Knooppunt Huwelijksdwang
 
 - Rechte hoeken, dunne randen en geen schaduw. Alleen de knop "Website sluiten" heeft een schaduw.
 - Vaste witte kop. Inhoud ongeveer 950 px breed. Breekpunten op 40 em en 64 em.
+- **Submenu's** onder de drie knoppen in de kop, zoals op de site van het LKHA: een balk over de volle breedte in de kleur van de knop (blauw, paars, goud), met witte links. Open met de muis, met het pijltje of met het toetsenbord. Op een smal scherm klapt het submenu uit onder de knop. Welke pagina's erin staan: `src/menu.js`.
 - Overal logische CSS-eigenschappen (`margin-inline-start` enz.), zodat `dir="rtl"` de lay-out spiegelt.
 
 ## Eigen toevoegingen
@@ -34,6 +35,7 @@ De vormgeving is gebaseerd op de site van het Landelijk Knooppunt Huwelijksdwang
 - **Label "Prototype"** naast de naam, en een studentenregel in de voettekst, zolang `brand: "student"`. Zo denkt niemand dat dit de site van het LKHA is.
 - **Knop "Website sluiten"** (rechtsonder, ook op mobiel) en twee keer Esc. Beide gebruiken `location.replace()`.
 - **Voorleesknop**, alleen als de browser een lokale stem heeft. Er gaat geen tekst naar een server.
+- **Meer talen:** het LKHA heeft een lijst van ruim 100 talen (GTranslate). Deze site heeft dezelfde talen, plus een paar extra zoals Dari en Tigrinya, onder "Meer talen" in de taalkeuze. Verschil: de site stuurt pas iets naar Google als de bezoeker op de knop klikt, en vertelt eerst wat Google dan kan zien. De vijf eigen talen gaan niet via Google.
 - **Beeld:** eigen abstracte SVG-illustraties en -iconen, geen foto's van mensen.
 - **Vragenwijzer:**
   - een stappenbalk;
@@ -43,7 +45,7 @@ De vormgeving is gebaseerd op de site van het Landelijk Knooppunt Huwelijksdwang
 
 ## Toegankelijkheid
 
-- WCAG 2.2 AA, getest met axe-core (zie `testrapport.md`).
+- WCAG 2.2 AA, getest met axe-core (zie `testrapport.md`). Contrast per kleurpaar en de controle met de hand: `toegankelijkheid.md`.
 - Zichtbare focus.
 - Skiplink.
 - `aria-live` voor meldingen in de vragenwijzer.

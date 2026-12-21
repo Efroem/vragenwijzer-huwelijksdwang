@@ -1,5 +1,5 @@
 ---
-vertaaldVan: a10e8b96fc
+vertaaldVan: 3fb72bfe3e
 titel: Using this site safely
 kort: Using safely
 intro: Do you think someone is watching on your phone or computer? Here you can read how to use this site safely.
@@ -17,6 +17,15 @@ beschrijving: Leave this site quickly, clear your history and browse privately.
 Nothing. This site does not use cookies and does not keep track of who visits the site. What you fill in is not stored or sent. If you close the page, your answers are gone.
 
 But: your browser does remember which websites you have visited. This is called your **history**. Below you can read how to clear it.
+
+## More languages with Google Translate
+
+In the language menu you will find **More languages**. This opens the page in your language in Google Translate.
+
+- Google can then see which page you are viewing and what is on it, including your answers in the questionnaire.
+- Your history will then show an address with "translate.goog".
+- The translation may contain mistakes. Not sure? Call an organisation listed under [Help and contact](pagina:hulp).
+- The **Close website** button still works.
 
 ## Browsing privately
 

@@ -1,4 +1,4 @@
-/*! Vragenwijzer huwelijksdwang en uitbuiting, versie 1.1.0 (21 december 2026). Alle stijlen staan binnen .vw. */
+/*! Vragenwijzer huwelijksdwang en uitbuiting, versie 1.2.0 (21 december 2026). Alle stijlen staan binnen .vw. */
 /* Gemaakt door scripts/overdracht.js uit src/assets/css/vragenwijzer.css en een deel van site.css. Letters: die van de eigen site. */
 .vw {
   --kleur-blauw: #1a6389;
@@ -29,6 +29,7 @@
 .vw .sr-only { position: absolute !important; inline-size: 1px; block-size: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0; }
 .vw .icoon { inline-size: 1.25em; block-size: 1.25em; flex: none; vertical-align: -0.2em; }
 [dir="rtl"] .vw .icoon--pijl { transform: scaleX(-1); }
+.vw .tabblok__meer[aria-expanded="true"] .icoon { transform: rotate(180deg); }
 .vw .orgs { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--ruimte-2); margin-block: var(--ruimte-3); }
 @media (min-width: 64em) {
   .vw .orgs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -107,9 +108,21 @@
 .vw-optie:hover { border-color: var(--kleur-grijs); }
 .vw-antwoordknoppen { margin-block: var(--ruimte-2); gap: .75rem; }
 .vw-antwoord { font: inherit; font-weight: 600; cursor: pointer; text-align: start; color: var(--kleur-navy); min-inline-size: 8rem; min-block-size: 3rem; padding: .6rem 1.25rem; }
+.vw-antwoord { border-color: var(--kleur-grijs); }
+.vw-antwoord:hover { border-color: var(--kleur-blauw); background: var(--kleur-tab); }
 .vw-opties--lijst .vw-antwoord { min-inline-size: 0; }
 @media (max-width: 39.99em) {
   .vw-antwoordknoppen { flex-direction: column; align-items: stretch; }
+}
+@media (max-width: 39.99em) {
+  .vw-tabel--stapel thead { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .vw-tabel--stapel, .vw-tabel--stapel tbody, .vw-tabel--stapel tr, .vw-tabel--stapel th, .vw-tabel--stapel td { display: block; inline-size: auto; }
+  .vw-tabel--stapel tr { border: 1px solid var(--kleur-rand); padding: .75rem 1rem; margin-block-end: .75rem; }
+  .vw-tabel--stapel th[scope="row"], .vw-tabel--stapel td { border: 0; padding: 0; background: none; }
+  .vw-tabel--stapel th[scope="row"] { font-size: 1rem; margin-block-end: .5rem; }
+  .vw-tabel--stapel td + td { margin-block-start: .5rem; }
+  .vw-tabel--stapel td::before { content: attr(data-kop); display: block; font-size: .8125rem; font-weight: 600; color: var(--kleur-grijs); }
+  .vw-tabel--stapel td.vw-leeg { display: none; }
 }
 .vw-antwoord:focus-visible { outline: 3px solid var(--kleur-focus); outline-offset: 2px; }
 .vw-antwoord[aria-pressed="true"] { border-color: var(--kleur-goud); background: var(--kleur-creme); box-shadow: inset 0 0 0 1px var(--kleur-goud); }
@@ -163,6 +176,9 @@
 .vw-onbekend li { border-block-start: 1px solid var(--kleur-rand); padding-block: .75rem; margin: 0; }
 .vw-onbekend__vraag { font-weight: 600; margin-block-end: .25rem; }
 .vw-oordeel { font-weight: 600; border: 1px solid var(--kleur-rand); background: var(--kleur-tab); padding: .75rem 1rem; }
+.vw .org__contact > li:not(.contact) { padding-block: .35rem; border-block-start: 1px solid var(--kleur-tab); }
+.vw-vertaalmelding { display: none; border-inline-start: 4px solid var(--kleur-goud); background: var(--kleur-creme); padding: .6rem .9rem; }
+.translated-ltr .vw-vertaalmelding, .translated-rtl .vw-vertaalmelding { display: block; }
 .vw-privacy { margin-block-start: var(--ruimte-3); }
 .vw-printkop { display: none; }
 @media (forced-colors: active) {

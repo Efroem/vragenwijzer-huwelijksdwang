@@ -5,6 +5,7 @@ const svg = (inner, cls = '') =>
 
 module.exports = {
   pijl: svg('<path d="M5 12h14M13 6l6 6-6 6"/>', 'icoon--pijl'),
+  omlaag: svg('<path d="M6 9l6 6 6-6"/>', 'icoon--omlaag'),
   telefoon: svg('<path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/>'),
   chat: svg('<path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/>'),
   mail: svg('<rect x="3" y="5" width="18" height="14"/><path d="M3 6l9 7 9-7"/>'),

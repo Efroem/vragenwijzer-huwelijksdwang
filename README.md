@@ -20,12 +20,19 @@ Live: https://efroem.github.io/vragenwijzer-huwelijksdwang/
   - Vervolgstappen per werkveld.
   - De beslisregels zijn een concept; zie `docs/beslisregels.md`.
 - **Privacy:**
-  - geen cookies, opslag, tracking of externe verzoeken;
+  - geen cookies, opslag, tracking of externe verzoeken bij het laden;
   - knop "Website sluiten" en twee keer Esc;
   - `noindex` zolang het een prototype is.
+- **Talen:** Nederlands, Engels en Arabisch volledig; Turks en Dari/Farsi de kernpagina's; ruim 100 andere talen via Google Vertalen (pas na een klik).
 - **Offline:** de map `dist/` werkt ook als je `index.html` opent vanaf je eigen computer (file://).
 
-## Gebruik
+## Overnemen op een WordPress-website
+
+1. Download [`vragenwijzer-huwelijksdwang.zip`](overdracht/wordpress/vragenwijzer-huwelijksdwang.zip) (de plugin).
+2. Volg de [overnamehandleiding](docs/OVERNEMEN.md): uploaden, pagina's maken, nakijken, in het submenu zetten. Programmeren is niet nodig.
+
+## Bouwen en testen
+
 
 Je hebt Node.js 24 of nieuwer nodig (getest met 24.16).
 
@@ -51,11 +58,14 @@ npm run test:e2e
 | `config/site.config.js` | Alle instellingen: naam, afzender, testmodus, noindex, talen, controledatums |
 | `src/content/<taal>/` | Teksten per pagina (Markdown) |
 | `src/data/` | Vragenwijzer, organisaties, bronnen, hulpwijzer |
+| `src/menu.js` | Welke pagina's in de submenu's staan |
+| `src/wordpress/` | De WordPress-plugin |
 | `src/templates/` | Opmaak van de pagina's en de componenten |
 | `src/assets/` | CSS, JavaScript, lettertypen en afbeeldingen |
 | `scripts/` | Bouwen, lokale server, open punten |
 | `tests/` | Unit-tests en e2e-tests |
-| `docs/` | Beslisregels, designkeuzes, beheer en testrapport |
+| `overdracht/` | De plugin, schone HTML per pagina en de losse vragenwijzer |
+| `docs/` | Overnamehandleiding, testformulieren, beslisregels, designkeuzes, toegankelijkheid, beheer en testrapport |
 
 Publiceren gaat automatisch via GitHub Actions (`.github/workflows/pages.yml`) bij elke push naar `main`.
 

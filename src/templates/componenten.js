@@ -58,7 +58,7 @@ function contactRegel(c, ctx) {
   const type = ctx.ui.contactTypes[c.type] || c.type;
   const waarde = c.href ? extLink(c.href, escapeHtml(c.waarde), ctx) : escapeHtml(c.waarde);
   const toel = c.toelichting ? ` <span class="contact__toelichting">${escapeHtml(t(c.toelichting))}</span>` : '';
-  return `<li class="contact contact--${c.type}">${contactIcoon[c.type] || ''}<span class="contact__type">${escapeHtml(type)}:</span> <span class="contact__waarde">${waarde}</span>${toel}</li>`;
+  return `<li class="contact contact--${c.type}">${contactIcoon[c.type] || ''}<span class="contact__type">${escapeHtml(type)}:</span> <span class="contact__waarde"${/^(telefoon|buitenland|whatsapp|email)$/.test(c.type) ? ' translate="no"' : ''}>${waarde}</span>${toel}</li>`;
 }
 
 /** Volledige kaart van een organisatie. */
@@ -67,7 +67,7 @@ function orgKaart(org, ctx, opties = {}) {
   const kop = opties.kop || 'h3';
   const datum = ctx.config.controleDatums[org.id];
   const delen = [];
-  delen.push(`<${kop} class="org__naam">${escapeHtml(org.naam)}</${kop}>`);
+  delen.push(`<${kop} class="org__naam" translate="no">${escapeHtml(org.naam)}</${kop}>`);
   if (org.wat) delen.push(`<p class="org__wat">${escapeHtml(t(org.wat))}</p>`);
   if (org.voorWie && !opties.kort) delen.push(`<p class="org__voorwie">${escapeHtml(t(org.voorWie))}</p>`);
   if (org.voorProfessionals && opties.professional) delen.push(`<p class="org__prof"><strong>${escapeHtml(ctx.ui.voorProfessionals || 'Voor professionals')}:</strong> ${escapeHtml(t(org.voorProfessionals))}</p>`);
@@ -330,10 +330,12 @@ ${c.meta.testcasus ? `<p class="label label--test">${escapeHtml(ctx.ui.testcasus
     return `<p class="versie">${escapeHtml(ctx.ui.versie)} ${escapeHtml(ctx.config.versie)}, ${escapeHtml(ctx.ui.bijgewerkt)} ${escapeHtml(datumTekst(ctx.config.datum, ctx.ui))}.</p>`;
   },
 
-  /** Feedbackknop (alleen als feedbackUrl gevuld is). */
+  /** Knop naar een testformulier: [[feedback]] (professionals) of [[feedback: techniek]]. Zonder link in de config: "volgt nog". */
   feedback(args, ctx) {
-    if (!ctx.config.feedbackUrl) return `<p class="feedback-leeg">${escapeHtml(ctx.ui.feedbackVolgt)}</p>`;
-    return `<p><a class="knop knop--goud extern" href="${escapeHtml(ctx.config.feedbackUrl)}" rel="noopener noreferrer">${escapeHtml(ctx.ui.feedback)}<span class="sr-only"> ${escapeHtml(ctx.ui.extern)}</span></a></p>`;
+    const techniek = String(args || '').trim() === 'techniek';
+    const url = techniek ? ctx.config.feedbackUrlTechniek : ctx.config.feedbackUrl;
+    if (!url) return `<p class="feedback-leeg">${escapeHtml(ctx.ui.feedbackVolgt)}</p>`;
+    return `<p><a class="knop knop--goud extern" href="${escapeHtml(url)}" rel="noopener noreferrer">${escapeHtml(techniek ? ctx.ui.feedbackTechniek : ctx.ui.feedbackProfessional)}<span class="sr-only"> ${escapeHtml(ctx.ui.extern)}</span></a></p>`;
   },
 
   /** Drie kaarten "Wat gebeurt er als je belt?" (uit de gegevens van de organisaties). */

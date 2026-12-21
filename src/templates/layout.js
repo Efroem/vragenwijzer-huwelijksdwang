@@ -5,12 +5,52 @@
 const icoon = require('./iconen');
 const { escapeHtml, datumTekst } = require('./helpers');
 
-const SECTIE_SUBNAV = {
-  professional: ['vragenwijzer', 'gesprek', 'route', 'oefencasussen', 'kennisbank']
-};
+const SUBMENU = require('../menu');
+
+// Secties waarvan het submenu op de eigen pagina's altijd in beeld staat.
+const VASTE_SUBNAV = ['professional'];
+
+/** Pagina's in het submenu van een sectie: { titel, url, huidig } (alleen pagina's die in deze taal bestaan). */
+function submenuItems(ctx, sectie) {
+  return (SUBMENU[sectie] || [])
+    .map((doel) => {
+      const [id, slug] = doel.split('/');
+      if (!ctx.bestaat(id, ctx.taal, slug)) return null;
+      const hier = ctx.pagina.id === id && (ctx.collectieSlug || '') === (slug || '');
+      const erboven = !slug && !hier && (ctx.pagina.id === id || ctx.voorouders.includes(id));
+      const onderwerp = slug && ctx.collectie(id).find((o) => o.slug === slug);
+      return {
+        titel: onderwerp ? onderwerp.meta.kort || onderwerp.meta.titel : titelVan(ctx, id),
+        url: ctx.paginaUrl(id, ctx.taal, slug),
+        huidig: hier ? 'page' : erboven ? 'true' : null
+      };
+    })
+    .filter(Boolean);
+}
+
+function submenuLijst(items) {
+  return items
+    .map((i) => `<li><a href="${i.url}"${i.huidig ? ` aria-current="${i.huidig}"` : ''}>${escapeHtml(i.titel)}</a></li>`)
+    .join('');
+}
 
 function titelVan(ctx, id) {
   return ctx.titels[id] || id;
+}
+
+/**
+ * "Meer talen": de pagina openen in Google Vertalen. De lijst en de link maakt site.js pas als de bezoeker de
+ * taalkeuze opent; er gaat niets naar Google tot de bezoeker op de knop klikt. Zonder JavaScript blijft dit weg.
+ */
+function meerTalen(ctx) {
+  const { ui, config } = ctx;
+  if (!config.meerTalen || !ctx.bronPad) return '';
+  return `<div class="meertalen" data-meertalen data-pad="${ctx.bronPad}" data-eigen="${ctx.eigenTalen.join(',')}" hidden>
+<label for="meertalen-taal">${escapeHtml(ui.meerTalen)}</label>
+<select id="meertalen-taal" class="notranslate" translate="no"><option value="">${escapeHtml(ui.taalkeuzeLabel)}</option></select>
+<p class="meertalen__uitleg">${escapeHtml(ui.meerTalenUitleg)}</p>
+<button class="knop knop--blauw" type="button">${escapeHtml(ui.meerTalenKnop)}</button>
+</div>`;
 }
 
 function kop(ctx) {
@@ -18,7 +58,12 @@ function kop(ctx) {
   const tabs = ['zelf', 'zorgen', 'professional']
     .map((id) => {
       const actief = pagina.sectie === id;
-      return `<li><a class="tab tab--${id}" href="${ctx.paginaUrl(id)}"${actief ? ' aria-current="true"' : ''}>${escapeHtml(ui[id])}</a></li>`;
+      const items = submenuItems(ctx, id);
+      const submenu = items.length
+        ? `<button class="tabblok__meer" type="button" aria-expanded="false" aria-controls="submenu-${id}">${icoon.omlaag}<span class="sr-only">${escapeHtml(ui.submenuVan.replace('{naam}', ui[id]))}</span></button>
+<ul class="submenu" id="submenu-${id}">${submenuLijst(items)}</ul>`
+        : '';
+      return `<li class="tabblok tabblok--${id}${actief ? ' is-huidig' : ''}"><a class="tab" href="${ctx.paginaUrl(id)}"${actief ? ' aria-current="true"' : ''}>${escapeHtml(ui[id])}</a>${submenu}</li>`;
     })
     .join('');
   const extra = ['hulp', 'kennisbank']
@@ -40,7 +85,10 @@ function kop(ctx) {
     taalkeuze = `<div class="taalkeuze">
 <details class="taalkeuze__menu">
 <summary>${icoon.wereld}<span>${escapeHtml(config.talen[ctx.taal].naam)}</span><span class="sr-only">. ${escapeHtml(ui.taalkeuzeLabel)}</span></summary>
+<div class="taalkeuze__paneel">
 <ul>${items}</ul>
+${meerTalen(ctx)}
+</div>
 </details>
 </div>`;
   }
@@ -50,19 +98,12 @@ function kop(ctx) {
   const naam = config.brand === 'lkha' && config.lkha && config.lkha.naam ? config.lkha.naam : config.siteName;
 
   let subnav = '';
-  const subIds = SECTIE_SUBNAV[pagina.sectie];
-  if (subIds) {
-    const items = subIds
-      .filter((id) => ctx.bestaat(id))
-      .map((id) => {
-        const actief = pagina.id === id || (ctx.voorouders.includes(id) && id !== 'professional');
-        return `<li><a href="${ctx.paginaUrl(id)}"${pagina.id === id ? ' aria-current="page"' : actief ? ' aria-current="true"' : ''}>${escapeHtml(titelVan(ctx, id))}</a></li>`;
-      })
-      .join('');
-    subnav = `<nav class="subnav subnav--${pagina.sectie}" aria-label="${escapeHtml(ui.subnavigatie)}"><div class="container"><ul>${items}</ul></div></nav>`;
+  if (VASTE_SUBNAV.includes(pagina.sectie)) {
+    subnav = `<nav class="subnav subnav--${pagina.sectie}" aria-label="${escapeHtml(ui.subnavigatie)}"><div class="container"><ul>${submenuLijst(submenuItems(ctx, pagina.sectie))}</ul></div></nav>`;
   }
 
   return `<header class="kop">
+<div class="kop__rij">
 <div class="kop__balk container">
 <a class="logo" href="${ctx.paginaUrl('home')}">${logoBeeld}<span class="logo__naam">${escapeHtml(naam)}</span>${logoLabel}</a>
 <button class="menuknop" type="button" aria-expanded="false" aria-controls="hoofdmenu">${icoon.menu}<span>${escapeHtml(ui.menu)}</span></button>
@@ -71,6 +112,7 @@ function kop(ctx) {
 <ul class="hoofdmenu__extra">${extra}</ul>
 </nav>
 ${taalkeuze}
+</div>
 </div>
 ${subnav}
 </header>`;
@@ -95,9 +137,9 @@ function voet(ctx) {
 <h2 id="voet-hulp">${escapeHtml(ui.voetDirectHulp)}</h2>
 <ul class="voet__nummers">
 <li>${escapeHtml(ui.noodGevaarKop)}: <a href="tel:112">112</a></li>
-<li>Veilig Thuis: <a href="tel:08002000">0800-2000</a></li>
-<li>LKHA: <a href="tel:0703454319">070-3454319</a></li>
-<li>Nederland Wereldwijd: <a href="tel:+31247247247">+31 247 247 247</a></li>
+<li><span translate="no">Veilig Thuis</span>: <a href="tel:08002000">0800-2000</a></li>
+<li><span translate="no">LKHA</span>: <a href="tel:0703454319">070-3454319</a></li>
+<li><span translate="no">Nederland Wereldwijd</span>: <a href="tel:+31247247247">+31 247 247 247</a></li>
 </ul>
 </section>
 <section aria-labelledby="voet-info">

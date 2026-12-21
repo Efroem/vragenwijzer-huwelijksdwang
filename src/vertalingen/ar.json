@@ -665,6 +665,10 @@
       "nl": "Bewaar dit volgens de privacyregels van je organisatie.",
       "vertaling": "احتفظ بهذا وفق قواعد الخصوصية في مؤسستك."
     },
+    "ui.vertaalmelding": {
+      "nl": "Je gebruikt een vertaling, bijvoorbeeld van Google. Dan gaat de tekst op je scherm naar die vertaaldienst, ook je antwoorden. In de vertaling kunnen fouten staan.",
+      "vertaling": "أنت تستخدم ترجمة، من Google مثلًا. وعندها يُرسَل النص الظاهر على شاشتك إلى خدمة الترجمة هذه، بما في ذلك إجاباتك. وقد تكون في الترجمة أخطاء."
+    },
     "ui.geenWerkveld": {
       "nl": "Niet ingevuld",
       "vertaling": "لم يُدخل"

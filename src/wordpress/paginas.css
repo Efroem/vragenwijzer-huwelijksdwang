@@ -1,0 +1,6 @@
+/* Kleine aanvullingen voor de pagina's van de vragenwijzer. Letters, koppen en kleuren komen van het thema. */
+.vwh-kader { margin-block: 1.5rem; padding: 1rem 1.25rem; background: #fdf8f0; border-inline-start: 4px solid #906823; }
+.vwh-kader > :last-child { margin-block-end: 0; }
+.vwh-pagina .wp-block-table { overflow-x: auto; }
+.vwh-pagina details { margin-block: .75rem; border: 1px solid #c8d5db; padding: .75rem 1rem; }
+.vwh-pagina summary { cursor: pointer; font-weight: 600; }

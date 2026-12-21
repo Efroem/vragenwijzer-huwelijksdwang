@@ -159,6 +159,8 @@
 
   /* ---------- Opbouw ---------- */
   app.innerHTML =
+    // Zichtbaar als Google Vertalen of de browser de pagina vertaalt (class op <html>, zie vragenwijzer.css)
+    '<p class="vw-vertaalmelding">' + esc(t(ui.vertaalmelding)) + '</p>' +
     '<nav class="vw-stappen-nav" aria-label="' + esc(t(ui.stappenNav)) + '" hidden></nav>' +
     '<div class="vw-scherm"></div>' +
     '<p class="sr-only" aria-live="polite" data-vw-live></p>';
@@ -260,7 +262,7 @@
       if (vid === tot) break;
       if (antwoorden[vid] === undefined) continue;
       n++;
-      items += '<li><span class="vw-code">' + esc(vid) + '</span> ' + esc(t(D.vragen[vid].kort)) + ': <strong>' + esc(antwoordLabel(vid)) + '</strong> ' +
+      items += '<li><span class="vw-code" translate="no">' + esc(vid) + '</span> ' + esc(t(D.vragen[vid].kort)) + ': <strong>' + esc(antwoordLabel(vid)) + '</strong> ' +
         '<button type="button" class="vw-wijzig" data-wijzig="' + esc(vid) + '">' + esc(t(ui.wijzig)) + '<span class="sr-only"> ' + esc(vid) + '</span></button></li>';
     }
     if (!n) return '';
@@ -273,7 +275,7 @@
     var opties = v.opties || R.STANDAARD;
     var nr = rt.vragen.indexOf(vid) + 1;
     var html = '<p class="vw-stapnaam">' + esc(t(s.titel)) + (nr ? ' <span class="vw-vraagnr">' + esc(vul(t(ui.vraagNummer), { n: nr })) + '</span>' : '') + '</p>';
-    html += '<h2 class="vw-titel vw-vraagtitel" id="vw-vraagtitel" tabindex="-1"><span class="vw-code">' + esc(vid) + '</span> ' + esc(t(v.vraag)) + '</h2>';
+    html += '<h2 class="vw-titel vw-vraagtitel" id="vw-vraagtitel" tabindex="-1"><span class="vw-code" translate="no">' + esc(vid) + '</span> ' + esc(t(v.vraag)) + '</h2>';
     var beschrijving = [];
     if (v.hint) {
       html += '<p class="vw-hint" id="vw-hint">' + inline(t(v.hint)) + '</p>';
@@ -329,7 +331,7 @@
 
   function codeLijst(ids) {
     var html = '<ul class="vw-codes">';
-    for (var k = 0; k < ids.length; k++) html += '<li><span class="vw-code">' + esc(ids[k]) + '</span> ' + esc(t(D.vragen[ids[k]].kort)) + '</li>';
+    for (var k = 0; k < ids.length; k++) html += '<li><span class="vw-code" translate="no">' + esc(ids[k]) + '</span> ' + esc(t(D.vragen[ids[k]].kort)) + '</li>';
     return html + '</ul>';
   }
   function melding(titel, tekst, punten) {
@@ -385,9 +387,12 @@
 
     // Waarom deze uitkomst?
     html += '<section class="vw-sectie">' + kop(3, t(U.waaromKop));
-    html += '<div class="tabel-wrapper" tabindex="0" role="region" aria-label="' + esc(t(U.waaromKop)) + '"><table class="vw-tabel"><thead><tr>' +
-      '<th scope="col">' + esc(t(D.regelsUitleg.kolomOnderdeel)) + '</th><th scope="col">' + esc(t(ui.kolomStatus)) + '</th>' +
-      '<th scope="col">' + esc(t(ui.jaBij)) + '</th><th scope="col">' + esc(t(ui.criterium)) + '</th></tr></thead><tbody>';
+    // Op een smal scherm staat elke rij als blok onder elkaar (vw-tabel--stapel). De rollen
+    // houden de tabel ook dan een tabel voor schermlezers.
+    var kolommen = [t(D.regelsUitleg.kolomOnderdeel), t(ui.kolomStatus), t(ui.jaBij), t(ui.criterium)];
+    html += '<div class="tabel-wrapper" tabindex="0" role="region" aria-label="' + esc(t(U.waaromKop)) + '"><table class="vw-tabel vw-tabel--stapel" role="table"><thead role="rowgroup"><tr role="row">';
+    for (var c = 0; c < kolommen.length; c++) html += '<th scope="col" role="columnheader">' + esc(kolommen[c]) + '</th>';
+    html += '</tr></thead><tbody role="rowgroup">';
     for (var s = 0; s < D.stappen.length; s++) {
       var st = D.stappen[s];
       if (!st.onderdeel) continue;
@@ -396,7 +401,8 @@
         : '<span class="vw-status vw-status--' + o.status + '">' + esc(t(ui.status[o.status])) + '</span>';
       var ja = o.overgeslagen ? '<p>' + esc(t(ui.overgeslagenUitleg)) + '</p>' : o.ja.length ? codeLijst(o.ja) : '';
       if (o.kanWeigeren) ja += '<p>' + esc(t(U.werkKanWeigeren)) + '</p>';
-      html += '<tr><th scope="row">' + esc(t(st.titel)) + '</th><td>' + status + '</td><td>' + ja + '</td><td>' + inline(t(st.element)) + '</td></tr>';
+      html += '<tr role="row"><th scope="row" role="rowheader">' + esc(t(st.titel)) + '</th><td role="cell" data-kop="' + esc(kolommen[1]) + '">' + status + '</td>' +
+        '<td role="cell" data-kop="' + esc(kolommen[2]) + '"' + (ja ? '' : ' class="vw-leeg"') + '>' + ja + '</td><td role="cell" data-kop="' + esc(kolommen[3]) + '">' + inline(t(st.element)) + '</td></tr>';
     }
     html += '</tbody></table></div></section>';
 
@@ -406,7 +412,7 @@
       html += '<p>' + esc(t(U.onbekendIntro)) + '</p><ul class="vw-onbekend">';
       for (var q = 0; q < u.onbekend.length; q++) {
         var v = D.vragen[u.onbekend[q]];
-        html += '<li><p class="vw-onbekend__vraag"><span class="vw-code">' + esc(u.onbekend[q]) + '</span> ' + esc(t(v.vraag)) + '</p>';
+        html += '<li><p class="vw-onbekend__vraag"><span class="vw-code" translate="no">' + esc(u.onbekend[q]) + '</span> ' + esc(t(v.vraag)) + '</p>';
         if (v.signalen) {
           html += '<ul class="vw-signalen__lijst">';
           for (var g = 0; g < v.signalen.length; g++) html += '<li>' + esc(t(D.vragen[v.signalen[g]].vraag)) + '</li>';
@@ -461,7 +467,7 @@
       for (var w = 0; w < stap.vragen.length; w++) {
         var vid = stap.vragen[w];
         if (!rt.opRoute[vid]) continue;
-        html += '<tr><td><span class="vw-code">' + esc(vid) + '</span> ' + esc(t(D.vragen[vid].vraag)) + '</td><td>' + esc(antwoordLabel(vid)) +
+        html += '<tr><td><span class="vw-code" translate="no">' + esc(vid) + '</span> ' + esc(t(D.vragen[vid].vraag)) + '</td><td>' + esc(antwoordLabel(vid)) +
           ' <button type="button" class="vw-wijzig" data-wijzig="' + esc(vid) + '">' + esc(t(ui.wijzig)) + '<span class="sr-only"> ' + esc(vid) + '</span></button></td></tr>';
       }
       html += '</tbody>';

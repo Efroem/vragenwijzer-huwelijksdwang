@@ -1,6 +1,6 @@
 # Beslisregels van de vragenwijzer
 
-**Concept, te toetsen door een juridisch expert.** Juridische stand: 14 december 2026.
+**Concept, te toetsen door een juridisch expert.** Juridische stand: 21 december 2026.
 
 De vragenwijzer geeft een indicatie voor het gesprek en het overleg met een deskundige. Hij geeft geen juridisch oordeel.
 

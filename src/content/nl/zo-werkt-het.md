@@ -6,7 +6,7 @@ beschrijving: De route en de beslisregels van de vragenwijzer in gewone taal, en
 ---
 
 ::: blok blok--let
-**Concept, te toetsen door een juridisch expert.** De vragenwijzer is een hulpmiddel voor het gesprek en het overleg met een deskundige. Het is geen juridisch oordeel. Juridische stand: 14 december 2026.
+**Concept, te toetsen door een juridisch expert.** De vragenwijzer is een hulpmiddel voor het gesprek en het overleg met een deskundige. Het is geen juridisch oordeel. Juridische stand: 21 december 2026.
 :::
 
 ## Hoe de vragenwijzer is opgebouwd

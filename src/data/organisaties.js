@@ -160,7 +160,7 @@
       doelgroepen: ['slachtoffer', 'naaste'],
       wat: { nl: 'Hulp na een misdrijf, een verkeersongeval of een andere ingrijpende gebeurtenis, voor slachtoffers en nabestaanden. De hulp is altijd gratis.' },
       contact: [
-        { type: 'telefoon', waarde: '0900-0101', href: 'tel:09000101', toelichting: { nl: 'Standaard belkosten. Maandag tot en met vrijdag van 8.00 tot 20.00 uur, zaterdag van 10.00 tot 17.00 uur.' } },
+        { type: 'telefoon', waarde: '0900-0101', href: 'tel:09000101', toelichting: { nl: 'Standaard belkosten. Maandag tot en met vrijdag van 8.00 tot 20.00 uur, zaterdag van 10.00 tot 17.00 uur. Gesloten op zon- en feestdagen.' } },
         { type: 'telefoon', waarde: '088-746 00 00', href: 'tel:0887460000', toelichting: { nl: 'Als je geen 0900-nummer kunt bellen.' } },
         { type: 'buitenland', waarde: '+31 88 746 0000', href: 'tel:+31887460000' },
         { type: 'chat', waarde: 'Chat via slachtofferhulp.nl', href: 'https://www.slachtofferhulp.nl/contact/', toelichting: { nl: 'Anoniem, via de chatknop op de website.' } }
@@ -209,7 +209,7 @@
       doelgroepen: ['naaste', 'professional'],
       wat: { nl: 'Onafhankelijk meldpunt, los van de politie. Je geeft anoniem informatie door over een misdrijf, ook over mensenhandel. M. stuurt de informatie door naar de politie, de gemeente of een opsporingsdienst.' },
       contact: [
-        { type: 'telefoon', waarde: '0800-7000', href: 'tel:08007000', toelichting: { nl: 'Werkdagen van 8.00 tot 22.00 uur, weekend van 9.00 tot 17.00 uur. Online melden kan altijd.' } },
+        { type: 'telefoon', waarde: '0800-7000', href: 'tel:08007000', toelichting: { nl: 'Werkdagen van 8.00 tot 22.00 uur, weekend en feestdagen van 9.00 tot 17.00 uur. Niet op eerste kerstdag en nieuwjaarsdag. Online melden kan altijd.' } },
         { type: 'buitenland', waarde: '00800 0800 7000', href: 'tel:0080008007000' }
       ],
       anoniem: { nl: 'M. ziet geen telefoonnummer of IP-adres, neemt geen gesprekken op en slaat geen gegevens op. (Meld Misdaad Anoniem)' },

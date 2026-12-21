@@ -430,6 +430,7 @@
     var wv = D.werkvelden[u.werkveld] || D.werkvelden.anders;
     html += '<section class="vw-sectie">' + kop(3, t(U.vervolgKop));
     html += '<p>' + (u.werkveld ? '<strong>' + esc(t(D.opties[u.werkveld])) + ':</strong> ' : '') + inline(t(wv.tekst)) + '</p>';
+    if (wv.punten) html += lijst(wv.punten);
     html += kop(4, t(V.iedereenKop)) + lijst(V.iedereen);
     if (u.deelB.uitkomst !== 'geen') {
       html += kop(4, t(V.uitbuitingKop));

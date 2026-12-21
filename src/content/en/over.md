@@ -1,5 +1,5 @@
 ---
-vertaaldVan: bc21fd637b
+vertaaldVan: c541cd5221
 titel: About this project
 kort: About
 intro: This site is a prototype made by students of the Human Trafficking minor at Hogeschool Rotterdam.
@@ -16,7 +16,7 @@ A forced marriage is not automatically human trafficking. It can be human traffi
 - This is **not an official website of the LKHA**. We use the design of the LKHA website as an example, not its texts, photos or logo.
 - The decision rules of the question guide are a **draft**. They are still to be reviewed by a legal expert.
 - The information on this site is **not a legal judgement**.
-- Legal position: 14 December 2026.
+- Legal position: 21 December 2026.
 
 [[versie]]
 

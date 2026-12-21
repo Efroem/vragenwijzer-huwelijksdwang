@@ -47,6 +47,28 @@ Wis alleen wat nodig is. Als je ineens je hele geschiedenis wist, kan dat ook op
 Ben je ingelogd in Chrome en staat synchroniseren aan? Dan verdwijnt de geschiedenis ook op je andere apparaten ([Google, z.d.-b](bron:google-zd-b)).
 +++
 
++++ Chrome (Android)
+1. Tik rechtsboven op de drie puntjes (Meer) en dan op **Geschiedenis**.
+2. Zoek de website die je wilt verwijderen.
+3. Tik rechts op **Verwijderen**.
+
+Staat de adresbalk onderaan? Veeg dan omhoog over de adresbalk en tik op **Geschiedenis**. Ben je ingelogd in Chrome en staat synchroniseren aan? Dan verdwijnt de geschiedenis ook op je andere apparaten ([Google, z.d.-b](bron:google-zd-b)).
++++
+
++++ Firefox (computer)
+1. Klik op de menuknop en dan op **Geschiedenis**.
+2. Klik onderaan op **Geschiedenis beheren**.
+3. Typ rechtsboven de naam van de website en druk op Enter.
+4. Klik met de rechtermuisknop op de website en kies **Deze website vergeten**. Klik dan op **Vergeten**.
+
+Firefox wist dan alles van die website, ook opgeslagen wachtwoorden ([Mozilla, z.d.](bron:mozilla-zd)).
++++
+
++++ Firefox (Android)
+1. Tik op de drie puntjes en dan op **Geschiedenis**.
+2. Tik op het kruisje (✕) naast de website die je wilt verwijderen ([Mozilla, 2023](bron:mozilla-2023)).
++++
+
 +++ Microsoft Edge
 1. Klik op **Instellingen en meer** (de drie puntjes) en dan op **Instellingen**.
 2. Kies **Privacy, zoeken en services**.
@@ -63,9 +85,7 @@ Gesynchroniseerde gegevens worden op al je apparaten gewist ([Microsoft, z.d.](b
 +++
 
 +++ Andere browsers
-[AANVULLEN: stappen voor Firefox en voor Chrome op Android, na controle op de hulppagina's van de makers]
-
-Zoek op de hulppagina van je browser naar "geschiedenis wissen".
+Gebruik je een andere browser, of ziet het menu er anders uit? Zoek op de hulppagina van je browser naar "geschiedenis wissen".
 +++
 
 ## Hulp nodig?

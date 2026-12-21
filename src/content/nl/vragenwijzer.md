@@ -11,6 +11,6 @@ breed: true
 - De vragenwijzer werkt als een stroomschema: je antwoord bepaalt de volgende vraag. Vragen die de uitkomst niet meer kunnen veranderen, vallen weg. Bekijk [de route door de vragen](pagina:zo-werkt-het).
 - De vragen volgen de bestanddelen van mensenhandel in artikel 273f van het Wetboek van Strafrecht en de criteria van de Hoge Raad: de aard en duur van het werk, de beperkingen voor de persoon en het economisch voordeel voor een ander ([Hoge Raad, 2009](bron:hr-2009)).
 - De beslisregels zijn een **concept** en worden nog getoetst door een juridisch expert. Lees [hoe de vragenwijzer werkt](pagina:zo-werkt-het).
-- Juridische stand: 14 december 2026.
+- Juridische stand: 21 december 2026.
 - Werkt JavaScript niet? Gebruik dan [de vragenlijst op papier](pagina:zo-werkt-het#vragenlijst).
 +++

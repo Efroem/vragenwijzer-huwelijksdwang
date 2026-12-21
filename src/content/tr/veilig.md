@@ -1,5 +1,5 @@
 ---
-vertaaldVan: dcb8b16111
+vertaaldVan: e95dcf2c05
 titel: Bu siteyi güvenle kullan
 kort: Güvenli kullanım
 intro: Biri telefonuna ya da bilgisayarına bakıyor olabilir mi? Burada bu siteyi nasıl güvenle kullanacağını okuyabilirsin.
@@ -48,6 +48,28 @@ Sadece gerekeni sil. Birden tüm geçmişini silersen bu da dikkat çekebilir.
 Chrome'da giriş yaptın ve senkronizasyon açık mı? O zaman geçmiş diğer cihazlarından da silinir ([Google, z.d.-b](bron:google-zd-b)).
 +++
 
++++ Chrome (Android)
+1. Sağ üstteki üç noktaya (Diğer; Felemenkçe: Meer) ve sonra **Geçmiş**'e (Felemenkçe: **Geschiedenis**) dokun.
+2. Silmek istediğin web sitesini bul.
+3. Sağda **Kaldır**'a (Felemenkçe: **Verwijderen**) dokun.
+
+Adres çubuğu altta mı? O zaman adres çubuğunda parmağını yukarı kaydır ve **Geçmiş**'e (**Geschiedenis**) dokun. Chrome'da giriş yaptın ve senkronizasyon açık mı? O zaman geçmiş diğer cihazlarından da silinir ([Google, z.d.-b](bron:google-zd-b)).
++++
+
++++ Firefox (bilgisayar)
+1. Menü düğmesine ve sonra **Geçmiş**'e (Felemenkçe: **Geschiedenis**) tıkla.
+2. Altta **Geçmişi yönet**'e (Felemenkçe: **Geschiedenis beheren**) tıkla.
+3. Sağ üste web sitesinin adını yaz ve Enter'a bas.
+4. Web sitesine sağ tıkla ve **Bu siteyi unut**'u (Felemenkçe: **Deze website vergeten**) seç. Sonra **Unut**'a (**Vergeten**) tıkla.
+
+Firefox o zaman o web sitesiyle ilgili her şeyi siler, kayıtlı parolaları da ([Mozilla, z.d.](bron:mozilla-zd)).
++++
+
++++ Firefox (Android)
+1. Üç noktaya ve sonra **Geçmiş**'e (Felemenkçe: **Geschiedenis**) dokun.
+2. Silmek istediğin web sitesinin yanındaki çarpıya (✕) dokun ([Mozilla, 2023](bron:mozilla-2023)).
++++
+
 +++ Microsoft Edge
 1. **Ayarlar ve daha fazlası**'na (Felemenkçe: **Instellingen en meer**; üç nokta) tıkla, sonra **Ayarlar**'a (**Instellingen**) tıkla.
 2. **Gizlilik, arama ve hizmetler**'i (**Privacy, zoeken en services**) seç.
@@ -64,9 +86,7 @@ Senkronize edilen veriler tüm cihazlarında silinir ([Microsoft, z.d.](bron:mic
 +++
 
 +++ Diğer tarayıcılar
-[AANVULLEN: stappen voor Firefox en voor Chrome op Android, na controle op de hulppagina's van de makers]
-
-Tarayıcının yardım sayfasında "geçmişi silme" ifadesini ara.
+Başka bir tarayıcı mı kullanıyorsun ya da menü sende farklı mı görünüyor? Tarayıcının yardım sayfasında "geçmişi silme" ifadesini ara.
 +++
 
 ## Yardıma mı ihtiyacın var?

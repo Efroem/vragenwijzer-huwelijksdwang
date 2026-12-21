@@ -71,6 +71,11 @@ test('Elke ja/nee-vraag heeft een gespreksvraag en elke vraag een "waarom" met b
 
 test('Elk werkveld heeft vervolgstappen', () => {
   for (const o of vw.vragen[vw.regels.werkveld].opties) assert.ok(vw.werkvelden[o] && vw.werkvelden[o].tekst.nl, o);
+  for (const [id, w] of Object.entries(vw.werkvelden)) {
+    assert.equal(typeof w.meldcode, 'boolean', id);
+    if (w.punten) assert.ok(w.punten.length && w.punten.every((x) => x.nl), `${id}: punten`);
+  }
+  assert.equal(vw.werkvelden.politie.meldcode, false, 'de wet over de meldcode geldt niet voor de politie');
 });
 
 test('Alle bronverwijzingen in de vragenwijzer bestaan in bronnen.js', () => {

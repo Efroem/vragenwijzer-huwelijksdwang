@@ -20,7 +20,7 @@ Deze handleiding is bedoeld voor professionals die in hun werk te maken kunnen k
 
 Het laatste hoofdstuk verantwoordt het product aan de hand van de zeven criteria voor het beroepsproduct.
 
-De website is een prototype, gemaakt door studenten van de minor Mensenhandel van de Hogeschool Rotterdam. Het is geen officiële website van het Landelijk Knooppunt Huwelijksdwang en Achterlating (LKHA) of van een andere organisatie. De beslisregels van de vragenwijzer zijn een concept: een juridisch expert moet ze nog toetsen. De juridische informatie geeft de stand per 14 december 2026.
+De website is een prototype, gemaakt door studenten van de minor Mensenhandel van de Hogeschool Rotterdam. Het is geen officiële website van het Landelijk Knooppunt Huwelijksdwang en Achterlating (LKHA) of van een andere organisatie. De beslisregels van de vragenwijzer zijn een concept: een juridisch expert moet ze nog toetsen. De juridische informatie geeft de stand per 21 december 2026.
 
 # Waarom deze vragenwijzer?
 
@@ -162,7 +162,7 @@ Een aanwijzing bij werk en diensten betekent: er is werk of er zijn diensten, en
 - **Geen vervanging van de meldcode of van advies.** De vragenwijzer helpt bij stap 1 en 2 van de meldcode (signalen in kaart brengen en overleggen). De stappen zelf blijven gelden ([Rijksoverheid, 2025](bron:rijksoverheid-meldcode)).
 - **Signalen zijn geen bewijs.** Er is niet één kenmerk waaraan je huwelijksdwang herkent. Het gaat om het totaalbeeld ([LKHA, z.d.-a](bron:lkha-zd-a); [Raad voor de Kinderbescherming, z.d.](bron:rvdk-zd)).
 - **Elk soort huwelijk telt mee, maar juridisch is dat nog open.** Het wetsvoorstel 36 835 noemt uitbuiting binnen een huwelijk of geregistreerd partnerschap. Vergelijkbare relaties, zoals een religieus of informeel huwelijk, staan alleen in de toelichting ([*Kamerstukken II, 36835, nr. 31*, 2026](bron:kst-36835-31)). Het wetsvoorstel ligt nog bij de Eerste Kamer.
-- **Juridische stand: 14 december 2026.** Vanaf 1 april 2027 noemt artikel 273f uitbuiting "bij gedwongen huwelijken" uitdrukkelijk ([*Staatsblad 2026, 312*, 2026](bron:stb-2026-312); [*Staatsblad 2026, 429*, 2026](bron:stb-2026-429)). Controleer bij gebruik na die datum of de informatie nog klopt.
+- **Juridische stand: 21 december 2026.** Vanaf 1 april 2027 noemt artikel 273f uitbuiting "bij gedwongen huwelijken" uitdrukkelijk ([*Staatsblad 2026, 312*, 2026](bron:stb-2026-312); [*Staatsblad 2026, 429*, 2026](bron:stb-2026-429)). Controleer bij gebruik na die datum of de informatie nog klopt.
 
 # Privacy en veiligheid
 
@@ -223,7 +223,7 @@ Bij stap 5 stel je twee vragen: is hulp verlenen of organiseren (ook) mogelijk, 
 
 ## Contactgegevens
 
-De gegevens zijn op 14 december 2026 gecontroleerd op de eigen website van elke organisatie. Kijk voor de actuele gegevens op de pagina [Hulp en contact](pagina:hulp).
+De gegevens zijn op 21 december 2026 gecontroleerd op de eigen website van elke organisatie. Kijk voor de actuele gegevens op de pagina [Hulp en contact](pagina:hulp).
 
 | Organisatie | Waarvoor | Contact |
 |---|---|---|

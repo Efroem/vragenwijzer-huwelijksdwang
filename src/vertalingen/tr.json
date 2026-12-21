@@ -162,8 +162,8 @@
       "vertaling": "Bir suçtan, trafik kazasından veya başka sarsıcı bir olaydan sonra mağdurlar ve geride kalanlar için yardım. Yardım her zaman ücretsizdir."
     },
     "[slachtofferhulp].contact[0900-0101].toelichting": {
-      "nl": "Standaard belkosten. Maandag tot en met vrijdag van 8.00 tot 20.00 uur, zaterdag van 10.00 tot 17.00 uur.",
-      "vertaling": "Standart arama ücreti. Pazartesiden cumaya kadar 8.00-20.00, cumartesi 10.00-17.00 saatleri arasında."
+      "nl": "Standaard belkosten. Maandag tot en met vrijdag van 8.00 tot 20.00 uur, zaterdag van 10.00 tot 17.00 uur. Gesloten op zon- en feestdagen.",
+      "vertaling": "Standart arama ücreti. Pazartesiden cumaya kadar 8.00-20.00, cumartesi 10.00-17.00 saatleri arasında. Pazar günleri ve resmî tatillerde kapalı."
     },
     "[slachtofferhulp].contact[088-746 00 00].toelichting": {
       "nl": "Als je geen 0900-nummer kunt bellen.",
@@ -222,8 +222,8 @@
       "vertaling": "Polisten bağımsız bir bildirim noktası. Bir suç hakkında, insan ticareti hakkında da, anonim olarak bilgi verirsin. M. bilgiyi polise, belediyeye veya bir soruşturma kurumuna iletir."
     },
     "[meld-misdaad-anoniem].contact[0800-7000].toelichting": {
-      "nl": "Werkdagen van 8.00 tot 22.00 uur, weekend van 9.00 tot 17.00 uur. Online melden kan altijd.",
-      "vertaling": "İş günlerinde 8.00-22.00, hafta sonu 9.00-17.00 saatleri arasında. Çevrimiçi bildirim her zaman yapılabilir."
+      "nl": "Werkdagen van 8.00 tot 22.00 uur, weekend en feestdagen van 9.00 tot 17.00 uur. Niet op eerste kerstdag en nieuwjaarsdag. Online melden kan altijd.",
+      "vertaling": "İş günlerinde 8.00-22.00, hafta sonu ve resmî tatillerde 9.00-17.00 saatleri arasında. Noel'in birinci günü ve yılbaşı günü kapalı. Çevrimiçi bildirim her zaman yapılabilir."
     },
     "[meld-misdaad-anoniem].anoniem": {
       "nl": "M. ziet geen telefoonnummer of IP-adres, neemt geen gesprekken op en slaat geen gegevens op. (Meld Misdaad Anoniem)",

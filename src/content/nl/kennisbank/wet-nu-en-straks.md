@@ -13,7 +13,7 @@ beschrijving: Wat de wet nu zegt over huwelijksdwang en mensenhandel, wat er op 
 ---
 
 ::: blok blok--let
-**Stand per 14 december 2026.** Wetten en wetsvoorstellen kunnen veranderen. Controleer de actuele stand op [wetten.overheid.nl](https://wetten.overheid.nl/BWBR0001854) en [eerstekamer.nl](https://www.eerstekamer.nl/wetsvoorstel/36835_implementatiewet_herziene).
+**Stand per 21 december 2026.** Wetten en wetsvoorstellen kunnen veranderen. Controleer de actuele stand op [wetten.overheid.nl](https://wetten.overheid.nl/BWBR0001854) en [eerstekamer.nl](https://www.eerstekamer.nl/wetsvoorstel/36835_implementatiewet_herziene).
 :::
 
 ## Wat geldt nu?
@@ -51,7 +51,11 @@ In het debat in de Eerste Kamer ging het ook over uitbuiting binnen een huwelijk
 
 ## Wat ligt nog bij de Eerste Kamer?
 
-Wetsvoorstel 36 835 moet de herziene Europese richtlijn tegen mensenhandel verder in de Nederlandse wet omzetten. De Tweede Kamer nam het voorstel op 6 oktober 2026 met algemene stemmen aan. Op 14 december 2026 had de Eerste Kamer nog geen datum gepland voor de behandeling ([Eerste Kamer der Staten-Generaal, z.d.](bron:eerste-kamer-36835)). Twee amendementen zijn voor dit onderwerp belangrijk:
+Wetsvoorstel 36 835 moet de herziene Europese richtlijn tegen mensenhandel verder in de Nederlandse wet omzetten. De Tweede Kamer nam het voorstel op 6 oktober 2026 met algemene stemmen aan. Nu ligt het bij de Eerste Kamer. Op 21 december 2026 was er nog geen datum gepland voor de behandeling ([Eerste Kamer der Staten-Generaal, z.d.](bron:eerste-kamer-36835)).
+
+De commissie van de Eerste Kamer besloot op 15 december 2026 om eerst te wachten op een advies van de Autoriteit Persoonsgegevens ([Eerste Kamer der Staten-Generaal, 2026](bron:eerste-kamer-2026)). Dat advies gaat over een ander onderdeel van het voorstel: de regels voor websites met seksadvertenties ([*Kamerstukken I, 36835, E*, 2026](bron:kst-i-36835-e)).
+
+Twee amendementen zijn voor dit onderwerp belangrijk. Beide staan in het voorstel dat nu bij de Eerste Kamer ligt ([*Kamerstukken I, 36835, A*, 2026](bron:kst-i-36835-a)):
 
 - **Uitbuiting binnen een huwelijk (amendement 31).** Het voorstel noemt nu ook uitbuiting "binnen een huwelijk of geregistreerd partnerschap". Dat geldt ook als het huwelijk niet onder dwang is gesloten, en ook als iemand niet uit het huwelijk weg kan (huwelijkse gevangenschap). Volgens de toelichting vallen gewone ruzie in een huwelijk, een ongelijke taakverdeling of een huwelijk waar iemand spijt van heeft er niet onder. Volgens de toelichting gaat het ook om religieuze en informele huwelijken en andere vaste relaties die op een huwelijk lijken. Dat staat alleen in de toelichting, niet in de wettekst zelf ([*Kamerstukken II, 36835, nr. 31*, 2026](bron:kst-36835-31)).
 - **Opzet in plaats van oogmerk (amendement 30).** Nu moet worden bewezen dat de dader het oogmerk had om iemand uit te buiten. Het amendement vervangt dat door opzet. Dan is voldoende dat de dader willens en wetens de aanmerkelijke kans heeft aanvaard dat de ander zou worden uitgebuit (voorwaardelijk opzet). Zo wordt een veroordeling makkelijker ([*Kamerstukken II, 36835, nr. 30*, 2026](bron:kst-36835-30)).

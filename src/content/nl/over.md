@@ -15,7 +15,7 @@ Een gedwongen huwelijk is niet vanzelf mensenhandel. Het kan mensenhandel zijn a
 - Dit is **geen officiële website van het LKHA**. We gebruiken de vormgeving van de site van het LKHA als voorbeeld, niet de teksten, foto's of het logo.
 - De beslisregels van de vragenwijzer zijn een **concept**. Ze worden nog getoetst door een juridisch expert.
 - De informatie op deze site is **geen juridisch oordeel**.
-- Juridische stand: 14 december 2026.
+- Juridische stand: 21 december 2026.
 
 [[versie]]
 

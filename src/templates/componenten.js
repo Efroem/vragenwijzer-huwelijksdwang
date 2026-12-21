@@ -266,7 +266,8 @@ ${v.waarom ? `<p class="vl-waarom"><strong>${escapeHtml(t(vw.ui.waarom))}</stron
   werkvelden(args, ctx) {
     const vw = ctx.data.vragenwijzer;
     const t = (x) => kiesTaal(x, ctx.taal);
-    const rijen = vw.vragen[vw.regels.werkveld].opties.map((o) => `<tr><th scope="row">${escapeHtml(t(vw.opties[o]))}</th><td>${ctx.inline(t(vw.werkvelden[o].tekst))}</td></tr>`);
+    const punten = (lijst) => (lijst ? `<ul>${lijst.map((x) => `<li>${ctx.inline(t(x))}</li>`).join('')}</ul>` : '');
+    const rijen = vw.vragen[vw.regels.werkveld].opties.map((o) => `<tr><th scope="row">${escapeHtml(t(vw.opties[o]))}</th><td>${ctx.inline(t(vw.werkvelden[o].tekst))}${punten(vw.werkvelden[o].punten)}</td></tr>`);
     return `<div class="tabel-wrapper" tabindex="0" role="region" aria-label="${escapeHtml(t(vw.vragen[vw.regels.werkveld].vraag))}"><table>
 <thead><tr><th scope="col">${escapeHtml(t(vw.ui.printWerkveld))}</th><th scope="col">${escapeHtml(t(vw.uitkomst.vervolgKop))}</th></tr></thead>
 <tbody>${rijen.join('\n')}</tbody></table></div>`;

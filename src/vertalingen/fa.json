@@ -162,8 +162,8 @@
       "vertaling": "کمک بعد از یک جرم، یک تصادف رانندگی یا رویداد سنگین دیگر، برای قربانیان و بازماندگان. این کمک همیشه رایگان است."
     },
     "[slachtofferhulp].contact[0900-0101].toelichting": {
-      "nl": "Standaard belkosten. Maandag tot en met vrijdag van 8.00 tot 20.00 uur, zaterdag van 10.00 tot 17.00 uur.",
-      "vertaling": "هزینه تماس معمولی. دوشنبه تا جمعه از ساعت 8.00 تا 20.00، شنبه از ساعت 10.00 تا 17.00."
+      "nl": "Standaard belkosten. Maandag tot en met vrijdag van 8.00 tot 20.00 uur, zaterdag van 10.00 tot 17.00 uur. Gesloten op zon- en feestdagen.",
+      "vertaling": "هزینه تماس معمولی. دوشنبه تا جمعه از ساعت 8.00 تا 20.00، شنبه از ساعت 10.00 تا 17.00. یکشنبه‌ها و روزهای تعطیل رسمی بسته است."
     },
     "[slachtofferhulp].contact[088-746 00 00].toelichting": {
       "nl": "Als je geen 0900-nummer kunt bellen.",
@@ -222,8 +222,8 @@
       "vertaling": "مرکز گزارش مستقل، جدا از پلیس. تو اطلاعات درباره یک جرم را ناشناس می‌دهی، از جمله درباره قاچاق انسان. M. اطلاعات را به پلیس، شهرداری یا یک نهاد تحقیقاتی می‌فرستد."
     },
     "[meld-misdaad-anoniem].contact[0800-7000].toelichting": {
-      "nl": "Werkdagen van 8.00 tot 22.00 uur, weekend van 9.00 tot 17.00 uur. Online melden kan altijd.",
-      "vertaling": "روزهای کاری از ساعت 8.00 تا 22.00، آخر هفته از ساعت 9.00 تا 17.00. گزارش آنلاین همیشه ممکن است."
+      "nl": "Werkdagen van 8.00 tot 22.00 uur, weekend en feestdagen van 9.00 tot 17.00 uur. Niet op eerste kerstdag en nieuwjaarsdag. Online melden kan altijd.",
+      "vertaling": "روزهای کاری از ساعت 8.00 تا 22.00، آخر هفته و روزهای تعطیل رسمی از ساعت 9.00 تا 17.00. در روز اول کریسمس و روز اول سال نو تعطیل است. گزارش آنلاین همیشه ممکن است."
     },
     "[meld-misdaad-anoniem].anoniem": {
       "nl": "M. ziet geen telefoonnummer of IP-adres, neemt geen gesprekken op en slaat geen gegevens op. (Meld Misdaad Anoniem)",

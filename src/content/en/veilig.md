@@ -1,5 +1,5 @@
 ---
-vertaaldVan: dcb8b16111
+vertaaldVan: e95dcf2c05
 titel: Using this site safely
 kort: Using safely
 intro: Do you think someone is watching on your phone or computer? Here you can read how to use this site safely.
@@ -48,6 +48,28 @@ Only clear what you need to. If you suddenly clear your whole history, that can 
 Are you signed in to Chrome and is sync turned on? Then the history also disappears on your other devices ([Google, z.d.-b](bron:google-zd-b)).
 +++
 
++++ Chrome (Android)
+1. At the top right, tap the three dots (More) and then **History**.
+2. Find the website you want to remove.
+3. To the right, tap **Remove**.
+
+Is the address bar at the bottom? Then swipe up on the address bar and tap **History**. Are you signed in to Chrome and is sync turned on? Then the history also disappears on your other devices ([Google, z.d.-b](bron:google-zd-b)).
++++
+
++++ Firefox (computer)
+1. Click the menu button and then **History**.
+2. At the bottom, click **Manage history**.
+3. At the top right, type the name of the website and press Enter.
+4. Right-click the website and choose **Forget About This Site**. Then click **Forget**.
+
+Firefox then deletes everything from that website, including saved passwords ([Mozilla, z.d.](bron:mozilla-zd)).
++++
+
++++ Firefox (Android)
+1. Tap the three dots and then **History**.
+2. Tap the cross (✕) next to the website you want to remove ([Mozilla, 2023](bron:mozilla-2023)).
++++
+
 +++ Microsoft Edge
 1. Click **Settings and more** (the three dots) and then **Settings**.
 2. Choose **Privacy, search, and services**.
@@ -64,9 +86,7 @@ Synced data is cleared on all your devices ([Microsoft, z.d.](bron:microsoft-zd)
 +++
 
 +++ Other browsers
-[AANVULLEN: stappen voor Firefox en voor Chrome op Android, na controle op de hulppagina's van de makers]
-
-On your browser's help page, search for "clear history".
+Do you use another browser, or does the menu look different? On your browser's help page, search for "clear history".
 +++
 
 ## Need help?

@@ -162,8 +162,8 @@
       "vertaling": "Help after a crime, a traffic accident or another serious event, for victims and bereaved relatives. The help is always free."
     },
     "[slachtofferhulp].contact[0900-0101].toelichting": {
-      "nl": "Standaard belkosten. Maandag tot en met vrijdag van 8.00 tot 20.00 uur, zaterdag van 10.00 tot 17.00 uur.",
-      "vertaling": "Standard call charges. Monday to Friday from 8:00 to 20:00, Saturday from 10:00 to 17:00."
+      "nl": "Standaard belkosten. Maandag tot en met vrijdag van 8.00 tot 20.00 uur, zaterdag van 10.00 tot 17.00 uur. Gesloten op zon- en feestdagen.",
+      "vertaling": "Standard call charges. Monday to Friday from 8:00 to 20:00, Saturday from 10:00 to 17:00. Closed on Sundays and public holidays."
     },
     "[slachtofferhulp].contact[088-746 00 00].toelichting": {
       "nl": "Als je geen 0900-nummer kunt bellen.",
@@ -222,8 +222,8 @@
       "vertaling": "Independent reporting line, separate from the police. You pass on information about a crime anonymously, including human trafficking. M. passes the information on to the police, the municipality or an investigation service."
     },
     "[meld-misdaad-anoniem].contact[0800-7000].toelichting": {
-      "nl": "Werkdagen van 8.00 tot 22.00 uur, weekend van 9.00 tot 17.00 uur. Online melden kan altijd.",
-      "vertaling": "Working days from 8:00 to 22:00, weekends from 9:00 to 17:00. You can always report online."
+      "nl": "Werkdagen van 8.00 tot 22.00 uur, weekend en feestdagen van 9.00 tot 17.00 uur. Niet op eerste kerstdag en nieuwjaarsdag. Online melden kan altijd.",
+      "vertaling": "Working days from 8:00 to 22:00, weekends and public holidays from 9:00 to 17:00. Not on Christmas Day and New Year's Day. You can always report online."
     },
     "[meld-misdaad-anoniem].anoniem": {
       "nl": "M. ziet geen telefoonnummer of IP-adres, neemt geen gesprekken op en slaat geen gegevens op. (Meld Misdaad Anoniem)",
@@ -1704,8 +1704,8 @@
       "vertaling": "Contact and advice"
     },
     "uitkomst.standKop": {
-      "nl": "Juridische stand per 14 december 2026",
-      "vertaling": "Legal position as of 14 December 2026"
+      "nl": "Juridische stand per 21 december 2026",
+      "vertaling": "Legal position as of 21 December 2026"
     },
     "uitkomst.stand": {
       "nl": "Nu geldt artikel 273f van het Wetboek van Strafrecht. Vanaf 1 april 2027 noemt de wet uitbuiting \"bij gedwongen huwelijken\" uitdrukkelijk als vorm van uitbuiting ([*Staatsblad 2026, 312*, 2026](bron:stb-2026-312); [*Staatsblad 2026, 429*, 2026](bron:stb-2026-429)).",
@@ -1792,8 +1792,8 @@
       "vertaling": "Younger than 18"
     },
     "vervolg.minderjarig[0]": {
-      "nl": "Volg de meldcode. Spreek ouders pas aan na overleg met een deskundige en een inschatting van de risico's ([Bakker & Storms, 2020](bron:bakker-storms-2020)).",
-      "vertaling": "Follow the reporting code (meldcode). Speak to parents only after consulting an expert and after an assessment of the risks ([Bakker & Storms, 2020](bron:bakker-storms-2020))."
+      "nl": "Volg de meldcode als die voor jou geldt. Spreek ouders pas aan na overleg met een deskundige en een inschatting van de risico's ([Bakker & Storms, 2020](bron:bakker-storms-2020)).",
+      "vertaling": "Follow the reporting code (meldcode) if it applies to you. Speak to parents only after consulting an expert and after an assessment of the risks ([Bakker & Storms, 2020](bron:bakker-storms-2020))."
     },
     "vervolg.minderjarig[1]": {
       "nl": "De jongere kan zelf de Kindertelefoon bellen of chatten.",
@@ -1816,12 +1816,40 @@
       "vertaling": "In social support, youth care and healthcare, the reporting code (meldcode) for domestic violence and child abuse is mandatory ([Rijksoverheid, 2025](bron:rijksoverheid-meldcode)). Check whether your organisation falls under this."
     },
     "werkvelden.migratie.tekst": {
-      "nl": "De meldcode huiselijk geweld en kindermishandeling is verplicht in onder meer de gezondheidszorg, de jeugdhulp en justitie ([Rijksoverheid, 2025](bron:rijksoverheid-meldcode)). [CONTROLEREN: of en hoe de meldcode geldt voor IND, COA, VluchtelingenWerk en Nidos] [AANVULLEN: eigen werkwijzen in de migratieketen bij signalen van mensenhandel]",
-      "vertaling": "The reporting code (meldcode) for domestic violence and child abuse is mandatory in, among others, healthcare, youth care and justice ([Rijksoverheid, 2025](bron:rijksoverheid-meldcode)). [CONTROLEREN: of en hoe de meldcode geldt voor IND, COA, VluchtelingenWerk en Nidos] [AANVULLEN: eigen werkwijzen in de migratieketen bij signalen van mensenhandel]"
+      "nl": "Wat geldt, verschilt per organisatie. Vraag ook naar de afspraken in je eigen organisatie. Advies vragen bij Veilig Thuis of het LKHA kan altijd.",
+      "vertaling": "What applies differs per organisation. Also ask what has been agreed in your own organisation. You can always ask Veilig Thuis or the LKHA for advice."
+    },
+    "werkvelden.migratie.punten[0]": {
+      "nl": "**COA:** de meldcode huiselijk geweld en kindermishandeling is verplicht ([*Wet Centraal Orgaan opvang asielzoekers*, 1994, Artikel 9a](bron:wet-coa)). Overleg met de aandachtsfunctionaris huiselijk geweld en kindermishandeling. Bij signalen van mensenhandel overleg je met de contactpersoon mensenhandel en mensensmokkel ([COA, z.d.](bron:coa-zd)).",
+      "vertaling": "**COA:** the reporting code (meldcode) for domestic violence and child abuse is mandatory ([*Wet Centraal Orgaan opvang asielzoekers*, 1994, Artikel 9a](bron:wet-coa)). Consult the designated officer for domestic violence and child abuse (aandachtsfunctionaris). If there are signs of human trafficking, consult the contact person for human trafficking and people smuggling ([COA, z.d.](bron:coa-zd))."
+    },
+    "werkvelden.migratie.punten[1]": {
+      "nl": "**Nidos:** de meldcode is verplicht voor gecertificeerde instellingen ([*Jeugdwet*, 2014, Artikel 4.1.7](bron:jeugdwet)), en Nidos is gecertificeerd ([Nidos, z.d.](bron:nidos-zd)). Bij signalen van mensenhandel overleg je met collega's, onder wie een gedragswetenschapper. Als het nodig is, kan de jongere naar de beschermde opvang ([Nationaal Rapporteur, 2024](bron:nr-2024)).",
+      "vertaling": "**Nidos:** the reporting code (meldcode) is mandatory for certified institutions ([*Jeugdwet*, 2014, Artikel 4.1.7](bron:jeugdwet)), and Nidos is certified ([Nidos, z.d.](bron:nidos-zd)). If there are signs of human trafficking, consult colleagues, including a behavioural expert. If necessary, the young person can go to protected reception (beschermde opvang) ([Nationaal Rapporteur, 2024](bron:nr-2024))."
+    },
+    "werkvelden.migratie.punten[2]": {
+      "nl": "**IND:** de wet die de meldcode invoerde, noemt de IND niet ([*Staatsblad 2013, 142*, 2013](bron:stb-2013-142)). Bij signalen van mensenhandel in een asielzaak ga je naar het aanspreekpunt mensenhandel op je locatie. Het signaal gaat daarna naar de politie (AVIM) ([IND, 2026](bron:ind-2026)). Bij huwelijksdwang of achterlating overleg je met een contactpersoon. Die vraagt bij eergerelateerd geweld advies aan het expertisecentrum van de politie, het LEC EGG ([IND, 2021](bron:ind-2021)).",
+      "vertaling": "**IND:** the law that introduced the reporting code (meldcode) does not mention the IND ([*Staatsblad 2013, 142*, 2013](bron:stb-2013-142)). If there are signs of human trafficking in an asylum case, go to the contact point for human trafficking (aanspreekpunt mensenhandel) at your location. The sign is then passed on to the police (AVIM) ([IND, 2026](bron:ind-2026)). In the case of forced marriage or abandonment abroad, consult a contact person (contactpersoon). In the case of honour-based violence, that person asks the police centre of expertise, the LEC EGG, for advice ([IND, 2021](bron:ind-2021))."
+    },
+    "werkvelden.migratie.punten[3]": {
+      "nl": "**VluchtelingenWerk:** vraag in je organisatie of de meldcode voor jouw werk geldt. In de maatschappelijke ondersteuning is die verplicht ([Rijksoverheid, 2025](bron:rijksoverheid-meldcode)). Een eigen werkwijze is niet gevonden in openbare bronnen.",
+      "vertaling": "**VluchtelingenWerk:** ask in your organisation whether the reporting code (meldcode) applies to your work. It is mandatory in social support ([Rijksoverheid, 2025](bron:rijksoverheid-meldcode)). No working method of its own was found in public sources."
     },
     "werkvelden.politie.tekst": {
-      "nl": "De meldcode huiselijk geweld en kindermishandeling is verplicht in onder meer justitie ([Rijksoverheid, 2025](bron:rijksoverheid-meldcode)). [CONTROLEREN: of en hoe de meldcode geldt voor politie, KMar en OM] [AANVULLEN: eigen werkinstructies van politie, KMar en OM bij mensenhandel en eergerelateerd geweld]",
-      "vertaling": "The reporting code (meldcode) for domestic violence and child abuse is mandatory in, among others, justice ([Rijksoverheid, 2025](bron:rijksoverheid-meldcode)). [CONTROLEREN: of en hoe de meldcode geldt voor politie, KMar en OM] [AANVULLEN: eigen werkinstructies van politie, KMar en OM bij mensenhandel en eergerelateerd geweld]"
+      "nl": "De wet over de meldcode geldt niet voor de politie. De politie meldt wel bij Veilig Thuis ([Ridderbos-Hovingh et al., 2020](bron:ridderbos-hovingh-2020)). De KMar en het OM staan niet in die wet ([*Staatsblad 2013, 142*, 2013](bron:stb-2013-142)). Volg de aanwijzingen van het OM en de instructies van je eigen organisatie.",
+      "vertaling": "The law on the reporting code (meldcode) does not apply to the police. The police do report to Veilig Thuis ([Ridderbos-Hovingh et al., 2020](bron:ridderbos-hovingh-2020)). The KMar and the OM are not mentioned in that law ([*Staatsblad 2013, 142*, 2013](bron:stb-2013-142)). Follow the instructions of the OM (aanwijzingen) and the instructions of your own organisation."
+    },
+    "werkvelden.politie.punten[0]": {
+      "nl": "**Mensenhandel:** elk signaal moet worden opgepakt. Zijn er genoeg aanknopingspunten? Dan volgt onderzoek in overleg met de officier van justitie. Een aangifte is daarvoor niet nodig. Vóór een aangifte is er een informatief gesprek, tenzij dat door een acute situatie niet kan ([Openbaar Ministerie, 2022b](bron:om-2022b)).",
+      "vertaling": "**Human trafficking:** every sign must be followed up. Are there enough leads? Then an investigation follows in consultation with the public prosecutor. A formal complaint (aangifte) is not needed for that. Before a formal complaint there is first an informative interview (informatief gesprek), unless this is not possible because of an acute situation ([Openbaar Ministerie, 2022b](bron:om-2022b))."
+    },
+    "werkvelden.politie.punten[1]": {
+      "nl": "**Huwelijksdwang en eergerelateerd geweld:** huwelijksdwang valt onder huiselijk geweld. Bij eergerelateerd geweld is de methode van het Landelijk Expertisecentrum Eergerelateerd Geweld (LEC EGG) van de politie de leidraad. Strafrechtelijk ingrijpen kan tot escalatie leiden. Houd daar rekening mee ([Openbaar Ministerie, 2022a](bron:om-2022a)).",
+      "vertaling": "**Forced marriage and honour-based violence:** forced marriage falls under domestic violence. For honour-based violence, the method of the police's national centre of expertise on honour-based violence (LEC EGG) is the guideline. Action under criminal law can lead to escalation. Take that into account ([Openbaar Ministerie, 2022a](bron:om-2022a))."
+    },
+    "werkvelden.politie.punten[2]": {
+      "nl": "**KMar:** signalen van mensenhandel gaan in beginsel zo snel mogelijk naar de politie. Op de aangewezen luchthavens kan de KMar soms zelf een onderzoek starten ([Nationaal Rapporteur, 2025](bron:nr-2025)).",
+      "vertaling": "**KMar:** in principle, signs of human trafficking go to the police as soon as possible. At the designated airports, the KMar can sometimes start an investigation itself ([Nationaal Rapporteur, 2025](bron:nr-2025))."
     },
     "werkvelden.gespecialiseerd.tekst": {
       "nl": "Je organisatie heeft eigen werkwijzen. Overleg met een collega, en bij mogelijke mensenhandel met CoMensha en de zorgcoördinator mensenhandel in de regio.",

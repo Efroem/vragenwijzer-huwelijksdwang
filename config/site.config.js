@@ -34,7 +34,7 @@ module.exports = {
   quickExitUrl: 'https://www.google.com/',
 
   // Versie en datum (staan in de voettekst en op "Over dit project").
-  versie: '1.2.1',
+  versie: '1.2.2',
   datum: '2026-12-21',
 
   // Adres van de live site (voor de link in documenten; de site zelf gebruikt relatieve links).
@@ -64,20 +64,20 @@ module.exports = {
   // Datum van de laatste controle van de contactgegevens, per organisatie (eigen website).
   // De gegevens zelf staan in src/data/organisaties.js.
   controleDatums: {
-    '112': '2026-12-14',
-    'veilig-thuis': '2026-12-14',
-    'lkha': '2026-12-14',
-    'nederland-wereldwijd': '2026-12-14',
-    'comensha': '2026-12-14',
-    'femmes-for-freedom': '2026-12-14',
-    'fier': '2026-12-14',
-    'slachtofferhulp': '2026-12-14',
-    'kindertelefoon': '2026-12-14',
-    'politie': '2026-12-14',
-    'meld-misdaad-anoniem': '2026-12-14',
-    'emm': '2026-12-14',
-    'humanitas-essm': '2026-12-14',
-    'rijksoverheid-meldcode': '2026-12-14',
-    'rijksoverheid-huwelijksdwang': '2026-12-14'
+    '112': '2026-12-21',
+    'veilig-thuis': '2026-12-21',
+    'lkha': '2026-12-21',
+    'nederland-wereldwijd': '2026-12-21',
+    'comensha': '2026-12-21',
+    'femmes-for-freedom': '2026-12-21',
+    'fier': '2026-12-21',
+    'slachtofferhulp': '2026-12-21',
+    'kindertelefoon': '2026-12-21',
+    'politie': '2026-12-21',
+    'meld-misdaad-anoniem': '2026-12-21',
+    'emm': '2026-12-21',
+    'humanitas-essm': '2026-12-21',
+    'rijksoverheid-meldcode': '2026-12-21',
+    'rijksoverheid-huwelijksdwang': '2026-12-21'
   }
 };

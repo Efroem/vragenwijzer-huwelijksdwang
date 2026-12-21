@@ -5,7 +5,7 @@ beschrijving: Kennisbank over huwelijksdwang, uitbuiting en mensenhandel: korte 
 ---
 
 ::: blok blok--let
-**Juridische stand: 14 december 2026.** De teksten zijn gebaseerd op het onderzoek van de projectgroep en de bronnen die daarin worden genoemd. De kennisbank geeft uitleg en is geen juridisch advies.
+**Juridische stand: 21 december 2026.** De teksten zijn gebaseerd op het onderzoek van de projectgroep en de bronnen die daarin worden genoemd. De kennisbank geeft uitleg en is geen juridisch advies.
 :::
 
 [[zoekveld-kennisbank]]

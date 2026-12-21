@@ -1,6 +1,6 @@
 # Testrapport
 
-Stand: 21 december 2026 (versie 1.2.1: submenu's, meer talen, testformulieren en de WordPress-plugin; vragenwijzer 0.2 als stroomschema: Nederlands, Engels en Arabisch volledig; Turks en Dari/Farsi de kernpagina's).
+Stand: 21 december 2026 (versie 1.2.2: werkwijzen per organisatie en browserstappen aangevuld, contactgegevens opnieuw gecontroleerd; vragenwijzer 0.2 als stroomschema: Nederlands, Engels en Arabisch volledig; Turks en Dari/Farsi de kernpagina's).
 
 ## Automatische tests
 
@@ -94,6 +94,9 @@ Afwijkingen in betekenis, ontkenningen, getallen, telefoonnummers of tijden zijn
 
 ## Handmatig gecontroleerd
 
+- **Contactgegevens (21 december):** elk telefoonnummer en e-mailadres van de vijftien organisaties staat nog op de eigen website; ook de openingstijden kloppen. Tijden op feestdagen toegevoegd bij Slachtofferhulp Nederland en Meld Misdaad Anoniem.
+- **Browserstappen (21 december):** Chrome en Firefox, op de computer en op Android, vergeleken met de hulppagina's van Google en Mozilla. Niet geprobeerd op een Android-telefoon.
+- **Screenshots (21 december):** de tabel met werkvelden (Nederlands, en Arabisch op mobiel), de uitkomst van de vragenwijzer voor de migratieketen en voor de politie, en "Veilig gebruiken" (Nederlands op mobiel, Dari/Farsi).
 - **De vier testformulieren (21 december):** ze openen zonder in te loggen, vragen geen e-mailadres en hebben de vragen uit het script (kort: 8 vragen; lang: 23 en 20).
 - **Screenshots op 1280 px en mobiel:** home, zelf hulp, professional en de vragenwijzer (start, vooraf, uitkomst). Ook de vaste kop bij scrollen op 1024 en 1280 px.
 - **Op 320 px, alle pagina's met uitklapblokken open:** geen tekst steekt buiten zijn kaart of blok.

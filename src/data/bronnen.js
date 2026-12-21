@@ -6,11 +6,82 @@
  * - Opmaak: *tekst* is cursief. Een URL wordt vanzelf een link.
  * - sorteer: sorteersleutel als de alfabetische volgorde van de APA-tekst niet klopt
  *   (z.d. vóór werken met een datum; a en b bij dezelfde auteur).
- * - "Geraadpleegd op 14 december 2026": de bron is die dag zelf nagelezen.
+ * - "Geraadpleegd op …": de bron is die dag zelf nagelezen.
  * - Persoonlijke communicatie staat alleen in de tekst, niet in deze lijst.
  */
 (function (root) {
   var bronnen = [
+    {
+      id: 'coa-zd',
+      apa: 'Centraal Orgaan opvang asielzoekers. (z.d.). *Veiligheid in en rond azc\'s*. Geraadpleegd op 21 december 2026, van https://www.coa.nl/nl/veiligheid-en-rond-azcs'
+    },
+    {
+      id: 'eerste-kamer-2026',
+      sorteer: 'Eerste Kamer der Staten-Generaal 2026',
+      apa: 'Eerste Kamer der Staten-Generaal. (2026, 15 december). *Korte aantekeningen vergadering commissie Justitie en Veiligheid (J&V)*. Geraadpleegd op 21 december 2026, van https://www.eerstekamer.nl/korteaantekening/20261215_j_v'
+    },
+    {
+      id: 'ind-2021',
+      apa: 'Immigratie- en Naturalisatiedienst. (2021, 8 april). *Rol contactpersonen mensenhandel en gendergerelateerde zaken regulier* (Werkinstructie 2021/5). Geraadpleegd op 21 december 2026, van https://cmr.jur.ru.nl/cmr/tbv/tbv13/21/wi.2021.05.pdf'
+    },
+    {
+      id: 'ind-2026',
+      apa: 'Immigratie- en Naturalisatiedienst. (2026). *Mensenhandel in asielzaken* (Werkinstructie 2026/21). Geraadpleegd op 21 december 2026, van https://cmr.jur.ru.nl/cmr/tbv/tbv13/26/wi.2026.21.pdf'
+    },
+    {
+      id: 'jeugdwet',
+      apa: '*Jeugdwet*. (2014, 1 maart). Overheid.nl. Geraadpleegd op 21 december 2026, van https://wetten.overheid.nl/BWBR0034925'
+    },
+    {
+      id: 'kst-i-36835-a',
+      apa: '*Kamerstukken I, 36835, A*. (2026, 6 oktober). Overheid.nl. Geraadpleegd op 21 december 2026, van https://zoek.officielebekendmakingen.nl/kst-36835-A.html'
+    },
+    {
+      id: 'kst-i-36835-e',
+      apa: '*Kamerstukken I, 36835, E*. (2026, 7 december). Eerste Kamer der Staten-Generaal. Geraadpleegd op 21 december 2026, van https://www.eerstekamer.nl/behandeling/20261207/nota_naar_aanleiding_van_het/info'
+    },
+    {
+      id: 'mozilla-zd',
+      sorteer: 'Mozilla 0000',
+      apa: 'Mozilla. (z.d.). *Navigatie-, zoek- en downloadgeschiedenis verwijderen in Firefox*. Mozilla Support. Geraadpleegd op 21 december 2026, van https://support.mozilla.org/nl/kb/navigatie-zoek-en-downloadgeschiedenis-verwijderen'
+    },
+    {
+      id: 'mozilla-2023',
+      sorteer: 'Mozilla 2023',
+      apa: 'Mozilla. (2023, 17 september). *Uw zoekgeschiedenis wissen in Firefox voor Android*. Mozilla Support. Geraadpleegd op 21 december 2026, van https://support.mozilla.org/nl/kb/uw-zoekgeschiedenis-wissen-firefox-android'
+    },
+    {
+      id: 'nr-2024',
+      apa: 'Nationaal Rapporteur Mensenhandel en Seksueel Geweld tegen Kinderen. (2024, 3 december). *Van puzzelstukjes naar signaal? Een verkenning van signalering van slachtofferschap van mensenhandel in de asielketen en -opvang*. Geraadpleegd op 21 december 2026, van https://www.nationaalrapporteur.nl/site/binaries/site-content/collections/documents/2024/12/03/verkenning-van-signalering-van-slachtofferschap-mensenhandel-in-de-asielketen-en--opvang/Van+puzzelstukjes+naar+signaal.pdf'
+    },
+    {
+      id: 'nr-2025',
+      apa: 'Nationaal Rapporteur Mensenhandel en Seksueel Geweld tegen Kinderen. (2025, 3 april). *Rijke signalen, wisselende opvolging: Knelpunten en kansen voor opsporingsinstanties in de aanpak van mensenhandel*. Geraadpleegd op 21 december 2026, van https://www.nationaalrapporteur.nl/site/binaries/site-content/collections/documents/2025/04/03/rijke-signalen-wisselende-opvolging/Rijke+signalen%2C+wisselende+opvolging+%282025%29.pdf'
+    },
+    {
+      id: 'nidos-zd',
+      apa: 'Nidos. (z.d.). *Nidos, toonaangevend in voogdij en opvang*. Geraadpleegd op 21 december 2026, van https://www.nidos.nl/'
+    },
+    {
+      id: 'om-2022a',
+      apa: 'Openbaar Ministerie. (2022a, 18 januari). *Aanwijzing huiselijk geweld en kindermishandeling (2022A001)*. Staatscourant 2022, 877. Geraadpleegd op 21 december 2026, van https://zoek.officielebekendmakingen.nl/stcrt-2022-877.html'
+    },
+    {
+      id: 'om-2022b',
+      apa: 'Openbaar Ministerie. (2022b, 2 maart). *Aanwijzing mensenhandel (2022A002)*. Staatscourant 2022, 5901. Geraadpleegd op 21 december 2026, van https://zoek.officielebekendmakingen.nl/stcrt-2022-5901.html'
+    },
+    {
+      id: 'ridderbos-hovingh-2020',
+      apa: 'Ridderbos-Hovingh, C. M., Frederiks, B. J. M., Veen, C., Tingen, A., Beukers, M., Geertsema, J. B., Van Dijk, P. H. H., Woestenburg, N. O. M., & Winter, H. B. (2020). *Evaluatie Wet verplichte meldcode huiselijk geweld en kindermishandeling* (Reeks evaluatie regelgeving, deel 47). ZonMw. Geraadpleegd op 21 december 2026, van https://open.overheid.nl/documenten/ronl-784c02b6-1fb5-422f-a291-4c050947f825/pdf'
+    },
+    {
+      id: 'stb-2013-142',
+      apa: '*Staatsblad 2013, 142*. (2013, 19 april). Overheid.nl. Geraadpleegd op 21 december 2026, van https://zoek.officielebekendmakingen.nl/stb-2013-142.html'
+    },
+    {
+      id: 'wet-coa',
+      apa: '*Wet Centraal Orgaan opvang asielzoekers*. (1994, 19 mei). Overheid.nl. Geraadpleegd op 21 december 2026, van https://wetten.overheid.nl/BWBR0006685'
+    },
     {
       id: 'apple-zd',
       apa: 'Apple. (z.d.). *Je Safari-geschiedenis, cache en cookies verwijderen op de iPhone*. Apple Support. Geraadpleegd op 14 december 2026, van https://support.apple.com/nl-nl/105082'
@@ -54,7 +125,8 @@
     },
     {
       id: 'eerste-kamer-36835',
-      apa: 'Eerste Kamer der Staten-Generaal. (z.d.). *Implementatiewet herziene Europese richtlijn mensenhandel (36.835)*. Geraadpleegd op 14 december 2026, van https://www.eerstekamer.nl/wetsvoorstel/36835_implementatiewet_herziene'
+      sorteer: 'Eerste Kamer der Staten-Generaal 0000',
+      apa: 'Eerste Kamer der Staten-Generaal. (z.d.). *Implementatiewet herziene Europese richtlijn mensenhandel (36.835)*. Geraadpleegd op 21 december 2026, van https://www.eerstekamer.nl/wetsvoorstel/36835_implementatiewet_herziene'
     },
     {
       id: 'emm-2024',
@@ -68,7 +140,7 @@
     {
       id: 'google-zd-b',
       sorteer: 'Google 0000 b',
-      apa: 'Google. (z.d.-b). *Je Chrome-browsegeschiedenis checken of verwijderen*. Google Chrome Help. Geraadpleegd op 14 december 2026, van https://support.google.com/chrome/answer/95589?hl=nl'
+      apa: 'Google. (z.d.-b). *Je Chrome-browsegeschiedenis checken of verwijderen*. Google Chrome Help. Geraadpleegd op 21 december 2026, van https://support.google.com/chrome/answer/95589?hl=nl'
     },
     {
       id: 'handelingen-ek-2026-01',

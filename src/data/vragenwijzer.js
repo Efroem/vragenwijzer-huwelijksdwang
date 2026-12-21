@@ -2,7 +2,7 @@
  * Vragenwijzer huwelijksdwang en uitbuiting: alle vragen, antwoorden, regels, uitleg en teksten.
  *
  * STATUS: de beslisregels zijn een CONCEPT, te toetsen door een juridisch expert.
- * Juridische stand: 14 december 2026.
+ * Juridische stand: 21 december 2026.
  *
  * Aanpassen zonder de code te kennen:
  * - Teksten per taal: { nl: '…', en: '…' }. Ontbreekt een taal, dan toont de site het Nederlands.
@@ -613,7 +613,7 @@
       onbekendLeeg: { nl: 'Je hebt bij geen enkele vraag "weet ik (nog) niet" gekozen.' },
       vervolgKop: { nl: 'Vervolgstappen' },
       contactKop: { nl: 'Contact en advies' },
-      standKop: { nl: 'Juridische stand per 14 december 2026' },
+      standKop: { nl: 'Juridische stand per 21 december 2026' },
       stand: { nl: 'Nu geldt artikel 273f van het Wetboek van Strafrecht. Vanaf 1 april 2027 noemt de wet uitbuiting "bij gedwongen huwelijken" uitdrukkelijk als vorm van uitbuiting ([*Staatsblad 2026, 312*, 2026](bron:stb-2026-312); [*Staatsblad 2026, 429*, 2026](bron:stb-2026-429)).' },
       geenOordeel: { nl: 'Deze uitkomst is een indicatie, geen juridisch oordeel. Of iets mensenhandel is, beoordelen uiteindelijk de politie, het Openbaar Ministerie en de rechter. De beslisregels zijn een concept, te toetsen door een juridisch expert.' }
     },
@@ -648,7 +648,7 @@
       meldcodeBron: { nl: 'De vijf stappen van de meldcode ([Rijksoverheid, 2025](bron:rijksoverheid-meldcode)). Bij stap 5 stel je twee vragen: is hulp verlenen of organiseren (ook) mogelijk, en is melden bij Veilig Thuis noodzakelijk? Je meldt bij acute of structurele onveiligheid. Bij (vermoedens van) eergerelateerd geweld raadpleeg je altijd een deskundige van Veilig Thuis of de politie; bij huwelijksdwang of achterlating kan dat ook het LKHA zijn ([Bakker & Storms, 2020](bron:bakker-storms-2020)).' },
       minderjarigKop: { nl: 'Jonger dan 18' },
       minderjarig: [
-        { nl: 'Volg de meldcode. Spreek ouders pas aan na overleg met een deskundige en een inschatting van de risico\'s ([Bakker & Storms, 2020](bron:bakker-storms-2020)).' },
+        { nl: 'Volg de meldcode als die voor jou geldt. Spreek ouders pas aan na overleg met een deskundige en een inschatting van de risico\'s ([Bakker & Storms, 2020](bron:bakker-storms-2020)).' },
         { nl: 'De jongere kan zelf de Kindertelefoon bellen of chatten.' }
       ],
       contacten: {
@@ -660,6 +660,7 @@
     },
 
     // Per werkveld: wat geldt voor jou?
+    // tekst: één alinea; punten (mag weg): een lijst eronder; meldcode: true toont de vijf stappen in de uitkomst.
     werkvelden: {
       zorg: {
         tekst: { nl: 'In de gezondheidszorg is de meldcode huiselijk geweld en kindermishandeling verplicht ([Rijksoverheid, 2025](bron:rijksoverheid-meldcode)). Huwelijksdwang is een vorm van huiselijk geweld ([Rijksoverheid, z.d.](bron:rijksoverheid-huwelijksdwang)).' },
@@ -678,12 +679,23 @@
         meldcode: true
       },
       migratie: {
-        tekst: { nl: 'De meldcode huiselijk geweld en kindermishandeling is verplicht in onder meer de gezondheidszorg, de jeugdhulp en justitie ([Rijksoverheid, 2025](bron:rijksoverheid-meldcode)). [CONTROLEREN: of en hoe de meldcode geldt voor IND, COA, VluchtelingenWerk en Nidos] [AANVULLEN: eigen werkwijzen in de migratieketen bij signalen van mensenhandel]' },
+        tekst: { nl: 'Wat geldt, verschilt per organisatie. Vraag ook naar de afspraken in je eigen organisatie. Advies vragen bij Veilig Thuis of het LKHA kan altijd.' },
+        punten: [
+          { nl: '**COA:** de meldcode huiselijk geweld en kindermishandeling is verplicht ([*Wet Centraal Orgaan opvang asielzoekers*, 1994, Artikel 9a](bron:wet-coa)). Overleg met de aandachtsfunctionaris huiselijk geweld en kindermishandeling. Bij signalen van mensenhandel overleg je met de contactpersoon mensenhandel en mensensmokkel ([COA, z.d.](bron:coa-zd)).' },
+          { nl: '**Nidos:** de meldcode is verplicht voor gecertificeerde instellingen ([*Jeugdwet*, 2014, Artikel 4.1.7](bron:jeugdwet)), en Nidos is gecertificeerd ([Nidos, z.d.](bron:nidos-zd)). Bij signalen van mensenhandel overleg je met collega\'s, onder wie een gedragswetenschapper. Als het nodig is, kan de jongere naar de beschermde opvang ([Nationaal Rapporteur, 2024](bron:nr-2024)).' },
+          { nl: '**IND:** de wet die de meldcode invoerde, noemt de IND niet ([*Staatsblad 2013, 142*, 2013](bron:stb-2013-142)). Bij signalen van mensenhandel in een asielzaak ga je naar het aanspreekpunt mensenhandel op je locatie. Het signaal gaat daarna naar de politie (AVIM) ([IND, 2026](bron:ind-2026)). Bij huwelijksdwang of achterlating overleg je met een contactpersoon. Die vraagt bij eergerelateerd geweld advies aan het expertisecentrum van de politie, het LEC EGG ([IND, 2021](bron:ind-2021)).' },
+          { nl: '**VluchtelingenWerk:** vraag in je organisatie of de meldcode voor jouw werk geldt. In de maatschappelijke ondersteuning is die verplicht ([Rijksoverheid, 2025](bron:rijksoverheid-meldcode)). Een eigen werkwijze is niet gevonden in openbare bronnen.' }
+        ],
         meldcode: true
       },
       politie: {
-        tekst: { nl: 'De meldcode huiselijk geweld en kindermishandeling is verplicht in onder meer justitie ([Rijksoverheid, 2025](bron:rijksoverheid-meldcode)). [CONTROLEREN: of en hoe de meldcode geldt voor politie, KMar en OM] [AANVULLEN: eigen werkinstructies van politie, KMar en OM bij mensenhandel en eergerelateerd geweld]' },
-        meldcode: true
+        tekst: { nl: 'De wet over de meldcode geldt niet voor de politie. De politie meldt wel bij Veilig Thuis ([Ridderbos-Hovingh et al., 2020](bron:ridderbos-hovingh-2020)). De KMar en het OM staan niet in die wet ([*Staatsblad 2013, 142*, 2013](bron:stb-2013-142)). Volg de aanwijzingen van het OM en de instructies van je eigen organisatie.' },
+        punten: [
+          { nl: '**Mensenhandel:** elk signaal moet worden opgepakt. Zijn er genoeg aanknopingspunten? Dan volgt onderzoek in overleg met de officier van justitie. Een aangifte is daarvoor niet nodig. Vóór een aangifte is er een informatief gesprek, tenzij dat door een acute situatie niet kan ([Openbaar Ministerie, 2022b](bron:om-2022b)).' },
+          { nl: '**Huwelijksdwang en eergerelateerd geweld:** huwelijksdwang valt onder huiselijk geweld. Bij eergerelateerd geweld is de methode van het Landelijk Expertisecentrum Eergerelateerd Geweld (LEC EGG) van de politie de leidraad. Strafrechtelijk ingrijpen kan tot escalatie leiden. Houd daar rekening mee ([Openbaar Ministerie, 2022a](bron:om-2022a)).' },
+          { nl: '**KMar:** signalen van mensenhandel gaan in beginsel zo snel mogelijk naar de politie. Op de aangewezen luchthavens kan de KMar soms zelf een onderzoek starten ([Nationaal Rapporteur, 2025](bron:nr-2025)).' }
+        ],
+        meldcode: false
       },
       gespecialiseerd: {
         tekst: { nl: 'Je organisatie heeft eigen werkwijzen. Overleg met een collega, en bij mogelijke mensenhandel met CoMensha en de zorgcoördinator mensenhandel in de regio.' },

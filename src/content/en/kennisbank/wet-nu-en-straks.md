@@ -1,5 +1,5 @@
 ---
-vertaaldVan: 205d85b80a
+vertaaldVan: 4fb679d05e
 titel: What does the law say, now and in future?
 kort: The law, now and in future
 volgorde: 5
@@ -14,7 +14,7 @@ beschrijving: What the law now says about forced marriage and human trafficking,
 ---
 
 ::: blok blok--let
-**Position as at 14 December 2026.** Laws and bills can change. Check the current position at [wetten.overheid.nl](https://wetten.overheid.nl/BWBR0001854) and [eerstekamer.nl](https://www.eerstekamer.nl/wetsvoorstel/36835_implementatiewet_herziene).
+**Position as at 21 December 2026.** Laws and bills can change. Check the current position at [wetten.overheid.nl](https://wetten.overheid.nl/BWBR0001854) and [eerstekamer.nl](https://www.eerstekamer.nl/wetsvoorstel/36835_implementatiewet_herziene).
 :::
 
 ## What applies now?
@@ -52,7 +52,11 @@ In the debate in the Eerste Kamer, exploitation within a marriage that was enter
 
 ## What is still with the Eerste Kamer?
 
-Bill 36 835 is intended to transpose the revised European directive against human trafficking further into Dutch law. The Tweede Kamer (House of Representatives) adopted the bill on 6 October 2026 without a vote against. On 14 December 2026, the Eerste Kamer (Senate) had not yet scheduled a date for dealing with it ([Eerste Kamer der Staten-Generaal, z.d.](bron:eerste-kamer-36835)). Two amendments are important for this subject:
+Bill 36 835 is intended to transpose the revised European directive against human trafficking further into Dutch law. The Tweede Kamer (House of Representatives) adopted the bill on 6 October 2026 without a vote against. It is now with the Eerste Kamer (Senate). On 21 December 2026, no date had yet been scheduled for dealing with it ([Eerste Kamer der Staten-Generaal, z.d.](bron:eerste-kamer-36835)).
+
+On 15 December 2026, the committee of the Eerste Kamer decided to wait first for advice from the Autoriteit Persoonsgegevens (Dutch data protection authority) ([Eerste Kamer der Staten-Generaal, 2026](bron:eerste-kamer-2026)). That advice is about another part of the bill: the rules for websites with sex advertisements ([*Kamerstukken I, 36835, E*, 2026](bron:kst-i-36835-e)).
+
+Two amendments are important for this subject. Both are in the bill that is now with the Eerste Kamer ([*Kamerstukken I, 36835, A*, 2026](bron:kst-i-36835-a)):
 
 - **Exploitation within a marriage (amendment 31).** The bill now also names exploitation "within a marriage or registered partnership" (our translation). This also applies if the marriage was not entered into under coercion, and also if someone cannot leave the marriage (marital captivity). According to the explanatory note, an ordinary argument in a marriage, an unequal division of tasks or a marriage that someone regrets are not covered. According to the explanatory note, it also concerns religious and informal marriages and other lasting relationships that resemble a marriage. This is only in the explanatory note, not in the text of the law itself ([*Kamerstukken II, 36835, nr. 31*, 2026](bron:kst-36835-31)).
 - **Intent instead of purpose (amendment 30).** Now it must be proven that the perpetrator had the purpose of exploiting someone ("oogmerk"). The amendment replaces this with intent ("opzet"). It is then enough that the perpetrator knowingly and willingly accepted the substantial chance that the other person would be exploited (conditional intent). This makes a conviction easier ([*Kamerstukken II, 36835, nr. 30*, 2026](bron:kst-36835-30)).

@@ -1,5 +1,5 @@
 ---
-vertaaldVan: abdb5fe6c6
+vertaaldVan: 1261f6b3c8
 titel: How the question guide works
 kort: How it works
 intro: Which questions the question guide asks, in which order, how the result is reached and what the limits are. The decision rules are a draft and are still to be reviewed by a legal expert.
@@ -7,7 +7,7 @@ beschrijving: The route and the decision rules of the question guide in plain la
 ---
 
 ::: blok blok--let
-**Draft, to be reviewed by a legal expert.** The question guide is a tool for the conversation and for consulting an expert. It is not a legal judgement. Legal position: 14 December 2026.
+**Draft, to be reviewed by a legal expert.** The question guide is a tool for the conversation and for consulting an expert. It is not a legal judgement. Legal position: 21 December 2026.
 :::
 
 ## How the question guide is built

@@ -94,6 +94,7 @@ Afwijkingen in betekenis, ontkenningen, getallen, telefoonnummers of tijden zijn
 
 ## Handmatig gecontroleerd
 
+- **De vier testformulieren (21 december):** ze openen zonder in te loggen, vragen geen e-mailadres en hebben de vragen uit het script (kort: 8 vragen; lang: 23 en 20).
 - **Screenshots op 1280 px en mobiel:** home, zelf hulp, professional en de vragenwijzer (start, vooraf, uitkomst). Ook de vaste kop bij scrollen op 1024 en 1280 px.
 - **Op 320 px, alle pagina's met uitklapblokken open:** geen tekst steekt buiten zijn kaart of blok.
 - **15 december, screenshots op 375 en 1280 px:** de kennisbank (met en zonder zoekterm), de oefencasussen, casus 3 met de uitwerking open en de homepage met "Meer weten?".
@@ -150,7 +151,6 @@ Op 21 december, op een lege, lokale WordPress 7.2 in het Nederlands (thema Twent
 ## Nog te doen
 
 - **De plugin** op een testomgeving van het LKHA, met hun eigen thema.
-- **De twee korte testformulieren** na het aanmaken: elke link openen zonder in te loggen (de twee lange openen zo goed, 21 december).
 - **Edge:** staat niet op deze computer. De zip handmatig testen in Edge.
 - **Echte telefoon:** iPhone (Safari) en Android (Chrome), vooral de knop "Website sluiten" en voorlezen.
 - **Voorlezen met een echte stem:** starten en stoppen werkt (met de hand geprobeerd op 21 december). Nog te proberen: Edge én Chrome, en een telefoon.

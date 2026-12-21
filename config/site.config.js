@@ -21,10 +21,10 @@ module.exports = {
   testMode: true,
   // Links naar de testformulieren (Google Forms), voor de knoppen op de testpagina.
   // Leeg = er staat "Het feedbackformulier volgt nog". Maken: docs/testformulieren/testformulieren.gs
-  feedbackUrlKort: '',          // professionals, korte test (5 tot 10 minuten)
-  feedbackUrl: 'https://docs.google.com/forms/d/e/1FAIpQLSebHelgMyabGEJDiJyC_zGJI83d-PcIgzyU0cU9RmEN3E1N1A/viewform', // professionals, lange test
-  feedbackUrlTechniekKort: '',  // technische achtergrond, korte test (5 tot 10 minuten)
-  feedbackUrlTechniek: 'https://docs.google.com/forms/d/e/1FAIpQLSfg4Dm_kmxDZ130jc75UAwNdbjC8afOZMAw7qExBvj99uwLaA/viewform', // technische achtergrond, lange test
+  feedbackUrlKort: 'https://docs.google.com/forms/d/e/1FAIpQLSfyvd21Ab4kt6GmZg8GNRStQJtwn5zhRSe6UfovN0TNMpRq2g/viewform', // professionals, korte test (5 tot 10 minuten)
+  feedbackUrl: 'https://docs.google.com/forms/d/e/1FAIpQLSevm-rBmD5w2SKVXVHtdUkvtDrEten4AIlXer1eBnxs-VA42g/viewform', // professionals, lange test
+  feedbackUrlTechniekKort: 'https://docs.google.com/forms/d/e/1FAIpQLSfIThk_ejZJusZCA6rF_HMrJlx1g2kIbRaZksVR1lIi2eEhvg/viewform', // technische achtergrond, korte test (5 tot 10 minuten)
+  feedbackUrlTechniek: 'https://docs.google.com/forms/d/e/1FAIpQLSeyEk9QkeRPbYs_2ZdMRJ0L5zQjm4Ga0fvJLkTM1FJ5-Qi0Cw/viewform', // technische achtergrond, lange test
 
   // Zolang dit true is, krijgt elke pagina <meta name="robots" content="noindex">.
   // robots.txt blokkeert niets, anders ziet een zoekmachine de noindex niet.

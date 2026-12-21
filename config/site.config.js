@@ -17,21 +17,24 @@ module.exports = {
     naam: ''
   },
 
-  // Testfase: toont de testpagina en (als feedbackUrl gevuld is) de feedbackknop.
+  // Testfase: toont de testpagina en de testbalk.
   testMode: true,
-  // Link naar het feedbackformulier (Google Forms). Leeg = knop verborgen.
-  feedbackUrl: '',          // formulier voor professionals
-  feedbackUrlTechniek: '',  // formulier voor testers met een technische achtergrond
+  // Links naar de testformulieren (Google Forms), voor de knoppen op de testpagina.
+  // Leeg = er staat "Het feedbackformulier volgt nog". Maken: docs/testformulieren/testformulieren.gs
+  feedbackUrlKort: '',          // professionals, korte test (5 tot 10 minuten)
+  feedbackUrl: 'https://docs.google.com/forms/d/e/1FAIpQLSebHelgMyabGEJDiJyC_zGJI83d-PcIgzyU0cU9RmEN3E1N1A/viewform', // professionals, lange test
+  feedbackUrlTechniekKort: '',  // technische achtergrond, korte test (5 tot 10 minuten)
+  feedbackUrlTechniek: 'https://docs.google.com/forms/d/e/1FAIpQLSfg4Dm_kmxDZ130jc75UAwNdbjC8afOZMAw7qExBvj99uwLaA/viewform', // technische achtergrond, lange test
 
   // Zolang dit true is, krijgt elke pagina <meta name="robots" content="noindex">.
   // robots.txt blokkeert niets, anders ziet een zoekmachine de noindex niet.
   noindex: true,
 
   // Waar de knop "Website sluiten" naartoe gaat (een neutrale site).
-  quickExitUrl: 'https://www.knmi.nl/nederland-nu/weer/verwachtingen',
+  quickExitUrl: 'https://www.google.com/',
 
   // Versie en datum (staan in de voettekst en op "Over dit project").
-  versie: '1.2.0',
+  versie: '1.2.1',
   datum: '2026-12-21',
 
   // Adres van de live site (voor de link in documenten; de site zelf gebruikt relatieve links).

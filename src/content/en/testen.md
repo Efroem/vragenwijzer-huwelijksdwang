@@ -1,5 +1,5 @@
 ---
-vertaaldVan: e62a6b0ed1
+vertaaldVan: 26c1d6e078
 titel: Help us test
 kort: Testing
 intro: Will you help us test this site? Thank you. Choose the test below that suits you.
@@ -10,12 +10,30 @@ beschrijving: Instructions for testers of the question guide, for professionals 
 **Never enter real names or details of clients.** Only use the test cases. The question guide does not store anything, but this is a test.
 :::
 
-- [Test for professionals](#professionals): you work, for example, in healthcare, education, a shelter or the police. Time: about 30 minutes.
-- [Test for people with a technical background](#techniek): you know a lot about, for example, websites, WordPress, accessibility or security. Time: 30 to 45 minutes.
+Each test has a short and a long version. One test is enough.
+
+- **For professionals:** you work, for example, in healthcare, education, a shelter or the police.
+  - [Short test for professionals](#professionals-kort): 5 to 10 minutes.
+  - [Long test for professionals](#professionals-lang): about 30 minutes.
+- **For people with a technical background:** you know a lot about, for example, websites, WordPress, accessibility or security.
+  - [Short technical test](#techniek-kort): 5 to 10 minutes.
+  - [Long technical test](#techniek-lang): 30 to 45 minutes.
 
 The forms do not ask for your name or email address. They are hosted by Google; Google's privacy policy applies to the forms. The forms are in Dutch.
 
 ## Test for professionals {#professionals}
+
+### Short test: 5 to 10 minutes {#professionals-kort}
+
+1. Read the situation in [case 2](pagina:oefencasussen/casus-2). Do not open the worked answer under the case yet.
+2. Go through the [question guide](pagina:vragenwijzer) with that case in mind. Choose the field of work you work in yourself.
+3. Remember the result of part A and part B. The form asks about it.
+4. Fill in the form.
+5. Then open the worked answer under the case and compare it with your result.
+
+[[feedback: professionals kort]]
+
+### Long test: about 30 minutes {#professionals-lang}
 
 1. Read test case 2: [Case 2](pagina:oefencasussen/casus-2). You can also find the test cases on the [Practice cases](pagina:oefencasussen) page, with the label **Test case**. Do not open the worked answer under the case yet.
 2. Go through the [question guide](pagina:vragenwijzer) with that case in mind. Choose the field of work you work in yourself.
@@ -25,9 +43,22 @@ The forms do not ask for your name or email address. They are hosted by Google; 
 6. Fill in the form.
 7. Then open the worked answer under each case and compare it with your result.
 
-[[feedback]]
+[[feedback: professionals lang]]
 
 ## Test for people with a technical background {#techniek}
+
+### Short test: 5 to 10 minutes {#techniek-kort}
+
+1. Open a page from the submenu under one of the three buttons at the top. On a computer, move your mouse over the button. On a phone, open the menu and tap the arrow.
+2. Choose another language and then go back to English.
+3. Start the [question guide](pagina:vragenwijzer), answer a few questions and click "Stop and view the advice".
+4. Have a page read aloud, for example [I need help myself](pagina:zelf), and stop the reading again. No button? Then your device does not have a suitable voice.
+5. Press "Close website". Then open this test page again.
+6. Fill in the form.
+
+[[feedback: techniek kort]]
+
+### Long test: 30 to 45 minutes {#techniek-lang}
 
 Feel free to skip anything you cannot test. If something goes wrong, write down the page, your browser and what you did.
 
@@ -53,4 +84,4 @@ Feel free to skip anything you cannot test. If something goes wrong, write down 
 
 Then fill in the form.
 
-[[feedback: techniek]]
+[[feedback: techniek lang]]

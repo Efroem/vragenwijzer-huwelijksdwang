@@ -113,4 +113,4 @@ Wil je een vaste Engelse of Arabische versie van de vragenwijzer? Maak een nieuw
 - De plugin haalt niets op bij andere servers, plaatst geen cookies en bewaart geen antwoorden. In de database staan alleen de gemaakte pagina's en een lijst met hun nummers.
 - Alle stijlen van de vragenwijzer staan binnen de class `.vw`. De kleuren zijn CSS-variabelen, bovenaan in `vragenwijzer.css`.
 - Liever zonder plugin? In de map `overdracht/` staan alle pagina's als schone HTML en de vragenwijzer als één script en één stijlbestand. Zie `overdracht/LEESMIJ.md`.
-- Zelf testers laten meekijken? `docs/testformulieren/testformulieren.gs` maakt twee Google-formulieren: een voor professionals en een voor testers met een technische achtergrond. Bovenin het bestand staat hoe.
+- Zelf testers laten meekijken? `docs/testformulieren/testformulieren.gs` maakt Google-formulieren voor professionals en voor testers met een technische achtergrond, elk in een korte en een lange versie. Bovenin het bestand staat hoe.

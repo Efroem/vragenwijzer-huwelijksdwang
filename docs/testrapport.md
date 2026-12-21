@@ -1,12 +1,12 @@
 # Testrapport
 
-Stand: 21 december 2026 (versie 1.2.0: submenu's, meer talen, testformulieren en de WordPress-plugin; vragenwijzer 0.2 als stroomschema: Nederlands, Engels en Arabisch volledig; Turks en Dari/Farsi de kernpagina's).
+Stand: 21 december 2026 (versie 1.2.1: submenu's, meer talen, testformulieren en de WordPress-plugin; vragenwijzer 0.2 als stroomschema: Nederlands, Engels en Arabisch volledig; Turks en Dari/Farsi de kernpagina's).
 
 ## Automatische tests
 
 | Test | Hoe | Resultaat |
 |---|---|---|
-| Beslisregels, route, data, vertalingen en overname | `npm test` (node:test) | 62 van 62 geslaagd |
+| Beslisregels, route, data, vertalingen en overname | `npm test` (node:test) | 64 van 64 geslaagd |
 | E2e Chromium, desktop | `npm run test:e2e` (Playwright 1.66 + axe-core 4.14) | 210 van 210 geslaagd |
 | E2e Firefox, desktop | idem | 206 geslaagd, 4 overgeslagen |
 | E2e Chromium, mobiel (Pixel 7) | idem | 199 geslaagd, 11 overgeslagen |
@@ -150,10 +150,10 @@ Op 21 december, op een lege, lokale WordPress 7.2 in het Nederlands (thema Twent
 ## Nog te doen
 
 - **De plugin** op een testomgeving van het LKHA, met hun eigen thema.
-- **De testformulieren** na het aanmaken: elke link openen in een privévenster, zonder in te loggen.
+- **De twee korte testformulieren** na het aanmaken: elke link openen zonder in te loggen (de twee lange openen zo goed, 21 december).
 - **Edge:** staat niet op deze computer. De zip handmatig testen in Edge.
 - **Echte telefoon:** iPhone (Safari) en Android (Chrome), vooral de knop "Website sluiten" en voorlezen.
-- **Voorlezen met een echte stem:** Edge of Chrome op Windows met een Nederlandse stem: starten, stoppen en opnieuw starten.
+- **Voorlezen met een echte stem:** starten en stoppen werkt (met de hand geprobeerd op 21 december). Nog te proberen: Edge én Chrome, en een telefoon.
 - **Schermlezer:** NVDA (Windows) en VoiceOver (iPhone), de vragenwijzer van begin tot advies en "Ik heb zelf hulp nodig".
 - **Inhoud:**
   - de juridische toets van de beslisregels en van de kennisbank-onderwerpen over de wet en de rechtspraak;

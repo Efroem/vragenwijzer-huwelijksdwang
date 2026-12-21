@@ -1,5 +1,5 @@
 ---
-vertaaldVan: 3fb72bfe3e
+vertaaldVan: dcb8b16111
 titel: Bu siteyi güvenle kullan
 kort: Güvenli kullanım
 intro: Biri telefonuna ya da bilgisayarına bakıyor olabilir mi? Burada bu siteyi nasıl güvenle kullanacağını okuyabilirsin.
@@ -8,7 +8,7 @@ beschrijving: Bu siteden hızlıca çıkmak, geçmişini silmek ve gizli gezinme
 
 ## Hızlıca çık
 
-- Kırmızı **Siteyi kapat** düğmesine tıkla. O zaman hemen hava durumuyla ilgili başka bir web sitesine gidersin.
+- Kırmızı **Siteyi kapat** düğmesine tıkla. O zaman hemen Google'a gidersin.
 - Ya da **Esc** tuşuna arka arkaya iki kez hızlıca bas.
 - Bulunduğun sayfa o zaman "Geri" düğmesinden kaybolur. Bu sitenin diğer sayfaları geçmişinde yine de görünebilir. Bu yüzden geçmişini de sil (aşağıya bak).
 

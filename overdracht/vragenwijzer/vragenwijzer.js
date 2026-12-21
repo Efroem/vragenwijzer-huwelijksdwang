@@ -1,4 +1,4 @@
-/*! Vragenwijzer huwelijksdwang en uitbuiting, versie 1.2.0 (21 december 2026). Losse widget: data, beslisregels en code. */
+/*! Vragenwijzer huwelijksdwang en uitbuiting, versie 1.2.1 (21 december 2026). Losse widget: data, beslisregels en code. */
 /* Gemaakt door scripts/overdracht.js. Pas de bron aan in de repository, niet dit bestand. */
 /* Gemaakt door scripts/build.js uit src/data/vragenwijzer.js en src/vertalingen/. Wijzig die bestanden, niet dit bestand. */
 (function (root) {

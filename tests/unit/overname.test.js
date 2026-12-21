@@ -88,7 +88,7 @@ test('Overnamehandleiding: afbeeldingen, knoppen en bestanden bestaan', () => {
 });
 
 /** Voert het Apps Script uit met een nagebootste FormApp en geeft de gemaakte formulieren terug. */
-function maakFormulieren() {
+function maakFormulieren(functie) {
   const formulieren = [];
   const log = [];
   const ketting = (doel) => new Proxy(doel, {
@@ -114,22 +114,38 @@ function maakFormulieren() {
     createTextValidation: () => maak({ build: () => 'validatie' })
   };
   const code = fs.readFileSync(path.join(ROOT, 'docs', 'testformulieren', 'testformulieren.gs'), 'utf8');
-  vm.runInNewContext(code + '\nmaakFormulieren();', { FormApp, Logger: { log: (t) => log.push(t) } });
+  vm.runInNewContext(code + `\n${functie}();`, { FormApp, Logger: { log: (t) => log.push(t) } });
   return { formulieren, log: log.join('\n') };
 }
 
-test('Testformulieren: twee formulieren, zonder e-mailadres, met links voor de config', () => {
-  const { formulieren, log } = maakFormulieren();
-  assert.equal(formulieren.length, 2);
-  for (const f of formulieren) {
-    assert.deepEqual([...f.gezet.setCollectEmail], [false]);
-    assert.deepEqual([...f.gezet.setPublished], [true]);
-    assert.ok(f.items.length > 10);
-    for (const item of f.items.filter((i) => i.soort !== 'pagina')) assert.ok(item.gezet.setRequired, String(item.gezet.setTitle));
-  }
-  for (const sleutel of ['feedbackUrl', 'feedbackUrlTechniek']) {
-    assert.ok(sleutel in config, sleutel);
-    assert.ok(log.includes(`${sleutel}: '`), sleutel);
+for (const { functie, sleutels, vragen } of [
+  { functie: 'maakKorteFormulieren', sleutels: ['feedbackUrlKort', 'feedbackUrlTechniekKort'], vragen: [6, 8] },
+  { functie: 'maakLangeFormulieren', sleutels: ['feedbackUrl', 'feedbackUrlTechniek'], vragen: [15, 40] }
+]) {
+  test(`Testformulieren, ${functie}: twee formulieren, zonder e-mailadres, met links voor de config`, () => {
+    const { formulieren, log } = maakFormulieren(functie);
+    assert.equal(formulieren.length, 2);
+    for (const f of formulieren) {
+      assert.deepEqual([...f.gezet.setCollectEmail], [false]);
+      assert.deepEqual([...f.gezet.setPublished], [true]);
+      const echte = f.items.filter((i) => i.soort !== 'pagina');
+      assert.ok(echte.length >= vragen[0] && echte.length <= vragen[1], `${f.titel}: ${echte.length} vragen`);
+      for (const item of echte) assert.ok(item.gezet.setRequired, String(item.gezet.setTitle));
+    }
+    for (const sleutel of sleutels) {
+      assert.ok(sleutel in config, sleutel);
+      assert.ok(log.includes(`${sleutel}: '`), sleutel);
+    }
+  });
+}
+
+test('Testpagina: elke test heeft een eigen knop, of "volgt nog" als de link ontbreekt', () => {
+  for (const [taal, ui] of [['nl', require('../../src/i18n/ui').nl], ['en', require('../../src/i18n/en')], ['ar', require('../../src/i18n/ar')]]) {
+    const html = fs.readFileSync(path.join(ROOT, 'dist', taal, 'testen', 'index.html'), 'utf8');
+    const urls = [config.feedbackUrlKort, config.feedbackUrl, config.feedbackUrlTechniekKort, config.feedbackUrlTechniek];
+    const knoppen = [...html.matchAll(/<a class="knop knop--goud extern" href="([^"]+)" rel="noopener noreferrer">/g)].map((m) => m[1]);
+    assert.deepEqual(knoppen, urls.filter(Boolean), taal);
+    assert.equal(html.split(ui.feedbackVolgt).length - 1, urls.filter((u) => !u).length, taal);
   }
 });
 
@@ -142,5 +158,5 @@ test('Testformulieren: de antwoorden zijn gelijk aan de uitkomsten van de vragen
   }
   for (const pagina of ['nl/testen/index.html']) assert.ok(code.includes(pagina));
   const testen = fs.readFileSync(path.join(ROOT, 'src', 'content', 'nl', 'testen.md'), 'utf8');
-  assert.ok(code.includes("'#techniek") && testen.includes('{#techniek}'));
+  for (const anker of ['techniek', 'techniek-kort', 'professionals-kort']) assert.ok(code.includes(`'#${anker}`) && testen.includes(`{#${anker}}`), anker);
 });

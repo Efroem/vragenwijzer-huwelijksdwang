@@ -339,7 +339,6 @@ schrijf('assets/js/vragenwijzer-data.js', dataBestand('vragenwijzer.js', 'VW_DAT
 const browserConfig = {
   quickExitUrl: config.quickExitUrl,
   testMode: config.testMode,
-  feedbackUrl: config.feedbackUrl,
   versie: config.versie,
   basisUrl: config.basisUrl,
   meerTalen: config.meerTalen ? require('../src/data/meertalen') : []

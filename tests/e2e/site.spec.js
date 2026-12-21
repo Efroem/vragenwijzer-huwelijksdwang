@@ -38,14 +38,14 @@ test('Smal scherm (320 px, WCAG 1.4.10): geen pagina schuift horizontaal', async
 
 test.describe('Snel weg', () => {
   test.beforeEach(async ({ page }) => {
-    await page.route('https://www.knmi.nl/**', (r) => r.fulfill({ contentType: 'text/html', body: '<!doctype html><title>Weer</title><p>Weer</p>' }));
+    await page.route('https://www.google.com/**', (r) => r.fulfill({ contentType: 'text/html', body: '<!doctype html><title>Google</title><p>Google</p>' }));
   });
 
   test('met de knop: de pagina wordt vervangen, niet toegevoegd aan de geschiedenis', async ({ page }) => {
     await page.goto('nl/ik-heb-hulp-nodig/index.html');
     const voor = await page.evaluate(() => history.length);
     await page.locator('[data-snelweg]').click();
-    await page.waitForURL(/knmi\.nl/);
+    await page.waitForURL('https://www.google.com/');
     expect(await page.evaluate(() => history.length)).toBe(voor);
   });
 
@@ -54,7 +54,7 @@ test.describe('Snel weg', () => {
     const voor = await page.evaluate(() => history.length);
     await page.keyboard.press('Escape');
     await page.keyboard.press('Escape');
-    await page.waitForURL(/knmi\.nl/);
+    await page.waitForURL('https://www.google.com/');
     expect(await page.evaluate(() => history.length)).toBe(voor);
   });
 
@@ -64,7 +64,7 @@ test.describe('Snel weg', () => {
     await page.waitForTimeout(1200);
     await page.keyboard.press('Escape');
     await page.waitForTimeout(300);
-    expect(page.url()).not.toMatch(/knmi/);
+    expect(page.url()).not.toMatch(/google/);
   });
 });
 

@@ -1,5 +1,5 @@
 ---
-vertaaldVan: 3fb72bfe3e
+vertaaldVan: dcb8b16111
 titel: Using this site safely
 kort: Using safely
 intro: Do you think someone is watching on your phone or computer? Here you can read how to use this site safely.
@@ -8,7 +8,7 @@ beschrijving: Leave this site quickly, clear your history and browse privately.
 
 ## Leave quickly
 
-- Click the red **Close website** button. You will go straight to another website, about the weather.
+- Click the red **Close website** button. You will go straight to Google.
 - Or press **Esc** twice quickly.
 - The page you were on then disappears from the "Back" button. Other pages of this site may still be in your history. So also clear your history (see below).
 

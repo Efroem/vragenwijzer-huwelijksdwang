@@ -21,7 +21,7 @@
     } catch (err) { /* negeren */ }
     doc.body.style.visibility = 'hidden';
     doc.title = '';
-    window.location.replace(cfg.quickExitUrl || 'https://www.knmi.nl/nederland-nu/weer/verwachtingen');
+    window.location.replace(cfg.quickExitUrl || 'https://www.google.com/');
   }
   var knoppen = doc.querySelectorAll('[data-snelweg]');
   for (var i = 0; i < knoppen.length; i++) knoppen[i].addEventListener('click', snelWeg);

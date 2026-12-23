@@ -1,6 +1,6 @@
 # Overdracht: inhoud en vragenwijzer voor WordPress
 
-Versie 1.2.2 van 21 december 2026. Deze map is gemaakt met `npm run overdracht` (na `npm run build`) en is bedoeld voor wie de inhoud in de WordPress-site van het LKHA plaatst.
+Versie 1.2.3 van 23 december 2026. Deze map is gemaakt met `npm run overdracht` (na `npm run build`) en is bedoeld voor wie de inhoud in de WordPress-site van het LKHA plaatst.
 
 ## Makkelijkste manier: de plugin
 

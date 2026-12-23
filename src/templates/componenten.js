@@ -332,8 +332,8 @@ ${c.meta.testcasus ? `<p class="label label--test">${escapeHtml(ctx.ui.testcasus
   },
 
   /**
-   * Knop naar een testformulier: [[feedback: professionals kort]], [[feedback: professionals lang]],
-   * [[feedback: techniek kort]] of [[feedback: techniek lang]]. Zonder link in de config: "volgt nog".
+   * Knop naar een testformulier: [[feedback: professionals]] of [[feedback: techniek]].
+   * Zonder link in de config: "volgt nog".
    * [[feedback]] zonder keuze: in de testfase een link naar de testpagina, daar kiest de lezer zelf.
    */
   feedback(args, ctx) {
@@ -342,12 +342,10 @@ ${c.meta.testcasus ? `<p class="label label--test">${escapeHtml(ctx.ui.testcasus
       return `<p><a class="knop knop--goud" href="${ctx.paginaUrl('testen')}">${escapeHtml(ctx.ui.testbannerLink)}</a></p>`;
     }
     const formulieren = {
-      'professionals kort': [ctx.config.feedbackUrlKort, ctx.ui.feedbackProfessionalKort],
-      'professionals lang': [ctx.config.feedbackUrl, ctx.ui.feedbackProfessionalLang],
-      'techniek kort': [ctx.config.feedbackUrlTechniekKort, ctx.ui.feedbackTechniekKort],
-      'techniek lang': [ctx.config.feedbackUrlTechniek, ctx.ui.feedbackTechniekLang]
+      professionals: [ctx.config.feedbackUrl, ctx.ui.feedbackProfessional],
+      techniek: [ctx.config.feedbackUrlTechniek, ctx.ui.feedbackTechniek]
     };
-    const formulier = formulieren[keuze || 'professionals lang'];
+    const formulier = formulieren[keuze || 'professionals'];
     if (!formulier) throw new Error(`Onbekend formulier: [[feedback: ${keuze}]]`);
     const [url, naam] = formulier;
     if (!url) return `<p class="feedback-leeg">${escapeHtml(ctx.ui.feedbackVolgt)}</p>`;

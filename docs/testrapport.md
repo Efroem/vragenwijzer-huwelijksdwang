@@ -1,6 +1,6 @@
 # Testrapport
 
-Stand: 21 december 2026 (versie 1.2.2: werkwijzen per organisatie en browserstappen aangevuld, contactgegevens opnieuw gecontroleerd; vragenwijzer 0.2 als stroomschema: Nederlands, Engels en Arabisch volledig; Turks en Dari/Farsi de kernpagina's).
+Stand: 23 december 2026 (versie 1.2.3: één test voor professionals en één technische test; werkwijzen per organisatie en browserstappen aangevuld, contactgegevens opnieuw gecontroleerd; vragenwijzer 0.2 als stroomschema: Nederlands, Engels en Arabisch volledig; Turks en Dari/Farsi de kernpagina's).
 
 ## Automatische tests
 

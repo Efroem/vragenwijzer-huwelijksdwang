@@ -119,8 +119,7 @@ function maakFormulieren(functie) {
 }
 
 for (const { functie, sleutels, vragen } of [
-  { functie: 'maakKorteFormulieren', sleutels: ['feedbackUrlKort', 'feedbackUrlTechniekKort'], vragen: [6, 8] },
-  { functie: 'maakLangeFormulieren', sleutels: ['feedbackUrl', 'feedbackUrlTechniek'], vragen: [15, 40] }
+  { functie: 'maakFormulieren', sleutels: ['feedbackUrl', 'feedbackUrlTechniek'], vragen: [8, 12] }
 ]) {
   test(`Testformulieren, ${functie}: twee formulieren, zonder e-mailadres, met links voor de config`, () => {
     const { formulieren, log } = maakFormulieren(functie);
@@ -136,13 +135,16 @@ for (const { functie, sleutels, vragen } of [
       assert.ok(sleutel in config, sleutel);
       assert.ok(log.includes(`${sleutel}: '`), sleutel);
     }
+    // Het meetcriterium van deelvraag 5 vraagt twee casussen: het formulier voor professionals vraagt naar casus 2 én 3.
+    const titels = formulieren[0].items.map((i) => String(i.gezet.setTitle));
+    for (const nr of [2, 3]) for (const deel of ['deel A', 'deel B', 'als eerste doen']) assert.ok(titels.some((x) => x.startsWith(`Casus ${nr}:`) && x.includes(deel)), `casus ${nr}: ${deel}`);
   });
 }
 
 test('Testpagina: elke test heeft een eigen knop, of "volgt nog" als de link ontbreekt', () => {
   for (const [taal, ui] of [['nl', require('../../src/i18n/ui').nl], ['en', require('../../src/i18n/en')], ['ar', require('../../src/i18n/ar')]]) {
     const html = fs.readFileSync(path.join(ROOT, 'dist', taal, 'testen', 'index.html'), 'utf8');
-    const urls = [config.feedbackUrlKort, config.feedbackUrl, config.feedbackUrlTechniekKort, config.feedbackUrlTechniek];
+    const urls = [config.feedbackUrl, config.feedbackUrlTechniek];
     const knoppen = [...html.matchAll(/<a class="knop knop--goud extern" href="([^"]+)" rel="noopener noreferrer">/g)].map((m) => m[1]);
     assert.deepEqual(knoppen, urls.filter(Boolean), taal);
     assert.equal(html.split(ui.feedbackVolgt).length - 1, urls.filter((u) => !u).length, taal);
@@ -158,5 +160,7 @@ test('Testformulieren: de antwoorden zijn gelijk aan de uitkomsten van de vragen
   }
   for (const pagina of ['nl/testen/index.html']) assert.ok(code.includes(pagina));
   const testen = fs.readFileSync(path.join(ROOT, 'src', 'content', 'nl', 'testen.md'), 'utf8');
-  for (const anker of ['techniek', 'techniek-kort', 'professionals-kort']) assert.ok(code.includes(`'#${anker}`) && testen.includes(`{#${anker}}`), anker);
+  for (const anker of ['techniek', 'professionals']) assert.ok(code.includes(`'#${anker}`) && testen.includes(`{#${anker}}`), anker);
+  // Er is geen korte of lange versie meer.
+  for (const oud of ['-kort', '-lang', 'Kort', 'Lang']) assert.ok(!code.includes(oud) && !testen.includes(oud), oud);
 });

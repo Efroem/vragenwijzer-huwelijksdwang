@@ -1,29 +1,22 @@
 /*
- * Maakt de testformulieren in Google Forms. Er zijn er vier:
- *   - korte test (5 tot 10 minuten): een formulier voor professionals en een voor testers met een technische achtergrond;
- *   - lange test (30 tot 45 minuten): dezelfde twee, met meer vragen.
+ * Maakt de twee testformulieren in Google Forms:
+ *   - een voor professionals (10 tot 15 minuten, met testcasus 2 en 3);
+ *   - een voor testers met een technische achtergrond (5 tot 10 minuten).
  *
  * Zo gebruik je dit bestand (ongeveer 5 minuten):
  *   1. Ga naar https://script.google.com en klik op "Nieuw project" (of open het project dat je al hebt).
  *   2. Haal alle tekst weg die er staat en plak dit hele bestand erin. Klik op het diskette-icoon (opslaan).
- *   3. Kies bovenaan de functie en klik op "Uitvoeren":
- *        maakKorteFormulieren   de twee korte formulieren
- *        maakLangeFormulieren   de twee lange formulieren
+ *   3. Kies bovenaan de functie maakFormulieren en klik op "Uitvoeren".
  *   4. Vraagt Google toestemming om formulieren in jouw account te maken? Lees dat en geef akkoord.
  *   5. Onderaan (Uitvoeringslogboek) staan de links voor de testers.
  *
  * De formulieren verzamelen geen e-mailadressen. Vragen aanpassen kan hieronder, of later gewoon in Google Forms.
- * Voer elke functie maar één keer uit: elke keer komen er twee nieuwe formulieren bij.
+ * Voer de functie maar één keer uit: elke keer komen er twee nieuwe formulieren bij.
  */
 
-/** Maakt de twee korte formulieren en toont de links. */
-function maakKorteFormulieren() {
-  maakFormulieren_(KORTE_FORMULIEREN);
-}
-
-/** Maakt de twee lange formulieren en toont de links. */
-function maakLangeFormulieren() {
-  maakFormulieren_(LANGE_FORMULIEREN);
+/** Maakt de twee formulieren en toont de links. */
+function maakFormulieren() {
+  maakFormulieren_(FORMULIEREN);
 }
 
 var SITE = 'https://efroem.github.io/vragenwijzer-huwelijksdwang/';
@@ -67,25 +60,17 @@ function casusKern_(nummer) {
   ];
 }
 
-function casusVragen_(nummer) {
-  return [
-    { soort: 'pagina', titel: 'Testcasus ' + nummer, uitleg: 'Lees casus ' + nummer + ' op de site en doorloop de vragenwijzer met die casus in gedachten. Open de uitwerking nog niet.' }
-  ].concat(casusKern_(nummer), [
-    { soort: 'lang', vraag: 'Casus ' + nummer + ': bij welke vraag twijfelde je, en waarom?' }
-  ]);
-}
-
 function stelling_(vraag, verplicht) {
   return { soort: 'schaal', vraag: vraag, van: 'Helemaal niet mee eens', tot: 'Helemaal mee eens', verplicht: verplicht !== false };
 }
 
-var KORTE_FORMULIEREN = [
+var FORMULIEREN = [
   {
-    sleutel: 'feedbackUrlKort',
-    titel: 'Korte test vragenwijzer huwelijksdwang en uitbuiting: professionals',
-    uitleg: 'Je test een prototype van studenten van de minor Mensenhandel (Hogeschool Rotterdam). Het duurt 5 tot 10 minuten, samen met de test zelf. ' +
-      'Wij testen de site, niet jou: er zijn geen foute antwoorden.\n\nDoe eerst de korte test: ' + TESTPAGINA + '#professionals-kort\n\n' + ANONIEM,
-    vragen: [WERKVELD].concat(casusKern_(2), [
+    sleutel: 'feedbackUrl',
+    titel: 'Test vragenwijzer huwelijksdwang en uitbuiting: professionals',
+    uitleg: 'Je test een prototype van studenten van de minor Mensenhandel (Hogeschool Rotterdam). Het duurt 10 tot 15 minuten, samen met de test zelf. ' +
+      'Wij testen de site, niet jou: er zijn geen foute antwoorden.\n\nDoe eerst de test met casus 2 en 3: ' + TESTPAGINA + '#professionals\n\n' + ANONIEM,
+    vragen: [WERKVELD].concat(casusKern_(2), casusKern_(3), [
       stelling_('De vragenwijzer is makkelijk te gebruiken.'),
       stelling_('Na de uitkomst weet ik wat ik kan doen.'),
       stelling_('Ik vind deze site bruikbaar voor mijn werk.'),
@@ -93,10 +78,10 @@ var KORTE_FORMULIEREN = [
     ])
   },
   {
-    sleutel: 'feedbackUrlTechniekKort',
-    titel: 'Korte test vragenwijzer huwelijksdwang en uitbuiting: techniek',
+    sleutel: 'feedbackUrlTechniek',
+    titel: 'Test vragenwijzer huwelijksdwang en uitbuiting: techniek',
     uitleg: 'Voor testers met een technische achtergrond. Het duurt 5 tot 10 minuten, samen met de test zelf. ' +
-      'Sla gerust over wat je niet hebt getest.\n\nDoe eerst de korte test: ' + TESTPAGINA + '#techniek-kort\n\n' + ANONIEM,
+      'Sla gerust over wat je niet hebt getest.\n\nDoe eerst de test: ' + TESTPAGINA + '#techniek\n\n' + ANONIEM,
     vragen: [
       ACHTERGROND,
       { soort: 'keuze', vraag: 'Op welk apparaat heb je getest?', opties: APPARATEN, verplicht: true },
@@ -112,87 +97,6 @@ var KORTE_FORMULIEREN = [
       stelling_('De site werkt goed op mijn apparaat.'),
       stelling_('Ik kan makkelijk vinden wat ik zoek.'),
       { soort: 'lang', vraag: 'Wat zou jij als eerste verbeteren?' }
-    ]
-  }
-];
-
-var LANGE_FORMULIEREN = [
-  {
-    sleutel: 'feedbackUrl',
-    titel: 'Test vragenwijzer huwelijksdwang en uitbuiting: professionals',
-    uitleg: 'Je test een prototype van studenten van de minor Mensenhandel (Hogeschool Rotterdam). Het duurt ongeveer 30 minuten. ' +
-      'Wij testen de site, niet jou: er zijn geen foute antwoorden.\n\nLees eerst de instructie: ' + TESTPAGINA + '\n\n' + ANONIEM,
-    vragen: [
-      WERKVELD,
-      { soort: 'keuze', vraag: 'Hoe vaak heb je in je werk te maken met signalen van huwelijksdwang of uitbuiting?', opties: ['Nooit', 'Een paar keer per jaar', 'Maandelijks of vaker'], verplicht: true },
-      { soort: 'keuze', vraag: 'Op welk apparaat heb je getest?', opties: APPARATEN, verplicht: true }
-    ].concat(casusVragen_(2), casusVragen_(3), [
-      { soort: 'pagina', titel: 'Hoe bruikbaar is de site?', uitleg: '1 = helemaal niet mee eens, 5 = helemaal mee eens.' },
-      stelling_('De vragenwijzer is makkelijk te gebruiken.'),
-      stelling_('De vragen zijn duidelijk.'),
-      stelling_('De uitleg bij "Waarom vragen we dit?" helpt mij.'),
-      stelling_('Ik kwam snel bij een advies, zonder vragen die er niet toe deden.'),
-      stelling_('De uitkomst is duidelijk.'),
-      stelling_('Na de uitkomst weet ik wat ik kan doen.'),
-      stelling_('Ik vind deze site bruikbaar voor mijn werk.'),
-      stelling_('Ik zou deze site in mijn werk gebruiken.'),
-      { soort: 'pagina', titel: 'Tot slot' },
-      { soort: 'lang', vraag: 'Wat vond je het meest bruikbaar?' },
-      { soort: 'lang', vraag: 'Wat mist er, of wat moet anders?' },
-      { soort: 'lang', vraag: 'Klopte er iets niet (inhoud, contactgegevens, taal of techniek)? Waar?' },
-      { soort: 'kort', vraag: 'Hoeveel minuten kostte één casus ongeveer?', getal: true }
-    ])
-  },
-  {
-    sleutel: 'feedbackUrlTechniek',
-    titel: 'Test vragenwijzer huwelijksdwang en uitbuiting: techniek',
-    uitleg: 'Voor testers met een technische achtergrond, bijvoorbeeld in webontwikkeling, WordPress, toegankelijkheid of security. ' +
-      'Het duurt 30 tot 45 minuten. Sla gerust over wat je niet hebt getest.\n\nLees eerst de instructie: ' + TESTPAGINA + '#techniek\n\n' + ANONIEM,
-    vragen: [
-      ACHTERGROND,
-      { soort: 'keuze', vraag: 'Hoeveel ervaring heb je met WordPress?', opties: ['Geen', 'Een beetje', 'Veel'], verplicht: true },
-      { soort: 'keuze', vraag: 'Op welk apparaat heb je vooral getest?', opties: APPARATEN, verplicht: true },
-      { soort: 'vinkjes', vraag: 'In welke browsers heb je getest?', opties: ['Chrome', 'Edge', 'Firefox', 'Safari'], anders: true, verplicht: true },
-
-      { soort: 'pagina', titel: 'Werkt alles?', uitleg: 'De opdrachten staan op de testpagina.' },
-      { soort: 'raster', vraag: 'Menu en talen', kolommen: GELUKT, rijen: [
-        'Het submenu openen met de muis (computer)',
-        'Het menu en submenu openen op een telefoon',
-        'Een andere taal kiezen',
-        'Een pagina openen via "Meer talen" (Google Vertalen)'
-      ] },
-      { soort: 'raster', vraag: 'Vragenwijzer', kolommen: GELUKT, rijen: [
-        'De vragenwijzer doorlopen tot het advies',
-        'Een antwoord wijzigen en teruggaan',
-        'Het advies afdrukken of opslaan als pdf'
-      ] },
-      { soort: 'raster', vraag: 'Veiligheid en toegankelijkheid', kolommen: GELUKT, rijen: [
-        '"Website sluiten": met de knop en met twee keer Esc',
-        'Voorlezen starten en weer stoppen',
-        'De site gebruiken met alleen het toetsenbord',
-        'De site lezen op 200% zoom',
-        'De site gebruiken met een schermlezer',
-        'De offline versie (zip) openen zonder internet, als je die van ons hebt gekregen'
-      ] },
-      { soort: 'lang', vraag: 'Wat ging er mis? Noem de pagina, je browser en wat je deed.' },
-
-      { soort: 'pagina', titel: 'Privacy en veiligheid', uitleg: 'De site hoort bij het laden niets op te halen bij andere servers en niets op te slaan. Je controleert dat met de ontwikkelaarstools (F12).' },
-      { soort: 'keuze', vraag: 'Zag je bij het laden van een pagina verzoeken naar andere servers (tabblad Netwerk)?', opties: ['Nee', 'Ja', 'Niet getest'], verplicht: true },
-      { soort: 'keuze', vraag: 'Zag je cookies of andere opslag van de site (tabblad Toepassing of Opslag)?', opties: ['Nee', 'Ja', 'Niet getest'], verplicht: true },
-      { soort: 'lang', vraag: 'Zie je een risico voor de privacy of veiligheid van bezoekers? Welk?' },
-
-      { soort: 'pagina', titel: 'Overnemen in WordPress', uitleg: 'De site is gemaakt om over te nemen op een bestaande WordPress-website. De handleiding en de plugin staan op de testpagina. Probeer de plugin alleen op een testsite.' },
-      { soort: 'keuze', vraag: 'Wat heb je gedaan?', opties: ['Alleen de handleiding gelezen', 'De plugin geïnstalleerd op een testsite', 'Beide', 'Geen van beide'], verplicht: true },
-      { soort: 'keuze', vraag: 'Is het gelukt om de pagina\'s en de vragenwijzer over te nemen?', opties: ['Ja, zonder hulp', 'Ja, met moeite', 'Nee', 'Niet geprobeerd'], verplicht: true },
-      { soort: 'kort', vraag: 'Hoeveel minuten kostte de installatie ongeveer?', getal: true },
-      stelling_('De overnamehandleiding is duidelijk.', false),
-      stelling_('Een websitebeheerder kan dit overnemen zonder hulp van de makers.', false),
-      stelling_('Een ontwikkelaar kan de code begrijpen en onderhouden.', false),
-      { soort: 'lang', vraag: 'Waar liep je vast, of wat mist er in de handleiding?' },
-
-      { soort: 'pagina', titel: 'Tot slot' },
-      { soort: 'lang', vraag: 'Wat zou jij als eerste verbeteren?' },
-      { soort: 'lang', vraag: 'Wat vond je technisch goed?' }
     ]
   }
 ];

@@ -21,10 +21,8 @@ module.exports = {
   testMode: true,
   // Links naar de testformulieren (Google Forms), voor de knoppen op de testpagina.
   // Leeg = er staat "Het feedbackformulier volgt nog". Maken: docs/testformulieren/testformulieren.gs
-  feedbackUrlKort: 'https://docs.google.com/forms/d/e/1FAIpQLSfyvd21Ab4kt6GmZg8GNRStQJtwn5zhRSe6UfovN0TNMpRq2g/viewform', // professionals, korte test (5 tot 10 minuten)
-  feedbackUrl: 'https://docs.google.com/forms/d/e/1FAIpQLSevm-rBmD5w2SKVXVHtdUkvtDrEten4AIlXer1eBnxs-VA42g/viewform', // professionals, lange test
-  feedbackUrlTechniekKort: 'https://docs.google.com/forms/d/e/1FAIpQLSfIThk_ejZJusZCA6rF_HMrJlx1g2kIbRaZksVR1lIi2eEhvg/viewform', // technische achtergrond, korte test (5 tot 10 minuten)
-  feedbackUrlTechniek: 'https://docs.google.com/forms/d/e/1FAIpQLSeyEk9QkeRPbYs_2ZdMRJ0L5zQjm4Ga0fvJLkTM1FJ5-Qi0Cw/viewform', // technische achtergrond, lange test
+  feedbackUrl: 'https://docs.google.com/forms/d/e/1FAIpQLSe6Tpso48EKBgrpdCqKL_PlwGQ-zO5HoWEl6VZxSBqAA1FKsA/viewform', // professionals (casus 2 en 3)
+  feedbackUrlTechniek: 'https://docs.google.com/forms/d/e/1FAIpQLScxQt40ry-qQ1H7PE3wIvQ8Zmw5RQ1pH_JAz5XlCH2NnVts8g/viewform', // technische achtergrond
 
   // Zolang dit true is, krijgt elke pagina <meta name="robots" content="noindex">.
   // robots.txt blokkeert niets, anders ziet een zoekmachine de noindex niet.
@@ -34,8 +32,8 @@ module.exports = {
   quickExitUrl: 'https://www.google.com/',
 
   // Versie en datum (staan in de voettekst en op "Over dit project").
-  versie: '1.2.2',
-  datum: '2026-12-21',
+  versie: '1.2.3',
+  datum: '2026-12-23',
 
   // Adres van de live site (voor de link in documenten; de site zelf gebruikt relatieve links).
   basisUrl: 'https://efroem.github.io/vragenwijzer-huwelijksdwang/',

@@ -34,6 +34,7 @@ De vormgeving is gebaseerd op de site van het Landelijk Knooppunt Huwelijksdwang
 
 - **Label "Prototype"** naast de naam, en een studentenregel in de voettekst, zolang `brand: "student"`. Zo denkt niemand dat dit de site van het LKHA is.
 - **Knop "Website sluiten"** (rechtsonder, ook op mobiel) en twee keer Esc. Beide gebruiken `location.replace()` en gaan naar google.com: een pagina die op bijna elk apparaat gewoon is.
+- **Links naar andere websites** openen in een nieuw tabblad, met een pictogram en een melding voor schermlezers. Zo raakt de bezoeker deze site niet kwijt. "Website sluiten" vervangt wel de pagina, maar kan andere tabbladen niet sluiten; dat staat op "Veilig deze site gebruiken".
 - **Voorleesknop**, alleen als de browser een lokale stem heeft. Er gaat geen tekst naar een server.
 - **Meer talen:** het LKHA heeft een lijst van ruim 100 talen (GTranslate). Deze site heeft dezelfde talen, plus een paar extra zoals Dari en Tigrinya, onder "Meer talen" in de taalkeuze. Verschil: de site stuurt pas iets naar Google als de bezoeker op de knop klikt, en vertelt eerst wat Google dan kan zien. De vijf eigen talen gaan niet via Google.
 - **Rij met talen in de pagina:** op de homepage en op de pagina's met hulp staan de eigen talen ook onder de inleiding. Een tester moest ernaar zoeken: de taalkeuze in de kop laat alleen de huidige taal zien. Op een telefoon is de rij klein, zodat "Bel 112" in beeld blijft.

@@ -62,7 +62,7 @@ function inline(text, ctx) {
     const titleAttr = title ? ` title="${escapeHtml(title)}"` : '';
     if (res.extern) {
       const sr = ctx && ctx.uiExtern ? `<span class="sr-only"> ${escapeHtml(ctx.uiExtern)}</span>` : '';
-      return hold(`<a class="extern" href="${escapeHtml(res.href)}" rel="noopener noreferrer"${titleAttr}>${inner}${sr}</a>`);
+      return hold(`<a class="extern" href="${escapeHtml(res.href)}" target="_blank" rel="noopener noreferrer"${titleAttr}>${inner}${sr}</a>`);
     }
     return hold(`<a href="${escapeHtml(res.href)}"${titleAttr}>${inner}</a>`);
   });

@@ -10,6 +10,7 @@ beschrijving: Snel weg van deze site, je geschiedenis wissen en privé browsen.
 - Klik op de rode knop **Website sluiten**. Je gaat dan meteen naar Google.
 - Of druk twee keer snel op **Esc**.
 - De pagina waarop je was, verdwijnt dan uit de knop "Terug". Andere pagina's van deze site kunnen nog wel in je geschiedenis staan. Wis daarom ook je geschiedenis (zie hieronder).
+- Links naar andere websites openen in een nieuw tabblad. De knop **Website sluiten** sluit die tabbladen niet. Sluit ze zelf.
 
 ## Wat deze site opslaat
 

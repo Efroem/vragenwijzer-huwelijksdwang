@@ -34,7 +34,7 @@ module.exports = {
     wisGeschiedenis: 'Wis je browsergeschiedenis',
     voorlezen: 'Lees voor',
     voorlezenStop: 'Stop met voorlezen',
-    extern: '(externe website)',
+    extern: '(externe website, opent in een nieuw tabblad)',
     nieuwTabblad: '(opent in een nieuw tabblad)',
     bellen: 'Bel',
     gecontroleerd: 'Gegevens gecontroleerd op',

@@ -11,7 +11,7 @@ const contactIcoon = { telefoon: icoon.telefoon, buitenland: icoon.telefoon, cha
 function extLink(href, tekst, ctx, extraClass = '') {
   const isExtern = /^https?:/.test(href);
   if (!isExtern) return `<a href="${escapeHtml(href)}"${extraClass ? ` class="${extraClass}"` : ''}>${tekst}</a>`;
-  return `<a class="extern${extraClass ? ' ' + extraClass : ''}" href="${escapeHtml(href)}" rel="noopener noreferrer">${tekst}<span class="sr-only"> ${escapeHtml(ctx.ui.extern)}</span></a>`;
+  return `<a class="extern${extraClass ? ' ' + extraClass : ''}" href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">${tekst}<span class="sr-only"> ${escapeHtml(ctx.ui.extern)}</span></a>`;
 }
 
 /**
@@ -350,7 +350,7 @@ ${c.meta.testcasus ? `<p class="label label--test">${escapeHtml(ctx.ui.testcasus
     if (!formulier) throw new Error(`Onbekend formulier: [[feedback: ${keuze}]]`);
     const [url, naam] = formulier;
     if (!url) return `<p class="feedback-leeg">${escapeHtml(ctx.ui.feedbackVolgt)}</p>`;
-    return `<p><a class="knop knop--goud extern" href="${escapeHtml(url)}" rel="noopener noreferrer">${escapeHtml(naam)}<span class="sr-only"> ${escapeHtml(ctx.ui.extern)}</span></a></p>`;
+    return `<p><a class="knop knop--goud extern" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(naam)}<span class="sr-only"> ${escapeHtml(ctx.ui.extern)}</span></a></p>`;
   },
 
   /** Drie kaarten "Wat gebeurt er als je belt?" (uit de gegevens van de organisaties). */

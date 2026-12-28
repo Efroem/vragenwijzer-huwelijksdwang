@@ -24,7 +24,7 @@ module.exports = {
   wisGeschiedenis: 'Clear your browsing history',
   voorlezen: 'Read aloud',
   voorlezenStop: 'Stop reading aloud',
-  extern: '(external website)',
+  extern: '(external website, opens in a new tab)',
   nieuwTabblad: '(opens in a new tab)',
   bellen: 'Call',
   gecontroleerd: 'Details checked on',

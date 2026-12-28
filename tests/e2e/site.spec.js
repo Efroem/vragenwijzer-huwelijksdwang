@@ -49,6 +49,24 @@ test.describe('Snel weg', () => {
     expect(await page.evaluate(() => history.length)).toBe(voor);
   });
 
+  test('een externe link opent een nieuw tabblad en deze pagina blijft staan; "Website sluiten" opent geen nieuw tabblad', async ({ page, context }) => {
+    await context.route(/^https:\/\/(?!www\.google\.com\/)/, (r) => r.fulfill({ contentType: 'text/html', body: '<!doctype html><title>Extern</title><p>Extern</p>' }));
+    for (const pad of ['nl/hulp-en-contact/index.html', 'nl/testen/index.html', 'nl/bronnen/index.html', 'ar/hulp-en-contact/index.html']) {
+      await page.goto(pad);
+      const hier = page.url();
+      const link = page.locator('main a[href^="https:"]:visible').first();
+      const [tab] = await Promise.all([context.waitForEvent('page'), link.click()]);
+      await tab.waitForLoadState();
+      expect(await tab.title()).toBe('Extern');
+      expect(await tab.evaluate(() => window.opener)).toBe(null);
+      expect(page.url()).toBe(hier);
+      await tab.close();
+    }
+    await page.locator('[data-snelweg]').click();
+    await page.waitForURL('https://www.google.com/');
+    expect(context.pages().length).toBe(1);
+  });
+
   test('met twee keer Esc', async ({ page }) => {
     await page.goto('nl/ik-maak-me-zorgen-om-iemand/index.html');
     const voor = await page.evaluate(() => history.length);

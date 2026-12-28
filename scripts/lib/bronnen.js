@@ -20,7 +20,7 @@ function apaNaarHtml(apa, ui) {
       if (d.link) {
         // <wbr> na / . ? & = _ - zodat lange URL's netjes afbreken
         const tekst = d.tekst.split(/(?<=[/.?&=_-])/).map(escapeHtml).join('<wbr>');
-        return `<a class="extern" href="${escapeHtml(d.link)}" rel="noopener noreferrer">${tekst}<span class="sr-only"> ${escapeHtml(ui ? ui.extern : '')}</span></a>`;
+        return `<a class="extern" href="${escapeHtml(d.link)}" target="_blank" rel="noopener noreferrer">${tekst}<span class="sr-only"> ${escapeHtml(ui ? ui.extern : '')}</span></a>`;
       }
       const t = escapeHtml(d.tekst);
       return d.cursief ? `<em>${t}</em>` : t;

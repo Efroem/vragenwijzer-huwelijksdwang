@@ -1,5 +1,5 @@
 ---
-vertaaldVan: 0fbe05d8ee
+vertaaldVan: ccc43dc1b0
 titel: Bu siteyi güvenle kullan
 kort: Güvenli kullanım
 intro: Biri telefonuna ya da bilgisayarına bakıyor olabilir mi? Burada bu siteyi nasıl güvenle kullanacağını okuyabilirsin.
@@ -11,6 +11,7 @@ beschrijving: Bu siteden hızlıca çıkmak, geçmişini silmek ve gizli gezinme
 - Kırmızı **Siteyi kapat** düğmesine tıkla. O zaman hemen Google'a gidersin.
 - Ya da **Esc** tuşuna arka arkaya iki kez hızlıca bas.
 - Bulunduğun sayfa o zaman "Geri" düğmesinden kaybolur. Bu sitenin diğer sayfaları geçmişinde yine de görünebilir. Bu yüzden geçmişini de sil (aşağıya bak).
+- Başka web sitelerine giden bağlantılar yeni bir sekmede açılır. **Siteyi kapat** düğmesi bu sekmeleri kapatmaz. Onları kendin kapat.
 
 ## Bu sitenin kaydettikleri
 

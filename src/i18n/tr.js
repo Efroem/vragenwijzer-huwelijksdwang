@@ -24,7 +24,7 @@ module.exports = {
   wisGeschiedenis: 'Tarayıcı geçmişini sil',
   voorlezen: 'Sesli oku',
   voorlezenStop: 'Sesli okumayı durdur',
-  extern: '(harici web sitesi)',
+  extern: '(harici web sitesi, yeni sekmede açılır)',
   nieuwTabblad: '(yeni sekmede açılır)',
   bellen: 'Ara',
   gecontroleerd: 'Bilgiler şu tarihte kontrol edildi:',

@@ -145,10 +145,37 @@ test('Testpagina: elke test heeft een eigen knop, of "volgt nog" als de link ont
   for (const [taal, ui] of [['nl', require('../../src/i18n/ui').nl], ['en', require('../../src/i18n/en')], ['ar', require('../../src/i18n/ar')]]) {
     const html = fs.readFileSync(path.join(ROOT, 'dist', taal, 'testen', 'index.html'), 'utf8');
     const urls = [config.feedbackUrl, config.feedbackUrlTechniek];
-    const knoppen = [...html.matchAll(/<a class="knop knop--goud extern" href="([^"]+)" rel="noopener noreferrer">/g)].map((m) => m[1]);
+    const knoppen = [...html.matchAll(/<a class="knop knop--goud extern" href="([^"]+)" target="_blank" rel="noopener noreferrer">/g)].map((m) => m[1]);
     assert.deepEqual(knoppen, urls.filter(Boolean), taal);
     assert.equal(html.split(ui.feedbackVolgt).length - 1, urls.filter((u) => !u).length, taal);
   }
+});
+
+test('Externe links openen in een nieuw tabblad, en een schermlezer hoort dat; "Website sluiten" blijft in hetzelfde tabblad', () => {
+  const html = (map) => fs.readdirSync(map, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? html(path.join(map, e.name)) : e.name.endsWith('.html') ? [path.join(map, e.name)] : []));
+  const uiVan = { nl: require('../../src/i18n/ui').nl, en: require('../../src/i18n/en'), ar: require('../../src/i18n/ar'), tr: require('../../src/i18n/tr'), fa: require('../../src/i18n/fa') };
+  const fouten = [];
+  let extern = 0;
+  let sluiten = 0;
+  for (const bestand of [...html(path.join(ROOT, 'dist')), ...html(path.join(ROOT, 'overdracht', 'paginas'))]) {
+    const pad = path.relative(ROOT, bestand).replace(/\\/g, '/');
+    const taal = (/^(?:dist|overdracht\/paginas)\/([a-z]{2})\//.exec(pad) || [])[1] || 'nl';
+    for (const [link, attributen, inhoud] of fs.readFileSync(bestand, 'utf8').matchAll(/<a\s([^>]*)>([\s\S]*?)<\/a>/g)) {
+      if (!/href="https?:/.test(attributen)) continue;
+      if (/data-snelweg/.test(attributen)) {
+        sluiten++;
+        if (/target=/.test(attributen)) fouten.push(`${pad}: "Website sluiten" mag geen nieuw tabblad openen`);
+        continue;
+      }
+      extern++;
+      if (!/target="_blank"/.test(attributen)) fouten.push(`${pad}: geen nieuw tabblad: ${link.slice(0, 120)}`);
+      if (!inhoud.includes(uiVan[taal].extern)) fouten.push(`${pad}: geen melding voor schermlezers: ${link.slice(0, 120)}`);
+    }
+  }
+  assert.deepEqual(fouten.slice(0, 5), [], `${fouten.length} fouten`);
+  assert.ok(extern > 700 && sluiten > 100, `${extern} externe links, ${sluiten} knoppen "Website sluiten"`);
+  const tab = { nl: 'nieuw tabblad', en: 'new tab', ar: 'تبويب جديد', tr: 'yeni sekmede', fa: 'تب جدید' };
+  for (const taal of Object.keys(tab)) assert.ok(uiVan[taal].extern.includes(tab[taal]), taal);
 });
 
 test('Testformulieren: de antwoorden zijn gelijk aan de uitkomsten van de vragenwijzer en de werkvelden', () => {

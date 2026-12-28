@@ -27,7 +27,7 @@ module.exports = {
   wisGeschiedenis: 'تاریخچه مرورگرت را پاک کن',
   voorlezen: 'بلند بخوان',
   voorlezenStop: 'توقف خواندن',
-  extern: '(سایت خارجی)',
+  extern: '(سایت خارجی، در یک تب جدید باز می‌شود)',
   nieuwTabblad: '(در یک تب جدید باز می‌شود)',
   bellen: 'زنگ بزن',
   gecontroleerd: 'اطلاعات بررسی شده در تاریخ',

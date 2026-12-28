@@ -25,7 +25,7 @@ module.exports = {
   wisGeschiedenis: 'امسح سجل التصفح في متصفحك',
   voorlezen: 'اقرأ بصوت عالٍ',
   voorlezenStop: 'أوقف القراءة بصوت عالٍ',
-  extern: '(موقع خارجي)',
+  extern: '(موقع خارجي، يفتح في تبويب جديد)',
   nieuwTabblad: '(يفتح في تبويب جديد)',
   bellen: 'اتصل',
   gecontroleerd: 'تم التحقق من البيانات في',

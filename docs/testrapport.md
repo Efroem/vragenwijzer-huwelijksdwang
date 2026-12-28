@@ -6,10 +6,10 @@ Stand: 28 december 2026 (versie 1.3.0: de uitkomsten van de test met twee profes
 
 | Test | Hoe | Resultaat |
 |---|---|---|
-| Beslisregels, route, data, vertalingen en overname | `npm test` (node:test) | 65 van 65 geslaagd |
-| E2e Chromium, desktop | `npm run test:e2e` (Playwright 1.66 + axe-core 4.14) | 218 van 218 geslaagd |
-| E2e Firefox 162, desktop | idem, met een gewone Firefox (zie hieronder) | 210 geslaagd, 4 overgeslagen, 4 niet uit te voeren |
-| E2e Chromium, mobiel (Pixel 7) | idem | 207 geslaagd, 11 overgeslagen |
+| Beslisregels, route, data, vertalingen en overname | `npm test` (node:test) | 66 van 66 geslaagd |
+| E2e Chromium, desktop | `npm run test:e2e` (Playwright 1.66 + axe-core 4.14) | 219 van 219 geslaagd |
+| E2e Firefox 162, desktop | idem, met een gewone Firefox (zie hieronder) | 211 geslaagd, 4 overgeslagen, 4 niet uit te voeren |
+| E2e Chromium, mobiel (Pixel 7) | idem | 208 geslaagd, 11 overgeslagen |
 
 Overgeslagen tests draaien bewust niet overal: de linkcontrole en de twee tests op 320 px alleen in Chromium, en de tests van het submenu met muis en toetsenbord niet op mobiel.
 
@@ -31,7 +31,7 @@ Overgeslagen tests draaien bewust niet overal: de linkcontrole en de twee tests 
 - **Interne links:**
   - alle bestanden en ankers bestaan;
   - links eindigen op `index.html`;
-  - externe links hebben `rel="noopener noreferrer"`.
+  - externe links hebben `target="_blank"` en `rel="noopener noreferrer"`: ze openen in een nieuw tabblad en de pagina van deze site blijft staan. Een schermlezer hoort "opent in een nieuw tabblad". Alleen "Website sluiten" vervangt de pagina.
 - **Vragenwijzer:**
   - de vijf casussen geven de verwachte uitkomst (zie `beslisregels.md`) met het verwachte aantal vragen, ook op 320 px zonder horizontaal schuiven;
   - het korte pad verschijnt alleen bij minderjarigen;

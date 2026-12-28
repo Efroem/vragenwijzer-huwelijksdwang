@@ -1,5 +1,5 @@
 ---
-vertaaldVan: 66bceddbf2
+vertaaldVan: 897d72536d
 titel: About this project
 kort: About
 intro: This site is a prototype made by students of the Human Trafficking minor at Hogeschool Rotterdam.
@@ -40,7 +40,7 @@ This project examines how a website, supported by social media, can help profess
 
 We read laws, parliamentary papers, case law and research. We spoke with CoMensha (30 September 2026), the LKHA (1 October and 5 November 2026), a professional in youth care and a police officer. The CCV also gave a response.
 
-Two professionals and one tester with a technical background tried out the site. The results are in [How has this site been tested?](pagina:kennisbank/toetsing)
+Three professionals and one tester with a technical background tried out the site. The results are in [How has this site been tested?](pagina:kennisbank/toetsing)
 
 ## Feedback
 

@@ -151,6 +151,10 @@
       apa: 'Apple. (z.d.). *Je Safari-geschiedenis, cache en cookies verwijderen op de iPhone*. Apple Support. Geraadpleegd op 14 december 2026, van https://support.apple.com/nl-nl/105082'
     },
     {
+      id: 'augeo-2018',
+      apa: 'Augeo Foundation, Movisie, & Nederlands Jeugdinstituut. (2018, juli). *Basisdocument het afwegingskader in de Meldcode huiselijk geweld en kindermishandeling*. Ministerie van Justitie en Veiligheid; Ministerie van Volksgezondheid, Welzijn en Sport. Geraadpleegd op 28 december 2026, van https://deruimtesoest.nl/wp-content/uploads/2019/07/180508basisdoc_hetafwegingskaderindemeldcode_def.pdf'
+    },
+    {
       id: 'bago-2025',
       apa: 'Bagó, Z. R., Hoff, S., & De Volder, E. (2025). *Comparative analysis of the legal and policy landscape on (trafficking for the exploitation of) forced marriage across Europe: How is forced marriage regulated, criminalised, and enforced, and when does it become human trafficking?* La Strada International; IMPACT. Geraadpleegd op 14 december 2026, van https://www.comensha.nl/media/ztgbj4my/3631-lsi_impact_the-legal-and-policy-landscape-on-trafficking-for-the-exploitation-of-forced-marriage-across-europe.pdf'
     },

@@ -28,7 +28,7 @@
  */
 (function (root) {
   var vragenwijzer = {
-    versie: '0.3',
+    versie: '0.3.1',
 
     // ------------------------------------------------------------------
     // Antwoordmogelijkheden
@@ -117,6 +117,7 @@
       antwoord: { nl: 'Antwoord' },
       vraagNummer: { nl: 'Vraag {n}' },
       signalenKop: { nl: 'Denk aan deze vragen:' },
+      denkAanKop: { nl: 'Denk bijvoorbeeld aan:' },
       kiesJa: { nl: 'Kies **ja** als het antwoord op minstens één van deze vragen ja is, en **nee** als het op alle vragen nee is.' },
       vorigeVraag: { nl: 'Vorige vraag' },
       adviesNu: { nl: 'Stop en bekijk het advies' },
@@ -239,16 +240,24 @@
     // alleenAls: de vraag komt alleen als een van de genoemde vragen een van de genoemde antwoorden heeft.
     // nietOverslaan: de vraag valt niet weg bij stopBijSterk.
     // voorbeeld: een kort, verzonnen voorbeeld dat direct onder de vraag staat.
+    // denkAan: een korte lijst met voorbeelden onder de vraag (alleen bij P1: acuut gevaar).
     // signalen: overkoepelende vraag; de signalen staan als voorbeelden bij de vraag en worden niet los gevraagd.
     // ------------------------------------------------------------------
     vragen: {
       // ---------- Vooraf ----------
       P1: {
         vraag: { nl: 'Is er nu acuut gevaar?' },
-        hint: { nl: 'Bijvoorbeeld: geweld of dreiging nu, een vertrek naar het buitenland binnenkort, of iemand wordt vastgehouden.' },
+        hint: { nl: 'Twijfel je? Kies dan "Weet ik (nog) niet". Je ziet dan eerst wie je kunt bellen.' },
+        denkAan: [
+          { nl: 'Iemand is gewond door geweld, of er is geprobeerd iemand te wurgen. Ook geweld tijdens een zwangerschap is acuut.' },
+          { nl: 'Iemand gebruikt een wapen.' },
+          { nl: 'Iemand dreigt de persoon of een familielid te doden, zwaar te verwonden of op te sluiten.' },
+          { nl: 'De persoon is opgesloten, of moet vluchten voor geweld.' },
+          { nl: 'Er dreigt binnenkort een gedwongen huwelijk of een gedwongen vertrek naar het buitenland.' }
+        ],
         kort: { nl: 'acuut gevaar' },
         gespreksvraag: { nl: 'Ben je nu veilig? Moet je binnenkort op reis, en met wie?' },
-        waarom: { nl: 'Bij acuut gevaar gaat veiligheid voor alles: neem dan direct contact op met de politie ([Bakker & Storms, 2020](bron:bakker-storms-2020); [LKHA, 2022](bron:lkha-2022)). Bel 112 ([LKHA, 2022](bron:lkha-2022)).' }
+        waarom: { nl: 'Bij acuut gevaar gaat veiligheid voor alles: bel 112 en neem direct contact op met de politie ([Bakker & Storms, 2020](bron:bakker-storms-2020); [LKHA, 2022](bron:lkha-2022)). Acuut gevaar betekent dat iemand direct lichamelijk gevaar loopt en de komende dagen niet zeker veilig is ([Augeo Foundation et al., 2018](bron:augeo-2018)). Dreigt er op korte termijn een gedwongen huwelijk of achterlating? Ga dan sneller door de stappen van de meldcode, als het kan binnen een uur ([Bakker & Storms, 2020](bron:bakker-storms-2020)).' }
       },
       P2: {
         vraag: { nl: 'In welk werkveld werk je?' },
@@ -572,7 +581,7 @@
     // ------------------------------------------------------------------
     nood: {
       titel: { nl: 'Eerst: veiligheid' },
-      tekst: { nl: 'Is er nu gevaar? Bel 112. Vraag daarna advies aan Veilig Thuis of het LKHA. Gaat de persoon naar het buitenland, of is de persoon daar al? Neem dan ook contact op met Nederland Wereldwijd. Je kunt daarna verder met de vragen.' },
+      tekst: { nl: 'Is er nu gevaar? Bel 112. Dreigt er binnenkort gevaar? Neem dan direct contact op met de politie en wacht niet op een volgend gesprek. Vraag daarna advies aan Veilig Thuis of het LKHA. Gaat de persoon naar het buitenland, of is de persoon daar al? Neem dan ook contact op met Nederland Wereldwijd. Je kunt daarna verder met de vragen.' },
       contacten: ['112', 'veilig-thuis', 'lkha', 'nederland-wereldwijd']
     },
 

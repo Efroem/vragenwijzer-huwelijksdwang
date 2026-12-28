@@ -1,5 +1,5 @@
 ---
-vertaaldVan: db150aa235
+vertaaldVan: 64f59e28ca
 titel: ماذا تفعل عند الاشتباه؟
 kort: ماذا تفعل عند الاشتباه؟
 volgorde: 10
@@ -19,7 +19,7 @@ beschrijving: الخطوات عند الاشتباه في زواج قسري أو
 
 ## الخطر الفوري
 
-هل هناك خطر فوري؟ فاتصل بالرقم 112 ([LKHA, 2022](bron:lkha-2022)). هل الشخص في الخارج؟ فاتصل مباشرة بـ LKHA ([LKHA, 2022](bron:lkha-2022)). كما يمكن لـ Nederland Wereldwijd أن تساعد حينئذ ([Nederland Wereldwijd, z.d.](bron:nederland-wereldwijd-zd)). هل أنت قلق بشأن سفرة قادمة؟ فاتصل بـ LKHA في وقت مبكر، حتى لو كنت متردّدًا ([LKHA, z.d.-a](bron:lkha-zd-a)).
+هل هناك خطر فوري؟ فاتصل بالرقم 112 ([LKHA, 2022](bron:lkha-2022)). واقرأ أيضًا [عند أي علامات تتصرف فورًا](pagina:route#direct-handelen). هل الشخص في الخارج؟ فاتصل مباشرة بـ LKHA ([LKHA, 2022](bron:lkha-2022)). كما يمكن لـ Nederland Wereldwijd أن تساعد حينئذ ([Nederland Wereldwijd, z.d.](bron:nederland-wereldwijd-zd)). هل أنت قلق بشأن سفرة قادمة؟ فاتصل بـ LKHA في وقت مبكر، حتى لو كنت متردّدًا ([LKHA, z.d.-a](bron:lkha-zd-a)).
 
 ## بروتوكول الإبلاغ (meldcode)
 

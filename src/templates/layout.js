@@ -169,7 +169,7 @@ function snelweg(ctx) {
 function labels(ctx) {
   const { ui, config, taal } = ctx;
   const out = [];
-  if (config.testMode) {
+  if (config.testMode && config.testbalk) {
     const testLink = ctx.bestaat('testen', 'nl') ? ` <a href="${ctx.paginaUrl('testen', 'nl')}">${escapeHtml(ui.testbannerLink)}</a>` : '';
     out.push(`<div class="testbalk"><div class="container"><p>${escapeHtml(ui.testbanner)}${testLink}</p></div></div>`);
   }

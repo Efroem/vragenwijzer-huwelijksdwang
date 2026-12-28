@@ -1,14 +1,14 @@
 # Testrapport
 
-Stand: 28 december 2026 (versie 1.3.0: de uitkomsten van de test met twee professionals en één technische tester verwerkt; een rij met talen in de pagina; voorbeelden bij negen vragen; vragenwijzer 0.3 met drie nieuwe signalen; uitleg over de wet, cijfers en contactgegevens bijgewerkt).
+Stand: 28 december 2026 (versie 1.3.1: de uitkomsten van de test met drie professionals en één technische tester verwerkt; voorbeelden van acuut gevaar; de testbalk staat uit; een rij met talen in de pagina; voorbeelden bij negen vragen; vragenwijzer 0.3 met drie nieuwe signalen; uitleg over de wet, cijfers en contactgegevens bijgewerkt).
 
 ## Automatische tests
 
 | Test | Hoe | Resultaat |
 |---|---|---|
-| Beslisregels, route, data, vertalingen en overname | `npm test` (node:test) | 66 van 66 geslaagd |
+| Beslisregels, route, data, vertalingen en overname | `npm test` (node:test) | 67 van 67 geslaagd |
 | E2e Chromium, desktop | `npm run test:e2e` (Playwright 1.66 + axe-core 4.14) | 219 van 219 geslaagd |
-| E2e Firefox 162, desktop | idem, met een gewone Firefox (zie hieronder) | 211 geslaagd, 4 overgeslagen, 4 niet uit te voeren |
+| E2e Firefox 162, desktop | idem, met een gewone Firefox (zie hieronder) | 211 geslaagd (één na een nieuwe poging), 4 overgeslagen, 4 niet uit te voeren |
 | E2e Chromium, mobiel (Pixel 7) | idem | 208 geslaagd, 11 overgeslagen |
 
 Overgeslagen tests draaien bewust niet overal: de linkcontrole en de twee tests op 320 px alleen in Chromium, en de tests van het submenu met muis en toetsenbord niet op mobiel.
@@ -100,11 +100,12 @@ Afwijkingen in betekenis, ontkenningen, getallen, telefoonnummers of tijden zijn
 
 ## Test met mensen
 
-Het doel was een test met vijf professionals. **Dat is niet gehaald:** twee professionals uit het sociaal domein hebben de site getest (28 december 2026), en één tester met een technische achtergrond (december 2026, op een telefoon met Samsung Internet). De uitkomsten en de aanpassingen staan op de pagina "Hoe is deze site getoetst?" en in de handleiding voor de beroepsgroep ("Geëvalueerd").
+Het doel was een test met vijf professionals. **Dat is niet gehaald:** drie professionals uit het sociaal domein hebben de site getest (28 december 2026), en één tester met een technische achtergrond (december 2026, op een telefoon met Samsung Internet). De uitkomsten en de aanpassingen staan op de pagina "Hoe is deze site getoetst?" en in de handleiding voor de beroepsgroep ("Geëvalueerd").
 
 - **Techniek:** het submenu, een andere taal, de vragenwijzer, voorlezen en "Website sluiten" werkten op de telefoon.
 - **Niet overgenomen:** de technische tester vond "Website sluiten" overbodig. De knop blijft, omdat iemand soms snel van de site af moet kunnen.
-- **De aangepaste versie (1.3.0)** is nog niet opnieuw door mensen getest.
+- **Overgenomen:** bij de eerste vraag van de vragenwijzer (P1) en op "Route en vervolgstappen" staat bij welke signalen je direct handelt. Een professional vroeg daarom.
+- **De aangepaste versie (1.3.1)** is nog niet opnieuw door mensen getest.
 
 ## Handmatig gecontroleerd
 
@@ -168,7 +169,7 @@ Op 21 december, op een lege, lokale WordPress 7.2 in het Nederlands (thema Twent
 ## Testomgeving
 
 - Tot en met versie 1.2.3: Windows 11, Node 24.16, Playwright 1.66.
-- Versie 1.3.0: Ubuntu 24.04, Node 22.24, Playwright 1.66, met Chromium en Firefox 162.
+- Versie 1.3.0 en 1.3.1: Ubuntu 24.04, Node 22.24, Playwright 1.66, met Chromium en Firefox 162.
 - **Firefox:** de standaardinstallatie van Playwright startte hier niet (Windows-fout "afhankelijke assembly niet gevonden"). Firefox staat daarom in de projectmap: `PLAYWRIGHT_BROWSERS_PATH=0 npx playwright install firefox`. De Playwright-config gebruikt die versie automatisch als hij er staat.
 
 ## Nog te doen

@@ -693,6 +693,10 @@
       "nl": "Denk aan deze vragen:",
       "vertaling": "Think of these questions:"
     },
+    "ui.denkAanKop": {
+      "nl": "Denk bijvoorbeeld aan:",
+      "vertaling": "Think, for example, of:"
+    },
     "ui.kiesJa": {
       "nl": "Kies **ja** als het antwoord op minstens één van deze vragen ja is, en **nee** als het op alle vragen nee is.",
       "vertaling": "Choose **yes** if the answer to at least one of these questions is yes, and **no** if the answer to all of them is no."
@@ -924,8 +928,28 @@
       "vertaling": "Is there immediate danger now?"
     },
     "vragen.P1.hint": {
-      "nl": "Bijvoorbeeld: geweld of dreiging nu, een vertrek naar het buitenland binnenkort, of iemand wordt vastgehouden.",
-      "vertaling": "For example: violence or threats now, a departure abroad soon, or someone is being held."
+      "nl": "Twijfel je? Kies dan \"Weet ik (nog) niet\". Je ziet dan eerst wie je kunt bellen.",
+      "vertaling": "Not sure? Then choose \"I don't know (yet)\". You will first see who you can call."
+    },
+    "vragen.P1.denkAan[0]": {
+      "nl": "Iemand is gewond door geweld, of er is geprobeerd iemand te wurgen. Ook geweld tijdens een zwangerschap is acuut.",
+      "vertaling": "Someone has been injured by violence, or someone has tried to strangle a person. Violence during a pregnancy is urgent too."
+    },
+    "vragen.P1.denkAan[1]": {
+      "nl": "Iemand gebruikt een wapen.",
+      "vertaling": "Someone is using a weapon."
+    },
+    "vragen.P1.denkAan[2]": {
+      "nl": "Iemand dreigt de persoon of een familielid te doden, zwaar te verwonden of op te sluiten.",
+      "vertaling": "Someone is threatening to kill, seriously injure or lock up the person or a family member."
+    },
+    "vragen.P1.denkAan[3]": {
+      "nl": "De persoon is opgesloten, of moet vluchten voor geweld.",
+      "vertaling": "The person has been locked up, or has to flee from violence."
+    },
+    "vragen.P1.denkAan[4]": {
+      "nl": "Er dreigt binnenkort een gedwongen huwelijk of een gedwongen vertrek naar het buitenland.",
+      "vertaling": "A forced marriage or a forced departure abroad is about to happen soon."
     },
     "vragen.P1.kort": {
       "nl": "acuut gevaar",
@@ -936,8 +960,8 @@
       "vertaling": "Are you safe right now? Do you have to travel soon, and with whom?"
     },
     "vragen.P1.waarom": {
-      "nl": "Bij acuut gevaar gaat veiligheid voor alles: neem dan direct contact op met de politie ([Bakker & Storms, 2020](bron:bakker-storms-2020); [LKHA, 2022](bron:lkha-2022)). Bel 112 ([LKHA, 2022](bron:lkha-2022)).",
-      "vertaling": "In immediate danger, safety comes before everything else: contact the police straight away ([Bakker & Storms, 2020](bron:bakker-storms-2020); [LKHA, 2022](bron:lkha-2022)). Call 112 ([LKHA, 2022](bron:lkha-2022))."
+      "nl": "Bij acuut gevaar gaat veiligheid voor alles: bel 112 en neem direct contact op met de politie ([Bakker & Storms, 2020](bron:bakker-storms-2020); [LKHA, 2022](bron:lkha-2022)). Acuut gevaar betekent dat iemand direct lichamelijk gevaar loopt en de komende dagen niet zeker veilig is ([Augeo Foundation et al., 2018](bron:augeo-2018)). Dreigt er op korte termijn een gedwongen huwelijk of achterlating? Ga dan sneller door de stappen van de meldcode, als het kan binnen een uur ([Bakker & Storms, 2020](bron:bakker-storms-2020)).",
+      "vertaling": "In immediate danger, safety comes before everything else: call 112 and contact the police straight away ([Bakker & Storms, 2020](bron:bakker-storms-2020); [LKHA, 2022](bron:lkha-2022)). Immediate danger means that someone is in direct physical danger and is not certain to be safe in the coming days ([Augeo Foundation et al., 2018](bron:augeo-2018)). Is a forced marriage or abandonment abroad about to happen in the short term? Then go through the steps of the meldcode faster, within an hour if possible ([Bakker & Storms, 2020](bron:bakker-storms-2020))."
     },
     "vragen.P2.vraag": {
       "nl": "In welk werkveld werk je?",
@@ -1628,8 +1652,8 @@
       "vertaling": "First: safety"
     },
     "nood.tekst": {
-      "nl": "Is er nu gevaar? Bel 112. Vraag daarna advies aan Veilig Thuis of het LKHA. Gaat de persoon naar het buitenland, of is de persoon daar al? Neem dan ook contact op met Nederland Wereldwijd. Je kunt daarna verder met de vragen.",
-      "vertaling": "Is there danger right now? Call 112. After that, ask Veilig Thuis or the LKHA for advice. Is the person going abroad, or already there? Then also contact Nederland Wereldwijd. After that you can continue with the questions."
+      "nl": "Is er nu gevaar? Bel 112. Dreigt er binnenkort gevaar? Neem dan direct contact op met de politie en wacht niet op een volgend gesprek. Vraag daarna advies aan Veilig Thuis of het LKHA. Gaat de persoon naar het buitenland, of is de persoon daar al? Neem dan ook contact op met Nederland Wereldwijd. Je kunt daarna verder met de vragen.",
+      "vertaling": "Is there danger right now? Call 112. Is there a threat of danger soon? Then contact the police straight away and do not wait for a next conversation. After that, ask Veilig Thuis or the LKHA for advice. Is the person going abroad, or already there? Then also contact Nederland Wereldwijd. After that you can continue with the questions."
     },
     "uitkomst.titel": {
       "nl": "Uitkomst en advies",

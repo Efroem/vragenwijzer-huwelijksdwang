@@ -449,7 +449,7 @@ De rest van dit bestand heb je alleen nodig als je de pagina's of de vragenwijze
 
 ## Stand van de toets
 
-De site is op kleine schaal getest: door twee professionals (sociaal domein) en één tester met een technische achtergrond. Het doel was vijf professionals; dat is niet gehaald. Een juridisch expert heeft de inhoud nog niet beoordeeld. Wat er nog moet gebeuren, staat in \`docs/OVERNEMEN.md\` ("Wat is getest, en wat nog niet?").
+De site is op kleine schaal getest: door drie professionals (sociaal domein) en één tester met een technische achtergrond. Het doel was vijf professionals; dat is niet gehaald. Een juridisch expert heeft de inhoud nog niet beoordeeld. Wat er nog moet gebeuren, staat in \`docs/OVERNEMEN.md\` ("Wat is getest, en wat nog niet?").
 
 ## Wat staat waar
 

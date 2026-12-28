@@ -31,7 +31,7 @@ Voorbeelden van regel 3: zonder werk of diensten (W0 nee) en zonder onbekend voo
 
 | Vraag | Gevolg |
 |---|---|
-| P1 Acuut gevaar? | Bij ja of "weet ik niet": eerst een noodscherm (112, Veilig Thuis, LKHA, Nederland Wereldwijd). Daarna gaat de vragenwijzer verder. In het advies staat het noodblok ook als P1 open is gelaten. |
+| P1 Acuut gevaar? | Onder de vraag staan vijf voorbeelden van acuut gevaar (`denkAan`). Bij ja of "weet ik niet": eerst een noodscherm (112, Veilig Thuis, LKHA, Nederland Wereldwijd). Daarna gaat de vragenwijzer verder. In het advies staat het noodblok ook als P1 open is gelaten. |
 | P2 Werkveld | Bepaalt de vervolgstappen en of de meldcode wordt getoond. |
 | P3 Leeftijd | Bij "jonger dan 18" of "weet ik niet" eerst het korte pad voor minderjarigen. In de uitkomst gelden de regels voor minderjarigen ook als P3 open is gelaten. |
 

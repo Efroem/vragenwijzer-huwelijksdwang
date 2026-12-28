@@ -26,6 +26,9 @@ test('Elke vraag staat in precies één stap of is een signaal bij precies één
   }
   // Een signaal is zelf geen overkoepelende vraag en heeft geen voorwaarde
   for (const id of signalen) assert.ok(!vw.vragen[id].signalen && !vw.vragen[id].alleenAls, id);
+  // De eerste vraag zegt bij welke signalen je direct handelt (gevraagd door een tester).
+  assert.ok(vw.vragen.P1.denkAan.length >= 4);
+  for (const x of vw.vragen.P1.denkAan) assert.ok(x.nl && !/bron:/.test(x.nl));
 });
 
 test('Route: een voorwaarde verwijst naar een vraag die eerder op de route staat', () => {

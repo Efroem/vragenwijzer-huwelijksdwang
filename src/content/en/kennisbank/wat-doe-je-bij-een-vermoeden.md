@@ -1,5 +1,5 @@
 ---
-vertaaldVan: db150aa235
+vertaaldVan: 64f59e28ca
 titel: What do you do if you suspect something?
 kort: What do you do if you suspect something?
 volgorde: 10
@@ -19,7 +19,7 @@ You do not have to decide yourself whether there is forced marriage or human tra
 
 ## Immediate danger
 
-Is there immediate danger? Then call 112 ([LKHA, 2022](bron:lkha-2022)). Is someone abroad? Then contact the LKHA straight away ([LKHA, 2022](bron:lkha-2022)). Nederland Wereldwijd (help abroad from the Dutch Ministry of Foreign Affairs) can also help then ([Nederland Wereldwijd, z.d.](bron:nederland-wereldwijd-zd)). Are you worried about a trip that is coming up? Then contact the LKHA in good time, even if you are in doubt ([LKHA, z.d.-a](bron:lkha-zd-a)).
+Is there immediate danger? Then call 112 ([LKHA, 2022](bron:lkha-2022)). Also read [with which signs you act straight away](pagina:route#direct-handelen). Is someone abroad? Then contact the LKHA straight away ([LKHA, 2022](bron:lkha-2022)). Nederland Wereldwijd (help abroad from the Dutch Ministry of Foreign Affairs) can also help then ([Nederland Wereldwijd, z.d.](bron:nederland-wereldwijd-zd)). Are you worried about a trip that is coming up? Then contact the LKHA in good time, even if you are in doubt ([LKHA, z.d.-a](bron:lkha-zd-a)).
 
 ## The meldcode
 

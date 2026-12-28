@@ -178,6 +178,14 @@ test('Externe links openen in een nieuw tabblad, en een schermlezer hoort dat; "
   for (const taal of Object.keys(tab)) assert.ok(uiVan[taal].extern.includes(tab[taal]), taal);
 });
 
+test('Testbalk: uit op alle pagina\'s, maar de testpagina blijft bereikbaar zolang testMode aan staat', () => {
+  const html = (map) => fs.readdirSync(map, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? html(path.join(map, e.name)) : e.name.endsWith('.html') ? [path.join(map, e.name)] : []));
+  const metBalk = html(path.join(ROOT, 'dist')).filter((f) => fs.readFileSync(f, 'utf8').includes('class="testbalk"'));
+  assert.equal(metBalk.length > 0, Boolean(config.testMode && config.testbalk), metBalk.slice(0, 3).join(', '));
+  assert.equal(config.testbalk, false);
+  assert.equal(fs.existsSync(path.join(ROOT, 'dist', 'nl', 'testen', 'index.html')), config.testMode);
+});
+
 test('Testformulieren: de antwoorden zijn gelijk aan de uitkomsten van de vragenwijzer en de werkvelden', () => {
   const code = fs.readFileSync(path.join(ROOT, 'docs', 'testformulieren', 'testformulieren.gs'), 'utf8').replace(/\\'/g, "'");
   const data = JSON.stringify(require('../../src/data/vragenwijzer'));

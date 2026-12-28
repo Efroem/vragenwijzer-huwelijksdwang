@@ -1,5 +1,5 @@
 ---
-vertaaldVan: 3d15fcc223
+vertaaldVan: 87ac23a8f4
 titel: Route and next steps
 kort: Route
 intro: What to do in case of immediate danger, a threatened trip or abandonment abroad, a suspicion of forced marriage and possible human trafficking.
@@ -8,7 +8,29 @@ beschrijving: Next steps for professionals: immediate danger, the reporting code
 
 ## Immediate danger
 
-**Call [112](tel:112).** In case of an acute threat, contact the police straight away ([Bakker & Storms, 2020](bron:bakker-storms-2020); [LKHA, 2022](bron:lkha-2022)).
+**Is there danger right now? Call [112](tel:112).** In case of an acute threat, contact the police straight away ([Bakker & Storms, 2020](bron:bakker-storms-2020); [LKHA, 2022](bron:lkha-2022)).
+
+### With which signs do you act straight away? {#direct-handelen}
+
+In immediate danger, someone is in direct physical danger and is not certain to be safe in the coming days. Examples are ([Augeo Foundation et al., 2018](bron:augeo-2018)):
+
+- someone has been injured by violence, or someone has tried to strangle a person;
+- someone is using a weapon;
+- there is violence while the person is pregnant;
+- someone is threatening to kill, seriously injure or lock up the person or a family member;
+- the person has to flee from violence or from the threat of it;
+- you suspect sexual abuse or sexual exploitation of someone younger than 18.
+
+Also act straight away if a forced marriage, abandonment abroad or an honour killing is about to happen in the short term ([Bakker & Storms, 2020](bron:bakker-storms-2020)).
+
+This list is not complete. Not sure? Call Veilig Thuis: [0800-2000](tel:08002000), free of charge, day and night.
+
+### What do you do then?
+
+1. **Danger right now:** call 112.
+2. **Danger within hours or days:** contact the police straight away. Ask for a "taakaccenthouder eergerelateerd geweld" ([Bakker & Storms, 2020](bron:bakker-storms-2020)). That is a police officer who specialises in honour-based violence.
+3. **Go through the steps of the meldcode faster**, within an hour if possible. Waiting too long can have consequences that you cannot reverse ([Bakker & Storms, 2020](bron:bakker-storms-2020)).
+4. **Report to Veilig Thuis.** In case of acute danger, you always make a report ([Rijksoverheid, 2025](bron:rijksoverheid-meldcode)).
 
 ## A trip or abandonment abroad
 

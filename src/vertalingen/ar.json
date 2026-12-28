@@ -693,6 +693,10 @@
       "nl": "Denk aan deze vragen:",
       "vertaling": "فكّر في هذه الأسئلة:"
     },
+    "ui.denkAanKop": {
+      "nl": "Denk bijvoorbeeld aan:",
+      "vertaling": "فكّر مثلًا في:"
+    },
     "ui.kiesJa": {
       "nl": "Kies **ja** als het antwoord op minstens één van deze vragen ja is, en **nee** als het op alle vragen nee is.",
       "vertaling": "اختر **نعم** إذا كانت الإجابة عن سؤال واحد على الأقل من هذه الأسئلة نعم، واختر **لا** إذا كانت الإجابة عن كل الأسئلة لا."
@@ -924,8 +928,28 @@
       "vertaling": "هل يوجد خطر فوري الآن؟"
     },
     "vragen.P1.hint": {
-      "nl": "Bijvoorbeeld: geweld of dreiging nu, een vertrek naar het buitenland binnenkort, of iemand wordt vastgehouden.",
-      "vertaling": "مثلًا: عنف أو تهديد الآن، أو سفر إلى الخارج قريبًا، أو شخص محتجز."
+      "nl": "Twijfel je? Kies dan \"Weet ik (nog) niet\". Je ziet dan eerst wie je kunt bellen.",
+      "vertaling": "هل أنت متردّد؟ فاختر \"لا أعرف (بعد)\". وسترى أولًا بمن يمكنك الاتصال."
+    },
+    "vragen.P1.denkAan[0]": {
+      "nl": "Iemand is gewond door geweld, of er is geprobeerd iemand te wurgen. Ook geweld tijdens een zwangerschap is acuut.",
+      "vertaling": "أُصيب شخص بجروح بسبب العنف، أو جرت محاولة لخنق شخص. والعنف أثناء الحمل خطر فوري أيضًا."
+    },
+    "vragen.P1.denkAan[1]": {
+      "nl": "Iemand gebruikt een wapen.",
+      "vertaling": "شخص يستخدم سلاحًا."
+    },
+    "vragen.P1.denkAan[2]": {
+      "nl": "Iemand dreigt de persoon of een familielid te doden, zwaar te verwonden of op te sluiten.",
+      "vertaling": "شخص يهدد بقتل الشخص المعني أو أحد أفراد عائلته، أو بإصابته بجروح خطيرة، أو بحبسه."
+    },
+    "vragen.P1.denkAan[3]": {
+      "nl": "De persoon is opgesloten, of moet vluchten voor geweld.",
+      "vertaling": "الشخص محبوس، أو مضطر إلى الهرب من العنف."
+    },
+    "vragen.P1.denkAan[4]": {
+      "nl": "Er dreigt binnenkort een gedwongen huwelijk of een gedwongen vertrek naar het buitenland.",
+      "vertaling": "هناك زواج قسري أو سفر قسري إلى الخارج يوشك أن يحدث قريبًا."
     },
     "vragen.P1.kort": {
       "nl": "acuut gevaar",
@@ -936,8 +960,8 @@
       "vertaling": "هل أنت بأمان الآن؟ هل عليك السفر قريبًا، ومع من؟"
     },
     "vragen.P1.waarom": {
-      "nl": "Bij acuut gevaar gaat veiligheid voor alles: neem dan direct contact op met de politie ([Bakker & Storms, 2020](bron:bakker-storms-2020); [LKHA, 2022](bron:lkha-2022)). Bel 112 ([LKHA, 2022](bron:lkha-2022)).",
-      "vertaling": "عند الخطر الفوري تأتي السلامة قبل كل شيء: اتصل مباشرةً بالشرطة ([Bakker & Storms, 2020](bron:bakker-storms-2020)؛ [LKHA, 2022](bron:lkha-2022)). اتصل بالرقم 112 ([LKHA, 2022](bron:lkha-2022))."
+      "nl": "Bij acuut gevaar gaat veiligheid voor alles: bel 112 en neem direct contact op met de politie ([Bakker & Storms, 2020](bron:bakker-storms-2020); [LKHA, 2022](bron:lkha-2022)). Acuut gevaar betekent dat iemand direct lichamelijk gevaar loopt en de komende dagen niet zeker veilig is ([Augeo Foundation et al., 2018](bron:augeo-2018)). Dreigt er op korte termijn een gedwongen huwelijk of achterlating? Ga dan sneller door de stappen van de meldcode, als het kan binnen een uur ([Bakker & Storms, 2020](bron:bakker-storms-2020)).",
+      "vertaling": "عند الخطر الفوري تأتي السلامة قبل كل شيء: اتصل بالرقم 112 واتصل مباشرةً بالشرطة ([Bakker & Storms, 2020](bron:bakker-storms-2020)؛ [LKHA, 2022](bron:lkha-2022)). والخطر الفوري يعني أن شخصًا يتعرض لخطر جسدي مباشر وأن سلامته في الأيام القادمة غير مضمونة ([Augeo Foundation et al., 2018](bron:augeo-2018)). هل يوشك أن يحدث زواج قسري أو ترك في الخارج في وقت قريب؟ فاتبع خطوات meldcode بسرعة أكبر، وخلال ساعة إن أمكن ([Bakker & Storms, 2020](bron:bakker-storms-2020))."
     },
     "vragen.P2.vraag": {
       "nl": "In welk werkveld werk je?",
@@ -1628,8 +1652,8 @@
       "vertaling": "أولًا: السلامة"
     },
     "nood.tekst": {
-      "nl": "Is er nu gevaar? Bel 112. Vraag daarna advies aan Veilig Thuis of het LKHA. Gaat de persoon naar het buitenland, of is de persoon daar al? Neem dan ook contact op met Nederland Wereldwijd. Je kunt daarna verder met de vragen.",
-      "vertaling": "هل يوجد خطر الآن؟ اتصل بالرقم 112. ثم اطلب المشورة من Veilig Thuis أو LKHA. هل سيسافر الشخص إلى الخارج، أو هو هناك بالفعل؟ فاتصل أيضًا بـ Nederland Wereldwijd. يمكنك بعد ذلك متابعة الأسئلة."
+      "nl": "Is er nu gevaar? Bel 112. Dreigt er binnenkort gevaar? Neem dan direct contact op met de politie en wacht niet op een volgend gesprek. Vraag daarna advies aan Veilig Thuis of het LKHA. Gaat de persoon naar het buitenland, of is de persoon daar al? Neem dan ook contact op met Nederland Wereldwijd. Je kunt daarna verder met de vragen.",
+      "vertaling": "هل يوجد خطر الآن؟ اتصل بالرقم 112. هل يوشك أن يحدث خطر قريبًا؟ فاتصل مباشرةً بالشرطة ولا تنتظر محادثة أخرى. ثم اطلب المشورة من Veilig Thuis أو LKHA. هل سيسافر الشخص إلى الخارج، أو هو هناك بالفعل؟ فاتصل أيضًا بـ Nederland Wereldwijd. يمكنك بعد ذلك متابعة الأسئلة."
     },
     "uitkomst.titel": {
       "nl": "Uitkomst en advies",

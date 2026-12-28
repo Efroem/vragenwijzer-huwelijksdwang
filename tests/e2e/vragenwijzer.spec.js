@@ -36,6 +36,8 @@ test('Vooraf: noodscherm bij gevaar, kort pad bij een minderjarige, axe zonder f
   expect(await axeFouten(page)).toEqual([]);
   await scherm(page).locator('[data-actie="begin"]').click();
   await expect(scherm(page)).toHaveAttribute('data-vw-vraag', 'P1');
+  await expect(page.locator('#vw-denkaan li')).toHaveCount(5); // voorbeelden van acuut gevaar
+  await expect(page.locator('.vw-antwoordknoppen')).toHaveAttribute('aria-describedby', /vw-denkaan/);
   await expect(page.locator('.vw-vraagtitel')).toBeFocused();
   expect(await axeFouten(page)).toEqual([]);
   await antwoord(page, 'onbekend');

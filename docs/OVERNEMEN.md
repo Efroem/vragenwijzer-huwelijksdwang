@@ -26,15 +26,15 @@ Dit is de stand op 28 december 2026.
 
 | Onderdeel | Stand |
 |---|---|
-| Test door professionals | **Het doel was vijf professionals. Dat is niet gehaald.** Twee professionals uit het sociaal domein hebben de site getest, met twee verzonnen casussen. |
+| Test door professionals | **Het doel was vijf professionals. Dat is niet gehaald.** Drie professionals uit het sociaal domein hebben de site getest, met twee verzonnen casussen. |
 | Technische test | Eén tester met een technische achtergrond, op een telefoon. Daarnaast draaien er automatische tests. |
-| Aanpassingen na de test | De andere talen zijn beter te vinden en bij negen vragen staat een voorbeeld. Deze aangepaste versie is nog niet opnieuw getest. |
+| Aanpassingen na de test | De andere talen zijn beter te vinden, bij negen vragen staat een voorbeeld en er staat bij welke signalen je direct handelt. Deze aangepaste versie is nog niet opnieuw getest. |
 | Juridische beoordeling | Nog niet gedaan. |
 | Vertalingen | Automatisch gemaakt. Moedertaalsprekers moeten ze nog nakijken. |
 
-Beide professionals vonden de site bruikbaar voor hun werk. Maar twee testers uit één werkveld zijn te weinig om te zeggen dat de site in de praktijk werkt. De uitkomsten staan op de pagina "Hoe is deze site getoetst?".
+Alle drie de professionals vonden de site bruikbaar voor hun werk. Maar drie testers uit één werkveld zijn te weinig om te zeggen dat de site in de praktijk werkt. De uitkomsten staan op de pagina "Hoe is deze site getoetst?".
 
-**Advies:** laat minstens drie andere professionals de site testen, uit verschillende werkvelden. Laat hen casus 2 en 3 doorlopen (bij Oefencasussen) en vergelijk hun uitkomst met de uitwerking. Een vragenlijst staat klaar: zie "Voor het webbureau" onderaan.
+**Advies:** laat meer professionals de site testen, uit andere werkvelden dan het sociaal domein. Laat hen casus 2 en 3 doorlopen (bij Oefencasussen) en vergelijk hun uitkomst met de uitwerking. Een vragenlijst staat klaar: zie "Voor het webbureau" onderaan.
 
 ## Stap 0. Zet de plugin op de website
 

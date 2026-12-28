@@ -18,7 +18,7 @@ Je hoeft niet zelf te bepalen of er juridisch sprake is van huwelijksdwang of me
 
 ## Acuut gevaar
 
-Is er acuut gevaar? Bel dan 112 ([LKHA, 2022](bron:lkha-2022)). Is iemand in het buitenland? Neem dan direct contact op met het LKHA ([LKHA, 2022](bron:lkha-2022)). Ook Nederland Wereldwijd kan dan helpen ([Nederland Wereldwijd, z.d.](bron:nederland-wereldwijd-zd)). Maak je je zorgen over een reis die op komst is? Neem dan op tijd contact op met het LKHA, ook als je twijfelt ([LKHA, z.d.-a](bron:lkha-zd-a)).
+Is er acuut gevaar? Bel dan 112 ([LKHA, 2022](bron:lkha-2022)). Lees ook [bij welke signalen je direct handelt](pagina:route#direct-handelen). Is iemand in het buitenland? Neem dan direct contact op met het LKHA ([LKHA, 2022](bron:lkha-2022)). Ook Nederland Wereldwijd kan dan helpen ([Nederland Wereldwijd, z.d.](bron:nederland-wereldwijd-zd)). Maak je je zorgen over een reis die op komst is? Neem dan op tijd contact op met het LKHA, ook als je twijfelt ([LKHA, z.d.-a](bron:lkha-zd-a)).
 
 ## De meldcode
 

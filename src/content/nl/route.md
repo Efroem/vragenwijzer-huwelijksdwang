@@ -7,7 +7,29 @@ beschrijving: Vervolgstappen voor professionals: acuut gevaar, de meldcode, het 
 
 ## Acuut gevaar
 
-**Bel [112](tel:112).** Bij acute dreiging neem je direct contact op met de politie ([Bakker & Storms, 2020](bron:bakker-storms-2020); [LKHA, 2022](bron:lkha-2022)).
+**Is er nu gevaar? Bel [112](tel:112).** Bij acute dreiging neem je direct contact op met de politie ([Bakker & Storms, 2020](bron:bakker-storms-2020); [LKHA, 2022](bron:lkha-2022)).
+
+### Bij welke signalen handel je direct? {#direct-handelen}
+
+Bij acuut gevaar loopt iemand direct lichamelijk gevaar en is hij of zij de komende dagen niet zeker veilig. Voorbeelden zijn ([Augeo Foundation et al., 2018](bron:augeo-2018)):
+
+- iemand is gewond door geweld, of er is geprobeerd iemand te wurgen;
+- iemand gebruikt een wapen;
+- er is geweld terwijl de persoon zwanger is;
+- iemand dreigt de persoon of een familielid te doden, zwaar te verwonden of op te sluiten;
+- de persoon moet vluchten voor geweld of voor de dreiging daarvan;
+- je vermoedt seksueel misbruik of seksuele uitbuiting van iemand jonger dan 18.
+
+Handel ook direct als er op korte termijn een gedwongen huwelijk, achterlating of eermoord dreigt ([Bakker & Storms, 2020](bron:bakker-storms-2020)).
+
+Deze lijst is niet compleet. Twijfel je? Bel Veilig Thuis: [0800-2000](tel:08002000), gratis en dag en nacht.
+
+### Wat doe je dan?
+
+1. **Nu gevaar:** bel 112.
+2. **Gevaar binnen uren of dagen:** neem direct contact op met de politie. Vraag naar een taakaccenthouder eergerelateerd geweld ([Bakker & Storms, 2020](bron:bakker-storms-2020)). Dat is een politiemedewerker die hierin is gespecialiseerd.
+3. **Ga sneller door de stappen van de meldcode**, als het kan binnen een uur. Te lang wachten kan gevolgen hebben die je niet meer kunt terugdraaien ([Bakker & Storms, 2020](bron:bakker-storms-2020)).
+4. **Meld bij Veilig Thuis.** Bij acute onveiligheid doe je altijd een melding ([Rijksoverheid, 2025](bron:rijksoverheid-meldcode)).
 
 ## Een reis of achterlating
 

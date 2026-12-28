@@ -17,8 +17,10 @@ module.exports = {
     naam: ''
   },
 
-  // Testfase: toont de testpagina en de testbalk.
+  // Testfase: toont de testpagina (met een link in de voettekst) en de knoppen naar de testformulieren.
   testMode: true,
+  // De gele balk "Testversie" bovenaan elke pagina. Werkt alleen als testMode aan staat.
+  testbalk: false,
   // Links naar de testformulieren (Google Forms), voor de knoppen op de testpagina.
   // Leeg = er staat "Het feedbackformulier volgt nog". Maken: docs/testformulieren/testformulieren.gs
   feedbackUrl: 'https://docs.google.com/forms/d/e/1FAIpQLSe6Tpso48EKBgrpdCqKL_PlwGQ-zO5HoWEl6VZxSBqAA1FKsA/viewform', // professionals (casus 2 en 3)
@@ -32,7 +34,7 @@ module.exports = {
   quickExitUrl: 'https://www.google.com/',
 
   // Versie en datum (staan in de voettekst en op "Over dit project").
-  versie: '1.3.0',
+  versie: '1.3.1',
   datum: '2026-12-28',
 
   // Adres van de live site (voor de link in documenten; de site zelf gebruikt relatieve links).

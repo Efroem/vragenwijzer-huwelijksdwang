@@ -16,7 +16,7 @@ Zo zet je de vragenwijzer en de pagina's op de WordPress-website van het LKHA. J
 Zet de pagina's pas online als dit klaar is:
 
 - [ ] Een juridisch expert heeft de vragenwijzer en de pagina's over de wet goedgekeurd. De beslisregels zijn nu een concept.
-- [ ] Meer professionals hebben de vragenwijzer getest. Tot nu toe zijn dat er twee; het doel was vijf (zie hieronder).
+- [ ] Meer professionals hebben de vragenwijzer getest. Tot nu toe zijn dat er drie; het doel was vijf (zie hieronder).
 - [ ] De telefoonnummers en openingstijden op "Hulp en contact" zijn opnieuw gecontroleerd.
 - [ ] Er is een reservekopie van de website.
 

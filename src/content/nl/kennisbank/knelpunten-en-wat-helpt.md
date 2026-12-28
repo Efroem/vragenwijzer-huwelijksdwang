@@ -30,7 +30,7 @@ Het Expertisecentrum Mensenhandel en Mensensmokkel (EMM) besprak een afstudeeron
 
 ### Een grijs gebied met huiselijk geweld
 
-Binnen een huwelijk kunnen geweld, controle en afhankelijkheid voorkomen. De vraag is dan of de omstandigheden ook wijzen op uitbuiting die onder mensenhandel kan vallen. Een werkgroep van CoMensha noemde dit grijze gebied en stelde vast dat er geen harde signalen zijn waarmee je uitbuiting in een gedwongen huwelijk altijd direct herkent ([CoMensha, 2025](bron:comensha-2025)). Het onderscheid tussen huwelijksdwang, huiselijk geweld en mensenhandel is in de praktijk niet altijd duidelijk, en ze kunnen naast elkaar voorkomen (CCV, persoonlijke communicatie, [AANVULLEN: datum van het contact]). Zie ook [Waar ligt de grens tussen uitbuiting en huiselijk geweld?](pagina:kennisbank/grens-huiselijk-geweld)
+Binnen een huwelijk kunnen geweld, controle en afhankelijkheid voorkomen. De vraag is dan of de omstandigheden ook wijzen op uitbuiting die onder mensenhandel kan vallen. Een werkgroep van CoMensha noemde dit grijze gebied en stelde vast dat er geen harde signalen zijn waarmee je uitbuiting in een gedwongen huwelijk altijd direct herkent ([CoMensha, 2025](bron:comensha-2025)). Het onderscheid tussen huwelijksdwang, huiselijk geweld en mensenhandel is in de praktijk niet altijd duidelijk, en ze kunnen naast elkaar voorkomen (CCV, persoonlijke communicatie, 9 december 2026). Zie ook [Waar ligt de grens tussen uitbuiting en huiselijk geweld?](pagina:kennisbank/grens-huiselijk-geweld)
 
 ### Hulpmiddelen sluiten niet op elkaar aan
 
@@ -46,7 +46,7 @@ Huwelijksdwang kan ook opduiken in werk dat er niet direct over gaat, zoals in d
 
 ## Wat helpt professionals?
 
-Professionals hebben vooral behoefte aan praktische informatie (Centrum voor Criminaliteitspreventie en Veiligheid [CCV], persoonlijke communicatie, [AANVULLEN: datum van het contact]):
+Professionals hebben vooral behoefte aan praktische informatie (Centrum voor Criminaliteitspreventie en Veiligheid [CCV], persoonlijke communicatie, 9 december 2026):
 
 - duidelijke signalen waaraan je huwelijksdwang kunt herkennen;
 - voorbeelden uit de praktijk;
@@ -55,7 +55,7 @@ Professionals hebben vooral behoefte aan praktische informatie (Centrum voor Cri
 
 Uit de gesprekken blijkt vooral een behoefte aan **handelingszekerheid**: niet alleen weten wat huwelijksdwang is, maar ook hoe je handelt in een concrete situatie. Waar kun je terecht als je twijfelt? Welke organisatie kan meedenken? Hoe voorkom je dat iemand onbedoeld in een onveiligere situatie komt? En wanneer schakel je gespecialiseerde hulp in?
 
-Informatie moet laagdrempelig en makkelijk te vinden zijn, bij voorkeur via organisaties die dicht bij de hulpverleners staan (CCV, persoonlijke communicatie, [AANVULLEN: datum van het contact]). Professionals hebben vaak weinig tijd voor lange documenten. Korte teksten, duidelijke tussenkoppen en praktische voorbeelden helpen. Ook het LKHA gaf aan dat een lijst met vragen of tips over uitbuiting zou helpen. Het LKHA denkt zelf ook na over een duidelijk handvat voor professionals (LKHA, persoonlijke communicatie, 5 november 2026).
+Informatie moet laagdrempelig en makkelijk te vinden zijn, bij voorkeur via organisaties die dicht bij de hulpverleners staan (CCV, persoonlijke communicatie, 9 december 2026). Professionals hebben vaak weinig tijd voor lange documenten. Korte teksten, duidelijke tussenkoppen en praktische voorbeelden helpen. Ook het LKHA gaf aan dat een lijst met vragen of tips over uitbuiting zou helpen. Het LKHA denkt zelf ook na over een duidelijk handvat voor professionals (LKHA, persoonlijke communicatie, 5 november 2026).
 
 Een website vervangt geen training of persoonlijk advies. Het LKHA geeft informatie, advies en ondersteuning, en ook trainingen en workshops ([Rijksoverheid, z.d.](bron:rijksoverheid-huwelijksdwang)). Juist de combinatie kan waardevol zijn: de website als eerste, laagdrempelige kennismaking, en deskundigen voor ingewikkelde situaties.
 

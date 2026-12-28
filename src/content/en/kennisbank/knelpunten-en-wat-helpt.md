@@ -1,5 +1,5 @@
 ---
-vertaaldVan: 7d675005ea
+vertaaldVan: 5aa1facc7b
 titel: What problems do professionals run into, and what helps them?
 kort: Problems and what helps
 volgorde: 11
@@ -31,7 +31,7 @@ The Expertisecentrum Mensenhandel en Mensensmokkel (EMM) discussed a graduation 
 
 ### A grey area with domestic violence
 
-Within a marriage, violence, control and dependence can occur. The question is then whether the circumstances also point to exploitation that may fall under human trafficking. A CoMensha working group named this grey area and concluded that there are no hard signs with which you can always recognise exploitation in a forced marriage straight away ([CoMensha, 2025](bron:comensha-2025)). In practice, the distinction between forced marriage, domestic violence and human trafficking is not always clear, and they can occur side by side (CCV, personal communication, [AANVULLEN: datum van het contact]). See also [Where is the line between exploitation and domestic violence?](pagina:kennisbank/grens-huiselijk-geweld)
+Within a marriage, violence, control and dependence can occur. The question is then whether the circumstances also point to exploitation that may fall under human trafficking. A CoMensha working group named this grey area and concluded that there are no hard signs with which you can always recognise exploitation in a forced marriage straight away ([CoMensha, 2025](bron:comensha-2025)). In practice, the distinction between forced marriage, domestic violence and human trafficking is not always clear, and they can occur side by side (CCV, personal communication, 9 December 2026). See also [Where is the line between exploitation and domestic violence?](pagina:kennisbank/grens-huiselijk-geweld)
 
 ### Tools do not fit together
 
@@ -47,7 +47,7 @@ Forced marriage can also come up in work that is not directly about it, such as 
 
 ## What helps professionals?
 
-Professionals mainly need practical information (Centrum voor Criminaliteitspreventie en Veiligheid [CCV], personal communication, [AANVULLEN: datum van het contact]):
+Professionals mainly need practical information (Centrum voor Criminaliteitspreventie en Veiligheid [CCV], personal communication, 9 December 2026):
 
 - clear signs by which you can recognise forced marriage;
 - examples from practice;
@@ -56,7 +56,7 @@ Professionals mainly need practical information (Centrum voor Criminaliteitsprev
 
 The conversations show above all a need for **certainty about how to act**: not only knowing what forced marriage is, but also how to act in a concrete situation. Where can you go if you are in doubt? Which organisation can think along with you? How do you prevent someone from ending up in a less safe situation by accident? And when do you bring in specialist help?
 
-Information must be easy to access and easy to find, preferably through organisations that are close to care workers (CCV, personal communication, [AANVULLEN: datum van het contact]). Professionals often have little time for long documents. Short texts, clear subheadings and practical examples help. The LKHA also said that a list of questions or tips about exploitation would help. The LKHA is itself thinking about a clear tool for professionals (LKHA, personal communication, 5 November 2026).
+Information must be easy to access and easy to find, preferably through organisations that are close to care workers (CCV, personal communication, 9 December 2026). Professionals often have little time for long documents. Short texts, clear subheadings and practical examples help. The LKHA also said that a list of questions or tips about exploitation would help. The LKHA is itself thinking about a clear tool for professionals (LKHA, personal communication, 5 November 2026).
 
 A website does not replace training or personal advice. The LKHA gives information, advice and support, and also training courses and workshops ([Rijksoverheid, z.d.](bron:rijksoverheid-huwelijksdwang)). The combination can be especially valuable: the website as a first, easy introduction, and experts for complicated situations.
 

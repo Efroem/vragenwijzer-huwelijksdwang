@@ -265,7 +265,7 @@ Dit hoofdstuk laat zien hoe het beroepsproduct en deze handleiding voldoen aan d
 
 ## Passend
 
-Het product sluit aan op het vraagstuk uit het praktijkonderzoek: wanneer is een gedwongen huwelijk mensenhandel, en hoe herken je dat als professional? Professionals hebben weinig concrete handvatten en geen gedeeld kader dat de werkvelden van huwelijksdwang en mensenhandel verbindt ([Expertisecentrum Mensenhandel en Mensensmokkel, 2024](bron:emm-2024); LKHA, persoonlijke communicatie, 1 oktober 2026). Professionals hebben vooral behoefte aan praktische informatie: signalen, voorbeelden, vragen die je kunt stellen en wat je kunt doen (Centrum voor Criminaliteitspreventie en Veiligheid [CCV], persoonlijke communicatie, [AANVULLEN: datum van het contact]). De vragenwijzer gebruikt de kaders uit de praktijk (de meldcode, de werkwijze van het LKHA en CoMensha) en uit wet en rechtspraak (artikel 273f en 284 Sr en de criteria van de Hoge Raad).
+Het product sluit aan op het vraagstuk uit het praktijkonderzoek: wanneer is een gedwongen huwelijk mensenhandel, en hoe herken je dat als professional? Professionals hebben weinig concrete handvatten en geen gedeeld kader dat de werkvelden van huwelijksdwang en mensenhandel verbindt ([Expertisecentrum Mensenhandel en Mensensmokkel, 2024](bron:emm-2024); LKHA, persoonlijke communicatie, 1 oktober 2026). Professionals hebben vooral behoefte aan praktische informatie: signalen, voorbeelden, vragen die je kunt stellen en wat je kunt doen (Centrum voor Criminaliteitspreventie en Veiligheid [CCV], persoonlijke communicatie, 9 december 2026). De vragenwijzer gebruikt de kaders uit de praktijk (de meldcode, de werkwijze van het LKHA en CoMensha) en uit wet en rechtspraak (artikel 273f en 284 Sr en de criteria van de Hoge Raad).
 
 ## Effectief en duurzaam
 
@@ -309,7 +309,7 @@ De inhoud is gebaseerd op:
 - wet- en regelgeving en parlementaire stukken (artikel 273f, 284 en 285c Sr; wetsvoorstel 36 835 en de amendementen);
 - rechtspraak, vooral de criteria van de Hoge Raad voor uitbuiting ([Hoge Raad, 2009](bron:hr-2009)) en mensenhandel binnen een huwelijk ([Hoge Raad, 2020](bron:hr-2020));
 - literatuur en beleidsdocumenten, onder andere [Bagó et al. (2025)](bron:bago-2025), [Van Breevoort et al. (2026)](bron:van-breevoort-2026) en [United Nations Office on Drugs and Crime (2020)](bron:unodc-2020);
-- praktijkkennis uit gesprekken met CoMensha (30 september 2026), het LKHA (1 oktober en 5 november 2026), een professional in de jeugdhulp ([AANVULLEN: datum van het gesprek]) en een politiemedewerker ([AANVULLEN: datum van het gesprek]). Ook het CCV gaf een reactie ([AANVULLEN: datum van het contact]).
+- praktijkkennis uit gesprekken met CoMensha (30 september 2026), het LKHA (1 oktober en 5 november 2026), een professional in de jeugdhulp ([AANVULLEN: datum van het gesprek]) en een politiemedewerker ([AANVULLEN: datum van het gesprek]). Ook het CCV gaf een reactie (9 december 2026).
 
 Elke bewering op de site heeft een bronverwijzing in APA. De beslisregels zijn per onderdeel gekoppeld aan een bestanddeel van mensenhandel en een criterium van de rechter. Waar de bronnen elkaar tegenspreken of waar iets onzeker is, staat dat op de site.
 
@@ -320,7 +320,9 @@ De site is op kleine schaal getest. Het doel was dat minstens vier van de vijf p
 **Wie hebben getest?**
 
 - **Twee professionals** uit het sociaal domein beoordeelden op 28 december 2026 met de vragenwijzer casus 2 en 3. Daarna vulden ze een vragenlijst in.
-- **Eén tester met een technische achtergrond** probeerde de site in december 2026 uit op een telefoon.
+- **Eén docent met een technische achtergrond** probeerde de site in december 2026 uit op een telefoon.
+
+We hebben meerdere pogingen gedaan om meer testers te bereiken. Het LKHA plaatste een oproep op LinkedIn en het verzoek is binnen die organisatie gedeeld. Ook deelde een van de groepsleden de site in het eigen netwerk. Voor technische feedback is de site voorgelegd aan docenten van de hogeschool, van wie er één heeft gereageerd.
 
 **Uitkomsten van de professionals**
 

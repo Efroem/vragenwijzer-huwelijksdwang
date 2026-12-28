@@ -11,11 +11,11 @@ Een gedwongen huwelijk is niet vanzelf mensenhandel. Het kan mensenhandel zijn a
 
 ## Status
 
-- Dit is een **prototype**. De site wordt nog getest.
+- Dit is een **prototype**. De site is op kleine schaal getest: lees [hoe de site is getoetst](pagina:kennisbank/toetsing).
 - Dit is **geen officiële website van het LKHA**. We gebruiken de vormgeving van de site van het LKHA als voorbeeld, niet de teksten, foto's of het logo.
-- De beslisregels van de vragenwijzer zijn een **concept**. Ze worden nog getoetst door een juridisch expert.
+- De beslisregels van de vragenwijzer zijn een **concept**. Ze moeten nog worden getoetst door een juridisch expert.
 - De informatie op deze site is **geen juridisch oordeel**.
-- Juridische stand: 21 december 2026.
+- Juridische stand: 28 december 2026.
 
 [[versie]]
 
@@ -29,7 +29,17 @@ Praktijkproject van de minor Mensenhandel, Hogeschool Rotterdam, studiejaar 2026
 
 [[team]]
 
-[AANVULLEN: korte beschrijving van de aanpak (deelvragen, interviews, toetsing met professionals) door de groep]
+Dit project onderzoekt hoe een website, ondersteund door sociale media, professionals kan helpen om te bepalen wanneer een gedwongen huwelijk ook uitbuiting en daarmee mensenhandel is. Daarvoor zijn vijf deelvragen onderzocht:
+
+- hoe huwelijksdwang en mensenhandel samenhangen;
+- welke vormen van uitbuiting voorkomen en waar de grens met huiselijk geweld ligt;
+- hoe professionals dit nu beoordelen;
+- welke kennis en ondersteuning hen helpen;
+- in hoeverre deze site daarbij helpt.
+
+We lazen wetten, Kamerstukken, rechtspraak en onderzoek. We spraken met CoMensha (30 september 2026), het LKHA (1 oktober en 5 november 2026), een professional in de jeugdhulp en een politiemedewerker. Ook het CCV gaf een reactie.
+
+Twee professionals en één tester met een technische achtergrond probeerden de site. De uitkomsten staan bij [Hoe is deze site getoetst?](pagina:kennisbank/toetsing)
 
 ## Feedback
 

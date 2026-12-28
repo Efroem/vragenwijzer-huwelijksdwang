@@ -1,14 +1,14 @@
 ---
-vertaaldVan: 5023ac90ea
+vertaaldVan: 2a4cc09b24
 titel: Bu site nasıl test edildi?
 kort: Sitenin test edilmesi
 volgorde: 13
-kernzin: Site beş profesyonel ve bir hukuk uzmanı tarafından test ediliyor; sonuçlar daha sonra gelecek.
+kernzin: Site küçük ölçekte test edildi; iki profesyonel ve teknik altyapısı olan bir kişi denedi. Bir hukuk uzmanının içeriği henüz değerlendirmesi gerekiyor.
 laag2:
-  - Beş profesyonel, siteyi kullanarak iki kurgusal vakayı değerlendiriyor.
-  - "Amaç: beş kişiden en az dördü vakaları doğru değerlendirsin ve siteyi kullanışlı bulsun."
-  - Bir hukuk uzmanı içeriğin hukuken doğru olup olmadığını kontrol ediyor.
-  - Bu test bitene kadar soru rehberinin kuralları bir taslaktır.
-  - Sonuçlar belli olur olmaz bu sayfaya eklenecek.
-beschrijving: Sitenin profesyoneller ve bir hukuk uzmanıyla nasıl test edildiği ve sonuçların ne olduğu.
+  - Sosyal hizmetlerden iki profesyonel, siteyi kullanarak iki kurgusal durumu değerlendirdi.
+  - Sömürü konusunda dört durumun üçünde beklenen sonuca ulaştılar. İkisi de siteyi işleri için kullanışlı buldu.
+  - Teknik altyapısı olan bir kişi siteyi telefonda denedi. Test edilen her şey çalıştı.
+  - Bir hukuk uzmanı içeriği henüz değerlendirmedi. Bu yüzden soru rehberinin kuralları bir taslaktır.
+  - Test küçüktü. İlk izlenimi verir; sitenin uygulamada işe yaradığını kanıtlamaz.
+beschrijving: Sitenin nasıl test edildiği, sonuçların ne olduğu, sonrasında neyin değiştiği ve nelerin daha yapılması gerektiği.
 ---

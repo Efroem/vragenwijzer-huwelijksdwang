@@ -2,7 +2,7 @@
  * Vragenwijzer huwelijksdwang en uitbuiting: alle vragen, antwoorden, regels, uitleg en teksten.
  *
  * STATUS: de beslisregels zijn een CONCEPT, te toetsen door een juridisch expert.
- * Juridische stand: 21 december 2026.
+ * Juridische stand: 28 december 2026.
  *
  * Aanpassen zonder de code te kennen:
  * - Teksten per taal: { nl: '…', en: '…' }. Ontbreekt een taal, dan toont de site het Nederlands.
@@ -24,10 +24,11 @@
  *   Dat rekent beslisregels.js uit (route); de regels zelf staan hieronder in "regels".
  * Een vraag met "signalen" is een overkoepelende vraag: "ja" als minstens één van de signalen klopt.
  * De signalen zelf worden niet los gevraagd; ze staan als voorbeelden bij de vraag.
+ * Een vraag met "voorbeeld" toont dat voorbeeld direct onder de vraag (verzonnen, en anders dan in testcasus 2 en 3).
  */
 (function (root) {
   var vragenwijzer = {
-    versie: '0.2',
+    versie: '0.3',
 
     // ------------------------------------------------------------------
     // Antwoordmogelijkheden
@@ -66,6 +67,7 @@
       jaNeeOnbekend: { nl: 'Ja / Nee / Weet ik (nog) niet' },
       gespreksvraag: { nl: 'Gespreksvraag' },
       waarom: { nl: 'Waarom vragen we dit?' },
+      voorbeeld: { nl: 'Voorbeeld' },
       begin: { nl: 'Begin met de vragen' },
       opnieuw: { nl: 'Opnieuw beginnen' },
       afdrukken: { nl: 'Afdrukken of opslaan als pdf' },
@@ -146,7 +148,7 @@
         { nl: 'Je krijgt steeds één vraag. Klik op je antwoord; dan volgt de volgende vraag. Vragen die de uitkomst niet meer kunnen veranderen, slaat de vragenwijzer over. Je kunt op elk moment stoppen en het advies bekijken.' },
         { nl: 'Eerst zijn er drie vragen vooraf. Daarna volgen deel A over het huwelijk en deel B over uitbuiting. Bij elke vraag staat een gespreksvraag die je aan de persoon kunt stellen.' },
         { nl: 'Eén signaal zegt weinig. Het gaat om het totaalbeeld: er is niet één kenmerk waaraan je huwelijksdwang herkent ([LKHA, z.d.-a](bron:lkha-zd-a); [Raad voor de Kinderbescherming, z.d.](bron:rvdk-zd)).' },
-        { nl: 'De beslisregels zijn een concept en worden nog getoetst door een juridisch expert.' }
+        { nl: 'De beslisregels zijn een concept en moeten nog worden getoetst door een juridisch expert.' }
       ]
     },
 
@@ -203,7 +205,7 @@
         onderdeel: 'controle',
         titel: { nl: 'Deel B3. Controle' },
         kort: { nl: 'B3. Controle' },
-        element: { nl: 'Bestanddeel: middel, zoals dwang, geweld of dreiging. De rechter kijkt naar de beperkingen voor de persoon ([Hoge Raad, 2009](bron:hr-2009)).' },
+        element: { nl: 'Bestanddeel: middel, zoals dwang, geweld, dreiging of misleiding. De rechter kijkt naar de beperkingen voor de persoon ([Hoge Raad, 2009](bron:hr-2009)).' },
         vragen: ['C0']
       },
       {
@@ -236,6 +238,7 @@
     // kort: korte omschrijving voor de uitkomst en de print.
     // alleenAls: de vraag komt alleen als een van de genoemde vragen een van de genoemde antwoorden heeft.
     // nietOverslaan: de vraag valt niet weg bij stopBijSterk.
+    // voorbeeld: een kort, verzonnen voorbeeld dat direct onder de vraag staat.
     // signalen: overkoepelende vraag; de signalen staan als voorbeelden bij de vraag en worden niet los gevraagd.
     // ------------------------------------------------------------------
     vragen: {
@@ -273,18 +276,21 @@
       A1: {
         vraag: { nl: 'Wordt of werd de persoon onder druk gezet om te trouwen?' },
         kort: { nl: 'onder druk gezet om te trouwen' },
+        voorbeeld: { nl: 'De ouders hebben al een partner gekozen. Ze zeggen steeds dat een nee de familie te schande maakt.' },
         gespreksvraag: { nl: 'Kon je nee zeggen tegen dit huwelijk?' },
         waarom: { nl: 'Van echte toestemming is geen sprake als iemand alleen instemt onder druk, of als weigeren in de praktijk geen optie is. Die druk is niet altijd zichtbaar, bijvoorbeeld bij sociale isolatie, economische afhankelijkheid, emotionele manipulatie, schaamte of familie-eer ([Van Breevoort et al., 2026](bron:van-breevoort-2026)).' }
       },
       A2: {
         vraag: { nl: 'Is de persoon bang voor wat er gebeurt bij weigeren?' },
         kort: { nl: 'bang voor de gevolgen van weigeren' },
+        voorbeeld: { nl: 'Niemand heeft gedreigd. Toch is de persoon bang dat een jongere zus of broer dan moet trouwen.' },
         gespreksvraag: { nl: 'Wat zou er zijn gebeurd als je had geweigerd?' },
         waarom: { nl: 'Formele toestemming betekent niet automatisch een vrije keuze. Daarom vraag je naar de gevolgen van een "nee", zoals verstoting, reputatieschade of het verlies van contact met de familie ([Van Breevoort et al., 2026](bron:van-breevoort-2026)).' }
       },
       A3: {
         vraag: { nl: 'Zijn dreigementen, geweld of chantage gebruikt om de persoon te laten trouwen, bijvoorbeeld met een beroep op de familie-eer?' },
         kort: { nl: 'dreigementen, geweld of chantage' },
+        voorbeeld: { nl: 'De ouders dreigen hun dochter te slaan of uit huis te zetten als ze niet trouwt.' },
         alleenAls: { vragen: ['A1'], antwoorden: ['ja', 'onbekend'] },
         alleenAlsTekst: { nl: 'Alleen als bij A1 "ja" of "weet ik (nog) niet" staat: dreiging om iemand te laten trouwen is altijd druk.' },
         gespreksvraag: { nl: 'Wie zette je onder druk, en hoe?' },
@@ -293,6 +299,7 @@
       A4: {
         vraag: { nl: 'Mag de persoon niet scheiden, of werkt de partner of de familie niet mee aan een (religieuze) scheiding?' },
         kort: { nl: 'mag niet scheiden (huwelijkse gevangenschap)' },
+        voorbeeld: { nl: 'Voor de wet is de persoon gescheiden. Maar de ex-partner werkt niet mee aan de religieuze scheiding.' },
         gespreksvraag: { nl: 'Wat gebeurt er als je wilt scheiden?' },
         waarom: { nl: 'Dit heet huwelijkse gevangenschap: iemand wil het huwelijk beëindigen, maar wordt daarin feitelijk of juridisch tegengehouden, bijvoorbeeld door religieuze regels, sociale druk of een (ex-)partner die niet meewerkt ([Van Breevoort et al., 2026](bron:van-breevoort-2026)).' }
       },
@@ -338,14 +345,15 @@
         waarom: { nl: 'Seksuele uitbuiting is een vorm van uitbuiting in de wet ([*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 2](bron:wvsr)). De Hoge Raad bevestigde mensenhandel binnen een huwelijk: een man dwong zijn vrouw haar inkomsten uit prostitutie aan hem te geven ([Hoge Raad, 2020](bron:hr-2020)). Ook seks met de partner zelf kan uitbuiting zijn, als de persoon door de vrijheidsbeperkingen als een "seksslaaf" wordt behandeld ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)).' }
       },
       W4: {
-        vraag: { nl: 'Moet de persoon bedelen of strafbare feiten plegen voor de partner of de familie?' },
-        kort: { nl: 'bedelen of strafbare feiten plegen' },
-        gespreksvraag: { nl: 'Moet je voor je partner of familie geld inzamelen of dingen doen die niet mogen?' },
-        waarom: { nl: 'Gedwongen bedelen en uitbuiting van strafbare activiteiten zijn vormen van uitbuiting in de wet ([*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 2](bron:wvsr)).' }
+        vraag: { nl: 'Moet de persoon bedelen, strafbare feiten plegen of iets op zijn of haar naam zetten, zoals een auto, een rekening of een bedrijf?' },
+        kort: { nl: 'bedelen, strafbare feiten of iets op naam zetten' },
+        gespreksvraag: { nl: 'Moet je voor je partner of familie geld inzamelen of dingen doen die niet mogen? Staat er iets op jouw naam dat niet van jou is?' },
+        waarom: { nl: 'Gedwongen bedelen en uitbuiting van strafbare activiteiten zijn vormen van uitbuiting in de wet ([*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 2](bron:wvsr)). CoMensha noemt ook iets op iemands naam zetten als vorm van criminele uitbuiting ([CoMensha, z.d.-b](bron:comensha-zd-b)).' }
       },
       W5: {
         vraag: { nl: 'Gaat het om veel uren, (bijna) elke dag, en al langere tijd?' },
         kort: { nl: 'veel uren, elke dag, lange tijd' },
+        voorbeeld: { nl: 'De persoon past al maanden bijna elke dag op kinderen van familie, van vroeg tot laat. Af en toe helpen is iets anders.' },
         alleenAls: { vragen: ['W0'], antwoorden: ['ja', 'onbekend'] },
         alleenAlsTekst: { nl: 'Alleen als bij W0 "ja" of "weet ik (nog) niet" staat, en alleen als W5 de uitkomst kan veranderen (bij een volwassene als bij W6 niet "nee" staat).' },
         gespreksvraag: { nl: 'Hoeveel uur per dag ben je hiermee bezig? Sinds wanneer?' },
@@ -353,8 +361,9 @@
       },
       W6: {
         vraag: { nl: 'Moet de persoon dit werk of deze diensten doen, ook als de persoon dat niet wil?' },
-        hint: { nl: '"Ja" betekent: weigeren kan niet, of heeft gevolgen.' },
+        hint: { nl: '"Ja" betekent: weigeren kan niet, of heeft gevolgen. Zegt de persoon dat het vrijwillig is, maar twijfel je? Kies dan "weet ik (nog) niet".' },
         kort: { nl: 'kan het werk of de diensten niet weigeren' },
+        voorbeeld: { nl: 'De persoon wil op zaterdag naar taalles, maar moet dan werken voor de familie. Bij een nee wordt de partner kwaad.' },
         alleenAls: { vragen: ['W0'], antwoorden: ['ja', 'onbekend'] },
         alleenAlsTekst: { nl: 'Alleen als bij W0 "ja" of "weet ik (nog) niet" staat.' },
         gespreksvraag: { nl: 'Kun je dit werk of seks weigeren? Wat gebeurt er als je nee zegt?' },
@@ -363,11 +372,11 @@
 
       // ---------- Deel B3: controle ----------
       C0: {
-        vraag: { nl: 'Wordt de persoon gecontroleerd of in zijn of haar vrijheid beperkt?' },
-        kort: { nl: 'controle of beperking van de vrijheid' },
-        signalen: ['C1', 'C2', 'C3', 'C4', 'C5'],
+        vraag: { nl: 'Wordt de persoon gecontroleerd, misleid of in zijn of haar vrijheid beperkt?' },
+        kort: { nl: 'controle, misleiding of beperking van de vrijheid' },
+        signalen: ['C1', 'C2', 'C3', 'C4', 'C5', 'C6', 'C7'],
         gespreksvraag: { nl: 'Wie beheert je paspoort, je geld en je telefoon? Mag je alleen naar buiten?' },
-        waarom: { nl: 'Controle kan een middel zijn, zoals dwang, geweld of dreiging. De rechter kijkt naar de beperkingen voor de persoon ([Hoge Raad, 2009](bron:hr-2009)). Controle door familieleden en je afsluiten voor sociale contacten zijn ook signalen van huwelijksdwang ([LKHA, 2022](bron:lkha-2022)).' }
+        waarom: { nl: 'Controle en misleiding kunnen een middel zijn, net als dwang, geweld en dreiging. De rechter kijkt naar de beperkingen voor de persoon ([Hoge Raad, 2009](bron:hr-2009)). Controle door familieleden en je afsluiten voor sociale contacten zijn ook signalen van huwelijksdwang ([LKHA, 2022](bron:lkha-2022)).' }
       },
       C1: {
         vraag: { nl: 'Heeft iemand anders het paspoort of andere documenten van de persoon in handen?' },
@@ -394,17 +403,29 @@
         waarom: { nl: 'De regering noemt uitbuiting waarbij de vrijheid van het slachtoffer wordt beperkt als voorbeeld ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)). De rechter weegt zulke beperkingen mee ([Hoge Raad, 2009](bron:hr-2009)).' }
       },
       C5: {
-        vraag: { nl: 'Is er sprake van dreiging, intimidatie of (seksueel) geweld?' },
-        kort: { nl: 'dreiging, intimidatie of geweld' },
+        vraag: { nl: 'Is er sprake van dreiging, chantage, intimidatie of (seksueel) geweld, ook tegen familieleden?' },
+        kort: { nl: 'dreiging, chantage, intimidatie of geweld' },
         gespreksvraag: { nl: 'Ben je weleens bang voor je partner of je familie? Wat gebeurt er dan?' },
-        waarom: { nl: 'Geweld en bedreiging zijn middelen in de omschrijving van mensenhandel ([*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 1](bron:wvsr)). Tekenen van mishandeling of geweld zijn ook signalen van huwelijksdwang ([LKHA, 2022](bron:lkha-2022)).' }
+        waarom: { nl: 'Geweld en bedreiging zijn middelen in de omschrijving van mensenhandel ([*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 1](bron:wvsr)). Tekenen van mishandeling of geweld zijn ook signalen van huwelijksdwang ([LKHA, 2022](bron:lkha-2022)). CoMensha noemt ook dreigen met schade aan familieleden ([CoMensha, z.d.-b](bron:comensha-zd-b)).' }
+      },
+      C6: {
+        vraag: { nl: 'Wordt de persoon gedwongen tot een zwangerschap, abortus of sterilisatie, of beslist een ander over het aantal kinderen?' },
+        kort: { nl: 'gedwongen zwangerschap, abortus of sterilisatie' },
+        gespreksvraag: { nl: 'Beslis je zelf over zwanger worden en over kinderen?' },
+        waarom: { nl: 'Onderzoek naar gedwongen huwelijken noemt dit naast gedwongen arbeid en seksuele uitbuiting ([McCabe & Eglen, 2022](bron:mccabe-2022)).' }
+      },
+      C7: {
+        vraag: { nl: 'Is de persoon misleid, bijvoorbeeld met valse beloftes over het huwelijk, het werk of het verblijf in Nederland?' },
+        kort: { nl: 'misleid, bijvoorbeeld met valse beloftes' },
+        gespreksvraag: { nl: 'Wat is je vooraf verteld over het huwelijk, het werk en je verblijf hier? Klopte dat?' },
+        waarom: { nl: 'Misleiding is een middel in de omschrijving van mensenhandel ([*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 1](bron:wvsr)).' }
       },
 
       // ---------- Deel B4: afhankelijkheid ----------
       D0: {
         vraag: { nl: 'Is de persoon afhankelijk van de partner of de familie, bijvoorbeeld voor het verblijfsrecht, geld, de kinderen of contacten?' },
         kort: { nl: 'afhankelijk van de partner of de familie' },
-        signalen: ['D1', 'D2', 'D3', 'D4'],
+        signalen: ['D1', 'D2', 'D3', 'D4', 'D5'],
         gespreksvraag: { nl: 'Hangt je verblijfsrecht, je inkomen of het contact met je kinderen af van je partner?' },
         waarom: { nl: 'Misbruik van een kwetsbare positie is een middel in de omschrijving van mensenhandel ([*Wetboek van Strafrecht*, 1881, Artikel 273f, lid 1](bron:wvsr)). Een afhankelijke verblijfsvergunning en geen eigen inkomen zijn risicofactoren bij huwelijksdwang ([LKHA, 2022](bron:lkha-2022)).' }
       },
@@ -432,11 +453,18 @@
         gespreksvraag: { nl: 'Wat wil jij, en wie kan jou helpen?' },
         waarom: { nl: 'Geen netwerk buiten de familie maakt iemand sterk afhankelijk ([LKHA, 2022](bron:lkha-2022)) en maakt het moeilijker om hulp te zoeken ([Van Breevoort et al., 2026](bron:van-breevoort-2026)).' }
       },
+      D5: {
+        vraag: { nl: 'Heeft de persoon schulden bij de partner of de familie, of schulden die niet te verklaren zijn?' },
+        kort: { nl: 'schulden bij partner of familie, of onverklaarbare schulden' },
+        gespreksvraag: { nl: 'Heb je schulden? Bij wie, en hoe zijn ze ontstaan?' },
+        waarom: { nl: 'Onverklaarbare schulden zijn een signaal van mensenhandel ([CoMensha, z.d.-a](bron:comensha-zd-a)).' }
+      },
 
       // ---------- Deel B2: voordeel ----------
       V1: {
         vraag: { nl: 'Heeft iemand anders voordeel van het werk of de diensten, zoals geld, gratis arbeid of seks?' },
         kort: { nl: 'een ander heeft voordeel van het werk' },
+        voorbeeld: { nl: 'Het loon gaat naar de partner. Of familie hoeft geen kinderopvang te betalen, omdat de persoon altijd gratis oppast.' },
         alleenAls: { vragen: ['W0'], antwoorden: ['ja', 'onbekend'] },
         alleenAlsTekst: { nl: 'Alleen als bij W0 "ja" of "weet ik (nog) niet" staat.' },
         gespreksvraag: { nl: 'Wie verdient er aan jouw werk?' },
@@ -445,12 +473,14 @@
       V2: {
         vraag: { nl: 'Is er bij het huwelijk geld of iets anders betaald aan de ouders, de familie of een bemiddelaar?' },
         kort: { nl: 'geld of iets anders betaald bij het huwelijk' },
+        voorbeeld: { nl: 'De ouders kregen een groot geldbedrag van de familie van de partner.' },
         gespreksvraag: { nl: 'Is er bij het huwelijk geld betaald? Aan wie, en wat werd daarvoor van je verwacht?' },
         waarom: { nl: 'De regering noemt als voorbeeld ouders die hun kind dwingen te trouwen en daarvoor een groot geldbedrag krijgen ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)). De Raad van State waarschuwde voor een te beperkte uitleg ([*Kamerstukken II, 36835, nr. 4*, 2025](bron:kst-36835-4)). Onderhandelen over een bruidsschat kan ook bij de voorbereiding van een huwelijk horen ([LKHA, z.d.-b](bron:lkha-zd-b)): vraag dus door.' }
       },
       V3: {
         vraag: { nl: 'Moest het huwelijk een ander iets opleveren, zoals geld, bezit of aanzien?' },
         kort: { nl: 'het huwelijk moest een ander iets opleveren' },
+        voorbeeld: { nl: 'De familie wil met dit huwelijk bezit in de familie houden of meer aanzien krijgen.' },
         gespreksvraag: { nl: 'Waarom dringt je familie aan op dit huwelijk?' },
         waarom: { nl: 'Bij een economisch huwelijk gaat het om belangen zoals inkomen, bezit, familievermogen, status of bestaanszekerheid. Het is huwelijksdwang als iemand niet vrij kan weigeren ([Van Breevoort et al., 2026](bron:van-breevoort-2026)).' }
       },
@@ -568,7 +598,7 @@
         },
         mogelijk: {
           titel: { nl: 'Mogelijk uitbuiting: vraag verder uit en overleg' },
-          tekst: { nl: 'Er zijn aanwijzingen, of er is nog te veel onbekend om uitbuiting uit te sluiten. Vraag verder uit met de gespreksvragen hieronder en overleg met een deskundige.' }
+          tekst: { nl: 'Er zijn aanwijzingen, of er is nog te veel onbekend om uitbuiting uit te sluiten. Vraag verder uit met de gespreksvragen hieronder en overleg met een deskundige. Gaat het om gedwongen seks met anderen? Overleg dan altijd direct met CoMensha.' }
         },
         geen: {
           titel: { nl: 'Geen duidelijke aanwijzingen voor uitbuiting' },
@@ -580,7 +610,7 @@
         sterkMinderjarig: { nl: 'Aanwijzing bij werk en diensten, en bij voordeel of de ernst van het werk. Bij minderjarigen is geen middel nodig.' },
         a: { nl: 'Er is een aanwijzing bij werk en diensten.' },
         b: { nl: 'Bij twee of meer onderdelen is nog te veel onbekend, waaronder werk en diensten of voordeel.' },
-        c: { nl: 'Er zijn sterke aanwijzingen voor huwelijksdwang én er is bij het huwelijk geld of iets anders betaald. Uitbuiting kan nauw samenhangen met het sluiten van het huwelijk ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)).' },
+        c: { nl: 'Er zijn sterke aanwijzingen voor huwelijksdwang én er is bij het huwelijk geld of iets anders betaald. Uitbuiting kan nauw samenhangen met het sluiten van het huwelijk ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)). Is het huwelijk met dreiging of geweld afgedwongen, en ging het om een groot bedrag? Overleg dan direct ([*Kamerstukken I, 36547, F*, 2026](bron:kst-i-36547-f)).' },
         d: { nl: 'Er is een vorm van werk of diensten, maar het is nog onbekend of de persoon kan weigeren. Daarnaast is er een aanwijzing bij een ander onderdeel.' }
       },
       minderjarig: {
@@ -613,7 +643,7 @@
       onbekendLeeg: { nl: 'Je hebt bij geen enkele vraag "weet ik (nog) niet" gekozen.' },
       vervolgKop: { nl: 'Vervolgstappen' },
       contactKop: { nl: 'Contact en advies' },
-      standKop: { nl: 'Juridische stand per 21 december 2026' },
+      standKop: { nl: 'Juridische stand per 28 december 2026' },
       stand: { nl: 'Nu geldt artikel 273f van het Wetboek van Strafrecht. Vanaf 1 april 2027 noemt de wet uitbuiting "bij gedwongen huwelijken" uitdrukkelijk als vorm van uitbuiting ([*Staatsblad 2026, 312*, 2026](bron:stb-2026-312); [*Staatsblad 2026, 429*, 2026](bron:stb-2026-429)).' },
       geenOordeel: { nl: 'Deze uitkomst is een indicatie, geen juridisch oordeel. Of iets mensenhandel is, beoordelen uiteindelijk de politie, het Openbaar Ministerie en de rechter. De beslisregels zijn een concept, te toetsen door een juridisch expert.' }
     },
@@ -683,7 +713,7 @@
         punten: [
           { nl: '**COA:** de meldcode huiselijk geweld en kindermishandeling is verplicht ([*Wet Centraal Orgaan opvang asielzoekers*, 1994, Artikel 9a](bron:wet-coa)). Overleg met de aandachtsfunctionaris huiselijk geweld en kindermishandeling. Bij signalen van mensenhandel overleg je met de contactpersoon mensenhandel en mensensmokkel ([COA, z.d.](bron:coa-zd)).' },
           { nl: '**Nidos:** de meldcode is verplicht voor gecertificeerde instellingen ([*Jeugdwet*, 2014, Artikel 4.1.7](bron:jeugdwet)), en Nidos is gecertificeerd ([Nidos, z.d.](bron:nidos-zd)). Bij signalen van mensenhandel overleg je met collega\'s, onder wie een gedragswetenschapper. Als het nodig is, kan de jongere naar de beschermde opvang ([Nationaal Rapporteur, 2024](bron:nr-2024)).' },
-          { nl: '**IND:** de wet die de meldcode invoerde, noemt de IND niet ([*Staatsblad 2013, 142*, 2013](bron:stb-2013-142)). Bij signalen van mensenhandel in een asielzaak ga je naar het aanspreekpunt mensenhandel op je locatie. Het signaal gaat daarna naar de politie (AVIM) ([IND, 2026](bron:ind-2026)). Bij huwelijksdwang of achterlating overleg je met een contactpersoon. Die vraagt bij eergerelateerd geweld advies aan het expertisecentrum van de politie, het LEC EGG ([IND, 2021](bron:ind-2021)).' },
+          { nl: '**IND:** de wet die de meldcode invoerde, noemt de IND niet ([*Staatsblad 2013, 142*, 2013](bron:stb-2013-142)). Bij signalen van mensenhandel in een asielzaak ga je naar het aanspreekpunt mensenhandel op je locatie. Het signaal gaat daarna naar de politie (AVIM) ([IND, 2026a](bron:ind-2026a)). Bij huwelijksdwang of achterlating overleg je met een contactpersoon Geweld in Afhankelijkheidsrelaties en Mensenhandel (GIAM). Die vraagt bij eergerelateerd geweld advies aan het expertisecentrum van de politie, het LEC EGG ([IND, 2021](bron:ind-2021)).' },
           { nl: '**VluchtelingenWerk:** vraag in je organisatie of de meldcode voor jouw werk geldt. In de maatschappelijke ondersteuning is die verplicht ([Rijksoverheid, 2025](bron:rijksoverheid-meldcode)). Een eigen werkwijze is niet gevonden in openbare bronnen.' }
         ],
         meldcode: true
@@ -727,7 +757,7 @@
           naam: { nl: 'Controle (C0)' },
           aanwijzing: { nl: 'bij C0 ja staat (minstens één van de signalen klopt).' },
           onbekend: { nl: 'bij C0 "weet ik (nog) niet" staat, of de vraag nog geen antwoord heeft.' },
-          element: { nl: 'Middel (dwang, geweld, dreiging); de beperkingen voor de persoon (Hoge Raad, 2009).' }
+          element: { nl: 'Middel (dwang, geweld, dreiging, misleiding); de beperkingen voor de persoon (Hoge Raad, 2009).' }
         },
         {
           naam: { nl: 'Afhankelijkheid (D0)' },

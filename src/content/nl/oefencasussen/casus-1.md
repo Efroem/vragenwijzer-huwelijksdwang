@@ -46,7 +46,7 @@ De vragenwijzer stelt je bij deze casus 11 vragen. Vragen die de uitkomst niet m
 
 - **Deel A is sterk**, omdat er bij twee vragen van deel A ja staat. Ze kon niet vrij kiezen: ze stemde in onder druk en uit angst voor de gevolgen. Instemmen onder druk is geen vrije keuze ([Van Breevoort et al., 2026](bron:van-breevoort-2026)).
 - **Deel B is "geen duidelijke aanwijzingen"**, omdat er geen werk of diensten zijn die ze moet doen en waar een ander voordeel van heeft. Volgens de criteria van de Hoge Raad kijkt de rechter bij uitbuiting naar de aard en duur van het werk, de beperkingen en het economisch voordeel ([Hoge Raad, 2009](bron:hr-2009)). De controle door haar man is wel een zorgelijk signaal, maar geen uitbuiting. Een gedwongen huwelijk is op zichzelf niet automatisch mensenhandel ([CoMensha, 2025](bron:comensha-2025)).
-- **Wel huwelijksdwang:** iemand dwingen tot een huwelijk is strafbaar als dwang ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3); [*Wetboek van Strafrecht*, 1881, Artikel 284](bron:wvsr)), en huwelijksdwang is een vorm van huiselijk geweld ([Rijksoverheid, z.d.](bron:rijksoverheid-huwelijksdwang)).
+- **Wel huwelijksdwang.** Iemand dwingen tot een huwelijk is strafbaar als dwang, ook met psychische druk ([*Kamerstukken I, 36547, F*, 2026](bron:kst-i-36547-f); [*Wetboek van Strafrecht*, 1881, Artikel 284](bron:wvsr)). Bij alleen aandringen is strafrecht niet altijd aan de orde. Huwelijksdwang is ook een vorm van huiselijk geweld ([Rijksoverheid, z.d.](bron:rijksoverheid-huwelijksdwang)).
 
 ### Wat zou je nog vragen?
 

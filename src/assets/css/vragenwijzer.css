@@ -43,6 +43,8 @@
 /* Vragen */
 .vw-code { display: inline-block; min-inline-size: 2.25rem; font-weight: 600; color: var(--kleur-goud); }
 .vw-hint { font-size: .9375rem; color: var(--kleur-grijs); margin-block: -.25rem .5rem; }
+.vw-voorbeeld { background: var(--kleur-creme); border-inline-start: 4px solid var(--kleur-goud); padding: .5rem .75rem; margin-block: .25rem .75rem; }
+.vw-voorbeeld__label { font-weight: 600; }
 .vw-opties { display: flex; flex-wrap: wrap; gap: .5rem; margin-block: .25rem .75rem; }
 .vw-opties--lijst { flex-direction: column; align-items: stretch; }
 .vw-optie {

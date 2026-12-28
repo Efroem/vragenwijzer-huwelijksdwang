@@ -36,11 +36,13 @@ De vormgeving is gebaseerd op de site van het Landelijk Knooppunt Huwelijksdwang
 - **Knop "Website sluiten"** (rechtsonder, ook op mobiel) en twee keer Esc. Beide gebruiken `location.replace()` en gaan naar google.com: een pagina die op bijna elk apparaat gewoon is.
 - **Voorleesknop**, alleen als de browser een lokale stem heeft. Er gaat geen tekst naar een server.
 - **Meer talen:** het LKHA heeft een lijst van ruim 100 talen (GTranslate). Deze site heeft dezelfde talen, plus een paar extra zoals Dari en Tigrinya, onder "Meer talen" in de taalkeuze. Verschil: de site stuurt pas iets naar Google als de bezoeker op de knop klikt, en vertelt eerst wat Google dan kan zien. De vijf eigen talen gaan niet via Google.
+- **Rij met talen in de pagina:** op de homepage en op de pagina's met hulp staan de eigen talen ook onder de inleiding. Een tester moest ernaar zoeken: de taalkeuze in de kop laat alleen de huidige taal zien. Op een telefoon is de rij klein, zodat "Bel 112" in beeld blijft.
 - **Beeld:** eigen abstracte SVG-illustraties en -iconen, geen foto's van mensen.
 - **Vragenwijzer:**
   - een stappenbalk;
   - een voortgangsbalk per onderdeel;
   - een uitklapbaar "Waarom vragen we dit?" met bron;
+  - bij negen vragen een kort voorbeeld, altijd zichtbaar (gevraagd door een tester);
   - een eigen printopmaak.
 
 ## Toegankelijkheid

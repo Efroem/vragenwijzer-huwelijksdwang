@@ -2,6 +2,7 @@
 const { test, expect } = require('@playwright/test');
 const config = require('../../config/site.config');
 const casussen = require('../casussen');
+const paginas = require('../../src/paginas');
 const { bewaak, axeFouten, vulIn, overloop } = require('./hulp');
 
 const actief = Object.keys(config.talen).filter((t) => config.talen[t].actief);
@@ -32,6 +33,55 @@ test('Taalkeuze: opent dezelfde pagina in de andere taal', async ({ page }) => {
     await expect(page).toHaveURL(new RegExp(`/${taal}/hulp-en-contact/index\\.html$`));
     await expect(page.locator('html')).toHaveAttribute('lang', taal);
   }
+});
+
+// De andere talen staan ook in de pagina zelf: een tester vond de taalkeuze in de kop niet snel genoeg.
+const metRij = ['home', 'zelf', 'zorgen', 'hulp', 'veilig'].map((id) => paginas.find((p) => p.id === id).pad);
+for (const taal of actief) {
+  test(`Rij met talen in ${taal}: elke andere taal, naar dezelfde pagina`, async ({ page, baseURL }) => {
+    test.skip(actief.length < 2, 'Er is maar één taal actief');
+    const w = bewaak(page, String(baseURL));
+    const anderen = actief.filter((t) => t !== taal);
+    for (const pad of metRij) {
+      await page.goto(`${taal}/${pad}index.html`);
+      const links = page.locator('.taalrij a[hreflang]');
+      await expect(links).toHaveCount(anderen.length);
+      for (const [i, ander] of anderen.entries()) {
+        await expect(links.nth(i)).toBeVisible();
+        await expect(links.nth(i)).toHaveText(config.talen[ander].naam);
+        await expect(links.nth(i)).toHaveAttribute('lang', ander);
+        expect(await links.nth(i).evaluate((a) => /** @type {HTMLAnchorElement} */ (a).pathname)).toMatch(new RegExp(`/${ander}/${pad}index\\.html$`));
+      }
+    }
+    // Op de andere pagina's staat de rij niet
+    await page.goto(`${taal}/bronnen/index.html`);
+    await expect(page.locator('.taalrij')).toHaveCount(0);
+    expect(w.extern).toEqual([]);
+    expect(w.fouten).toEqual([]);
+  });
+}
+
+test('Rij met talen: "Meer talen" opent de taalkeuze in de kop, zonder verzoek naar Google', async ({ page, baseURL }) => {
+  test.skip(!config.meerTalen, 'Meer talen staat uit');
+  const w = bewaak(page, String(baseURL));
+  await page.goto('nl/index.html');
+  await expect(page.locator('.taalkeuze__menu')).not.toHaveAttribute('open', '');
+  await page.locator('.taalrij [data-taalrij-meer] button').click();
+  await expect(page.locator('.taalkeuze__menu')).toHaveAttribute('open', '');
+  await expect(page.locator('[data-meertalen] select')).toBeFocused();
+  expect(w.extern).toEqual([]);
+  expect(await axeFouten(page)).toEqual([]);
+});
+
+test('Rij met talen zonder JavaScript: de links staan er, de knop "Meer talen" niet; niet op papier', async ({ browser, baseURL }) => {
+  const c = await browser.newContext({ javaScriptEnabled: false });
+  const page = await c.newPage();
+  await page.goto(`${baseURL}nl/index.html`);
+  await expect(page.locator('.taalrij a')).toHaveCount(actief.length - 1);
+  await expect(page.locator('[data-taalrij-meer]')).toBeHidden();
+  await page.emulateMedia({ media: 'print' });
+  await expect(page.locator('.taalrij')).toBeHidden();
+  await c.close();
 });
 
 for (const taal of volledig.filter((t) => t !== 'nl')) {

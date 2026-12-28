@@ -29,7 +29,7 @@ Het LKHA en CoMensha noemen onder meer deze signalen ([CoMensha, 2025](bron:come
 - **Relaties:** een dubbelleven of een geheime relatie.
 - **Lichaam:** tekenen van mishandeling of geweld.
 
-Ook uitspraken zijn belangrijk. Iemand vertelt bijvoorbeeld dat de familie al een huwelijk heeft geregeld, of praat over een mogelijk huwelijk in de toekomst. Soms vertelt iemand niet rechtstreeks dat er dwang is, maar laat diegene op een andere manier merken dat er zorgen zijn over de thuissituatie of de toekomst. Een situatie kan ook eerst lijken op een gewoon conflict in het gezin, bijvoorbeeld een jongere die niet naar huis wil. Pas als je verder kijkt, wordt soms duidelijk dat er druk is om te trouwen of dat een reis dreigt (Politie, persoonlijke communicatie, [AANVULLEN: datum van het gesprek]).
+Ook uitspraken zijn belangrijk. Iemand vertelt bijvoorbeeld dat de familie al een huwelijk heeft geregeld, of praat over een mogelijk huwelijk in de toekomst. Soms vertelt iemand niet rechtstreeks dat er dwang is, maar laat diegene op een andere manier merken dat er zorgen zijn over de thuissituatie of de toekomst. Een situatie kan eerst lijken op een gewoon conflict in het gezin, bijvoorbeeld een jongere die niet naar huis wil. Het LKHA noemt conflicten tussen ouders en kinderen ook als signaal ([LKHA, z.d.-a](bron:lkha-zd-a)). Vraag daarom door.
 
 Om huwelijksdwang en achterlating te voorkomen, moet je als professional alert zijn op signalen en die bespreken met de persoon ([LKHA, z.d.-a](bron:lkha-zd-a)). Hoe eerder je signalen herkent, hoe eerder je kunt kijken welke steun nodig is.
 

@@ -13,7 +13,7 @@ beschrijving: Wat de wet nu zegt over huwelijksdwang en mensenhandel, wat er op 
 ---
 
 ::: blok blok--let
-**Stand per 21 december 2026.** Wetten en wetsvoorstellen kunnen veranderen. Controleer de actuele stand op [wetten.overheid.nl](https://wetten.overheid.nl/BWBR0001854) en [eerstekamer.nl](https://www.eerstekamer.nl/wetsvoorstel/36835_implementatiewet_herziene).
+**Stand per 28 december 2026.** Wetten en wetsvoorstellen kunnen veranderen. Controleer de actuele stand op [wetten.overheid.nl](https://wetten.overheid.nl/BWBR0001854) en [eerstekamer.nl](https://www.eerstekamer.nl/wetsvoorstel/36835_implementatiewet_herziene).
 :::
 
 ## Wat geldt nu?
@@ -34,7 +34,13 @@ Mensenhandel bestaat uit een handeling, een middel en het oogmerk van uitbuiting
 
 ### Burgerlijk recht
 
-Om in Nederland te trouwen, moeten beide partners minstens 18 jaar zijn. Een kindhuwelijk dat in het buitenland is gesloten, wordt pas erkend als beide partners 18 jaar zijn ([Rijksoverheid, z.d.](bron:rijksoverheid-huwelijksdwang)). Een huwelijk dat onder dwang is gesloten, kan de rechter vernietigen. Dan moet wel worden aangetoond dat er dwang was ([Rechtbank Amsterdam, 2022](bron:rb-amsterdam-2022)).
+Om in Nederland te trouwen, moeten beide partners minstens 18 jaar zijn. Een kindhuwelijk dat in het buitenland is gesloten, wordt pas erkend als beide partners 18 jaar zijn ([Rijksoverheid, z.d.](bron:rijksoverheid-huwelijksdwang)).
+
+Is iemand tot het huwelijk gedwongen? Dan kan de rechter het huwelijk nietig verklaren. De partner die is gedwongen kan daarom vragen, en ook het Openbaar Ministerie. Het kan niet meer als de partners drie jaar hebben samengewoond zonder dwang om getrouwd te blijven ([*Burgerlijk Wetboek Boek 1*, 1958, Artikel 71](bron:bw1)). De dwang moet wel worden aangetoond ([Rechtbank Amsterdam, 2022](bron:rb-amsterdam-2022)).
+
+Een huwelijk uit het buitenland wordt hier niet erkend als een van de partners niet vrij heeft ingestemd, tenzij die partner de erkenning zelf uitdrukkelijk wil ([*Burgerlijk Wetboek Boek 10*, 2011, Artikel 32](bron:bw10)). Zo oordeelde het gerechtshof in 2026 over een huwelijk uit Pakistan ([Gerechtshof Arnhem-Leeuwarden, 2026](bron:hof-arnhem-leeuwarden-2026)).
+
+Werkt een partner niet mee aan het beëindigen van een religieus huwelijk? Volgens de wet moet diegene meewerken als de ander dat vraagt, behalve als dat door zwaarwegende belangen niet redelijk is ([*Burgerlijk Wetboek Boek 1*, 1958, Artikel 68](bron:bw1)). Een advocaat kan daarbij helpen.
 
 ## Wat verandert er op 1 april 2027?
 
@@ -44,14 +50,17 @@ Op 1 april 2027 treedt de Wet modernisering en uitbreiding strafbaarstelling men
 - **Lid 2:** kinderhandel. Bij een kind onder de 18 is geen middel nodig. Maximaal vijftien jaar gevangenisstraf.
 - **Lid 5:** uitbuiting omvat ten minste een aantal vormen. Daar staat dan ook uitbuiting "bij gedwongen huwelijken".
 - **Lid 7:** of het slachtoffer instemt met de uitbuiting, doet niet ter zake.
+- **Lid 9:** een slachtoffer is niet strafbaar voor een feit waartoe diegene door de mensenhandel is gedwongen.
 
 Bron: [*Staatsblad 2026, 312*, 2026](bron:stb-2026-312).
+
+Nieuw is ook het misdrijf **ernstige benadeling** (artikel 273fa). Strafbaar is wie iemand door misleiding of misbruik van een kwetsbare positie laat werken onder omstandigheden die diegene ernstig benadelen. Daarvoor hoeft minder te worden bewezen dan voor arbeidsuitbuiting. De straf is maximaal zes jaar gevangenisstraf ([*Kamerstukken II, 36547, nr. 3*, 2024](bron:kst-36547-3); [*Staatsblad 2026, 312*, 2026](bron:stb-2026-312)).
 
 In het debat in de Eerste Kamer ging het ook over uitbuiting binnen een huwelijk dat vrijwillig is gesloten. Valt dat onder de nieuwe wet? De minister antwoordde: "Het hele korte antwoord is: ja." Hij wees erop dat de vormen van uitbuiting in de wet niet volledig zijn opgesomd ([*Handelingen I 2026/27, nr. 01*, 2026](bron:handelingen-ek-2026-01)).
 
 ## Wat ligt nog bij de Eerste Kamer?
 
-Wetsvoorstel 36 835 moet de herziene Europese richtlijn tegen mensenhandel verder in de Nederlandse wet omzetten. De Tweede Kamer nam het voorstel op 6 oktober 2026 met algemene stemmen aan. Nu ligt het bij de Eerste Kamer. Op 21 december 2026 was er nog geen datum gepland voor de behandeling ([Eerste Kamer der Staten-Generaal, z.d.](bron:eerste-kamer-36835)).
+Wetsvoorstel 36 835 moet de herziene Europese richtlijn tegen mensenhandel verder in de Nederlandse wet omzetten. De Tweede Kamer nam het voorstel op 6 oktober 2026 met algemene stemmen aan. Nu ligt het bij de Eerste Kamer. Op 28 december 2026 was er nog geen datum gepland voor de behandeling ([Eerste Kamer der Staten-Generaal, z.d.](bron:eerste-kamer-36835)).
 
 De commissie van de Eerste Kamer besloot op 15 december 2026 om eerst te wachten op een advies van de Autoriteit Persoonsgegevens ([Eerste Kamer der Staten-Generaal, 2026](bron:eerste-kamer-2026)). Dat advies gaat over een ander onderdeel van het voorstel: de regels voor websites met seksadvertenties ([*Kamerstukken I, 36835, E*, 2026](bron:kst-i-36835-e)).
 
@@ -66,9 +75,15 @@ Deze wijzigingen gelden pas als de Eerste Kamer het voorstel aanneemt en het in 
 
 De herziene Europese richtlijn tegen mensenhandel noemt de uitbuiting "van gedwongen huwelijken" als vorm van uitbuiting. Ook volgens de richtlijn is bij kinderen geen middel nodig ([Richtlijn (EU) 2024/1712, 2024](bron:richtlijn-2024-1712)). Volgens de overwegingen van de richtlijn vallen deze vormen onder mensenhandel voor zover aan alle onderdelen van mensenhandel is voldaan, ook het middel. De lidstaten moesten de richtlijn uiterlijk op 15 juli 2026 omzetten ([Richtlijn (EU) 2024/1712, 2024](bron:richtlijn-2024-1712)). Nederland heeft dat nog niet volledig gedaan.
 
-## De praktijk: nog geen veroordelingen
+## Nog een wetsvoorstel: hogere straf voor huwelijksdwang
+
+Een andere Europese richtlijn gaat over geweld tegen vrouwen en huiselijk geweld. Die verplicht landen om gedwongen huwelijken strafbaar te stellen, uiterlijk op 14 juni 2027 ([Richtlijn (EU) 2024/1385, 2024](bron:richtlijn-2024-1385)). Nederland werkt aan een wetsvoorstel. Daarin gaat de maximumstraf voor huwelijksdwang, en voor iemand daarvoor naar een ander land lokken, omhoog naar drie jaar ([*Kamerstukken II, 34843, nr. 133*, 2026](bron:kst-34843-133)). Op 28 december 2026 was dit voorstel nog niet bij de Tweede Kamer ingediend ([Overheid.nl, z.d.](bron:overheid-zd)).
+
+## De praktijk: weinig veroordelingen
 
 Volgens een Europees rapport uit 2025 is in Nederland nog niemand met succes vervolgd voor huwelijksdwang, niet als dwang en niet als mensenhandel. Een zaak die als mensenhandel werd vervolgd, liep uiteindelijk op niets uit ([Bagó et al., 2025](bron:bago-2025)). Vervolging is lastig, onder meer door het bewijs en doordat slachtoffers bang zijn en aarzelen om tegen familieleden te getuigen ([Bagó et al., 2025](bron:bago-2025)).
+
+Voor achterlating is er wel een veroordeling. In 2025 kreeg een man twaalf maanden gevangenisstraf, waarvan zes voorwaardelijk, wegens dwang. Hij liet zijn vrouw achter in Syrië en nam haar paspoort, telefoon, bankpas en sieraden mee ([Rechtbank Zeeland-West-Brabant, 2025](bron:rb-zwb-2025)). Hoe vaak huwelijksdwang tot een aangifte of straf leidt, is niet bekend. Het Openbaar Ministerie houdt dat niet apart bij ([*Aanhangsel Handelingen II 2026/27, nr. 11*, 2026](bron:ah-tk-2026-11)).
 
 ## Hoe doen andere landen het?
 

@@ -20,7 +20,7 @@ Deze handleiding is bedoeld voor professionals die in hun werk te maken kunnen k
 
 Het laatste hoofdstuk verantwoordt het product aan de hand van de zeven criteria voor het beroepsproduct.
 
-De website is een prototype, gemaakt door studenten van de minor Mensenhandel van de Hogeschool Rotterdam. Het is geen officiële website van het Landelijk Knooppunt Huwelijksdwang en Achterlating (LKHA) of van een andere organisatie. De beslisregels van de vragenwijzer zijn een concept: een juridisch expert moet ze nog toetsen. De juridische informatie geeft de stand per 21 december 2026.
+De website is een prototype, gemaakt door studenten van de minor Mensenhandel van de Hogeschool Rotterdam. Het is geen officiële website van het Landelijk Knooppunt Huwelijksdwang en Achterlating (LKHA) of van een andere organisatie. De beslisregels van de vragenwijzer zijn een concept: een juridisch expert moet ze nog toetsen. De juridische informatie geeft de stand per 28 december 2026.
 
 # Waarom deze vragenwijzer?
 
@@ -28,7 +28,7 @@ Een gedwongen huwelijk is niet vanzelf mensenhandel. Het gaat om uitbuiting die 
 
 - Volgens het LKHA zijn er "geen 'harde' specifieke signalen" van een gedwongen huwelijk. Opvallende veranderingen, bijvoorbeeld in gedrag, kunnen wel belangrijke aanwijzingen zijn (LKHA, z.d., in [CoMensha, 2025](bron:comensha-2025)).
 - In een onderzoek onder achttien professionals vonden de meesten dat een huwelijk ook gedwongen kan zijn als iemand heeft ingestemd. Veel van hen vonden financieel gewin nodig om van uitbuiting te spreken, en ze waren terughoudend om een gedwongen huwelijk als mensenhandel te zien ([Expertisecentrum Mensenhandel en Mensensmokkel, 2024](bron:emm-2024)).
-- Professionals hebben nog weinig concrete handvatten om te bepalen wanneer een gedwongen huwelijk ook uitbuiting kan zijn ([Expertisecentrum Mensenhandel en Mensensmokkel, 2024](bron:emm-2024)). Er is geen gedeeld kader dat de werkvelden van huwelijksdwang en mensenhandel met elkaar verbindt (LKHA, persoonlijke communicatie, 30 september 2026).
+- Professionals hebben nog weinig concrete handvatten om te bepalen wanneer een gedwongen huwelijk ook uitbuiting kan zijn ([Expertisecentrum Mensenhandel en Mensensmokkel, 2024](bron:emm-2024)). Er is geen gedeeld kader dat de werkvelden van huwelijksdwang en mensenhandel met elkaar verbindt (LKHA, persoonlijke communicatie, 1 oktober 2026).
 
 De vragenwijzer helpt je om signalen te ordenen volgens de bestanddelen van mensenhandel en de criteria van de rechter. Hij geeft een indicatie, laat zien wat je nog niet weet en noemt de vervolgstappen voor jouw werkveld.
 
@@ -76,6 +76,7 @@ De vragenwijzer werkt als een stroomschema. Je krijgt steeds één vraag. Klik o
 - **"Weet ik (nog) niet" telt nooit als nee.** Een "weet ik niet" laat ook geen vragen wegvallen die er nog toe kunnen doen. Deze vragen komen in het advies terug onder "Hierover weet je nog te weinig".
 - Bij werk en diensten, controle, afhankelijkheid en weggaan is er één overkoepelende vraag, met de signalen erbij ("Denk aan deze vragen"). Kies ja als minstens één signaal klopt, en nee als geen enkel signaal klopt.
 - Onder "Waarom vragen we dit?" staat in een paar zinnen waarom de vraag ertoe doet, met de bron. Onder "Over dit onderdeel" staat wat het onderdeel juridisch betekent.
+- Bij negen vragen staat een kort **voorbeeld**. De voorbeelden zijn verzonnen. Ze laten zien wat er met de vraag wordt bedoeld.
 - Bij elke vraag staat een **gespreksvraag**: een open vraag die je aan de persoon kunt stellen.
 - Boven de vraag zie je de onderdelen: welke klaar zijn, waar je nu bent en welke niet nodig zijn.
 - Met "Vorige vraag" ga je terug. Onder "Je antwoorden tot nu toe" kun je elk antwoord wijzigen.
@@ -97,10 +98,10 @@ Deel B gaat over aanwijzingen voor uitbuiting, in vijf onderdelen:
 
 | Onderdeel | Waar het om gaat |
 |---|---|
-| B1. Werk en diensten | Huishoudelijk werk of zorg, werk buitenshuis zonder eigen loon, gedwongen seks, bedelen of strafbare feiten; of de persoon kan weigeren; hoeveel en hoe lang. |
+| B1. Werk en diensten | Huishoudelijk werk of zorg, werk buitenshuis zonder eigen loon, gedwongen seks, bedelen, strafbare feiten of iets op naam zetten; of de persoon kan weigeren; hoeveel en hoe lang. |
 | B2. Voordeel voor een ander | Wie aan het werk of aan het huwelijk verdient, en of er bij het huwelijk geld is betaald. |
-| B3. Controle | Wie paspoort, geld en telefoon beheert, of de persoon alleen naar buiten mag, en dreiging of geweld. |
-| B4. Afhankelijkheid | Verblijfsrecht, inkomen, contact met de kinderen en isolement. |
+| B3. Controle | Wie paspoort, geld en telefoon beheert, of de persoon alleen naar buiten mag, misleiding, een gedwongen zwangerschap, abortus of sterilisatie, en dreiging, chantage of geweld. |
+| B4. Afhankelijkheid | Verblijfsrecht, inkomen, contact met de kinderen, isolement en schulden. |
 | B5. Weggaan | Angst voor de gevolgen van weggaan of hulp zoeken, en of dat eerder is tegengehouden. |
 
 De vragen naar of iemand kan weigeren en hoeveel iemand werkt, komen alleen als er werk of diensten zijn, of als je dat nog niet weet. Onderdelen die de uitkomst niet kunnen veranderen, vallen weg. Zijn er bijvoorbeeld geen werk of diensten en is bij voordeel niets onbekend, dan komen controle, afhankelijkheid en weggaan niet aan bod. Zulke signalen blijven belangrijk voor je gesprek en de meldcode, ook als de vragenwijzer ze niet vraagt.
@@ -134,7 +135,7 @@ De uitkomst is **een indicatie voor het gesprek en je vervolgstappen**. Het is g
 | Indicatie | Wanneer (18 jaar of ouder) | Wat doe je? |
 |---|---|---|
 | Sterke aanwijzingen voor uitbuiting en mogelijk mensenhandel: overleg direct | Een aanwijzing bij werk en diensten, bij minstens twee van controle, afhankelijkheid en weggaan, en bij voordeel of de ernst van het werk. | Overleg direct met een deskundige, en over mogelijke mensenhandel met CoMensha. |
-| Mogelijk uitbuiting: vraag verder uit en overleg | Een aanwijzing bij werk en diensten die niet sterk is; of bij twee of meer onderdelen te veel onbekend, waaronder werk en diensten of voordeel; of sterke aanwijzingen voor huwelijksdwang én geld of iets anders betaald bij het huwelijk; of er is werk of zijn diensten, maar het is onbekend of de persoon kan weigeren, en er is een aanwijzing bij een ander onderdeel. | Vraag verder uit met de gespreksvragen bij "Hierover weet je nog te weinig" en overleg met een deskundige. |
+| Mogelijk uitbuiting: vraag verder uit en overleg | Een aanwijzing bij werk en diensten die niet sterk is; of bij twee of meer onderdelen te veel onbekend, waaronder werk en diensten of voordeel; of sterke aanwijzingen voor huwelijksdwang én geld of iets anders betaald bij het huwelijk; of er is werk of zijn diensten, maar het is onbekend of de persoon kan weigeren, en er is een aanwijzing bij een ander onderdeel. | Vraag verder uit met de gespreksvragen bij "Hierover weet je nog te weinig" en overleg met een deskundige. Gaat het om gedwongen seks met anderen? Overleg dan altijd direct met CoMensha. |
 | Geen duidelijke aanwijzingen voor uitbuiting | In alle andere gevallen. | Dat betekent niet dat er niets aan de hand is. Het kan wel om huwelijksdwang of huiselijk geweld gaan. Volg de meldcode en vraag advies aan Veilig Thuis of het LKHA. |
 
 Een aanwijzing bij werk en diensten betekent: er is werk of er zijn diensten, en de persoon moet het doen, ook als hij of zij dat niet wil. Veel huishoudelijk werk is op zich nog geen uitbuiting; een ongelijke taakverdeling valt er niet onder ([*Kamerstukken II, 36835, nr. 31*, 2026](bron:kst-36835-31)). Of iemand kan weigeren, zegt iets over dwang en over de beperkingen die het werk meebrengt ([Hoge Raad, 2009](bron:hr-2009)).
@@ -156,13 +157,14 @@ Een aanwijzing bij werk en diensten betekent: er is werk of er zijn diensten, en
 # De grenzen van de vragenwijzer
 
 - **Geen juridisch oordeel.** De vragenwijzer ordent signalen. Of er juridisch sprake is van mensenhandel, beoordelen politie en justitie.
-- **Concept.** De beslisregels zijn gemaakt op basis van de wet, de rechtspraak en de memorie van toelichting, maar zijn nog niet getoetst door een juridisch expert. Ook de vijf professionals die de site testen, kunnen tot aanpassingen leiden. De regels staan in gewone taal op [Zo werkt de vragenwijzer](pagina:zo-werkt-het).
-- **De handeling wordt niet gevraagd.** Bij mensenhandel gaat het om een handeling (zoals werven, vervoeren of huisvesten), een middel en het doel van uitbuiting ([CoMensha, z.d.-b](bron:comensha-zd-b); [*Wetboek van Strafrecht*, 1881, Artikel 273f](bron:wvsr)). De vragenwijzer vraagt naar wat je als professional kunt zien en horen. De handeling beoordelen politie en justitie.
+- **Concept.** De beslisregels zijn gemaakt op basis van de wet, de rechtspraak en de memorie van toelichting, maar zijn nog niet getoetst door een juridisch expert. De regels staan in gewone taal op [Zo werkt de vragenwijzer](pagina:zo-werkt-het).
+- **Op kleine schaal getest.** Twee professionals en één tester met een technische achtergrond hebben de site getest. Dat is te weinig om te zeggen dat de site in de praktijk werkt (zie "Geëvalueerd").
+- **De handeling wordt niet gevraagd.** Bij mensenhandel gaat het om een handeling (zoals werven, vervoeren of huisvesten), een middel en het doel van uitbuiting ([CoMensha, z.d.-c](bron:comensha-zd-c); [*Wetboek van Strafrecht*, 1881, Artikel 273f](bron:wvsr)). De vragenwijzer vraagt naar wat je als professional kunt zien en horen. De handeling beoordelen politie en justitie.
 - **Geen risicotaxatie.** De vragenwijzer zegt niets over hoe groot het gevaar is. Schat de risico's in met een deskundige, volgens de meldcode en de werkwijze van je organisatie.
 - **Geen vervanging van de meldcode of van advies.** De vragenwijzer helpt bij stap 1 en 2 van de meldcode (signalen in kaart brengen en overleggen). De stappen zelf blijven gelden ([Rijksoverheid, 2025](bron:rijksoverheid-meldcode)).
 - **Signalen zijn geen bewijs.** Er is niet één kenmerk waaraan je huwelijksdwang herkent. Het gaat om het totaalbeeld ([LKHA, z.d.-a](bron:lkha-zd-a); [Raad voor de Kinderbescherming, z.d.](bron:rvdk-zd)).
 - **Elk soort huwelijk telt mee, maar juridisch is dat nog open.** Het wetsvoorstel 36 835 noemt uitbuiting binnen een huwelijk of geregistreerd partnerschap. Vergelijkbare relaties, zoals een religieus of informeel huwelijk, staan alleen in de toelichting ([*Kamerstukken II, 36835, nr. 31*, 2026](bron:kst-36835-31)). Het wetsvoorstel ligt nog bij de Eerste Kamer.
-- **Juridische stand: 21 december 2026.** Vanaf 1 april 2027 noemt artikel 273f uitbuiting "bij gedwongen huwelijken" uitdrukkelijk ([*Staatsblad 2026, 312*, 2026](bron:stb-2026-312); [*Staatsblad 2026, 429*, 2026](bron:stb-2026-429)). Controleer bij gebruik na die datum of de informatie nog klopt.
+- **Juridische stand: 28 december 2026.** Vanaf 1 april 2027 noemt artikel 273f uitbuiting "bij gedwongen huwelijken" uitdrukkelijk ([*Staatsblad 2026, 312*, 2026](bron:stb-2026-312); [*Staatsblad 2026, 429*, 2026](bron:stb-2026-429)). Controleer bij gebruik na die datum of de informatie nog klopt.
 
 # Privacy en veiligheid
 
@@ -223,7 +225,7 @@ Bij stap 5 stel je twee vragen: is hulp verlenen of organiseren (ook) mogelijk, 
 
 ## Contactgegevens
 
-De gegevens zijn op 21 december 2026 gecontroleerd op de eigen website van elke organisatie. Kijk voor de actuele gegevens op de pagina [Hulp en contact](pagina:hulp).
+De gegevens zijn op 28 december 2026 gecontroleerd op de eigen website van elke organisatie. Kijk voor de actuele gegevens op de pagina [Hulp en contact](pagina:hulp).
 
 | Organisatie | Waarvoor | Contact |
 |---|---|---|
@@ -255,7 +257,7 @@ Op de pagina [Oefencasussen](pagina:oefencasussen) staan vijf verzonnen situatie
 3. Bekijk de uitkomst. Welke vragen zou je nog stellen? Wat zou je doen, en wie zou je bellen?
 4. Open daarna de uitwerking ("Bekijk de uitwerking"). Die geeft de verwachte uitkomst, de onderbouwing per onderdeel, de vragen die je nog zou stellen en de route.
 
-De casussen werken goed in een teamoverleg of intervisie. Laat ieder de casus eerst alleen doorlopen en bespreek daarna de verschillen in antwoorden. Casus 2 en 3 zijn de testcasussen waarmee professionals de site toetsen.
+De casussen werken goed in een teamoverleg of intervisie. Laat ieder de casus eerst alleen doorlopen en bespreek daarna de verschillen in antwoorden. Casus 2 en 3 zijn de testcasussen. Daarmee hebben twee professionals de site getest.
 
 # Verantwoording: de zeven criteria
 
@@ -263,11 +265,11 @@ Dit hoofdstuk laat zien hoe het beroepsproduct en deze handleiding voldoen aan d
 
 ## Passend
 
-Het product sluit aan op het vraagstuk uit het praktijkonderzoek: wanneer is een gedwongen huwelijk mensenhandel, en hoe herken je dat als professional? Professionals hebben weinig concrete handvatten en geen gedeeld kader dat de werkvelden van huwelijksdwang en mensenhandel verbindt ([Expertisecentrum Mensenhandel en Mensensmokkel, 2024](bron:emm-2024); LKHA, persoonlijke communicatie, 30 september 2026). Professionals hebben vooral behoefte aan praktische informatie: signalen, voorbeelden, vragen die je kunt stellen en wat je kunt doen (Centrum voor Criminaliteitspreventie en Veiligheid [CCV], persoonlijke communicatie, [AANVULLEN: datum van het contact]). De vragenwijzer gebruikt de kaders uit de praktijk (de meldcode, de werkwijze van het LKHA en CoMensha) en uit wet en rechtspraak (artikel 273f en 284 Sr en de criteria van de Hoge Raad).
+Het product sluit aan op het vraagstuk uit het praktijkonderzoek: wanneer is een gedwongen huwelijk mensenhandel, en hoe herken je dat als professional? Professionals hebben weinig concrete handvatten en geen gedeeld kader dat de werkvelden van huwelijksdwang en mensenhandel verbindt ([Expertisecentrum Mensenhandel en Mensensmokkel, 2024](bron:emm-2024); LKHA, persoonlijke communicatie, 1 oktober 2026). Professionals hebben vooral behoefte aan praktische informatie: signalen, voorbeelden, vragen die je kunt stellen en wat je kunt doen (Centrum voor Criminaliteitspreventie en Veiligheid [CCV], persoonlijke communicatie, [AANVULLEN: datum van het contact]). De vragenwijzer gebruikt de kaders uit de praktijk (de meldcode, de werkwijze van het LKHA en CoMensha) en uit wet en rechtspraak (artikel 273f en 284 Sr en de criteria van de Hoge Raad).
 
 ## Effectief en duurzaam
 
-De site draagt bij aan het tegengaan van mensenhandel doordat professionals signalen eerder herkennen, gerichter doorvragen en sneller de juiste organisatie inschakelen. Of dat in de praktijk zo werkt, moet de toetsing laten zien [AANVULLEN: uitkomsten van de toets met professionals].
+De site draagt bij aan het tegengaan van mensenhandel doordat professionals signalen eerder herkennen, gerichter doorvragen en sneller de juiste organisatie inschakelen. Of dat in de praktijk zo werkt, is nog niet aangetoond. De twee professionals die de site hebben getest, vonden hem bruikbaar voor hun werk, maar de test was klein (zie "Geëvalueerd").
 
 Duurzaam is het product doordat het makkelijk te beheren en over te dragen is:
 
@@ -279,7 +281,7 @@ Duurzaam is het product doordat het makkelijk te beheren en over te dragen is:
 
 ## Innovatief
 
-In het onderzoek is geen Nederlands hulpmiddel gevonden dat de werkvelden van huwelijksdwang en mensenhandel met elkaar verbindt. CoMensha heeft informatie over signalen van mensenhandel, waarin gedwongen huwelijken geen aparte categorie zijn ([CoMensha, z.d.-a](bron:comensha-zd-a)). Het LKHA heeft materiaal over huwelijksdwang en achterlating ([LKHA, z.d.-a](bron:lkha-zd-a)). De vragenwijzer vertaalt de juridische bestanddelen van mensenhandel en de criteria van de Hoge Raad naar vragen die een professional in een gesprek kan stellen. Nieuw zijn ook:
+In het onderzoek is geen Nederlands hulpmiddel gevonden dat je met vragen stap voor stap langs huwelijksdwang én mensenhandel leidt. CoMensha heeft een eigen pagina over uitbuiting van een gedwongen huwelijk, met uitleg en signalen ([CoMensha, z.d.-b](bron:comensha-zd-b)). Het LKHA heeft materiaal over huwelijksdwang en achterlating, zoals een folder met signalen en gespreksvragen ([LKHA, z.d.-a](bron:lkha-zd-a)). De vragenwijzer vertaalt de juridische bestanddelen van mensenhandel en de criteria van de Hoge Raad naar vragen die een professional in een gesprek kan stellen. Nieuw zijn ook:
 
 - de uitkomst toont naast een indicatie wat je nog niet weet, met de vragen om verder te komen;
 - de vervolgstappen passen zich aan het werkveld aan;
@@ -288,7 +290,17 @@ In het onderzoek is geen Nederlands hulpmiddel gevonden dat de werkvelden van hu
 
 ## Overdraagbaar
 
-Een professional kan de site zelfstandig gebruiken met deze handleiding, de uitleg op [Zo werkt de vragenwijzer](pagina:zo-werkt-het) en de oefencasussen met uitwerking. Een organisatie kan de site zelfstandig beheren met de beheerhandleiding. Die bevat ook een checklist voor de overdracht, bijvoorbeeld aan het LKHA. [AANVULLEN: stand van de afspraken over de overdracht]
+Een professional kan de site zelfstandig gebruiken met deze handleiding, de uitleg op [Zo werkt de vragenwijzer](pagina:zo-werkt-het) en de oefencasussen met uitwerking. Een organisatie kan de site zelfstandig beheren met de beheerhandleiding. Die bevat ook een checklist voor de overdracht, bijvoorbeeld aan het LKHA.
+
+Met het LKHA is nog niet schriftelijk afgesproken of het de website overneemt. De website, de broncode, een pakket voor WordPress en een beheerhandleiding liggen klaar voor de overdracht. De groep wil die na januari 2027 met het LKHA bespreken.
+
+**Wat nog moet gebeuren.** Wie de site overneemt, moet weten dat de toets niet af is. Het doel was een test met vijf professionals. Dat is niet gehaald: twee professionals en één tester met een technische achtergrond hebben de site getest. Voordat de site in de praktijk wordt gebruikt, zijn dit de volgende stappen:
+
+- laat meer professionals de site testen, uit verschillende werkvelden, met de aangepaste versie;
+- laat een juridisch expert de beslisregels en de uitleg over de wet beoordelen;
+- laat moedertaalsprekers de vertalingen nakijken.
+
+De testpagina, de testcasussen en de vragenlijsten staan klaar, zodat de test kan worden herhaald.
 
 ## Onderbouwd
 
@@ -297,19 +309,42 @@ De inhoud is gebaseerd op:
 - wet- en regelgeving en parlementaire stukken (artikel 273f, 284 en 285c Sr; wetsvoorstel 36 835 en de amendementen);
 - rechtspraak, vooral de criteria van de Hoge Raad voor uitbuiting ([Hoge Raad, 2009](bron:hr-2009)) en mensenhandel binnen een huwelijk ([Hoge Raad, 2020](bron:hr-2020));
 - literatuur en beleidsdocumenten, onder andere [Bagó et al. (2025)](bron:bago-2025), [Van Breevoort et al. (2026)](bron:van-breevoort-2026) en [United Nations Office on Drugs and Crime (2020)](bron:unodc-2020);
-- praktijkkennis uit gesprekken met professionals, onder andere van het LKHA en het CCV [AANVULLEN: overige gesprekken en data].
+- praktijkkennis uit gesprekken met CoMensha (30 september 2026), het LKHA (1 oktober en 5 november 2026), een professional in de jeugdhulp ([AANVULLEN: datum van het gesprek]) en een politiemedewerker ([AANVULLEN: datum van het gesprek]). Ook het CCV gaf een reactie ([AANVULLEN: datum van het contact]).
 
 Elke bewering op de site heeft een bronverwijzing in APA. De beslisregels zijn per onderdeel gekoppeld aan een bestanddeel van mensenhandel en een criterium van de rechter. Waar de bronnen elkaar tegenspreken of waar iets onzeker is, staat dat op de site.
 
 ## Geëvalueerd
 
-De site wordt getoetst door vijf professionals uit verschillende werkvelden. Zij doorlopen met de vragenwijzer twee fictieve testcasussen en geven hun oordeel over de uitkomst en de bruikbaarheid. De toets is geslaagd als minstens vier van de vijf de casussen juist beoordelen en de site bruikbaar vinden. Een juridisch expert beoordeelt of de inhoud en de beslisregels juridisch kloppen.
+De site is op kleine schaal getest. Het doel was dat minstens vier van de vijf professionals twee fictieve casussen juist zouden beoordelen en de site bruikbaar zouden vinden, en dat een juridisch expert de inhoud zou goedkeuren. Dat doel is niet gehaald: er deden twee professionals mee, en een juridisch expert heeft de inhoud nog niet beoordeeld.
 
-- [AANVULLEN: uitkomsten van de toets met professionals]
-- [AANVULLEN: oordeel van de juridisch expert]
-- [AANVULLEN: wat er na de toets aan de site en aan deze handleiding is veranderd]
+**Wie hebben getest?**
 
-Daarnaast is de site technisch getest: in verschillende browsers en op mobiel, op toegankelijkheid en op privacy (geen cookies, opslag of externe verzoeken).
+- **Twee professionals** uit het sociaal domein beoordeelden op 28 december 2026 met de vragenwijzer casus 2 en 3. Daarna vulden ze een vragenlijst in.
+- **Eén tester met een technische achtergrond** probeerde de site in december 2026 uit op een telefoon.
+
+**Uitkomsten van de professionals**
+
+| Onderdeel | Verwacht | Professional 1 | Professional 2 |
+|---|---|---|---|
+| Casus 2, huwelijksdwang (deel A) | Sterk | Sterk | Enkele |
+| Casus 2, uitbuiting (deel B) | Sterk | Mogelijk | Sterk |
+| Casus 3, huwelijksdwang (deel A) | Sterk | Enkele | Sterk |
+| Casus 3, uitbuiting (deel B) | Mogelijk | Mogelijk | Mogelijk |
+| "De vragenwijzer was makkelijk te gebruiken" (1 tot 5) | | 4 | 4 |
+| "Na de uitkomst weet ik wat ik kan doen" (1 tot 5) | | 4 | 4 |
+| Bruikbaar voor het eigen werk (1 tot 5) | | 5 | 4 |
+
+Bij uitbuiting kwamen de professionals in drie van de vier gevallen op de verwachte uitkomst. Bij huwelijksdwang was dat in twee van de vier gevallen zo. Bij de technische test werkte alles wat is geprobeerd: het submenu, een andere taal, de vragenwijzer, voorlezen en de knop "Website sluiten".
+
+**Wat is er daarna aangepast?**
+
+- De andere talen staan nu ook op de homepage en op de hulppagina's, omdat een professional ernaar moest zoeken.
+- Bij negen vragen staat nu een voorbeeld, omdat een professional dat miste.
+- De knop "Website sluiten" is gebleven. De technische tester vond hem niet nodig, maar iemand moet soms snel van de site af kunnen.
+
+**Wat zegt deze test niet?** Twee professionals uit één werkveld zijn te weinig om te zeggen dat de site in de praktijk werkt. De test geeft een eerste indruk. De aangepaste versie is nog niet opnieuw getest. Wat er nog moet gebeuren, staat bij "Overdraagbaar".
+
+Daarnaast is de site automatisch getest: in verschillende browsers en op mobiel formaat, op toegankelijkheid en op privacy (geen cookies, opslag of externe verzoeken).
 
 ## Multidisciplinair ontwikkeld
 

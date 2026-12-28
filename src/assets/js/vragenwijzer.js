@@ -281,6 +281,10 @@
       html += '<p class="vw-hint" id="vw-hint">' + inline(t(v.hint)) + '</p>';
       beschrijving.push('vw-hint');
     }
+    if (v.voorbeeld) {
+      html += '<p class="vw-voorbeeld" id="vw-voorbeeld"><span class="vw-voorbeeld__label">' + esc(t(ui.voorbeeld)) + ':</span> ' + inline(t(v.voorbeeld)) + '</p>';
+      beschrijving.push('vw-voorbeeld');
+    }
     if (v.signalen) {
       html += '<div class="vw-signalen" id="vw-signalen"><p class="vw-signalen__kop">' + esc(t(ui.signalenKop)) + '</p><ul>';
       for (var g = 0; g < v.signalen.length; g++) html += '<li>' + esc(t(D.vragen[v.signalen[g]].vraag)) + '</li>';

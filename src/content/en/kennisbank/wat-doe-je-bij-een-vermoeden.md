@@ -1,5 +1,5 @@
 ---
-vertaaldVan: 360cf7f547
+vertaaldVan: db150aa235
 titel: What do you do if you suspect something?
 kort: What do you do if you suspect something?
 volgorde: 10
@@ -35,7 +35,7 @@ With (a suspicion of) honour-based violence, the steps are carried out in their 
 
 - **Veilig Thuis** is the advice and reporting centre for domestic violence and child abuse. For forced marriage and preventing abandonment abroad within the Netherlands, Veilig Thuis is the designated point for reporting and consultation ([CoMensha, 2025](bron:comensha-2025)).
 - **The LKHA** gives professionals information, advice and support on forced marriage and abandonment abroad, and gives training courses and workshops ([Rijksoverheid, z.d.](bron:rijksoverheid-huwelijksdwang)). Call even if you are in doubt ([LKHA, z.d.-a](bron:lkha-zd-a)). Reports of forced marriage and abandonment abroad go to the LKHA ([CoMensha, 2025](bron:comensha-2025)).
-- **CoMensha** is the Dutch national coordination centre against human trafficking. You can consult them first, also anonymously. Signs of human trafficking are not always clear: so report even if you are in doubt ([CoMensha, z.d.-a](bron:comensha-zd-a)). The government must already act when there is a reasonable suspicion of human trafficking ([CoMensha, z.d.-b](bron:comensha-zd-b)).
+- **CoMensha** is the Dutch national coordination centre against human trafficking. You can consult them first, also anonymously. Signs of human trafficking are not always clear: so report even if you are in doubt ([CoMensha, z.d.-a](bron:comensha-zd-a)). The government must already act when there is a reasonable suspicion of human trafficking ([CoMensha, z.d.-c](bron:comensha-zd-c)).
 
 [[orgs-kort: 112, veilig-thuis, lkha, comensha, nederland-wereldwijd]]
 

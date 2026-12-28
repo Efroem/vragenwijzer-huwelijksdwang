@@ -1,5 +1,5 @@
 ---
-vertaaldVan: c541cd5221
+vertaaldVan: 66bceddbf2
 titel: About this project
 kort: About
 intro: This site is a prototype made by students of the Human Trafficking minor at Hogeschool Rotterdam.
@@ -12,11 +12,11 @@ A forced marriage is not automatically human trafficking. It can be human traffi
 
 ## Status
 
-- This is a **prototype**. The site is still being tested.
+- This is a **prototype**. The site has been tested on a small scale: read [how the site has been tested](pagina:kennisbank/toetsing).
 - This is **not an official website of the LKHA**. We use the design of the LKHA website as an example, not its texts, photos or logo.
-- The decision rules of the question guide are a **draft**. They are still to be reviewed by a legal expert.
+- The decision rules of the question guide are a **draft**. They still have to be reviewed by a legal expert.
 - The information on this site is **not a legal judgement**.
-- Legal position: 21 December 2026.
+- Legal position: 28 December 2026.
 
 [[versie]]
 
@@ -30,7 +30,17 @@ Practical project of the Human Trafficking minor, Hogeschool Rotterdam, academic
 
 [[team]]
 
-[AANVULLEN: korte beschrijving van de aanpak (deelvragen, interviews, toetsing met professionals) door de groep]
+This project examines how a website, supported by social media, can help professionals to determine when a forced marriage is also exploitation and therefore human trafficking. Five sub-questions were examined for this:
+
+- how forced marriage and human trafficking are connected;
+- which forms of exploitation occur and where the line with domestic violence lies;
+- how professionals assess this now;
+- which knowledge and support helps them;
+- to what extent this site helps with that.
+
+We read laws, parliamentary papers, case law and research. We spoke with CoMensha (30 September 2026), the LKHA (1 October and 5 November 2026), a professional in youth care and a police officer. The CCV also gave a response.
+
+Two professionals and one tester with a technical background tried out the site. The results are in [How has this site been tested?](pagina:kennisbank/toetsing)
 
 ## Feedback
 

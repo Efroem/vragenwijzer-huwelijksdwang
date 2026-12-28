@@ -34,7 +34,7 @@ Bij (vermoedens van) eergerelateerd geweld krijgen de stappen een eigen invullin
 
 - **Veilig Thuis** is het advies- en meldpunt voor huiselijk geweld en kindermishandeling. Voor huwelijksdwang en het voorkomen van achterlating binnen Nederland is Veilig Thuis het aangewezen meld- en overlegpunt ([CoMensha, 2025](bron:comensha-2025)).
 - **Het LKHA** geeft professionals informatie, advies en ondersteuning bij huwelijksdwang en achterlating, en geeft trainingen en workshops ([Rijksoverheid, z.d.](bron:rijksoverheid-huwelijksdwang)). Bel ook bij twijfel ([LKHA, z.d.-a](bron:lkha-zd-a)). Meldingen van huwelijksdwang en achterlating in het buitenland gaan naar het LKHA ([CoMensha, 2025](bron:comensha-2025)).
-- **CoMensha** is het landelijk coördinatiecentrum tegen mensenhandel. Je kunt er eerst overleggen, ook anoniem. Signalen van mensenhandel zijn niet altijd duidelijk: meld daarom ook bij twijfel ([CoMensha, z.d.-a](bron:comensha-zd-a)). De overheid moet al in actie komen bij een redelijk vermoeden van mensenhandel ([CoMensha, z.d.-b](bron:comensha-zd-b)).
+- **CoMensha** is het landelijk coördinatiecentrum tegen mensenhandel. Je kunt er eerst overleggen, ook anoniem. Signalen van mensenhandel zijn niet altijd duidelijk: meld daarom ook bij twijfel ([CoMensha, z.d.-a](bron:comensha-zd-a)). De overheid moet al in actie komen bij een redelijk vermoeden van mensenhandel ([CoMensha, z.d.-c](bron:comensha-zd-c)).
 
 [[orgs-kort: 112, veilig-thuis, lkha, comensha, nederland-wereldwijd]]
 

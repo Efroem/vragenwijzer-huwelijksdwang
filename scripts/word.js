@@ -20,7 +20,7 @@ const path = require('path');
 const {
   Document, Packer, Paragraph, TextRun, ExternalHyperlink, HeadingLevel, AlignmentType, LevelFormat,
   Table, TableRow, TableCell, WidthType, ShadingType, BorderStyle, Footer, PageNumber, TabStopType,
-  TableOfContents, PageBreak, ImageRun
+  TableOfContents, PageBreak, ImageRun, LineRuleType
 } = require('docx');
 
 const config = require('../config/site.config');
@@ -211,7 +211,7 @@ function beeld(b, ctx) {
   const [breed, hoog] = [data.readUInt32BE(16), data.readUInt32BE(20)]; // uit de kop van het png-bestand
   const w = 600;
   return new Paragraph({
-    spacing: { before: 60, after: 200 },
+    spacing: { before: 60, after: 200, line: 240, lineRule: LineRuleType.AUTO }, // zonder eigen regelafstand snijdt LibreOffice de afbeelding af
     children: [new ImageRun({
       type: 'png', data, transformation: { width: w, height: Math.round((w * hoog) / breed) },
       altText: { name: path.basename(b.pad, '.png'), title: '', description: b.alt },
@@ -227,7 +227,8 @@ function naarWord(lijst, ctx, verschuif = 0) {
       const niveau = Math.max(1, b.niveau - verschuif);
       uit.push(new Paragraph({ heading: KOPPEN[Math.min(niveau, 4) - 1], pageBreakBefore: niveau === 1 && ctx.hoofdstukOpNieuwePagina, children: runs(b.tekst, {}, ctx) }));
     } else if (b.type === 'alinea') {
-      uit.push(new Paragraph({ children: runs(b.tekst, {}, ctx) }));
+      // Een alinea die helemaal vet is, is een tussenkopje: niet los onderaan een pagina zetten
+      uit.push(new Paragraph({ keepNext: /^\*\*[^*]+\*\*$/.test(b.tekst.trim()), children: runs(b.tekst, {}, ctx) }));
     } else if (b.type === 'beeld') {
       uit.push(beeld(b, ctx));
     } else if (b.type === 'citaat') {
@@ -315,7 +316,12 @@ function opmaak() {
         heading3: kop(GROOTTE, 240, 80),
         heading4: kop(GROOTTE, 200, 60, { color: '231F20' }),
         hyperlink: { run: { color: BLAUW, underline: { type: 'single' } } }
-      }
+      },
+      // Compacte inhoudsopgave: die past dan op één pagina
+      paragraphStyles: [1, 2].map((n) => ({
+        id: 'TOC' + n, name: 'toc ' + n, basedOn: 'Normal', next: 'Normal',
+        paragraph: { spacing: { before: 0, after: 60, line: 240 }, indent: { left: (n - 1) * 220 } }
+      }))
     },
     numbering: {
       config: [

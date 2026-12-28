@@ -103,8 +103,8 @@ const BEHOUD_ATTR = /^(id|href|hreflang|lang|dir|rel|target|title|aria-label|ari
 
 function schoon(mainHtml, vanPad) {
   let h = mainHtml;
-  // Weg: kruimelpad, voorleesknop, interactieve delen die zonder de site niet werken, iconen
-  h = vervangElementen(h, (n, a) => n === 'nav' && heeftKlasse(a, 'kruimelpad'), () => '');
+  // Weg: kruimelpad, de rij met talen, voorleesknop, interactieve delen die zonder de site niet werken, iconen
+  h = vervangElementen(h, (n, a) => n === 'nav' && (heeftKlasse(a, 'kruimelpad') || heeftKlasse(a, 'taalrij')), () => '');
   h = vervangElementen(h, (n, a) => n === 'button' && /\sdata-voorlees/.test(a), () => '');
   h = vervangElementen(h, (n, a) => n === 'form' && heeftKlasse(a, 'hw__vragen'), () =>
     '\n<!-- HULPWIJZER: op de studentensite staan hier vier vragen die de hulp hieronder in de best passende volgorde zetten. Die werken alleen met de code van de site. Zonder die vragen: laat de zin "Beantwoord de vragen als je wilt…" hierboven weg. -->\n');
@@ -446,6 +446,10 @@ Versie ${config.versie} van ${datum}. Deze map is gemaakt met \`npm run overdrac
 Upload \`wordpress/${PLUGIN}.zip\` in WordPress (Plugins → Plugin toevoegen → Plugin uploaden) en volg de drie stappen in het scherm **Vragenwijzer**: pagina's maken, nakijken en online zetten, in het submenu zetten. De handleiding met schermafbeeldingen is \`docs/OVERNEMEN.md\` in de repository (ook als Word-bestand: "Overnemen op de website").
 
 De rest van dit bestand heb je alleen nodig als je de pagina's of de vragenwijzer **zonder plugin** wilt plaatsen, of de vormgeving wilt aanpassen.
+
+## Stand van de toets
+
+De site is op kleine schaal getest: door twee professionals (sociaal domein) en één tester met een technische achtergrond. Het doel was vijf professionals; dat is niet gehaald. Een juridisch expert heeft de inhoud nog niet beoordeeld. Wat er nog moet gebeuren, staat in \`docs/OVERNEMEN.md\` ("Wat is getest, en wat nog niet?").
 
 ## Wat staat waar
 

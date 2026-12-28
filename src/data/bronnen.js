@@ -6,11 +6,75 @@
  * - Opmaak: *tekst* is cursief. Een URL wordt vanzelf een link.
  * - sorteer: sorteersleutel als de alfabetische volgorde van de APA-tekst niet klopt
  *   (z.d. vóór werken met een datum; a en b bij dezelfde auteur).
- * - "Geraadpleegd op …": de bron is die dag zelf nagelezen.
+ * - "Geraadpleegd op …": de bron is die dag zelf nagelezen. Een artikel met een doi heeft geen datum nodig.
  * - Persoonlijke communicatie staat alleen in de tekst, niet in deze lijst.
  */
 (function (root) {
   var bronnen = [
+    {
+      id: 'ah-tk-2026-11',
+      apa: '*Aanhangsel Handelingen II 2026/27, nr. 11*. (2026, 18 september). Overheid.nl. Geraadpleegd op 28 december 2026, van https://zoek.officielebekendmakingen.nl/ah-tk-20262027-0011.html'
+    },
+    {
+      id: 'bw1',
+      apa: '*Burgerlijk Wetboek Boek 1*. (1958, 11 december). Overheid.nl. Geraadpleegd op 28 december 2026, van https://wetten.overheid.nl/BWBR0002656'
+    },
+    {
+      id: 'bw10',
+      apa: '*Burgerlijk Wetboek Boek 10*. (2011, 19 mei). Overheid.nl. Geraadpleegd op 28 december 2026, van https://wetten.overheid.nl/BWBR0030068'
+    },
+    {
+      id: 'hof-arnhem-leeuwarden-2026',
+      apa: 'Gerechtshof Arnhem-Leeuwarden. (2026, 17 maart). *ECLI:NL:GHARL:2026:1602*. Rechtspraak.nl. Geraadpleegd op 28 december 2026, van https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2026:1602'
+    },
+    {
+      id: 'ind-2025',
+      apa: 'Immigratie- en Naturalisatiedienst. (2025, 28 juli). *Verblijfsvergunning slachtoffer eergerelateerd of huiselijk geweld*. Geraadpleegd op 28 december 2026, van https://ind.nl/nl/verblijfsvergunningen/andere-verblijfsvergunningen/verblijfsvergunning-slachtoffer-eergerelateerd-of-huiselijk-geweld'
+    },
+    {
+      id: 'ind-2026b',
+      apa: 'Immigratie- en Naturalisatiedienst. (2026b, 3 september). *Overige verblijfsvergunningen*. Geraadpleegd op 28 december 2026, van https://ind.nl/nl/verblijfsvergunningen/andere-verblijfsvergunningen/overige-verblijfsvergunningen'
+    },
+    {
+      id: 'ind-2026c',
+      apa: 'Immigratie- en Naturalisatiedienst. (2026c, 30 september). *Verblijfsvergunning humanitair niet-tijdelijk*. Geraadpleegd op 28 december 2026, van https://ind.nl/nl/vervangen-verlengen-vernieuwen-en-wijzigen/wijzigen/verblijfsvergunning-humanitair-niet-tijdelijk'
+    },
+    {
+      id: 'kst-i-36547-f',
+      apa: '*Kamerstukken I, 36547, F*. (2026, 6 mei). Overheid.nl. Geraadpleegd op 28 december 2026, van https://zoek.officielebekendmakingen.nl/kst-36547-F.html'
+    },
+    {
+      id: 'kst-34843-133',
+      apa: '*Kamerstukken II, 34843, nr. 133*. (2026, 3 juli). Overheid.nl. Geraadpleegd op 28 december 2026, van https://zoek.officielebekendmakingen.nl/kst-34843-133.html'
+    },
+    {
+      id: 'kst-36547-3',
+      apa: '*Kamerstukken II, 36547, nr. 3*. (2024, 25 april). Overheid.nl. Geraadpleegd op 28 december 2026, van https://zoek.officielebekendmakingen.nl/kst-36547-3.html'
+    },
+    {
+      id: 'mccabe-2022',
+      apa: 'McCabe, H., & Eglen, L. (2022). “I bought you. You are my wife”: “Modern slavery” and forced marriage. *Journal of Human Trafficking, 11*(2), 111–134. https://doi.org/10.1080/23322705.2022.2096366'
+    },
+    {
+      id: 'overheid-zd',
+      apa: 'Overheid.nl. (z.d.). *Implementatie EU-Richtlijn bestrijding geweld tegen vrouwen en huiselijk geweld (wet)*. Wetgevingskalender. Geraadpleegd op 28 december 2026, van https://wetgevingskalender.overheid.nl/Regeling/WGK026823'
+    },
+    {
+      id: 'rb-zwb-2025',
+      apa: 'Rechtbank Zeeland-West-Brabant. (2025, 10 oktober). *ECLI:NL:RBZWB:2025:6861*. Rechtspraak.nl. Geraadpleegd op 28 december 2026, van https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBZWB:2025:6861'
+    },
+    {
+      id: 'richtlijn-2024-1385',
+      apa: '*Richtlijn (EU) 2024/1385 van het Europees Parlement en de Raad van 14 mei 2024 ter bestrijding van geweld tegen vrouwen en huiselijk geweld*. (2024, 14 mei). EUR-Lex. Geraadpleegd op 28 december 2026, van https://eur-lex.europa.eu/eli/dir/2024/1385/oj'
+    },
+    {
+      id: 'samsung-2022',
+      apa: 'Samsung. (2022, 14 december). *Meer weten over Samsung Internet*. Geraadpleegd op 28 december 2026, van https://www.samsung.com/nl/support/apps-services/meer-weten-over-samsung-internet/'
+    },
+    {
+      id: 'samsung-2026',
+      apa: 'Samsung. (2026, 6 maart). *Samsung Internet browser app: How to clear cache, cookies & history*. Geraadpleegd op 28 december 2026, van https://www.samsung.com/uk/support/mobile-devices/using-the-samsung-internet-app/'
+    },
     {
       id: 'coa-zd',
       apa: 'Centraal Orgaan opvang asielzoekers. (z.d.). *Veiligheid in en rond azc\'s*. Geraadpleegd op 21 december 2026, van https://www.coa.nl/nl/veiligheid-en-rond-azcs'
@@ -22,11 +86,11 @@
     },
     {
       id: 'ind-2021',
-      apa: 'Immigratie- en Naturalisatiedienst. (2021, 8 april). *Rol contactpersonen mensenhandel en gendergerelateerde zaken regulier* (Werkinstructie 2021/5). Geraadpleegd op 21 december 2026, van https://cmr.jur.ru.nl/cmr/tbv/tbv13/21/wi.2021.05.pdf'
+      apa: 'Immigratie- en Naturalisatiedienst. (2021, 8 april). *Rol contactpersonen Geweld in Afhankelijkheidsrelaties en Mensenhandel (GIAM)* (Werkinstructie 2021/5). Geraadpleegd op 28 december 2026, van https://puc.overheid.nl/ind/doc/PUC_1268928_1/1'
     },
     {
-      id: 'ind-2026',
-      apa: 'Immigratie- en Naturalisatiedienst. (2026). *Mensenhandel in asielzaken* (Werkinstructie 2026/21). Geraadpleegd op 21 december 2026, van https://cmr.jur.ru.nl/cmr/tbv/tbv13/26/wi.2026.21.pdf'
+      id: 'ind-2026a',
+      apa: 'Immigratie- en Naturalisatiedienst. (2026a). *Mensenhandel in asielzaken* (Werkinstructie 2026/21). Geraadpleegd op 21 december 2026, van https://cmr.jur.ru.nl/cmr/tbv/tbv13/26/wi.2026.21.pdf'
     },
     {
       id: 'jeugdwet',
@@ -43,12 +107,12 @@
     {
       id: 'mozilla-zd',
       sorteer: 'Mozilla 0000',
-      apa: 'Mozilla. (z.d.). *Navigatie-, zoek- en downloadgeschiedenis verwijderen in Firefox*. Mozilla Support. Geraadpleegd op 21 december 2026, van https://support.mozilla.org/nl/kb/navigatie-zoek-en-downloadgeschiedenis-verwijderen'
+      apa: 'Mozilla. (z.d.). *Navigatie-, zoek- en downloadgeschiedenis verwijderen in Firefox*. Mozilla Support. Geraadpleegd op 28 december 2026, van https://support.mozilla.org/nl/kb/navigatie-zoek-en-downloadgeschiedenis-verwijderen'
     },
     {
       id: 'mozilla-2023',
       sorteer: 'Mozilla 2023',
-      apa: 'Mozilla. (2023, 17 september). *Uw zoekgeschiedenis wissen in Firefox voor Android*. Mozilla Support. Geraadpleegd op 21 december 2026, van https://support.mozilla.org/nl/kb/uw-zoekgeschiedenis-wissen-firefox-android'
+      apa: 'Mozilla. (2023, 17 september). *Uw zoekgeschiedenis wissen in Firefox voor Android*. Mozilla Support. Geraadpleegd op 28 december 2026, van https://support.mozilla.org/nl/kb/uw-zoekgeschiedenis-wissen-firefox-android'
     },
     {
       id: 'nr-2024',
@@ -116,7 +180,12 @@
     {
       id: 'comensha-zd-b',
       sorteer: 'CoMensha 0000 b',
-      apa: 'CoMensha. (z.d.-b). *Wat is mensenhandel?* Geraadpleegd op 14 december 2026, van https://www.comensha.nl/over-mensenhandel/wat-is-mensenhandel/'
+      apa: 'CoMensha. (z.d.-b). *Uitbuiting van een gedwongen huwelijk*. Geraadpleegd op 28 december 2026, van https://comensha.nl/over-mensenhandel/verschillende-vormen-van-mensenhandel/uitbuiting-van-een-gedwongen-huwelijk/'
+    },
+    {
+      id: 'comensha-zd-c',
+      sorteer: 'CoMensha 0000 c',
+      apa: 'CoMensha. (z.d.-c). *Wat is mensenhandel?* Geraadpleegd op 14 december 2026, van https://www.comensha.nl/over-mensenhandel/wat-is-mensenhandel/'
     },
     {
       id: 'comensha-2025',
@@ -126,7 +195,7 @@
     {
       id: 'eerste-kamer-36835',
       sorteer: 'Eerste Kamer der Staten-Generaal 0000',
-      apa: 'Eerste Kamer der Staten-Generaal. (z.d.). *Implementatiewet herziene Europese richtlijn mensenhandel (36.835)*. Geraadpleegd op 21 december 2026, van https://www.eerstekamer.nl/wetsvoorstel/36835_implementatiewet_herziene'
+      apa: 'Eerste Kamer der Staten-Generaal. (z.d.). *Implementatiewet herziene Europese richtlijn mensenhandel (36.835)*. Geraadpleegd op 28 december 2026, van https://www.eerstekamer.nl/wetsvoorstel/36835_implementatiewet_herziene'
     },
     {
       id: 'emm-2024',
@@ -135,12 +204,12 @@
     {
       id: 'google-zd-a',
       sorteer: 'Google 0000 a',
-      apa: 'Google. (z.d.-a). *Browsen in de incognitomodus*. Google Chrome Help. Geraadpleegd op 14 december 2026, van https://support.google.com/chrome/answer/95464?hl=nl'
+      apa: 'Google. (z.d.-a). *Browsen in de incognitomodus*. Google Chrome Help. Geraadpleegd op 28 december 2026, van https://support.google.com/chrome/answer/95464?hl=nl'
     },
     {
       id: 'google-zd-b',
       sorteer: 'Google 0000 b',
-      apa: 'Google. (z.d.-b). *Je Chrome-browsegeschiedenis checken of verwijderen*. Google Chrome Help. Geraadpleegd op 21 december 2026, van https://support.google.com/chrome/answer/95589?hl=nl'
+      apa: 'Google. (z.d.-b). *Je Chrome-browsegeschiedenis checken of verwijderen*. Google Chrome Help. Geraadpleegd op 28 december 2026, van https://support.google.com/chrome/answer/95589?hl=nl'
     },
     {
       id: 'handelingen-ek-2026-01',
@@ -229,7 +298,7 @@
     },
     {
       id: 'stb-2026-312',
-      apa: '*Staatsblad 2026, 312*. (2026, 30 september). Overheid.nl. Geraadpleegd op 14 december 2026, van https://zoek.officielebekendmakingen.nl/stb-2026-312.html'
+      apa: '*Staatsblad 2026, 312*. (2026, 30 september). Overheid.nl. Geraadpleegd op 28 december 2026, van https://zoek.officielebekendmakingen.nl/stb-2026-312.html'
     },
     {
       id: 'stb-2026-429',
@@ -253,7 +322,7 @@
     },
     {
       id: 'wvsr',
-      apa: '*Wetboek van Strafrecht*. (1881, 3 maart). Overheid.nl. Geraadpleegd op 14 december 2026, van https://wetten.overheid.nl/BWBR0001854'
+      apa: '*Wetboek van Strafrecht*. (1881, 3 maart). Overheid.nl. Geraadpleegd op 28 december 2026, van https://wetten.overheid.nl/BWBR0001854'
     }
   ];
 

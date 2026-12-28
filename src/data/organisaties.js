@@ -221,12 +221,12 @@
       kortNaam: 'EMM',
       kort: { nl: 'Analyse van signalen; geen meldpunt' },
       url: 'https://www.emm-online.nl/',
-      bronUrls: ['https://www.emm-online.nl/', 'https://www.emm-online.nl/contact'],
+      bronUrls: ['https://www.emm-online.nl/', 'https://www.emm-online.nl/service/contact'],
       doelgroepen: ['professional'],
       wat: { nl: 'Samenwerkingsverband van politie, Koninklijke Marechaussee, Nederlandse Arbeidsinspectie, IND en Openbaar Ministerie. Het EMM verwerkt signalen over mensenhandel en mensensmokkel tot analyses.' },
       letOp: { nl: 'Het EMM is geen meldpunt. Melden doe je bij de politie (0900-8844), bij acuut gevaar via 112, of anoniem bij Meld Misdaad Anoniem (0800-7000).' },
       contact: [
-        { type: 'formulier', waarde: 'Contactformulier', href: 'https://www.emm-online.nl/contact' }
+        { type: 'formulier', waarde: 'Contactformulier', href: 'https://www.emm-online.nl/service/contact' }
       ]
     },
     {

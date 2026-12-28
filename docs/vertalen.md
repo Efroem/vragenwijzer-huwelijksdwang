@@ -29,7 +29,7 @@ Deze richtlijn geldt voor elke vertaling van de site: Engels (en), Arabisch (ar)
 De build en `node scripts/vertalingen.js controle <taal>` controleren dit.
 
 - **Bronverwijzingen, met hun tekst:** `[Hoge Raad, 2009](bron:hr-2009)`, `[LKHA, z.d.-a](bron:lkha-zd-a)`, `[*Wetboek van Strafrecht*, 1881, Artikel 273f](bron:wvsr)`. Niet vertalen, ook niet "z.d." of "Artikel". Ook in het Arabisch en het Perzisch staan ze zo, in Latijnse letters.
-- **Persoonlijke communicatie** in de tekst: vertaal "persoonlijke communicatie" en de maand, houd de organisatie: "(LKHA, personal communication, 30 September 2026)".
+- **Persoonlijke communicatie** in de tekst: vertaal "persoonlijke communicatie" en de maand, houd de organisatie: "(LKHA, personal communication, 1 October 2026)".
 - **Links:** het adres tussen haakjes blijft gelijk (`pagina:route`, `pagina:kennisbank/signalen`, `https://…`, `tel:112`). De linktekst vertaal je.
 - **Componenten:** `[[orgs: veilig-thuis, lkha]]`, `[[vragenwijzer]]` enzovoort: precies zo laten staan.
 - **Opmaak:** `::: blok blok--let`, `:::`, `+++ Titel`, `+++`, `{open}`, `{#anker}` en `**vet**` blijven staan. De titel na `+++` vertaal je.
@@ -83,6 +83,9 @@ Gebruik deze woorden steeds op dezelfde manier. Bij twijfel: kies het woord dat 
 | CoMensha | CoMensha (Dutch national coordination centre against human trafficking) | CoMensha (المركز الهولندي لتنسيق مكافحة الاتجار بالبشر) | CoMensha (Hollanda insan ticaretiyle mücadele koordinasyon merkezi) | CoMensha (مرکز هماهنگی مبارزه با قاچاق انسان در هلند) |
 | Nederland Wereldwijd | Nederland Wereldwijd (help abroad from the Dutch Ministry of Foreign Affairs) | Nederland Wereldwijd (خدمة وزارة الخارجية الهولندية للمساعدة في الخارج) | Nederland Wereldwijd (Hollanda Dışişleri Bakanlığı'nın yurt dışı yardım hizmeti) | Nederland Wereldwijd (خدمت وزارت امور خارجه هلند برای کمک در خارج از کشور) |
 | Wetboek van Strafrecht | Dutch Criminal Code | قانون العقوبات الهولندي | Hollanda Ceza Kanunu | قانون جزای هلند |
+| nietig verklaren (van een huwelijk) | declare void | إعلان بطلان الزواج | – | – |
+| ernstige benadeling (artikel 273fa) | serious disadvantage | الإضرار الجسيم | – | – |
+| misleiding | deception | الخداع | – | – |
 | Hoge Raad | Supreme Court of the Netherlands | المحكمة العليا الهولندية | Hollanda Yüksek Mahkemesi | دیوان عالی هلند |
 | Eerste Kamer / Tweede Kamer | Senate / House of Representatives | مجلس الشيوخ / مجلس النواب | Senato / Temsilciler Meclisi | مجلس سنا / مجلس نمایندگان |
 | wetsvoorstel | bill | مشروع قانون | kanun teklifi | لایحه |

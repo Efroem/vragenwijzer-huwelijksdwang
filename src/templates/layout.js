@@ -179,6 +179,25 @@ function labels(ctx) {
   return out.join('\n');
 }
 
+// Pagina's waar iemand die geen Nederlands leest vaak binnenkomt: daar staan de talen ook in de pagina zelf.
+const TAALRIJ_OP = ['home', 'zelf', 'zorgen', 'hulp', 'veilig'];
+
+/** De andere talen van de site als links, elk in de eigen taal. "Meer talen" opent de taalkeuze in de kop (site.js). */
+function taalrij(ctx) {
+  const { ui, config } = ctx;
+  const talen = ctx.actieveTalen.filter((tl) => tl !== ctx.taal);
+  if (!talen.length || !TAALRIJ_OP.includes(ctx.pagina.id)) return '';
+  const items = talen.map((tl) => {
+    const info = config.talen[tl];
+    return `<li><a href="${ctx.taalWisselUrl(tl)}" lang="${tl}" hreflang="${tl}" dir="${info.dir}" translate="no">${escapeHtml(info.naam)}</a></li>`;
+  });
+  if (config.meerTalen && ctx.bronPad) items.push(`<li data-taalrij-meer hidden><button type="button">${escapeHtml(ui.meerTalenKort)}</button></li>`);
+  return `<nav class="taalrij" aria-labelledby="taalrij-kop">
+<p class="taalrij__kop" id="taalrij-kop">${icoon.wereld}<span>${escapeHtml(ui.andereTaal)}</span></p>
+<ul>${items.join('')}</ul>
+</nav>`;
+}
+
 function voorleesknop(ctx) {
   return `<button class="voorlees" type="button" data-voorlees hidden data-tekst-start="${escapeHtml(ctx.ui.voorlezen)}" data-tekst-stop="${escapeHtml(ctx.ui.voorlezenStop)}">${icoon.luidspreker}<span>${escapeHtml(ctx.ui.voorlezen)}</span></button>`;
 }
@@ -191,6 +210,7 @@ function hero(ctx) {
 <div class="hero__tekst">
 <h1>${escapeHtml(meta.titel)}</h1>
 <p class="hero__kernzin">${escapeHtml(meta.kernzin || '')}</p>
+${taalrij(ctx)}
 <ul class="doelgroepknoppen">${knop('zelf')}${knop('zorgen')}${knop('professional')}</ul>
 ${voorleesknop(ctx)}
 </div>
@@ -206,6 +226,7 @@ function paginakop(ctx) {
 ${kruimelpad(ctx)}
 <h1>${escapeHtml(meta.titel)}</h1>
 ${meta.intro ? `<p class="paginakop__intro">${ctx.inline(meta.intro)}</p>` : ''}
+${taalrij(ctx)}
 ${voorleesknop(ctx)}
 </div>
 </div>`;

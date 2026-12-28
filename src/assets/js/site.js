@@ -127,6 +127,17 @@
       var host = adres.hostname.replace(/-/g, '--').replace(/\./g, '-') + '.translate.goog';
       window.location.href = 'https://' + host + adres.pathname + '?_x_tr_sl=nl&_x_tr_tl=' + encodeURIComponent(keuze.value) + '&_x_tr_hl=nl';
     });
+    // De rij met talen in de pagina zelf: "Meer talen" opent de taalkeuze in de kop.
+    var rijMeer = doc.querySelector('[data-taalrij-meer]');
+    var taalMenu = doc.querySelector('.taalkeuze__menu');
+    if (rijMeer && taalMenu) {
+      rijMeer.hidden = false;
+      rijMeer.querySelector('button').addEventListener('click', function (e) {
+        e.stopPropagation(); // anders telt dit als een klik buiten het menu en gaat het meteen weer dicht
+        taalMenu.open = true;
+        keuze.focus();
+      });
+    }
   }
 
   /* Taalkeuze sluiten met Esc of bij klik buiten het menu */
@@ -172,7 +183,7 @@
       var main = doc.getElementById('inhoud');
       if (!main) return '';
       var kloon = main.cloneNode(true);
-      var weg = kloon.querySelectorAll('button, .kruimelpad, script, .sr-only, .vw-zonderjs, input');
+      var weg = kloon.querySelectorAll('button, .kruimelpad, .taalrij, script, .sr-only, .vw-zonderjs, input');
       for (var w = 0; w < weg.length; w++) weg[w].parentNode.removeChild(weg[w]);
       return (kloon.innerText || kloon.textContent || '').replace(/\s+\n/g, '\n').trim();
     };

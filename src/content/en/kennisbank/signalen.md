@@ -1,5 +1,5 @@
 ---
-vertaaldVan: 5d79cbcedd
+vertaaldVan: f66a6d68c2
 titel: What signs can you see?
 kort: Signs
 volgorde: 8
@@ -30,7 +30,7 @@ The LKHA and CoMensha name, among others, these signs ([CoMensha, 2025](bron:com
 - **Relationships:** a double life or a secret relationship.
 - **Body:** signs of abuse or violence.
 
-What someone says is also important. For example, someone says that the family has already arranged a marriage, or talks about a possible marriage in the future. Sometimes someone does not say directly that there is coercion, but lets you know in another way that there are worries about the home situation or the future. A situation can also first look like an ordinary conflict in the family, for example a young person who does not want to go home. Only when you look further does it sometimes become clear that there is pressure to marry or that a trip is looming (Politie, personal communication, [AANVULLEN: datum van het gesprek]).
+What someone says is also important. For example, someone says that the family has already arranged a marriage, or talks about a possible marriage in the future. Sometimes someone does not say directly that there is coercion, but lets you know in another way that there are worries about the home situation or the future. A situation can first look like an ordinary conflict in the family, for example a young person who does not want to go home. The LKHA also names conflicts between parents and children as a sign ([LKHA, z.d.-a](bron:lkha-zd-a)). So ask further.
 
 To prevent forced marriage and abandonment abroad, you as a professional must be alert to signs and discuss them with the person ([LKHA, z.d.-a](bron:lkha-zd-a)). The sooner you recognise signs, the sooner you can look at what support is needed.
 

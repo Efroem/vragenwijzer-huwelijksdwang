@@ -25,6 +25,10 @@ Dit zeggen de organisaties zelf:
 
 [[anoniem: veilig-thuis, lkha, fier, kindertelefoon]]
 
+## Ben je bang je verblijfsvergunning kwijt te raken?
+
+Is er geweld in je relatie of familie? Dan kun je misschien een eigen vergunning krijgen ([IND, 2025](bron:ind-2025)). Vraag hulp voordat je iets regelt. Bel Veilig Thuis of het LKHA.
+
 ## Moet je op reis, of ben je in het buitenland?
 
 Nederland Wereldwijd geeft deze tips ([Nederland Wereldwijd, z.d.](bron:nederland-wereldwijd-zd)):

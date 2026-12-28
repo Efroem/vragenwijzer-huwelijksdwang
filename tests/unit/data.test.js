@@ -4,6 +4,8 @@
  */
 const { test } = require('node:test');
 const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
 const vw = require('../../src/data/vragenwijzer');
 const bronnen = require('../../src/data/bronnen');
 const organisaties = require('../../src/data/organisaties');
@@ -69,6 +71,31 @@ test('Elke ja/nee-vraag heeft een gespreksvraag en elke vraag een "waarom" met b
   }
 });
 
+test('Voorbeelden: kort, zonder bron of getal, en in deel A en deel B', () => {
+  const met = Object.entries(vw.vragen).filter(([, v]) => v.voorbeeld);
+  assert.ok(met.some(([id]) => id.startsWith('A')) && met.some(([id]) => id.startsWith('W')) && met.some(([id]) => id.startsWith('V')));
+  for (const [id, v] of met) {
+    assert.ok(inStappen.includes(id), `${id}: een voorbeeld hoort bij een vraag die gesteld wordt`);
+    assert.ok(v.voorbeeld.nl.length <= 120, `${id}: te lang (${v.voorbeeld.nl.length})`);
+    assert.doesNotMatch(v.voorbeeld.nl, /bron:|\d/, id);
+  }
+});
+
+test('Een voorbeeld verklapt niets over de testcasussen: geen vier woorden op rij uit casus 2 of 3', () => {
+  const woorden = (s) => s.toLowerCase().replace(/[^\p{L}\s-]/gu, ' ').split(/\s+/).filter(Boolean);
+  const casussen = ['casus-2', 'casus-3'].map((c) => {
+    const tekst = fs.readFileSync(path.join(__dirname, '../../src/content/nl/oefencasussen', `${c}.md`), 'utf8');
+    return ' ' + woorden(tekst).join(' ') + ' ';
+  });
+  for (const [id, v] of Object.entries(vw.vragen).filter(([, x]) => x.voorbeeld)) {
+    const w = woorden(v.voorbeeld.nl);
+    for (let i = 0; i + 4 <= w.length; i++) {
+      const vier = w.slice(i, i + 4).join(' ');
+      for (const c of casussen) assert.ok(!c.includes(` ${vier} `), `${id}: "${vier}" staat ook in een testcasus`);
+    }
+  }
+});
+
 test('Elk werkveld heeft vervolgstappen', () => {
   for (const o of vw.vragen[vw.regels.werkveld].opties) assert.ok(vw.werkvelden[o] && vw.werkvelden[o].tekst.nl, o);
   for (const [id, w] of Object.entries(vw.werkvelden)) {
@@ -109,12 +136,16 @@ test('Elke tekst heeft een Nederlandse versie', () => {
 test('Bronnen: unieke id\'s, "Geraadpleegd op" met URL, en de volgorde van de HR-verwijswijzer', () => {
   const ids = bronnen.map((b) => b.id);
   assert.equal(new Set(ids).size, ids.length);
-  for (const b of bronnen) assert.match(b.apa, /Geraadpleegd op \d{1,2} \w+ \d{4}, van https?:\/\/\S+$/, b.id);
+  // Een artikel met een doi heeft geen "Geraadpleegd op" (APA 7)
+  for (const b of bronnen) assert.match(b.apa, /(Geraadpleegd op \d{1,2} \w+ \d{4}, van https?:\/\/\S+|https:\/\/doi\.org\/\S+)$/, b.id);
   const volgorde = gesorteerd(bronnen).map((b) => b.id);
   const voor = (x, y) => assert.ok(volgorde.indexOf(x) < volgorde.indexOf(y), `${x} vóór ${y}`);
   voor('bakker-2020', 'bakker-storms-2020');
   voor('comensha-zd-a', 'comensha-zd-b');
-  voor('comensha-zd-b', 'comensha-2025');
+  voor('comensha-zd-b', 'comensha-zd-c');
+  voor('comensha-zd-c', 'comensha-2025');
+  voor('ind-2025', 'ind-2026a');
+  voor('ind-2026b', 'ind-2026c');
   voor('lkha-zd-b', 'lkha-2022');
   voor('rijksoverheid-huwelijksdwang', 'rijksoverheid-meldcode');
   voor('kst-36835-4', 'kst-36835-31');

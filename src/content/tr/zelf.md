@@ -1,5 +1,5 @@
 ---
-vertaaldVan: 0e7b9ec8d9
+vertaaldVan: 3e604f35e4
 titel: Kendim için yardıma ihtiyacım var
 kort: Kendim için yardım
 intro: Kendi seçmediğin biriyle evlenmek zorunda mısın? Boşanmana izin verilmiyor mu? Eşin veya ailen için çalışmak zorundasın ve karşılığında bir şey almıyor musun? Yalnız değilsin. Sana yardım edebilecek insanlar var.
@@ -25,6 +25,10 @@ beschrijving: Zorla evlilik, yurt dışında bırakılma ve sömürü için yard
 Kuruluşlar kendileri şunu söylüyor:
 
 [[anoniem: veilig-thuis, lkha, fier, kindertelefoon]]
+
+## Oturma iznini kaybetmekten mi korkuyorsun?
+
+İlişkinde veya ailende şiddet mi var? O zaman belki kendi oturma iznini alabilirsin ([IND, 2025](bron:ind-2025)). Herhangi bir işlem yapmadan önce yardım iste. Veilig Thuis'i veya LKHA'yı ara.
 
 ## Seyahat mi edeceksin, yoksa yurt dışında mısın?
 

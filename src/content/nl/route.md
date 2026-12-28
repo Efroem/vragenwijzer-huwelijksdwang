@@ -38,6 +38,16 @@ Bij (vermoedens van) eergerelateerd geweld raadpleeg je altijd een deskundige va
 
 [[orgs: comensha, humanitas-essm, politie, meld-misdaad-anoniem, emm, +professional]]
 
+## Hangt het verblijfsrecht af van de partner?
+
+Angst om de verblijfsvergunning te verliezen kan iemand tegenhouden ([United Nations Office on Drugs and Crime, 2020](bron:unodc-2020)). Er zijn mogelijkheden, maar geen garanties:
+
+- **Een vergunning bij de partner of familie, en geweld binnen de familie?** Dan kan de persoon een eigen vergunning aanvragen: humanitair niet-tijdelijk ([IND, 2025](bron:ind-2025), [2026c](bron:ind-2026c)).
+- **Geen vergunning?** Dan kan de persoon bij huiselijk of eergerelateerd geweld onder voorwaarden een vergunning aanvragen ([IND, 2025](bron:ind-2025)).
+- **Slachtoffer van mensenhandel?** Dan kan de persoon een vergunning krijgen na aangifte of andere medewerking aan het onderzoek. Kan dat niet door ziekte, leeftijd of bedreiging? Dan kan de persoon zelf een aanvraag doen ([IND, 2026b](bron:ind-2026b)).
+
+Vraag eerst advies aan een advocaat of aan de zorgcoördinator mensenhandel.
+
 ## Minderjarigen
 
 - Volg de meldcode. Ga nooit in gesprek met de ouders zonder overleg met een deskundige en zonder plan van aanpak ([Bakker & Storms, 2020](bron:bakker-storms-2020)).

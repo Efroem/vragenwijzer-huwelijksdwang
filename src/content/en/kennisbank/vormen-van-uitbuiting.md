@@ -1,5 +1,5 @@
 ---
-vertaaldVan: e0b6801fca
+vertaaldVan: 7bf2c70266
 titel: What forms of exploitation occur within a marriage?
 kort: Forms of exploitation
 volgorde: 3
@@ -13,12 +13,12 @@ beschrijving: Which forms of exploitation occur within a (forced) marriage, and 
 ---
 
 ::: blok blok--let
-**Two ways of classifying.** In the research behind this site, the forms are described in two ways. One way follows criminal law: there, work and services, sex and benefit linked to the marriage are the forms of exploitation, and control and dependence are the means. The other way comes from the field of domestic violence and also names economic, psychological and social exploitation. For now, this site follows the classification of criminal law. This is a draft: the project group has yet to decide on it.
+**Two ways of classifying.** This site follows criminal law. Work and services, sex and benefit linked to the marriage are forms of exploitation. Taking away someone's income or bank card can also be financial exploitation ([*Kamerstukken II, 36835, nr. 31*, 2026](bron:kst-36835-31)). Control, isolation and psychological pressure are usually the means: this is how someone is coerced or kept dependent. In social care this is often called psychological, social or economic violence.
 :::
 
 ## Work and services
 
-Someone can be forced to do work without enough freedom to refuse. Within a forced marriage, for example, someone can be pressured to do household work all the time, care for family members or work in a family business without pay. According to the government, this concerns situations in which someone is forced by the marriage partner to do a multitude of household work in combination with imposed restrictions on freedom ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)). In examples from international research, women and girls were sexually exploited, and exploited in domestic work and in labour. In some cases it even involved begging and criminal activities ([United Nations Office on Drugs and Crime, 2020](bron:unodc-2020)).
+Someone can be forced to do work without enough freedom to refuse. Within a forced marriage, for example, someone can be pressured to do household work all the time, care for family members or work in a family business without pay. According to the government, this concerns situations in which someone is forced by the marriage partner to do a multitude of household work in combination with imposed restrictions on freedom ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)). Restrictions on freedom are not always needed: even without such restrictions, an excessive amount of household work can be exploitation ([*Kamerstukken I, 36547, F*, 2026](bron:kst-i-36547-f)). In examples from international research, women and girls were sexually exploited, and exploited in domestic work and in labour. In some cases it even involved begging and criminal activities ([United Nations Office on Drugs and Crime, 2020](bron:unodc-2020)).
 
 Doing household work is not in itself exploitation. It is not only about how much work someone does, but also about whether they can refuse it. An ordinary argument in a marriage, an unequal division of tasks or a marriage that someone regrets are not covered ([*Kamerstukken II, 36835, nr. 31*, 2026](bron:kst-36835-31)).
 
@@ -36,7 +36,7 @@ A bride price is not always a sign of exploitation. In research among profession
 
 ## Economic, psychological and social pressure
 
-The research behind this site also describes economic, psychological and social forms of exploitation. In law, these are usually the means or restrictions by which someone is exploited. They are important to recognise, however.
+The research behind this site also describes economic, psychological and social pressure. In law, this is usually the means or the restriction by which someone is exploited. It is important to recognise that pressure, however.
 
 - **Economic:** financial dependence is used to control someone or to gain benefit from them. Economic violence can consist of financial control (control over income and spending), financial exploitation (using someone else's money without their consent) and financial manipulation (denying someone access to work or school) ([Bouma et al., 2020](bron:bouma-2020)). An unequal division of money is not yet exploitation. What matters is whether there is coercion and control and whether someone has a real choice.
 - **Psychological:** constant humiliation, threats, intimidation or manipulation to keep someone under control. For example, someone can be pressured to stay in the marriage, or made afraid to make their own choices. Psychological violence is not always visible to the outside world. So look at recurring patterns and at the extent to which someone can make their own choices.
@@ -46,4 +46,6 @@ The Istanbul Convention counts economic and psychological violence as domestic v
 
 ## How often does it occur?
 
-There are no reliable figures on this. Registrations by aid organisations give insight, but not a complete picture of the actual number of cases ([Van Breevoort et al., 2026](bron:van-breevoort-2026)). No national figures on exploitation specifically within forced marriages have been found.
+There are few figures on this. In 2025, CoMensha registered one attempt at exploitation of a forced marriage. The real number may be higher ([CoMensha, z.d.-b](bron:comensha-zd-b)). Registrations by aid organisations give insight, but not a complete picture of the actual number of cases ([Van Breevoort et al., 2026](bron:van-breevoort-2026)).
+
+More is known about forced marriage. In 2025, Veilig Thuis received 435 requests for advice and 245 reports about it. That year, the LKHA received 97 reports about people abroad, mostly about abandonment abroad. In 18 reports, forced marriage was (also) involved. You cannot add these figures together, because one case may be known to two organisations ([*Aanhangsel Handelingen II 2026/27, nr. 11*, 2026](bron:ah-tk-2026-11)).

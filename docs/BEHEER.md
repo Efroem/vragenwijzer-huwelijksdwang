@@ -65,7 +65,7 @@ npm run check       # alles: build, overdracht, unit-tests en browsertests
 - **Vaste teksten** (menu, knoppen, voettekst): `src/i18n/ui.js`.
 - **Organisaties:** `src/data/organisaties.js`. Neem gegevens alleen over van de eigen website van de organisatie. Zet de datum van controle in `config/site.config.js` (`controleDatums`).
 - **Bronnen:** `src/data/bronnen.js`, in APA 7 volgens de HR-verwijswijzer. De build meldt bronnen die niet bestaan of niet gebruikt worden.
-- **Vragenwijzer:** `src/data/vragenwijzer.js` bevat alle vragen, teksten en drempels, en de volgorde van de vragen (`stappen`). De vragenwijzer is een stroomschema: welke vraag volgt, rekent `route()` in `src/assets/js/beslisregels.js` uit (zie `docs/beslisregels.md`, "De route"). Met `alleenAls` zet je een voorwaarde op een vraag; die moet naar een eerdere vraag verwijzen. Signalen bij een overkoepelende vraag staan in `signalen` en worden niet los gesteld. Na een wijziging van de vragen of de regels:
+- **Vragenwijzer:** `src/data/vragenwijzer.js` bevat alle vragen, teksten en drempels, en de volgorde van de vragen (`stappen`). De vragenwijzer is een stroomschema: welke vraag volgt, rekent `route()` in `src/assets/js/beslisregels.js` uit (zie `docs/beslisregels.md`, "De route"). Met `alleenAls` zet je een voorwaarde op een vraag; die moet naar een eerdere vraag verwijzen. Signalen bij een overkoepelende vraag staan in `signalen` en worden niet los gesteld. Met `voorbeeld` zet je een kort, verzonnen voorbeeld direct onder een vraag. Het mag niet op testcasus 2 of 3 lijken, anders verklapt het de uitkomst; `npm test` controleert dat. Na een wijziging van de vragen of de regels:
   1. `npm test` draaien. `tests/unit/route.test.js` controleert voor alle combinaties van antwoorden in deel B dat de kortere route dezelfde uitkomst geeft als alle vragen. Beide lezen de vragen van deel B uit de stappen met `onderdeel`. Elke extra vraag in deel B maakt de test drie keer zo lang;
   2. `docs/beslisregels.md` bijwerken, en de antwoorden in de oefencasussen (de volgorde en het aantal vragen);
   3. de juridisch expert laten meekijken.
@@ -74,6 +74,7 @@ npm run check       # alles: build, overdracht, unit-tests en browsertests
 
 - **Website sluiten:** de knop gaat naar het adres bij `quickExitUrl` in de config (nu Google). Kies je een andere site, pas dan ook de zin op de pagina "Veilig deze site gebruiken" aan, in elke taal.
 - **Submenu:** `src/menu.js` heeft per knop een lijst met pagina's, in de volgorde van het submenu. Een pagina toevoegen is één regel: het id uit `src/paginas.js`, of `kennisbank/<onderwerp>`. De naam komt uit `kort` (of `titel`) van de pagina, in elke taal.
+- **Rij met talen:** op de homepage en op de pagina's voor slachtoffers en naasten staan de eigen talen ook als links onder de inleiding (`taalrij()` in `src/templates/layout.js`). Een nieuwe taal in de config komt daar vanzelf bij.
 - **Meer talen:** `src/data/meertalen.js` bevat de talen die naar Google Vertalen gaan, met taalcode en naam. De site stuurt pas iets naar Google als de bezoeker op de knop klikt. Uitzetten: `meerTalen: false` in de config. Dit werkt alleen online, op het adres in `basisUrl`.
 - **Testformulieren:** `docs/testformulieren/testformulieren.gs` maakt twee Google-formulieren: een voor professionals (casus 2 en 3) en een voor testers met een technische achtergrond. Bovenin het bestand staat hoe. Zet de links in de config: `feedbackUrl` (professionals) en `feedbackUrlTechniek` (techniek). De knoppen verschijnen dan op de testpagina. De formulieren zijn een link en geen ingebouwd venster: een ingebouwd Google-formulier haalt bij het laden al gegevens op bij Google, en dat doet deze site niet.
 
@@ -150,6 +151,7 @@ Ging er iets mis? Draai de wijziging terug met `git revert <commit>` en push opn
 ## Checklist voor de overdracht
 
 **Inhoud en toetsing**
+- [ ] Meer professionals hebben de site getest, uit verschillende werkvelden. Stand op 28 december 2026: twee professionals (sociaal domein) en één tester met een technische achtergrond. **Het doel was vijf professionals; dat is niet gehaald.** Ook de versie die na de test is aangepast (1.3.0), is nog niet opnieuw getest. Werk na elke test de pagina "Hoe is deze site getoetst?" bij (`kennisbank/toetsing.md`, in elke taal).
 - [ ] De juridische toets van de beslisregels en van de kennisbank-onderwerpen over de wet en de rechtspraak is afgerond. De uitkomst staat in `src/data/vragenwijzer.js` en `docs/beslisregels.md`.
 - [ ] De juridische stand is bijgewerkt ("stand per …"), bijvoorbeeld na de inwerkingtreding van Stb. 2026, 312 op 1 april 2027 en na de behandeling van wetsvoorstel 36 835 in de Eerste Kamer.
 - [ ] Alle `[AANVULLEN]` en `[CONTROLEREN]` zijn opgelost (`npm run punten`).

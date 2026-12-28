@@ -1,5 +1,5 @@
 ---
-vertaaldVan: c18cffe756
+vertaaldVan: 3d15fcc223
 titel: Route and next steps
 kort: Route
 intro: What to do in case of immediate danger, a threatened trip or abandonment abroad, a suspicion of forced marriage and possible human trafficking.
@@ -38,6 +38,16 @@ In case of (suspected) honour-based violence, you always consult an expert from 
 - **You can report to the police** on 0900-8844. Ask for the Team Migratiecriminaliteit en Mensenhandel (migration crime and human trafficking team).
 
 [[orgs: comensha, humanitas-essm, politie, meld-misdaad-anoniem, emm, +professional]]
+
+## Does the right of residence depend on the partner?
+
+Fear of losing the residence permit can hold someone back ([United Nations Office on Drugs and Crime, 2020](bron:unodc-2020)). There are options, but no guarantees:
+
+- **A permit based on the partner or family, and violence within the family?** Then the person can apply for their own permit: *humanitair niet-tijdelijk* (non-temporary humanitarian) ([IND, 2025](bron:ind-2025), [2026c](bron:ind-2026c)).
+- **No permit?** Then, in the case of domestic or honour-based violence, the person can apply for a permit under certain conditions ([IND, 2025](bron:ind-2025)).
+- **Victim of human trafficking?** Then the person can get a permit after reporting to the police or cooperating with the investigation in another way. Is that not possible because of illness, age or threats? Then the person can submit an application themselves ([IND, 2026b](bron:ind-2026b)).
+
+First ask a lawyer or the human trafficking care coordinator for advice.
 
 ## Minors
 

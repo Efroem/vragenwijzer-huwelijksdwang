@@ -42,7 +42,7 @@ Een Nederlandse uitspraak waarin een gedwongen huwelijk zelf als mensenhandel is
 
 ## Een civiele zaak: wat speelt mee bij de vraag of iemand vrij koos?
 
-In een zaak bij de Rechtbank Amsterdam van 29 juni 2022 vroeg een vrouw de rechter haar huwelijk te vernietigen. Zij stelde dat zij onder druk was gezet om te trouwen. Haar man zou haar psychisch onder druk hebben gezet, haar van familieleden hebben geïsoleerd en haar in een afhankelijke positie hebben gebracht. Ook zou hij misbruik hebben gemaakt van haar kwetsbaarheid en haar contact met familie hebben beperkt, onder meer door contacten in haar telefoon te blokkeren. Volgens de vrouw speelde haar vermogen een rol bij het huwelijk ([Rechtbank Amsterdam, 2022](bron:rb-amsterdam-2022)).
+In een zaak bij de Rechtbank Amsterdam van 29 juni 2022 vroeg een vrouw de rechter haar huwelijk nietig te verklaren. Zij stelde dat zij onder druk was gezet om te trouwen. Haar man zou haar psychisch onder druk hebben gezet, haar van familieleden hebben geïsoleerd en haar in een afhankelijke positie hebben gebracht. Ook zou hij misbruik hebben gemaakt van haar kwetsbaarheid en haar contact met familie hebben beperkt, onder meer door contacten in haar telefoon te blokkeren. Volgens de vrouw speelde haar vermogen een rol bij het huwelijk ([Rechtbank Amsterdam, 2022](bron:rb-amsterdam-2022)).
 
 De rechtbank oordeelde dat de vrouw niet had aangetoond dat zij onder dwang was getrouwd. Wat zij aanvoerde, is dus niet als bewezen vastgesteld ([Rechtbank Amsterdam, 2022](bron:rb-amsterdam-2022)).
 
@@ -50,4 +50,4 @@ Let op: dit is een civiele zaak, geen strafzaak. De uitspraak gaat niet over men
 
 ## Wat betekent dit voor jou?
 
-Je hoeft als professional geen juridisch oordeel te geven. De punten van de Hoge Raad helpen je wel om de juiste vragen te stellen: wat moet iemand doen, onder welke beperkingen, en wie heeft er voordeel van? De [vragenwijzer](pagina:vragenwijzer) gebruikt deze punten. De regels van de vragenwijzer zijn een concept en worden nog getoetst door een juridisch expert.
+Je hoeft als professional geen juridisch oordeel te geven. De punten van de Hoge Raad helpen je wel om de juiste vragen te stellen: wat moet iemand doen, onder welke beperkingen, en wie heeft er voordeel van? De [vragenwijzer](pagina:vragenwijzer) gebruikt deze punten. De regels van de vragenwijzer zijn een concept en moeten nog worden getoetst door een juridisch expert.

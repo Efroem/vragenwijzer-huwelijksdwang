@@ -30,7 +30,9 @@ Bij de taalkeuze staat **Meer talen**. Daarmee opent Google Vertalen deze pagina
 
 In een privévenster onthoudt je browser niet welke websites je bezoekt. Sluit het venster als je klaar bent.
 
-- **Chrome:** klik rechtsboven op de drie puntjes (Meer) en kies **Nieuw incognitovenster**. Of druk op Ctrl + Shift + N (op een Mac: ⌘ + Shift + N) ([Google, z.d.-a](bron:google-zd-a)).
+- **Chrome (computer):** klik rechtsboven op de drie puntjes (Meer) en kies **Nieuw incognitovenster**. Of druk op Ctrl + Shift + N (op een Mac: ⌘ + Shift + N) ([Google, z.d.-a](bron:google-zd-a)).
+- **Chrome (Android):** tik op de drie puntjes (Meer) en kies **Openen in een nieuw incognitovenster** ([Google, z.d.-a](bron:google-zd-a)).
+- **Samsung Internet:** tik onderaan op het pictogram voor tabbladen, dan op **Geheime stand inschakelen** en op **Start**. Sluit daarna alle geheime tabbladen; dan is de geschiedenis weg ([Samsung, 2022](bron:samsung-2022)).
 
 Let op: websites en de beheerder van het netwerk kunnen soms toch zien wat je doet. Dat geldt bijvoorbeeld op school of op je werk ([Google, z.d.-a](bron:google-zd-a)).
 
@@ -67,6 +69,14 @@ Firefox wist dan alles van die website, ook opgeslagen wachtwoorden ([Mozilla, z
 +++ Firefox (Android)
 1. Tik op de drie puntjes en dan op **Geschiedenis**.
 2. Tik op het kruisje (✕) naast de website die je wilt verwijderen ([Mozilla, 2023](bron:mozilla-2023)).
++++
+
++++ Samsung Internet
+1. Tik rechtsonder op het menu en dan op **Instellingen**.
+2. Tik op **Persoonlijke browsegegevens** en dan op **Browsegegevens verwijderen**.
+3. Kies wat je wilt wissen en tik op **Gegevens verwijderen** ([Samsung, 2026](bron:samsung-2026)).
+
+Let op: zo wis je je hele geschiedenis.
 +++
 
 +++ Microsoft Edge

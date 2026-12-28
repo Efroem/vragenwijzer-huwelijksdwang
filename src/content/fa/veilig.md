@@ -1,5 +1,5 @@
 ---
-vertaaldVan: e95dcf2c05
+vertaaldVan: 0fbe05d8ee
 titel: استفاده امن از این سایت
 kort: استفاده امن
 intro: فکر می‌کنی کسی روی تلفن یا رایانه‌ات نگاه می‌کند؟ اینجا می‌خوانی چطور از این سایت امن استفاده کنی.
@@ -33,7 +33,9 @@ beschrijving: سریع از این سایت خارج شدن، پاک کردن ت
 
 در یک پنجره خصوصی، مرورگرت یادش نمی‌ماند که از کدام وب‌سایت‌ها دیدن می‌کنی. وقتی کارت تمام شد، پنجره را ببند.
 
-- **Chrome:** بالا سمت راست روی سه نقطه («بیشتر» / Meer) کلیک کن و **پنجره ناشناس جدید (Nieuw incognitovenster)** را انتخاب کن. یا Ctrl + Shift + N را بزن (در Mac: ⌘ + Shift + N) ([Google, z.d.-a](bron:google-zd-a)).
+- **Chrome (رایانه):** بالا سمت راست روی سه نقطه («بیشتر» / Meer) کلیک کن و **پنجره ناشناس جدید (Nieuw incognitovenster)** را انتخاب کن. یا Ctrl + Shift + N را بزن (در Mac: ⌘ + Shift + N) ([Google, z.d.-a](bron:google-zd-a)).
+- **Chrome (Android):** روی سه نقطه («بیشتر» / Meer) بزن و **باز کردن در پنجره ناشناس جدید (Openen in een nieuw incognitovenster)** را انتخاب کن ([Google, z.d.-a](bron:google-zd-a)).
+- **Samsung Internet:** در پایین روی نماد برگه‌ها بزن، بعد روی **روشن کردن حالت مخفی (Geheime stand inschakelen)** و بعد روی **شروع (Start)** بزن. بعد از آن همه برگه‌های مخفی را ببند؛ آن وقت تاریخچه پاک می‌شود ([Samsung, 2022](bron:samsung-2022)).
 
 توجه: وب‌سایت‌ها و مدیر شبکه گاهی باز هم می‌توانند ببینند چه می‌کنی. این مثلاً در مدرسه یا محل کارت صدق می‌کند ([Google, z.d.-a](bron:google-zd-a)).
 
@@ -70,6 +72,14 @@ beschrijving: سریع از این سایت خارج شدن، پاک کردن ت
 +++ Firefox (Android)
 1. روی سه نقطه و بعد روی **تاریخچه (Geschiedenis)** بزن.
 2. روی ضربدر (✕) کنار وب‌سایتی که می‌خواهی حذف کنی بزن ([Mozilla, 2023](bron:mozilla-2023)).
++++
+
++++ Samsung Internet
+1. در پایین روی منو و بعد روی **تنظیمات (Instellingen)** بزن.
+2. روی **داده‌های شخصی مرور (Persoonlijke browsegegevens)** و بعد روی **حذف داده‌های مرور (Browsegegevens verwijderen)** بزن.
+3. انتخاب کن چه چیزی را می‌خواهی پاک کنی و روی **حذف داده‌ها (Gegevens verwijderen)** بزن ([Samsung, 2026](bron:samsung-2026)).
+
+توجه: با این کار کل تاریخچه‌ات پاک می‌شود.
 +++
 
 +++ Microsoft Edge

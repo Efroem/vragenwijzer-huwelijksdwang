@@ -283,6 +283,25 @@ strong, b { font-weight: 600; }
 .inhoud__tekst { padding-block: var(--ruimte-4) var(--ruimte-5); }
 .inhoud__tekst > :not(.breed):not(.nood):not(.kaarten):not(.orgs):not(.hw):not(.vw):not(.regels-blok):not(.tabel-wrapper):not(.blok):not(.stappenkaarten):not(.kortlijst) { max-inline-size: 46rem; }
 
+/* ---------- Rij met talen (startpagina en pagina's met hulp) ---------- */
+.taalrij { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .75rem; margin-block: var(--ruimte-2); }
+.taalrij__kop { display: inline-flex; align-items: center; gap: .4rem; margin: 0; font-weight: 600; color: var(--kleur-navy); }
+.taalrij ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem; }
+.taalrij li { margin: 0; }
+.taalrij a, .taalrij button {
+  display: inline-flex; align-items: center; min-block-size: 2.75rem; padding: .35rem .65rem;
+  font: inherit; font-weight: 600; color: var(--kleur-navy); background: #fff; border: 1px solid var(--kleur-grijs); text-decoration: none; cursor: pointer;
+}
+.taalrij a:hover, .taalrij button:hover { border-color: var(--kleur-blauw); text-decoration: underline; }
+/* Op een telefoon past de rij op één regel, zodat "Bel 112" op de pagina's met hulp in beeld blijft. "Meer talen" staat dan alleen in de kop. */
+@media (max-width: 39.99em) {
+  .paginakop .taalrij { flex-wrap: nowrap; gap: .25rem; margin-block: 0 .25rem; }
+  .paginakop .taalrij__kop span { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .paginakop .taalrij ul { gap: 0; }
+  .paginakop .taalrij a { padding: .35rem .4rem; background: none; border: 0; text-decoration: underline; }
+  .paginakop .taalrij [data-taalrij-meer] { display: none; }
+}
+
 /* ---------- Home ---------- */
 .hero { background: var(--kleur-creme); }
 .hero__binnen { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--ruimte-3); padding-block: var(--ruimte-4); align-items: center; }
@@ -478,7 +497,7 @@ mark.open-punt { background: var(--kleur-markering); color: var(--kleur-tekst); 
 .vl-code { display: inline-block; min-inline-size: 2.5rem; color: var(--kleur-goud); }
 .vl-opties::before { content: "☐ "; }
 .vl-opties { color: var(--kleur-grijs); margin-block-end: .25rem; }
-.vl-gesprek, .vl-waarom, .vl-voorwaarde, .vl-element { font-size: .9375rem; margin-block-end: .25rem; }
+.vl-gesprek, .vl-waarom, .vl-voorwaarde, .vl-element, .vl-voorbeeld { font-size: .9375rem; margin-block-end: .25rem; }
 .vl-element { color: var(--kleur-grijs); font-style: italic; }
 .vl-signalen { font-size: .9375rem; background: var(--kleur-tab); padding: .5rem .75rem; margin-block: .25rem .5rem; }
 .vl-signalen p, .vl-signalen ul { margin-block: 0 .25rem; }
@@ -520,7 +539,7 @@ html.translated-rtl[dir="ltr"] body { direction: rtl; }
 .doelgroepknop .icoon--pijl { transition: transform .15s ease-out; }
 
 @media print {
-  .snelweg, .kop, .voet, .skiplink, .voorlees, .testbalk, .menuknop, .subnav, .hw__vragen, .hw__wis { display: none !important; }
+  .snelweg, .kop, .voet, .skiplink, .voorlees, .taalrij, .testbalk, .menuknop, .subnav, .hw__vragen, .hw__wis { display: none !important; }
   body { font-size: 11pt; line-height: 1.5; background: #fff; }
   .paginakop { background: none; border: 0; padding: 0; }
   a { color: inherit; }

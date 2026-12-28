@@ -37,7 +37,7 @@ Het onderzoek achter deze site beschrijft twee manieren om naar de grens te kijk
 - **Vanuit huiselijk geweld:** kijk vooral naar dwang, controle en het ontbreken van een reële keuze.
 - **Vanuit het strafrecht:** kijk naar het werk of de diensten, de beperkingen en het voordeel voor een ander, zoals de Hoge Raad dat doet.
 
-De [vragenwijzer](pagina:vragenwijzer) volgt voorlopig de criteria van de Hoge Raad. Dat is een concept dat nog wordt getoetst door een juridisch expert. Financieel voordeel hoeft er niet altijd duidelijk te zijn om verder te vragen. Veel professionals vinden financieel gewin nodig om van uitbuiting te spreken ([Expertisecentrum Mensenhandel en Mensensmokkel, 2024](bron:emm-2024)). Dat kan een reden zijn dat uitbuiting in een huwelijk minder snel wordt herkend.
+De [vragenwijzer](pagina:vragenwijzer) volgt de criteria van de Hoge Raad. De regels zijn een concept en moeten nog worden getoetst door een juridisch expert. Financieel voordeel hoeft er niet altijd duidelijk te zijn om verder te vragen. Veel professionals vinden financieel gewin nodig om van uitbuiting te spreken ([Expertisecentrum Mensenhandel en Mensensmokkel, 2024](bron:emm-2024)). Dat kan een reden zijn dat uitbuiting in een huwelijk minder snel wordt herkend.
 
 ## Waarom het onderscheid ertoe doet
 

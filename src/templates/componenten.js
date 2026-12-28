@@ -235,6 +235,7 @@ ${sjablonen}
         const opties = v.opties ? v.opties.map((o) => escapeHtml(t(vw.opties[o] || o))).join(' / ') : escapeHtml(t(vw.ui.jaNeeOnbekend));
         html.push(`<li id="vraag-${escapeHtml(vid)}"><p class="vl-vraag"><span class="vl-code">${escapeHtml(vid)}</span> ${escapeHtml(t(v.vraag))}</p>
 ${v.hint ? `<p class="vl-hint">${ctx.inline(t(v.hint))}</p>` : ''}
+${v.voorbeeld ? `<p class="vl-voorbeeld"><strong>${escapeHtml(t(vw.ui.voorbeeld))}:</strong> ${ctx.inline(t(v.voorbeeld))}</p>` : ''}
 <p class="vl-opties">${opties}</p>
 ${v.signalen ? `<div class="vl-signalen"><p>${escapeHtml(t(vw.ui.signalenKop))}</p><ul>${v.signalen.map((s) => `<li id="vraag-${escapeHtml(s)}"><span class="vl-code">${escapeHtml(s)}</span> ${escapeHtml(t(vw.vragen[s].vraag))}</li>`).join('')}</ul><p>${ctx.inline(t(vw.ui.kiesJa))}</p></div>` : ''}
 ${v.alleenAls ? `<p class="vl-voorwaarde">${escapeHtml(t(v.alleenAlsTekst))}</p>` : ''}

@@ -42,6 +42,9 @@
 | Focusrand op goud | #0a2837 | #906823 | 3,1:1 | 3:1 | ja (krap) |
 | Rand antwoordknop (was) | #c9d6dd | #ffffff | 1,5:1 | 3:1 | nee, nu opgelost |
 | Rand antwoordknop (nu) | #5b6770 | #ffffff | 5,8:1 | 3:1 | ja |
+| Voorbeeld bij een vraag (versie 1.3) | #231f20 | #fdf8f0 | 15,4:1 | 4,5:1 | ja |
+| Taalknop in de pagina: tekst (versie 1.3) | #0a2837 | #ffffff | 15,3:1 | 4,5:1 | ja |
+| Taalknop in de pagina: rand (versie 1.3) | #5b6770 | #fdf8f0 | 5,5:1 | 3:1 | ja |
 
 ## Bedienbaar
 
@@ -74,6 +77,12 @@
 | Antwoordknop | in volgorde Ja, Nee, Weet ik (nog) niet | antwoorden en door naar de volgende vraag | twee keer snel: website sluiten |
 | Vorige vraag / Stop en bekijk het advies | na de uitklapblokken | terug / naar het advies | idem |
 | Je antwoorden tot nu toe | uitklapblok | open/dicht; Wijzig gaat naar die vraag | idem |
+
+### Rij met talen in de pagina (versie 1.3)
+
+- Een lijst met gewone links, in een eigen navigatie met een kop ("Lees deze site in een andere taal"). Elke link heeft de taalcode van zijn taal (3.1.2).
+- "Meer talen" is een knop: hij opent de taalkeuze in de kop en zet de focus op de keuzelijst. Zonder JavaScript staat de knop er niet.
+- Knoppen en links zijn minstens 44 px hoog. Op papier en bij het voorlezen wordt de rij overgeslagen.
 
 ## Begrijpelijk
 

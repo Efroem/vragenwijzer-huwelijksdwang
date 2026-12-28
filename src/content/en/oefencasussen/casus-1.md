@@ -1,5 +1,5 @@
 ---
-vertaaldVan: 46d8c898aa
+vertaaldVan: ec875566ce
 titel: "Case 1: married under pressure from the family"
 samenvatting: A woman of 24 got married under pressure from her family. Her husband looks at her phone and does not want her to go out alone.
 volgorde: 1
@@ -47,7 +47,7 @@ The question guide asks you 11 questions for this case. Questions that can no lo
 
 - **Part A is strong**, because there is a yes to two questions of part A. She could not choose freely: she agreed under pressure and out of fear of the consequences. Agreeing under pressure is not a free choice ([Van Breevoort et al., 2026](bron:van-breevoort-2026)).
 - **Part B is "no clear indications"**, because there is no work or services that she has to do and from which another person benefits. According to the criteria of the Supreme Court of the Netherlands, when assessing exploitation the court looks at the nature and duration of the work, the restrictions and the financial benefit ([Hoge Raad, 2009](bron:hr-2009)). The control by her husband is a worrying sign, but not exploitation. A forced marriage is not in itself automatically human trafficking ([CoMensha, 2025](bron:comensha-2025)).
-- **Forced marriage, however:** forcing someone into a marriage is a criminal offence as coercion ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3); [*Wetboek van Strafrecht*, 1881, Artikel 284](bron:wvsr)), and forced marriage is a form of domestic violence ([Rijksoverheid, z.d.](bron:rijksoverheid-huwelijksdwang)).
+- **Forced marriage, however.** Forcing someone into a marriage is a criminal offence as coercion, also with psychological pressure ([*Kamerstukken I, 36547, F*, 2026](bron:kst-i-36547-f); [*Wetboek van Strafrecht*, 1881, Artikel 284](bron:wvsr)). If someone is only urged to marry, criminal law does not always apply. Forced marriage is also a form of domestic violence ([Rijksoverheid, z.d.](bron:rijksoverheid-huwelijksdwang)).
 
 ### What else would you ask?
 

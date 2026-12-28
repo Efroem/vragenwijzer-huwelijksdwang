@@ -1,5 +1,5 @@
 ---
-vertaaldVan: a40d7826d8
+vertaaldVan: 7c7c91f5f7
 titel: What is different for minors?
 kort: Minors
 volgorde: 7
@@ -15,7 +15,7 @@ beschrijving: What is different legally and in the approach when the (possible) 
 
 ## No means needed, but the purpose of exploitation is
 
-For adults, human trafficking is only punishable if a means has been used, such as coercion, violence or deception. For children under 18 this is different. Anyone who recruits, transports, transfers, houses or takes in a child with the intent to exploit them commits a criminal offence, even without a means ([CoMensha, z.d.-b](bron:comensha-zd-b); [*Wetboek van Strafrecht*, 1881, Artikel 273f](bron:wvsr)). So the intent to exploit must still be there.
+For adults, human trafficking is only punishable if a means has been used, such as coercion, violence or deception. For children under 18 this is different. Anyone who recruits, transports, transfers, houses or takes in a child with the intent to exploit them commits a criminal offence, even without a means ([CoMensha, z.d.-c](bron:comensha-zd-c); [*Wetboek van Strafrecht*, 1881, Artikel 273f](bron:wvsr)). So the intent to exploit must still be there.
 
 From 1 April 2027, this is in a separate paragraph of Article 273f of the Dutch Criminal Code: child trafficking, with a maximum prison sentence of fifteen years ([*Staatsblad 2026, 312*, 2026](bron:stb-2026-312)). The European directive against human trafficking also provides that no means is needed for children ([Richtlijn (EU) 2024/1712, 2024](bron:richtlijn-2024-1712)).
 
@@ -31,7 +31,7 @@ To marry in the Netherlands, both partners must be at least 18. Has a marriage b
 
 Forced marriage can have major consequences for the development, freedom and safety of young people. Even so, it is not always recognised in time. Young people sometimes find it hard to talk about their situation. For example, they are afraid of their family's reaction, feel guilty or do not know where to go. Loyalty to parents and other family members also plays a part. As a result, signs can go unnoticed for a long time.
 
-Forced marriage can also come up in work that is not directly about it. In a conversation for the research behind this site, a professional from youth care told of a girl who had been placed out of home urgently. In the first week on the crisis unit, it turned out that she was afraid her parents would marry her off (Enver, personal communication, [AANVULLEN: datum van het gesprek]). So you do not have to be working on forced marriage to come across it.
+Forced marriage can also come up in work that is not directly about it. In a conversation for the research behind this site, a professional from youth care told of a girl who had been placed out of home urgently. In the first week on the crisis unit, it turned out that she was afraid her parents would marry her off (professional in youth care, personal communication, [AANVULLEN: datum van het gesprek]). So you do not have to be working on forced marriage to come across it.
 
 ## What do you do?
 

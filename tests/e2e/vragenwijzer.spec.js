@@ -1,6 +1,7 @@
 // @ts-check
 const { test, expect } = require('@playwright/test');
 const casussen = require('../casussen');
+const vw = require('../../src/data/vragenwijzer');
 const { bewaak, axeFouten, vulIn, overloop } = require('./hulp');
 
 const PAD = 'nl/professional/vragenwijzer/index.html';
@@ -51,6 +52,25 @@ test('Vooraf: noodscherm bij gevaar, kort pad bij een minderjarige, axe zonder f
   expect(await axeFouten(page)).toEqual([]);
   await scherm(page).locator('[data-actie="verder"]').click();
   await expect(scherm(page)).toHaveAttribute('data-vw-vraag', 'A0');
+});
+
+test('Voorbeeld: staat onder de vraag en hoort bij de antwoorden, en is weg bij een vraag zonder voorbeeld', async ({ page }) => {
+  await page.goto(PAD);
+  await scherm(page).locator('[data-actie="begin"]').click();
+  await antwoord(page, 'nee'); // P1
+  await antwoord(page, 'zorg'); // P2
+  await antwoord(page, 'volwassen'); // P3
+  await expect(scherm(page)).toHaveAttribute('data-vw-vraag', 'A0');
+  await expect(page.locator('.vw-voorbeeld')).toHaveCount(0);
+  await scherm(page).locator('[data-antwoord]').first().click();
+  await expect(scherm(page)).toHaveAttribute('data-vw-vraag', 'A1');
+  const voorbeeld = page.locator('.vw-voorbeeld');
+  await expect(voorbeeld).toBeVisible();
+  await expect(voorbeeld).toHaveText(`Voorbeeld: ${vw.vragen.A1.voorbeeld.nl}`);
+  // Een schermlezer leest het voorbeeld voor bij de groep met antwoorden
+  await expect(scherm(page).locator('[role="group"]')).toHaveAttribute('aria-describedby', /(^| )vw-voorbeeld( |$)/);
+  expect(await axeFouten(page)).toEqual([]);
+  expect(await overloop(page)).toBeLessThanOrEqual(0);
 });
 
 test('Stroomschema: W6 en W5 alleen na ja bij W0; zonder werk vallen B3–B5 weg', async ({ page }) => {

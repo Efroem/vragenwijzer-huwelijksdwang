@@ -31,6 +31,8 @@ Wie zonder netwerk, geld of geldige papieren in een ander land verblijft, zit in
 
 Wie iemand opzettelijk naar het buitenland lokt om hem of haar daar te dwingen, bijvoorbeeld tot een huwelijk, is strafbaar ([*Wetboek van Strafrecht*, 1881, Artikel 285c](bron:wvsr)).
 
+Iemand achterlaten kan ook strafbaar zijn als dwang. In 2025 kreeg een man twaalf maanden gevangenisstraf, waarvan zes voorwaardelijk, wegens dwang. Hij liet zijn vrouw achter in Syrië en nam haar paspoort, telefoon, bankpas en sieraden mee ([Rechtbank Zeeland-West-Brabant, 2025](bron:rb-zwb-2025)).
+
 ## Wat kun je doen?
 
 - **Vóór de reis:** vraag naar de details van de reis. Waar gaat de reis naartoe, waarom, hoe lang en met wie? Houdt de persoon het eigen paspoort zelf? Waar is de persoon bang voor, en kan hij of zij weigeren mee te gaan ([LKHA, z.d.-a](bron:lkha-zd-a))? Neem op tijd contact op met het LKHA, ook als je twijfelt ([LKHA, z.d.-a](bron:lkha-zd-a)).

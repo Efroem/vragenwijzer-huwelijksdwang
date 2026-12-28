@@ -14,7 +14,7 @@ beschrijving: De knelpunten die professionals ervaren bij uitbuiting binnen een 
 
 ## Wat de eerste gesprekken lieten zien
 
-Voor het onderzoek achter deze site zijn op 30 september 2026 gesprekken gevoerd met het LKHA en CoMensha. Het LKHA gaf aan dat het lastig is om vast te stellen wanneer er binnen een gedwongen huwelijk sprake is van uitbuiting. Er is vooral behoefte aan vragen waarmee professionals dat beter kunnen beoordelen (LKHA, persoonlijke communicatie, 30 september 2026). CoMensha gaf aan dat bij een melding specifiek wordt doorgevraagd naar uitbuiting, en benadrukte dat een gedwongen huwelijk niet automatisch mensenhandel is (CoMensha, persoonlijke communicatie, 30 september 2026).
+Voor het onderzoek achter deze site is op 30 september 2026 gesproken met CoMensha en op 1 oktober 2026 met het LKHA. Het LKHA gaf aan dat het lastig is om vast te stellen wanneer er binnen een gedwongen huwelijk sprake is van uitbuiting. Er is vooral behoefte aan vragen waarmee professionals dat beter kunnen beoordelen (LKHA, persoonlijke communicatie, 1 oktober 2026). CoMensha gaf aan dat bij een melding specifiek wordt doorgevraagd naar uitbuiting, en benadrukte dat een gedwongen huwelijk niet automatisch mensenhandel is (CoMensha, persoonlijke communicatie, 30 september 2026).
 
 Beide organisaties vinden het dus belangrijk om mogelijke uitbuiting apart te onderzoeken. Tegelijk zijn er nog duidelijkere vragen en handvatten nodig om dat in de praktijk te doen. Omdat het om twee organisaties gaat, kun je hieruit niet afleiden dat alle professionals zo werken.
 
@@ -22,7 +22,7 @@ Beide organisaties vinden het dus belangrijk om mogelijke uitbuiting apart te on
 
 ### Geen gezamenlijk kader
 
-Professionals hebben nog weinig concrete handvatten om te bepalen wanneer een gedwongen huwelijk ook uitbuiting kan zijn ([Expertisecentrum Mensenhandel en Mensensmokkel, 2024](bron:emm-2024)). Er is geen gedeeld kader dat de werkvelden van huwelijksdwang en mensenhandel met elkaar verbindt (LKHA, persoonlijke communicatie, 30 september 2026).
+Professionals hebben nog weinig concrete handvatten om te bepalen wanneer een gedwongen huwelijk ook uitbuiting kan zijn ([Expertisecentrum Mensenhandel en Mensensmokkel, 2024](bron:emm-2024)). Er is geen gedeeld kader dat de werkvelden van huwelijksdwang en mensenhandel met elkaar verbindt (LKHA, persoonlijke communicatie, 1 oktober 2026).
 
 ### Een beperkt beeld van mensenhandel
 
@@ -34,7 +34,7 @@ Binnen een huwelijk kunnen geweld, controle en afhankelijkheid voorkomen. De vra
 
 ### Hulpmiddelen sluiten niet op elkaar aan
 
-CoMensha heeft informatie over algemene signalen van mensenhandel en over seksuele uitbuiting, arbeidsuitbuiting en criminele uitbuiting. Gedwongen huwelijken zijn daarin geen aparte categorie ([CoMensha, z.d.-a](bron:comensha-zd-a)). Het LKHA heeft juist materiaal over huwelijksdwang en achterlating, zoals een folder met signalen en gespreksvragen ([LKHA, z.d.-a](bron:lkha-zd-a)). Een Nederlands hulpmiddel dat beide werkvelden met elkaar verbindt, is in het onderzoek niet gevonden.
+CoMensha heeft een eigen pagina over uitbuiting van een gedwongen huwelijk, met uitleg en signalen ([CoMensha, z.d.-b](bron:comensha-zd-b)). Het LKHA heeft materiaal over huwelijksdwang en achterlating, zoals een folder met signalen en gespreksvragen ([LKHA, z.d.-a](bron:lkha-zd-a)). Een Nederlands hulpmiddel dat je met vragen stap voor stap langs beide onderwerpen leidt, is in het onderzoek niet gevonden.
 
 ### Slachtoffers melden niet snel
 
@@ -42,7 +42,7 @@ Slachtoffers zoeken niet altijd snel hulp. Angst, stigma en schaamte spelen een 
 
 ### Huwelijksdwang komt ook voor waar je het niet verwacht
 
-Huwelijksdwang kan ook opduiken in werk dat er niet direct over gaat, zoals in de jeugdhulp (Enver, persoonlijke communicatie, [AANVULLEN: datum van het gesprek]). Een hulpverlener weet bijvoorbeeld goed hoe je een jongere steunt bij een crisisplaatsing, maar weet minder van de signalen van huwelijksdwang en de stappen die daarbij horen. Bij de politie kan een melding eerst over een conflict in het gezin gaan, en pas later blijken te gaan over dwang of een dreigende reis (Politie, persoonlijke communicatie, [AANVULLEN: datum van het gesprek]). Daarom verdient het onderwerp ook aandacht in organisaties die er niet direct mee werken.
+Huwelijksdwang kan ook opduiken in werk dat er niet direct over gaat, zoals in de jeugdhulp (professional in de jeugdhulp, persoonlijke communicatie, [AANVULLEN: datum van het gesprek]). Een hulpverlener weet bijvoorbeeld goed hoe je een jongere steunt bij een crisisplaatsing, maar weet minder van de signalen van huwelijksdwang en de stappen die daarbij horen. Een melding kan eerst over een conflict in het gezin gaan. Pas als je doorvraagt, blijkt soms dat er druk is om te trouwen of dat er een reis dreigt. Daarom verdient het onderwerp ook aandacht in organisaties die er niet direct mee werken.
 
 ## Wat helpt professionals?
 
@@ -55,7 +55,7 @@ Professionals hebben vooral behoefte aan praktische informatie (Centrum voor Cri
 
 Uit de gesprekken blijkt vooral een behoefte aan **handelingszekerheid**: niet alleen weten wat huwelijksdwang is, maar ook hoe je handelt in een concrete situatie. Waar kun je terecht als je twijfelt? Welke organisatie kan meedenken? Hoe voorkom je dat iemand onbedoeld in een onveiligere situatie komt? En wanneer schakel je gespecialiseerde hulp in?
 
-Informatie moet laagdrempelig en makkelijk te vinden zijn, bij voorkeur via organisaties die dicht bij de hulpverleners staan (CCV, persoonlijke communicatie, [AANVULLEN: datum van het contact]). Professionals hebben vaak weinig tijd voor lange documenten. Korte teksten, duidelijke tussenkoppen en praktische voorbeelden helpen. Ook vanuit het LKHA is aangegeven dat een website met duidelijke informatie en praktische handvatten zou helpen (LKHA, persoonlijke communicatie, [AANVULLEN: datum van het contact]).
+Informatie moet laagdrempelig en makkelijk te vinden zijn, bij voorkeur via organisaties die dicht bij de hulpverleners staan (CCV, persoonlijke communicatie, [AANVULLEN: datum van het contact]). Professionals hebben vaak weinig tijd voor lange documenten. Korte teksten, duidelijke tussenkoppen en praktische voorbeelden helpen. Ook het LKHA gaf aan dat een lijst met vragen of tips over uitbuiting zou helpen. Het LKHA denkt zelf ook na over een duidelijk handvat voor professionals (LKHA, persoonlijke communicatie, 5 november 2026).
 
 Een website vervangt geen training of persoonlijk advies. Het LKHA geeft informatie, advies en ondersteuning, en ook trainingen en workshops ([Rijksoverheid, z.d.](bron:rijksoverheid-huwelijksdwang)). Juist de combinatie kan waardevol zijn: de website als eerste, laagdrempelige kennismaking, en deskundigen voor ingewikkelde situaties.
 
@@ -63,4 +63,4 @@ Een website vervangt geen training of persoonlijk advies. Het LKHA geeft informa
 
 Op basis van deze knelpunten biedt deze site een [vragenwijzer](pagina:vragenwijzer), deze kennisbank, tips voor het [gesprek](pagina:gesprek), de [route en vervolgstappen](pagina:route) per werkveld en [oefencasussen](pagina:oefencasussen). Zo'n hulpmiddel kan helpen bij het herkennen en doorverwijzen, maar kan niet zelf bepalen of er juridisch sprake is van mensenhandel.
 
-Het onderzoek naar de werkwijze van professionals is nog niet klaar. Er zijn vervolggesprekken gepland met onder andere Veilig Thuis, de politie, Femmes for Freedom en Humanitas ESSM. [AANVULLEN: uitkomsten van de vervolggesprekken]
+Het onderzoek steunt op een klein aantal gesprekken: met het LKHA, CoMensha, een professional in de jeugdhulp en een politiemedewerker. Ook het CCV gaf een reactie. De ervaringen van Veilig Thuis, Femmes for Freedom en Humanitas ESSM zijn nog niet meegenomen. Op een online vragenlijst voor professionals kwamen geen reacties. De knelpunten hierboven zijn daarom een eerste beeld.

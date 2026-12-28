@@ -1,6 +1,6 @@
 # Beslisregels van de vragenwijzer
 
-**Concept, te toetsen door een juridisch expert.** Juridische stand: 21 december 2026.
+**Concept, te toetsen door een juridisch expert.** Juridische stand: 28 december 2026.
 
 De vragenwijzer geeft een indicatie voor het gesprek en het overleg met een deskundige. Hij geeft geen juridisch oordeel.
 
@@ -46,7 +46,14 @@ Voorbeelden van regel 3: zonder werk of diensten (W0 nee) en zonder onbekend voo
 
 ## Deel B: status per onderdeel
 
-Elk onderdeel krijgt de status **aanwijzing**, **onbekend** of **geen**. Bij werk en diensten, controle, afhankelijkheid en weggaan is er één overkoepelende vraag (W0, C0, D0, G0). De signalen staan bij de vraag (`signalen`): W1–W4, C1–C5, D1–D4 en G1–G2. Ja als minstens één signaal klopt, nee als geen enkel signaal klopt, anders "weet ik niet". Dat geeft dezelfde status als de signalen los, zoals in versie 0.1.
+Elk onderdeel krijgt de status **aanwijzing**, **onbekend** of **geen**. Bij werk en diensten, controle, afhankelijkheid en weggaan is er één overkoepelende vraag (W0, C0, D0, G0). De signalen staan bij de vraag (`signalen`): W1–W4, C1–C7, D1–D5 en G1–G2. Ja als minstens één signaal klopt, nee als geen enkel signaal klopt, anders "weet ik niet". Dat geeft dezelfde status als de signalen los, zoals in versie 0.1.
+
+**Nieuw in versie 0.3** (28 december 2026). De regels en de route zijn niet veranderd, alleen de signalen en de uitleg:
+- C6 (gedwongen zwangerschap, abortus of sterilisatie), C7 (misleiding) en D5 (schulden) zijn erbij gekomen;
+- W4 noemt ook iets op iemands naam zetten, en C5 ook chantage en geweld tegen familieleden;
+- de hint bij W6 zegt wat je kiest als je twijfelt of iets vrijwillig is;
+- bij A1, A2, A3, A4, W5, W6, V1, V2 en V3 staat een verzonnen voorbeeld. Geen voorbeeld lijkt op testcasus 2 of 3;
+- bij "mogelijk uitbuiting" staat dat je bij gedwongen seks met anderen altijd direct overlegt.
 
 | Onderdeel | Aanwijzing | Onbekend | Element / criterium |
 |---|---|---|---|
@@ -106,7 +113,7 @@ In versie 0.1 waren het steeds 29 vragen (zeven schermen). De antwoorden per cas
 
 - Klopt de drempel voor "sterk" (werk + twee middelen + voordeel of ernst)?
 - Moeten religieuze en informele huwelijken meetellen? Amendement 31 noemt "vergelijkbare relaties" alleen in de toelichting.
-- Is het verantwoord om de handeling (werven, overbrengen, huisvesten) niet apart te vragen?
+- Is het verantwoord om de handeling (werven, overbrengen, huisvesten) niet apart te vragen? Politie, het Openbaar Ministerie en de rechter toetsen de handeling apart. Dat staat ook op de site.
 - Regels (c) en (d): te ruim of te krap?
 - De route: is het verantwoord dat A3 alleen na ja of "weet ik niet" bij A1 komt, en V1 alleen na ja of "weet ik niet" bij W0?
-- De overkoepelende vragen (W0, C0, D0, G0): zijn de signalen erbij volledig genoeg?
+- De overkoepelende vragen (W0, C0, D0, G0): zijn de signalen erbij volledig genoeg, nu misleiding, zwangerschap en schulden erbij staan?

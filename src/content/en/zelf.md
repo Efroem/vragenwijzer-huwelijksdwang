@@ -1,5 +1,5 @@
 ---
-vertaaldVan: 0e7b9ec8d9
+vertaaldVan: 3e604f35e4
 titel: I need help myself
 kort: I need help
 intro: Do you have to marry someone you did not choose? Are you not allowed to divorce? Do you have to work for your partner or family without getting anything for it? You are not alone. There are people who can help you.
@@ -25,6 +25,10 @@ Answer the questions if you want to. The help that suits you best will then appe
 This is what the organisations say themselves:
 
 [[anoniem: veilig-thuis, lkha, fier, kindertelefoon]]
+
+## Are you afraid of losing your residence permit?
+
+Is there violence in your relationship or family? Then you may be able to get your own permit ([IND, 2025](bron:ind-2025)). Ask for help before you arrange anything. Call Veilig Thuis or the LKHA.
 
 ## Do you have to travel, or are you abroad?
 

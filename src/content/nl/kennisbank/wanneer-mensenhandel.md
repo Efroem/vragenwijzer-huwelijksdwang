@@ -24,7 +24,7 @@ Ook CoMensha benadrukt dat een gedwongen huwelijk op zichzelf niet automatisch o
 - **Middel:** dwang in brede zin, zoals (dreigen met) geweld, misleiding, chantage of misbruik van een kwetsbare positie.
 - **Doel:** uitbuiting.
 
-Bij volwassenen moet er sprake zijn van dwang of misleiding. Bij kinderen onder de 18 jaar is geen dwangmiddel nodig ([CoMensha, z.d.-b](bron:comensha-zd-b)). Meer hierover lees je bij [Wat is anders bij minderjarigen?](pagina:kennisbank/minderjarigen)
+Bij volwassenen moet er sprake zijn van dwang of misleiding. Bij kinderen onder de 18 jaar is geen dwangmiddel nodig ([CoMensha, z.d.-c](bron:comensha-zd-c)). Meer hierover lees je bij [Wat is anders bij minderjarigen?](pagina:kennisbank/minderjarigen)
 
 Bij een gedwongen huwelijk is er vaak al dwang. Dat betekent nog niet dat ook aan de andere voorwaarden voor mensenhandel is voldaan. Onderzoek daarom wat er precies met de persoon gebeurt en of er aanwijzingen zijn voor uitbuiting ([Bagó et al., 2025](bron:bago-2025); [United Nations Office on Drugs and Crime, 2020](bron:unodc-2020)).
 
@@ -41,7 +41,7 @@ In de toelichting bij wetsvoorstel 36 835 noemt de regering twee situaties waari
 1. **Uitbuiting die nauw samenhangt met het sluiten van het huwelijk.** Bijvoorbeeld: ouders dwingen hun kind met bedreiging of geweld te trouwen met een partner die zij hebben uitgekozen, en ontvangen daarvoor van die partner of diens familie een groot geldbedrag.
 2. **Uitbuiting na het huwelijk.** Bijvoorbeeld: de partner dwingt het slachtoffer tot een veelheid aan huishoudelijk werk in combinatie met opgelegde vrijheidsbeperkingen, of tot het verlenen van seksuele diensten.
 
-Bij de eerste situatie wegen de mate van dwang en de omvang van het economisch voordeel mee. Bij de tweede situatie kan worden aangesloten bij de beoordelingskaders voor arbeidsuitbuiting en seksuele uitbuiting ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)). Hoe de rechter uitbuiting beoordeelt, lees je bij [Hoe beoordeelt de rechter uitbuiting?](pagina:kennisbank/rechter-en-uitbuiting)
+Bij de eerste situatie wegen de mate van dwang en de omvang van het economisch voordeel mee. Bij de tweede situatie kan worden aangesloten bij de beoordelingskaders voor arbeidsuitbuiting en seksuele uitbuiting ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)). Vrijheidsbeperkingen zijn niet altijd nodig: ook zonder zulke beperkingen kan buitensporig veel huishoudelijk werk uitbuiting zijn ([*Kamerstukken I, 36547, F*, 2026](bron:kst-i-36547-f)). Hoe de rechter uitbuiting beoordeelt, lees je bij [Hoe beoordeelt de rechter uitbuiting?](pagina:kennisbank/rechter-en-uitbuiting)
 
 De dader hoeft het huwelijk niet zelf te hebben afgedwongen. Het slachtoffer kan ook door derden, zoals ouders, familie of de gemeenschap, tot het huwelijk zijn gedwongen ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)).
 

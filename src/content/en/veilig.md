@@ -1,5 +1,5 @@
 ---
-vertaaldVan: e95dcf2c05
+vertaaldVan: 0fbe05d8ee
 titel: Using this site safely
 kort: Using safely
 intro: Do you think someone is watching on your phone or computer? Here you can read how to use this site safely.
@@ -31,7 +31,9 @@ In the language menu you will find **More languages**. This opens the page in yo
 
 In a private window, your browser does not remember which websites you visit. Close the window when you are done.
 
-- **Chrome:** at the top right, click the three dots (More) and choose **New Incognito window**. Or press Ctrl + Shift + N (on a Mac: ⌘ + Shift + N) ([Google, z.d.-a](bron:google-zd-a)).
+- **Chrome (computer):** at the top right, click the three dots (More) and choose **New Incognito window**. Or press Ctrl + Shift + N (on a Mac: ⌘ + Shift + N) ([Google, z.d.-a](bron:google-zd-a)).
+- **Chrome (Android):** tap the three dots (More) and choose **New Incognito window** (*Openen in een nieuw incognitovenster*) ([Google, z.d.-a](bron:google-zd-a)).
+- **Samsung Internet:** at the bottom, tap the tabs icon, then **Turn on Secret mode** (*Geheime stand inschakelen*) and **Start**. Close all secret tabs afterwards; then the history is gone ([Samsung, 2022](bron:samsung-2022)).
 
 Note: websites and the network administrator can sometimes still see what you do. This applies, for example, at school or at work ([Google, z.d.-a](bron:google-zd-a)).
 
@@ -68,6 +70,14 @@ Firefox then deletes everything from that website, including saved passwords ([M
 +++ Firefox (Android)
 1. Tap the three dots and then **History**.
 2. Tap the cross (✕) next to the website you want to remove ([Mozilla, 2023](bron:mozilla-2023)).
++++
+
++++ Samsung Internet
+1. At the bottom right, tap the menu and then **Settings**.
+2. Tap **Personal browsing data** and then **Delete browsing data**.
+3. Choose what you want to clear and tap **Delete data** ([Samsung, 2026](bron:samsung-2026)).
+
+Note: this clears your whole history.
 +++
 
 +++ Microsoft Edge

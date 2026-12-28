@@ -1,17 +1,19 @@
 # Testrapport
 
-Stand: 23 december 2026 (versie 1.2.3: één test voor professionals en één technische test; werkwijzen per organisatie en browserstappen aangevuld, contactgegevens opnieuw gecontroleerd; vragenwijzer 0.2 als stroomschema: Nederlands, Engels en Arabisch volledig; Turks en Dari/Farsi de kernpagina's).
+Stand: 28 december 2026 (versie 1.3.0: de uitkomsten van de test met twee professionals en één technische tester verwerkt; een rij met talen in de pagina; voorbeelden bij negen vragen; vragenwijzer 0.3 met drie nieuwe signalen; uitleg over de wet, cijfers en contactgegevens bijgewerkt).
 
 ## Automatische tests
 
 | Test | Hoe | Resultaat |
 |---|---|---|
-| Beslisregels, route, data, vertalingen en overname | `npm test` (node:test) | 64 van 64 geslaagd |
-| E2e Chromium, desktop | `npm run test:e2e` (Playwright 1.66 + axe-core 4.14) | 210 van 210 geslaagd |
-| E2e Firefox, desktop | idem | 206 geslaagd, 4 overgeslagen |
-| E2e Chromium, mobiel (Pixel 7) | idem | 199 geslaagd, 11 overgeslagen |
+| Beslisregels, route, data, vertalingen en overname | `npm test` (node:test) | 65 van 65 geslaagd |
+| E2e Chromium, desktop | `npm run test:e2e` (Playwright 1.66 + axe-core 4.14) | 218 van 218 geslaagd |
+| E2e Firefox 162, desktop | idem, met een gewone Firefox (zie hieronder) | 210 geslaagd, 4 overgeslagen, 4 niet uit te voeren |
+| E2e Chromium, mobiel (Pixel 7) | idem | 207 geslaagd, 11 overgeslagen |
 
 Overgeslagen tests draaien bewust niet overal: de linkcontrole en de twee tests op 320 px alleen in Chromium, en de tests van het submenu met muis en toetsenbord niet op mobiel.
+
+**De vier tests die in Firefox niet konden draaien.** Voor versie 1.3.0 is een gewone Firefox gebruikt in plaats van de Firefox van Playwright. Daarin kan Playwright JavaScript niet uitzetten, de printweergave niet nabootsen en één toegankelijkheidsmeting niet afmaken. Drie van de vier tests falen daar ook op versie 1.2.3, die eerder wel slaagde met de Firefox van Playwright. De vierde is nieuw en gebruikt dezelfde functies. Los nagekeken in Firefox: het zoekveld van de kennisbank en de homepage zonder JavaScript werken. De printweergave is alleen in Chromium getest.
 
 **De e2e-tests controleren:**
 - **Per pagina** (alle 155 pagina's in vijf talen):
@@ -40,11 +42,13 @@ Overgeslagen tests draaien bewust niet overal: de linkcontrole en de twee tests 
   - de vragenwijzer werkt met alleen het toetsenbord;
   - "Opnieuw beginnen" wist alles;
   - de printweergave klopt;
+  - een voorbeeld staat onder de vraag en hoort voor een schermlezer bij de antwoorden; bij een vraag zonder voorbeeld staat het er niet;
   - axe vindt geen fouten op de vraag- en uitkomstschermen;
   - op 375 px staat "Waarom deze uitkomst?" als blokken onder elkaar, zonder zijwaarts schuiven in de tabel; op 1280 px is het een gewone tabel.
 - **Voorlezen** (met een nagebootste spraakfunctie, want in de testbrowsers zijn geen stemmen): "Stop met voorlezen" stopt echt, ook als de browser na het stoppen nog een "klaar" stuurt; alle stukken tekst worden achter elkaar voorgelezen; de knop toont steeds de juiste tekst en `aria-pressed`.
 - **Submenu's:** in elke taal opent elke knop zijn eigen submenu met de muis, binnen het scherm; met het toetsenbord opent het pijltje het submenu, en één keer Esc sluit het zonder de site te sluiten; op 375 px opent en sluit het pijltje; zonder JavaScript werken de knoppen als link; axe vindt geen fouten met een open submenu.
 - **Meer talen:** alle talen staan in de lijst; er gaat niets naar Google voor de klik op de knop; daarna opent dezelfde pagina in de gekozen taal.
+- **Rij met talen in de pagina:** op de homepage en de pagina's met hulp staat elke andere taal, met een link naar dezelfde pagina; "Meer talen" opent de taalkeuze in de kop zonder verzoek naar Google; zonder JavaScript staat die knop er niet, en op papier staat de rij er niet.
 - **Kennisbank:**
   - het zoekveld vindt ook woorden uit laag 3, zonder accenten en hoofdletters, en meldt het aantal gevonden onderwerpen;
   - bij geen resultaat staat er een melding; met een leeg veld staan alle 13 onderwerpen er weer;
@@ -60,6 +64,8 @@ Overgeslagen tests draaien bewust niet overal: de linkcontrole en de twee tests 
 - **Overdracht:** de losse vragenwijzer in `overdracht/vragenwijzer/` heeft alleen stijlen binnen `.vw`. Via file:// geven testcasus 2 en 3 de verwachte uitkomst, zonder externe verzoeken, fouten of axe-fouten.
 
 **De route** (`tests/unit/route.test.js`): voor alle combinaties van antwoorden in deel B (ja, nee of weet ik niet bij negen vragen), bij vier situaties in deel A en drie leeftijden, geeft de kortere route dezelfde uitkomst voor deel A en deel B en dezelfde meldingen als wanneer elke vraag gesteld zou worden. Ook met alleen de antwoorden op de route.
+
+**De voorbeelden** (`tests/unit/data.test.js`): een voorbeeld is kort, heeft geen bron of getal, en heeft geen vier woorden op rij die ook in testcasus 2 of 3 staan. Zo verklapt het de uitkomst niet.
 
 **De overname** (`tests/unit/overname.test.js`): de plugin (zip) is heel en heeft het juiste versienummer; elke pagina heeft inhoud en elke link gaat naar een pagina die bestaat; elke beheeractie controleert de rechten; de knoppen en afbeeldingen in de overnamehandleiding bestaan; het script voor de testformulieren maakt twee formulieren zonder e-mailadressen, met antwoorden die gelijk zijn aan de uitkomsten van de vragenwijzer.
 
@@ -92,8 +98,19 @@ De kernpagina's, testcasus 2 en 3, de organisaties, de hulpwijzer en (in het Eng
 
 Afwijkingen in betekenis, ontkenningen, getallen, telefoonnummers of tijden zijn niet gevonden. Op "Veilig gebruiken" staat in het Arabisch, Turks en Dari/Farsi bij elke menunaam van de browser ook de Nederlandse naam, omdat de menu's afhangen van de taal van de browser.
 
+## Test met mensen
+
+Het doel was een test met vijf professionals. **Dat is niet gehaald:** twee professionals uit het sociaal domein hebben de site getest (28 december 2026), en één tester met een technische achtergrond (december 2026, op een telefoon met Samsung Internet). De uitkomsten en de aanpassingen staan op de pagina "Hoe is deze site getoetst?" en in de handleiding voor de beroepsgroep ("Geëvalueerd").
+
+- **Techniek:** het submenu, een andere taal, de vragenwijzer, voorlezen en "Website sluiten" werkten op de telefoon.
+- **Niet overgenomen:** de technische tester vond "Website sluiten" overbodig. De knop blijft, omdat iemand soms snel van de site af moet kunnen.
+- **De aangepaste versie (1.3.0)** is nog niet opnieuw door mensen getest.
+
 ## Handmatig gecontroleerd
 
+- **Contactgegevens (28 december):** telefoonnummers, e-mailadressen en openingstijden van alle vijftien organisaties vergeleken met de eigen website. Alleen het adres van het contactformulier van het EMM is veranderd.
+- **Browserstappen (28 december):** Chrome voor Android (privé browsen) en Samsung Internet toegevoegd, volgens de hulppagina's van Google en Samsung. Niet geprobeerd op een telefoon. De knopnamen bij het wissen in Samsung Internet zijn vertaald uit het Engels.
+- **Screenshots (28 december):** de homepage (1280 px, en Arabisch op 390 px), "Ik heb zelf hulp nodig" (Nederlands op 390 en 320 px, Arabisch), "Hulp en contact" met de taalkeuze open, "Veilig gebruiken" (Dari/Farsi), de toetsingspagina (Nederlands en Arabisch) en vragen met een voorbeeld (Nederlands, Engels en Arabisch op 390 px).
 - **Contactgegevens (21 december):** elk telefoonnummer en e-mailadres van de vijftien organisaties staat nog op de eigen website; ook de openingstijden kloppen. Tijden op feestdagen toegevoegd bij Slachtofferhulp Nederland en Meld Misdaad Anoniem.
 - **Browserstappen (21 december):** Chrome en Firefox, op de computer en op Android, vergeleken met de hulppagina's van Google en Mozilla. Niet geprobeerd op een Android-telefoon.
 - **Screenshots (21 december):** de tabel met werkvelden (Nederlands, en Arabisch op mobiel), de uitkomst van de vragenwijzer voor de migratieketen en voor de politie, en "Veilig gebruiken" (Nederlands op mobiel, Dari/Farsi).
@@ -108,6 +125,8 @@ Afwijkingen in betekenis, ontkenningen, getallen, telefoonnummers of tijden zijn
 - **17 december, screenshots op 375 en 1280 px:** in het Arabisch de homepage, zelf hulp, de kennisbank en de uitkomst van testcasus 2; in het Dari/Farsi de homepage, zelf hulp en een kennisbankonderwerp (375 px) en de professionalpagina (1280 px); in het Turks de homepage (1280 px). De opmaak spiegelt van rechts naar links, de lettertypen laden, de pijlen wijzen de goede kant op en de knop "Website sluiten" staat in de hoek.
 
 ## De plugin op een testsite met WordPress
+
+Deze test is van versie 1.2.0. In versie 1.3.0 is de code van de plugin gelijk gebleven; de inhoud en de vragenwijzer zijn vernieuwd. Die versie is niet opnieuw op WordPress geprobeerd.
 
 Op 21 december, op een lege, lokale WordPress 7.2 in het Nederlands (thema Twenty Twenty-One), met PHP 8.3 en 7.4. Het menu had de drie knoppen van het LKHA, met al een pagina "Kennisbank" in het submenu.
 
@@ -148,17 +167,18 @@ Op 21 december, op een lege, lokale WordPress 7.2 in het Nederlands (thema Twent
 
 ## Testomgeving
 
-- Windows 11, Node 24.16, Playwright 1.66.
+- Tot en met versie 1.2.3: Windows 11, Node 24.16, Playwright 1.66.
+- Versie 1.3.0: Ubuntu 24.04, Node 22.24, Playwright 1.66, met Chromium en Firefox 162.
 - **Firefox:** de standaardinstallatie van Playwright startte hier niet (Windows-fout "afhankelijke assembly niet gevonden"). Firefox staat daarom in de projectmap: `PLAYWRIGHT_BROWSERS_PATH=0 npx playwright install firefox`. De Playwright-config gebruikt die versie automatisch als hij er staat.
 
 ## Nog te doen
 
 - **De plugin** op een testomgeving van het LKHA, met hun eigen thema.
 - **Edge:** staat niet op deze computer. De zip handmatig testen in Edge.
-- **Echte telefoon:** iPhone (Safari) en Android (Chrome), vooral de knop "Website sluiten" en voorlezen.
+- **Echte telefoon:** iPhone (Safari) en Android met Chrome, vooral de knop "Website sluiten" en voorlezen. Een tester probeerde alleen Samsung Internet.
 - **Voorlezen met een echte stem:** starten en stoppen werkt (met de hand geprobeerd op 21 december). Nog te proberen: Edge én Chrome, en een telefoon.
 - **Schermlezer:** NVDA (Windows) en VoiceOver (iPhone), de vragenwijzer van begin tot advies en "Ik heb zelf hulp nodig".
 - **Inhoud:**
   - de juridische toets van de beslisregels en van de kennisbank-onderwerpen over de wet en de rechtspraak;
-  - de toets met vijf professionals (testcasus 2 en 3).
+  - een test met meer professionals, uit verschillende werkvelden (testcasus 2 en 3). Het doel was vijf; twee hebben de site getest.
 - **Vertalingen:** laten nakijken door moedertaalsprekers. Ga daarbij ook na of de menunamen van de browsers op "Veilig gebruiken" kloppen in een browser in die taal.

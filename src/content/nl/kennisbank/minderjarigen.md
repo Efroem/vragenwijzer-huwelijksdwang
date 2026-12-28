@@ -14,7 +14,7 @@ beschrijving: Wat er juridisch en in de aanpak anders is als het (mogelijke) sla
 
 ## Geen middel nodig, wel het doel van uitbuiting
 
-Bij volwassenen is mensenhandel alleen strafbaar als er een middel is gebruikt, zoals dwang, geweld of misleiding. Bij kinderen onder de 18 is dat anders. Strafbaar is iedereen die een kind werft, vervoert, overbrengt, huisvest of opneemt met het oogmerk van uitbuiting, ook zonder middel ([CoMensha, z.d.-b](bron:comensha-zd-b); [*Wetboek van Strafrecht*, 1881, Artikel 273f](bron:wvsr)). Het oogmerk van uitbuiting moet er dus wel zijn.
+Bij volwassenen is mensenhandel alleen strafbaar als er een middel is gebruikt, zoals dwang, geweld of misleiding. Bij kinderen onder de 18 is dat anders. Strafbaar is iedereen die een kind werft, vervoert, overbrengt, huisvest of opneemt met het oogmerk van uitbuiting, ook zonder middel ([CoMensha, z.d.-c](bron:comensha-zd-c); [*Wetboek van Strafrecht*, 1881, Artikel 273f](bron:wvsr)). Het oogmerk van uitbuiting moet er dus wel zijn.
 
 Vanaf 1 april 2027 staat dit in een apart lid van artikel 273f: kinderhandel, met een maximale gevangenisstraf van vijftien jaar ([*Staatsblad 2026, 312*, 2026](bron:stb-2026-312)). Ook de Europese richtlijn tegen mensenhandel bepaalt dat bij kinderen geen middel nodig is ([Richtlijn (EU) 2024/1712, 2024](bron:richtlijn-2024-1712)).
 
@@ -30,7 +30,7 @@ Om in Nederland te trouwen, moeten beide partners minstens 18 jaar zijn. Is in h
 
 Huwelijksdwang kan grote gevolgen hebben voor de ontwikkeling, de vrijheid en de veiligheid van jongeren. Toch wordt het niet altijd op tijd herkend. Jongeren vinden het soms moeilijk om over hun situatie te praten. Ze zijn bijvoorbeeld bang voor de reactie van hun familie, voelen zich schuldig of weten niet waar ze terechtkunnen. Ook loyaliteit aan ouders en andere familieleden speelt mee. Daardoor kunnen signalen lang onopgemerkt blijven.
 
-Huwelijksdwang kan ook opduiken in werk dat er niet direct over gaat. In een gesprek voor het onderzoek achter deze site vertelde een professional uit de jeugdhulp over een meisje dat met spoed uit huis was geplaatst. In de eerste week op de crisisafdeling bleek dat zij bang was dat haar ouders haar zouden uithuwelijken (Enver, persoonlijke communicatie, [AANVULLEN: datum van het gesprek]). Je hoeft dus niet met huwelijksdwang bezig te zijn om ermee te maken te krijgen.
+Huwelijksdwang kan ook opduiken in werk dat er niet direct over gaat. In een gesprek voor het onderzoek achter deze site vertelde een professional uit de jeugdhulp over een meisje dat met spoed uit huis was geplaatst. In de eerste week op de crisisafdeling bleek dat zij bang was dat haar ouders haar zouden uithuwelijken (professional in de jeugdhulp, persoonlijke communicatie, [AANVULLEN: datum van het gesprek]). Je hoeft dus niet met huwelijksdwang bezig te zijn om ermee te maken te krijgen.
 
 ## Wat doe je?
 

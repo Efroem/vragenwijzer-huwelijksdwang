@@ -1,5 +1,5 @@
 ---
-vertaaldVan: 87b88ebfd6
+vertaaldVan: 3469a40916
 titel: Where is the line between exploitation and domestic violence?
 kort: Line with domestic violence
 volgorde: 4
@@ -38,7 +38,7 @@ The research behind this site describes two ways of looking at the line:
 - **From domestic violence:** look mainly at coercion, control and the lack of a real choice.
 - **From criminal law:** look at the work or services, the restrictions and the benefit for someone else, as the Supreme Court of the Netherlands (Hoge Raad) does.
 
-The [question guide](pagina:vragenwijzer) currently follows the criteria of the Hoge Raad. This is a draft that is still being tested by a legal expert. Financial benefit does not always have to be clear before you ask further. Many professionals think financial gain is necessary to speak of exploitation ([Expertisecentrum Mensenhandel en Mensensmokkel, 2024](bron:emm-2024)). That may be a reason why exploitation in a marriage is recognised less quickly.
+The [question guide](pagina:vragenwijzer) follows the criteria of the Hoge Raad. The rules are a draft and still have to be reviewed by a legal expert. Financial benefit does not always have to be clear before you ask further. Many professionals think financial gain is necessary to speak of exploitation ([Expertisecentrum Mensenhandel en Mensensmokkel, 2024](bron:emm-2024)). That may be a reason why exploitation in a marriage is recognised less quickly.
 
 ## Why the distinction matters
 

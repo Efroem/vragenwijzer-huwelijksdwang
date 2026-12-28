@@ -1,5 +1,5 @@
 ---
-vertaaldVan: 61ed89be02
+vertaaldVan: af24687841
 titel: How does the judge assess exploitation?
 kort: How the judge decides
 volgorde: 6
@@ -43,7 +43,7 @@ The research behind this site did not find a Dutch judgment in which a forced ma
 
 ## A civil case: what plays a part in whether someone chose freely?
 
-In a case before the Rechtbank Amsterdam (Amsterdam District Court) on 29 June 2022, a woman asked the judge to annul her marriage. She stated that she had been pressured to marry. Her husband was said to have put psychological pressure on her, isolated her from family members and put her in a dependent position. He was also said to have taken advantage of her vulnerability and restricted her contact with family, among other things by blocking contacts in her phone. According to the woman, her assets played a part in the marriage ([Rechtbank Amsterdam, 2022](bron:rb-amsterdam-2022)).
+In a case before the Rechtbank Amsterdam (Amsterdam District Court) on 29 June 2022, a woman asked the judge to declare her marriage void. She stated that she had been pressured to marry. Her husband was said to have put psychological pressure on her, isolated her from family members and put her in a dependent position. He was also said to have taken advantage of her vulnerability and restricted her contact with family, among other things by blocking contacts in her phone. According to the woman, her assets played a part in the marriage ([Rechtbank Amsterdam, 2022](bron:rb-amsterdam-2022)).
 
 The court ruled that the woman had not shown that she had married under coercion. So what she put forward was not established as proven ([Rechtbank Amsterdam, 2022](bron:rb-amsterdam-2022)).
 
@@ -51,4 +51,4 @@ Note: this is a civil case, not a criminal case. The judgment is not about human
 
 ## What does this mean for you?
 
-As a professional, you do not have to give a legal judgement. The points of the Hoge Raad do help you to ask the right questions: what does someone have to do, under what restrictions, and who benefits? The [question guide](pagina:vragenwijzer) uses these points. The rules of the question guide are a draft and are still being tested by a legal expert.
+As a professional, you do not have to give a legal judgement. The points of the Hoge Raad do help you to ask the right questions: what does someone have to do, under what restrictions, and who benefits? The [question guide](pagina:vragenwijzer) uses these points. The rules of the question guide are a draft and still have to be reviewed by a legal expert.

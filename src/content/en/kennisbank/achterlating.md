@@ -1,5 +1,5 @@
 ---
-vertaaldVan: 0ff5887503
+vertaaldVan: 468a5f0b2e
 titel: What is abandonment abroad?
 kort: Abandonment abroad
 volgorde: 12
@@ -31,6 +31,8 @@ Someone who is in another country without a network, money or valid papers is in
 ## Is it a criminal offence?
 
 Anyone who deliberately lures someone abroad in order to force them there, for example into a marriage, commits a criminal offence ([*Wetboek van Strafrecht*, 1881, Artikel 285c](bron:wvsr)).
+
+Leaving someone behind can also be punishable as coercion. In 2025, a man was sentenced to twelve months in prison, six of them suspended, for coercion. He left his wife behind in Syria and took her passport, phone, bank card and jewellery with him ([Rechtbank Zeeland-West-Brabant, 2025](bron:rb-zwb-2025)).
 
 ## What can you do?
 

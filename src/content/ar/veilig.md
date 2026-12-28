@@ -1,5 +1,5 @@
 ---
-vertaaldVan: e95dcf2c05
+vertaaldVan: 0fbe05d8ee
 titel: استخدم هذا الموقع بأمان
 kort: الاستخدام الآمن
 intro: هل تظن أن أحدًا يراقب هاتفك أو حاسوبك؟ هنا تقرأ كيف تستخدم هذا الموقع بأمان.
@@ -33,7 +33,9 @@ beschrijving: المغادرة السريعة لهذا الموقع، ومسح �
 
 في النافذة الخاصة لا يتذكر متصفحك المواقع التي تزورها. أغلق النافذة عندما تنتهي.
 
-- **Chrome:** انقر في أعلى اليمين على النقاط الثلاث (المزيد) واختر **نافذة التصفح المتخفي الجديدة** (Nieuw incognitovenster). أو اضغط على Ctrl + Shift + N (على جهاز Mac: ⌘ + Shift + N) ([Google, z.d.-a](bron:google-zd-a)).
+- **Chrome (الحاسوب):** انقر في أعلى اليمين على النقاط الثلاث (المزيد) واختر **نافذة التصفح المتخفي الجديدة** (Nieuw incognitovenster). أو اضغط على Ctrl + Shift + N (على جهاز Mac: ⌘ + Shift + N) ([Google, z.d.-a](bron:google-zd-a)).
+- **Chrome (Android):** اضغط على النقاط الثلاث (المزيد) واختر **فتح في نافذة تصفح متخفٍ جديدة** (Openen in een nieuw incognitovenster) ([Google, z.d.-a](bron:google-zd-a)).
+- **Samsung Internet:** اضغط في الأسفل على رمز علامات التبويب، ثم على **تشغيل الوضع السري** (Geheime stand inschakelen) ثم على **بدء** (Start). وأغلق بعد ذلك كل علامات التبويب السرية؛ فيختفي السجل ([Samsung, 2022](bron:samsung-2022)).
 
 انتبه: قد ترى المواقع ومسؤول الشبكة ما تفعله أحيانًا رغم ذلك. وينطبق هذا مثلًا في المدرسة أو في العمل ([Google, z.d.-a](bron:google-zd-a)).
 
@@ -70,6 +72,14 @@ beschrijving: المغادرة السريعة لهذا الموقع، ومسح �
 +++ Firefox (Android)
 1. اضغط على النقاط الثلاث ثم على **السجل** (Geschiedenis).
 2. اضغط على علامة ✕ بجانب الموقع الذي تريد حذفه ([Mozilla, 2023](bron:mozilla-2023)).
++++
+
++++ Samsung Internet
+1. اضغط في الأسفل على القائمة ثم على **الإعدادات** (Instellingen).
+2. اضغط على **بيانات التصفح الشخصية** (Persoonlijke browsegegevens) ثم على **حذف بيانات التصفح** (Browsegegevens verwijderen).
+3. اختر ما تريد مسحه واضغط على **حذف البيانات** (Gegevens verwijderen) ([Samsung, 2026](bron:samsung-2026)).
+
+انتبه: بهذا تمسح سجلك كله.
 +++
 
 +++ Microsoft Edge

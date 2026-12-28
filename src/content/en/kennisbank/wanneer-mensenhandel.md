@@ -1,5 +1,5 @@
 ---
-vertaaldVan: 2e528f97da
+vertaaldVan: d6bacdc7c0
 titel: When is a forced marriage human trafficking?
 kort: When is it human trafficking?
 volgorde: 2
@@ -25,7 +25,7 @@ CoMensha also stresses that a forced marriage does not in itself automatically f
 - **Means:** coercion in the broad sense, such as (threatening) violence, deception, blackmail or abuse of a vulnerable position.
 - **Purpose:** exploitation.
 
-For adults, there must be coercion or deception. For children under 18, no means of coercion is needed ([CoMensha, z.d.-b](bron:comensha-zd-b)). You can read more about this in [What is different for minors?](pagina:kennisbank/minderjarigen)
+For adults, there must be coercion or deception. For children under 18, no means of coercion is needed ([CoMensha, z.d.-c](bron:comensha-zd-c)). You can read more about this in [What is different for minors?](pagina:kennisbank/minderjarigen)
 
 With a forced marriage, there is often already coercion. That does not yet mean that the other conditions for human trafficking are also met. So find out what exactly is happening to the person and whether there are indications of exploitation ([Bagó et al., 2025](bron:bago-2025); [United Nations Office on Drugs and Crime, 2020](bron:unodc-2020)).
 
@@ -42,7 +42,7 @@ In the explanatory memorandum to bill 36 835, the government names two situation
 1. **Exploitation that is closely linked to entering the marriage.** For example: parents use threats or violence to force their child to marry a partner they have chosen, and receive a large sum of money for it from that partner or their family.
 2. **Exploitation after the marriage.** For example: the partner forces the victim to do a multitude of household work in combination with imposed restrictions on freedom, or to provide sexual services.
 
-In the first situation, the degree of coercion and the size of the economic benefit are weighed. In the second situation, the assessment frameworks for labour exploitation and sexual exploitation can be followed ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)). You can read how the judge assesses exploitation in [How does the judge assess exploitation?](pagina:kennisbank/rechter-en-uitbuiting)
+In the first situation, the degree of coercion and the size of the economic benefit are weighed. In the second situation, the assessment frameworks for labour exploitation and sexual exploitation can be followed ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)). Restrictions on freedom are not always needed: even without such restrictions, an excessive amount of household work can be exploitation ([*Kamerstukken I, 36547, F*, 2026](bron:kst-i-36547-f)). You can read how the judge assesses exploitation in [How does the judge assess exploitation?](pagina:kennisbank/rechter-en-uitbuiting)
 
 The perpetrator does not have to have forced the marriage themselves. The victim may also have been forced into the marriage by third parties, such as parents, family or the community ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)).
 

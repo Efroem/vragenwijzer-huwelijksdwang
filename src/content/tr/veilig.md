@@ -1,5 +1,5 @@
 ---
-vertaaldVan: e95dcf2c05
+vertaaldVan: 0fbe05d8ee
 titel: Bu siteyi güvenle kullan
 kort: Güvenli kullanım
 intro: Biri telefonuna ya da bilgisayarına bakıyor olabilir mi? Burada bu siteyi nasıl güvenle kullanacağını okuyabilirsin.
@@ -31,7 +31,9 @@ Dil menüsünde **daha fazla dil** seçeneği var. Bununla Google Çeviri bu say
 
 Gizli bir pencerede tarayıcın hangi web sitelerini ziyaret ettiğini hatırlamaz. İşin bitince pencereyi kapat.
 
-- **Chrome:** sağ üstteki üç noktaya (Diğer; Felemenkçe: Meer) tıkla ve **Yeni Gizli pencere**'yi (Felemenkçe: **Nieuw incognitovenster**) seç. Ya da Ctrl + Shift + N tuşlarına bas (Mac'te: ⌘ + Shift + N) ([Google, z.d.-a](bron:google-zd-a)).
+- **Chrome (bilgisayar):** sağ üstteki üç noktaya (Diğer; Felemenkçe: Meer) tıkla ve **Yeni Gizli pencere**'yi (Felemenkçe: **Nieuw incognitovenster**) seç. Ya da Ctrl + Shift + N tuşlarına bas (Mac'te: ⌘ + Shift + N) ([Google, z.d.-a](bron:google-zd-a)).
+- **Chrome (Android):** üç noktaya (Diğer; Felemenkçe: Meer) dokun ve **Yeni gizli pencerede aç**'ı (Felemenkçe: **Openen in een nieuw incognitovenster**) seç ([Google, z.d.-a](bron:google-zd-a)).
+- **Samsung Internet:** altta sekme simgesine dokun, sonra **Gizli modu aç**'a (Felemenkçe: **Geheime stand inschakelen**) ve **Başlat**'a (**Start**) dokun. Sonra tüm gizli sekmeleri kapat; o zaman geçmiş silinir ([Samsung, 2022](bron:samsung-2022)).
 
 Dikkat: web siteleri ve ağ yöneticisi ne yaptığını bazen yine de görebilir. Bu örneğin okulda ya da işyerinde geçerlidir ([Google, z.d.-a](bron:google-zd-a)).
 
@@ -68,6 +70,14 @@ Firefox o zaman o web sitesiyle ilgili her şeyi siler, kayıtlı parolaları da
 +++ Firefox (Android)
 1. Üç noktaya ve sonra **Geçmiş**'e (Felemenkçe: **Geschiedenis**) dokun.
 2. Silmek istediğin web sitesinin yanındaki çarpıya (✕) dokun ([Mozilla, 2023](bron:mozilla-2023)).
++++
+
++++ Samsung Internet
+1. Sağ altta menüye ve sonra **Ayarlar**'a (Felemenkçe: **Instellingen**) dokun.
+2. **Kişisel tarama verileri**'ne (**Persoonlijke browsegegevens**) ve sonra **Tarama verilerini sil**'e (**Browsegegevens verwijderen**) dokun.
+3. Neyi silmek istediğini seç ve **Verileri sil**'e (**Gegevens verwijderen**) dokun ([Samsung, 2026](bron:samsung-2026)).
+
+Dikkat: böylece tüm geçmişini silersin.
 +++
 
 +++ Microsoft Edge

@@ -1,12 +1,16 @@
 # Overdracht: inhoud en vragenwijzer voor WordPress
 
-Versie 1.2.3 van 23 december 2026. Deze map is gemaakt met `npm run overdracht` (na `npm run build`) en is bedoeld voor wie de inhoud in de WordPress-site van het LKHA plaatst.
+Versie 1.3.0 van 28 december 2026. Deze map is gemaakt met `npm run overdracht` (na `npm run build`) en is bedoeld voor wie de inhoud in de WordPress-site van het LKHA plaatst.
 
 ## Makkelijkste manier: de plugin
 
 Upload `wordpress/vragenwijzer-huwelijksdwang.zip` in WordPress (Plugins → Plugin toevoegen → Plugin uploaden) en volg de drie stappen in het scherm **Vragenwijzer**: pagina's maken, nakijken en online zetten, in het submenu zetten. De handleiding met schermafbeeldingen is `docs/OVERNEMEN.md` in de repository (ook als Word-bestand: "Overnemen op de website").
 
 De rest van dit bestand heb je alleen nodig als je de pagina's of de vragenwijzer **zonder plugin** wilt plaatsen, of de vormgeving wilt aanpassen.
+
+## Stand van de toets
+
+De site is op kleine schaal getest: door twee professionals (sociaal domein) en één tester met een technische achtergrond. Het doel was vijf professionals; dat is niet gehaald. Een juridisch expert heeft de inhoud nog niet beoordeeld. Wat er nog moet gebeuren, staat in `docs/OVERNEMEN.md` ("Wat is getest, en wat nog niet?").
 
 ## Wat staat waar
 

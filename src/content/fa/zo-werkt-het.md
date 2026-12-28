@@ -1,5 +1,5 @@
 ---
-vertaaldVan: 121842d745
+vertaaldVan: 02e55d0d93
 titel: راهنمای پرسش‌ها چطور کار می‌کند
 kort: چطور کار می‌کند
 ---

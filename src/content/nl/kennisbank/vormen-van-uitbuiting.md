@@ -12,12 +12,12 @@ beschrijving: Welke vormen van uitbuiting binnen een (gedwongen) huwelijk voorko
 ---
 
 ::: blok blok--let
-**Twee manieren van indelen.** In het onderzoek achter deze site worden de vormen op twee manieren beschreven. De ene manier volgt het strafrecht: daar zijn werk en diensten, seks en voordeel bij het huwelijk de vormen van uitbuiting, en zijn controle en afhankelijkheid het middel. De andere manier komt uit de hoek van huiselijk geweld en noemt ook economische, psychische en sociale uitbuiting. Deze site volgt voorlopig de indeling van het strafrecht. Dat is een concept: de projectgroep beslist er nog over.
+**Twee manieren van indelen.** Deze site volgt het strafrecht. Werk en diensten, seks en voordeel bij het huwelijk zijn vormen van uitbuiting. Ook iemands inkomen of bankpas afpakken kan financiële uitbuiting zijn ([*Kamerstukken II, 36835, nr. 31*, 2026](bron:kst-36835-31)). Controle, isolatie en psychische druk zijn meestal het middel: zo wordt iemand gedwongen of afhankelijk gehouden. In de hulpverlening heet dat vaak psychisch, sociaal of economisch geweld.
 :::
 
 ## Werk en diensten
 
-Iemand kan worden gedwongen om werk te doen zonder genoeg vrijheid om te weigeren. Binnen een gedwongen huwelijk kan iemand bijvoorbeeld onder druk worden gezet om voortdurend huishoudelijk werk te doen, voor familieleden te zorgen of zonder vergoeding mee te werken in een familiebedrijf. Volgens de regering gaat het om situaties waarin iemand door de huwelijkspartner wordt gedwongen tot een veelheid aan huishoudelijk werk in combinatie met opgelegde vrijheidsbeperkingen ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)). In voorbeelden uit internationaal onderzoek werden vrouwen en meisjes seksueel uitgebuit, en uitgebuit in huishoudelijk werk en in arbeid. In sommige gevallen ging het zelfs om bedelen en criminele activiteiten ([United Nations Office on Drugs and Crime, 2020](bron:unodc-2020)).
+Iemand kan worden gedwongen om werk te doen zonder genoeg vrijheid om te weigeren. Binnen een gedwongen huwelijk kan iemand bijvoorbeeld onder druk worden gezet om voortdurend huishoudelijk werk te doen, voor familieleden te zorgen of zonder vergoeding mee te werken in een familiebedrijf. Volgens de regering gaat het om situaties waarin iemand door de huwelijkspartner wordt gedwongen tot een veelheid aan huishoudelijk werk in combinatie met opgelegde vrijheidsbeperkingen ([*Kamerstukken II, 36835, nr. 3*, 2025](bron:kst-36835-3)). Vrijheidsbeperkingen zijn niet altijd nodig: ook zonder zulke beperkingen kan buitensporig veel huishoudelijk werk uitbuiting zijn ([*Kamerstukken I, 36547, F*, 2026](bron:kst-i-36547-f)). In voorbeelden uit internationaal onderzoek werden vrouwen en meisjes seksueel uitgebuit, en uitgebuit in huishoudelijk werk en in arbeid. In sommige gevallen ging het zelfs om bedelen en criminele activiteiten ([United Nations Office on Drugs and Crime, 2020](bron:unodc-2020)).
 
 Huishoudelijk werk doen is op zichzelf geen uitbuiting. Het gaat er niet alleen om hoeveel werk iemand doet, maar ook of iemand het kan weigeren. Gewone ruzie in een huwelijk, een ongelijke taakverdeling of een huwelijk waar iemand spijt van heeft, vallen er niet onder ([*Kamerstukken II, 36835, nr. 31*, 2026](bron:kst-36835-31)).
 
@@ -35,7 +35,7 @@ Een bruidsschat is niet altijd een teken van uitbuiting. In onderzoek onder prof
 
 ## Economische, psychische en sociale druk
 
-Het onderzoek achter deze site beschrijft ook economische, psychische en sociale vormen van uitbuiting. Voor de wet zijn dit meestal de middelen of beperkingen waarmee iemand wordt uitgebuit. Ze zijn wel belangrijk om te herkennen.
+Het onderzoek achter deze site beschrijft ook economische, psychische en sociale druk. Voor de wet is dat meestal het middel of de beperking waarmee iemand wordt uitgebuit. Het is wel belangrijk om die druk te herkennen.
 
 - **Economisch:** financiële afhankelijkheid wordt gebruikt om iemand te controleren of er voordeel uit te halen. Economisch geweld kan bestaan uit financiële controle (controle op inkomsten en uitgaven), financiële uitbuiting (geld van een ander gebruiken zonder diens instemming) en financiële manipulatie (iemand de toegang tot werk of school ontzeggen) ([Bouma et al., 2020](bron:bouma-2020)). Een ongelijke financiële verdeling is nog geen uitbuiting. Belangrijk is of er dwang en controle is en of iemand een reële keuze heeft.
 - **Psychisch:** voortdurende vernedering, bedreiging, intimidatie of manipulatie om iemand onder controle te houden. Iemand kan bijvoorbeeld onder druk worden gezet om in het huwelijk te blijven, of bang worden gemaakt om eigen keuzes te maken. Psychisch geweld is niet altijd zichtbaar voor de buitenwereld. Let daarom op terugkerende patronen en op de mate waarin iemand zelf keuzes kan maken.
@@ -45,4 +45,6 @@ Het Verdrag van Istanbul rekent economisch en psychologisch geweld tot huiselijk
 
 ## Hoe vaak komt het voor?
 
-Daarover zijn geen betrouwbare cijfers. Registraties van hulpverleningsorganisaties geven inzicht, maar geen volledig beeld van het werkelijke aantal gevallen ([Van Breevoort et al., 2026](bron:van-breevoort-2026)). Landelijke cijfers over uitbuiting specifiek binnen gedwongen huwelijken zijn er niet gevonden.
+Daar zijn weinig cijfers over. CoMensha registreerde in 2025 één poging tot uitbuiting van een gedwongen huwelijk. Het echte aantal kan hoger zijn ([CoMensha, z.d.-b](bron:comensha-zd-b)). Registraties van hulpverleningsorganisaties geven inzicht, maar geen volledig beeld van het werkelijke aantal gevallen ([Van Breevoort et al., 2026](bron:van-breevoort-2026)).
+
+Over huwelijksdwang is meer bekend. In 2025 kreeg Veilig Thuis er 435 adviesvragen en 245 meldingen over. Het LKHA kreeg dat jaar 97 meldingen over mensen in het buitenland, meestal over achterlating. Bij 18 meldingen ging het (ook) om huwelijksdwang. Je mag deze cijfers niet optellen, omdat één zaak bij twee organisaties bekend kan zijn ([*Aanhangsel Handelingen II 2026/27, nr. 11*, 2026](bron:ah-tk-2026-11)).

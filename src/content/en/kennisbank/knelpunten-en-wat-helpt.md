@@ -1,5 +1,5 @@
 ---
-vertaaldVan: 5aa1facc7b
+vertaaldVan: 8a9028845c
 titel: What problems do professionals run into, and what helps them?
 kort: Problems and what helps
 volgorde: 11
@@ -43,7 +43,7 @@ Victims do not always seek help quickly. Fear, stigma and shame play a role, and
 
 ### Forced marriage also occurs where you do not expect it
 
-Forced marriage can also come up in work that is not directly about it, such as youth care (professional in youth care, personal communication, [AANVULLEN: datum van het gesprek]). For example, a care worker knows well how to support a young person during a crisis placement, but knows less about the signs of forced marriage and the steps that go with it. A report may first be about a conflict in the family. Only when you ask further does it sometimes turn out that there is pressure to marry or that a trip is looming. That is why the subject also deserves attention in organisations that do not work with it directly.
+Forced marriage can also come up in work that is not directly about it, such as youth care (professional in youth care, personal communication, 21 November 2026). For example, a care worker knows well how to support a young person during a crisis placement, but knows less about the signs of forced marriage and the steps that go with it. A report may first be about a conflict in the family. Only when you ask further does it sometimes turn out that there is pressure to marry or that a trip is looming. That is why the subject also deserves attention in organisations that do not work with it directly.
 
 ## What helps professionals?
 

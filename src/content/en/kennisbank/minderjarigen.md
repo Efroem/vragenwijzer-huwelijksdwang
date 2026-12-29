@@ -1,5 +1,5 @@
 ---
-vertaaldVan: 7c7c91f5f7
+vertaaldVan: 446748d92a
 titel: What is different for minors?
 kort: Minors
 volgorde: 7
@@ -31,7 +31,7 @@ To marry in the Netherlands, both partners must be at least 18. Has a marriage b
 
 Forced marriage can have major consequences for the development, freedom and safety of young people. Even so, it is not always recognised in time. Young people sometimes find it hard to talk about their situation. For example, they are afraid of their family's reaction, feel guilty or do not know where to go. Loyalty to parents and other family members also plays a part. As a result, signs can go unnoticed for a long time.
 
-Forced marriage can also come up in work that is not directly about it. In a conversation for the research behind this site, a professional from youth care told of a girl who had been placed out of home urgently. In the first week on the crisis unit, it turned out that she was afraid her parents would marry her off (professional in youth care, personal communication, [AANVULLEN: datum van het gesprek]). So you do not have to be working on forced marriage to come across it.
+Forced marriage can also come up in work that is not directly about it. In a conversation for the research behind this site, a professional from youth care told of a girl who had been placed out of home urgently. In the first week on the crisis unit, it turned out that she was afraid her parents would marry her off (professional in youth care, personal communication, 21 November 2026). So you do not have to be working on forced marriage to come across it.
 
 ## What do you do?
 

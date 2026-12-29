@@ -42,7 +42,7 @@ Slachtoffers zoeken niet altijd snel hulp. Angst, stigma en schaamte spelen een 
 
 ### Huwelijksdwang komt ook voor waar je het niet verwacht
 
-Huwelijksdwang kan ook opduiken in werk dat er niet direct over gaat, zoals in de jeugdhulp (professional in de jeugdhulp, persoonlijke communicatie, [AANVULLEN: datum van het gesprek]). Een hulpverlener weet bijvoorbeeld goed hoe je een jongere steunt bij een crisisplaatsing, maar weet minder van de signalen van huwelijksdwang en de stappen die daarbij horen. Een melding kan eerst over een conflict in het gezin gaan. Pas als je doorvraagt, blijkt soms dat er druk is om te trouwen of dat er een reis dreigt. Daarom verdient het onderwerp ook aandacht in organisaties die er niet direct mee werken.
+Huwelijksdwang kan ook opduiken in werk dat er niet direct over gaat, zoals in de jeugdhulp (professional in de jeugdhulp, persoonlijke communicatie, 21 november 2026). Een hulpverlener weet bijvoorbeeld goed hoe je een jongere steunt bij een crisisplaatsing, maar weet minder van de signalen van huwelijksdwang en de stappen die daarbij horen. Een melding kan eerst over een conflict in het gezin gaan. Pas als je doorvraagt, blijkt soms dat er druk is om te trouwen of dat er een reis dreigt. Daarom verdient het onderwerp ook aandacht in organisaties die er niet direct mee werken.
 
 ## Wat helpt professionals?
 

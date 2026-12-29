@@ -37,7 +37,7 @@ Dit project onderzoekt hoe een website, ondersteund door sociale media, professi
 - welke kennis en ondersteuning hen helpen;
 - in hoeverre deze site daarbij helpt.
 
-We lazen wetten, Kamerstukken, rechtspraak en onderzoek. We spraken met CoMensha (30 september 2026), het LKHA (1 oktober en 5 november 2026), een professional in de jeugdhulp en een politiemedewerker. Ook het CCV gaf een reactie.
+We lazen wetten, Kamerstukken, rechtspraak en onderzoek. We spraken met CoMensha (30 september 2026), het LKHA (1 oktober en 5 november 2026), een professional in de jeugdhulp (21 november 2026) en een politiemedewerker (16 november 2026). Ook het CCV gaf een reactie.
 
 Drie professionals en één tester met een technische achtergrond probeerden de site. De uitkomsten staan bij [Hoe is deze site getoetst?](pagina:kennisbank/toetsing)
 

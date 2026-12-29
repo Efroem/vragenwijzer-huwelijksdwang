@@ -309,7 +309,7 @@ De inhoud is gebaseerd op:
 - wet- en regelgeving en parlementaire stukken (artikel 273f, 284 en 285c Sr; wetsvoorstel 36 835 en de amendementen);
 - rechtspraak, vooral de criteria van de Hoge Raad voor uitbuiting ([Hoge Raad, 2009](bron:hr-2009)) en mensenhandel binnen een huwelijk ([Hoge Raad, 2020](bron:hr-2020));
 - literatuur en beleidsdocumenten, onder andere [Bagó et al. (2025)](bron:bago-2025), [Van Breevoort et al. (2026)](bron:van-breevoort-2026) en [United Nations Office on Drugs and Crime (2020)](bron:unodc-2020);
-- praktijkkennis uit gesprekken met CoMensha (30 september 2026), het LKHA (1 oktober en 5 november 2026), een professional in de jeugdhulp ([AANVULLEN: datum van het gesprek]) en een politiemedewerker ([AANVULLEN: datum van het gesprek]). Ook het CCV gaf een reactie (9 december 2026).
+- praktijkkennis uit gesprekken met CoMensha (30 september 2026), het LKHA (1 oktober en 5 november 2026), een professional in de jeugdhulp (21 november 2026) en een politiemedewerker (16 november 2026). Ook het CCV gaf een reactie (9 december 2026).
 
 Elke bewering op de site heeft een bronverwijzing in APA. De beslisregels zijn per onderdeel gekoppeld aan een bestanddeel van mensenhandel en een criterium van de rechter. Waar de bronnen elkaar tegenspreken of waar iets onzeker is, staat dat op de site.
 

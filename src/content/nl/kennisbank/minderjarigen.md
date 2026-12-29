@@ -30,7 +30,7 @@ Om in Nederland te trouwen, moeten beide partners minstens 18 jaar zijn. Is in h
 
 Huwelijksdwang kan grote gevolgen hebben voor de ontwikkeling, de vrijheid en de veiligheid van jongeren. Toch wordt het niet altijd op tijd herkend. Jongeren vinden het soms moeilijk om over hun situatie te praten. Ze zijn bijvoorbeeld bang voor de reactie van hun familie, voelen zich schuldig of weten niet waar ze terechtkunnen. Ook loyaliteit aan ouders en andere familieleden speelt mee. Daardoor kunnen signalen lang onopgemerkt blijven.
 
-Huwelijksdwang kan ook opduiken in werk dat er niet direct over gaat. In een gesprek voor het onderzoek achter deze site vertelde een professional uit de jeugdhulp over een meisje dat met spoed uit huis was geplaatst. In de eerste week op de crisisafdeling bleek dat zij bang was dat haar ouders haar zouden uithuwelijken (professional in de jeugdhulp, persoonlijke communicatie, [AANVULLEN: datum van het gesprek]). Je hoeft dus niet met huwelijksdwang bezig te zijn om ermee te maken te krijgen.
+Huwelijksdwang kan ook opduiken in werk dat er niet direct over gaat. In een gesprek voor het onderzoek achter deze site vertelde een professional uit de jeugdhulp over een meisje dat met spoed uit huis was geplaatst. In de eerste week op de crisisafdeling bleek dat zij bang was dat haar ouders haar zouden uithuwelijken (professional in de jeugdhulp, persoonlijke communicatie, 21 november 2026). Je hoeft dus niet met huwelijksdwang bezig te zijn om ermee te maken te krijgen.
 
 ## Wat doe je?
 

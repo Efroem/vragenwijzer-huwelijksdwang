@@ -34,8 +34,8 @@ module.exports = {
   quickExitUrl: 'https://www.google.com/',
 
   // Versie en datum (staan in de voettekst en op "Over dit project").
-  versie: '1.3.1',
-  datum: '2026-12-28',
+  versie: '1.3.2',
+  datum: '2026-12-29',
 
   // Adres van de live site (voor de link in documenten; de site zelf gebruikt relatieve links).
   basisUrl: 'https://efroem.github.io/vragenwijzer-huwelijksdwang/',

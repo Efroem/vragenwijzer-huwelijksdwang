@@ -34,7 +34,7 @@ module.exports = {
   quickExitUrl: 'https://www.google.com/',
 
   // Versie en datum (staan in de voettekst en op "Over dit project").
-  versie: '1.3.3',
+  versie: '1.3.4',
   datum: '2026-12-29',
 
   // Adres van de live site (voor de link in documenten; de site zelf gebruikt relatieve links).

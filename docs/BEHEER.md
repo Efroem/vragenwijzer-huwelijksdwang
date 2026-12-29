@@ -1,6 +1,6 @@
 # Beheer van de website
 
-Technische handleiding voor wie de broncode onderhoudt: bouwen, teksten wijzigen, vertalen, de overdracht maken en publiceren. **Wil je de pagina's en de vragenwijzer alleen op de website van het LKHA zetten? Gebruik dan `docs/OVERNEMEN.md`;** daar heb je deze handleiding niet bij nodig. Dezelfde inhoud staat in de repository (`docs/BEHEER.md`) en als Word-bestand (Beheerhandleiding website) bij de oplevering.
+Technische handleiding voor wie de broncode onderhoudt: bouwen, teksten wijzigen, vertalen, de overdracht maken en publiceren. **Wil je de pagina's en de vragenwijzer alleen op de website van het LKHA zetten? Gebruik dan `docs/OVERNEMEN.md`;** daar heb je deze handleiding niet bij nodig. Dezelfde inhoud staat in de repository (`docs/BEHEER.md`) en als los document (Beheerhandleiding website) bij de oplevering.
 
 ## Opbouw
 

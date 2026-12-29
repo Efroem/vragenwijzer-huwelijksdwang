@@ -29,7 +29,7 @@ Praktijkproject van de minor Mensenhandel, Hogeschool Rotterdam, studiejaar 2026
 
 [[team]]
 
-Dit project onderzoekt hoe een website, ondersteund door sociale media, professionals kan helpen om te bepalen wanneer een gedwongen huwelijk ook uitbuiting en daarmee mensenhandel is. Daarvoor zijn vijf deelvragen onderzocht:
+Dit project onderzoekt wat professionals die met huwelijksdwang of mensenhandel werken nodig hebben om te kunnen bepalen wanneer er binnen een gedwongen huwelijk sprake is van uitbuiting, en daarmee mogelijk van mensenhandel. Daarvoor zijn vijf deelvragen onderzocht:
 
 - hoe huwelijksdwang en mensenhandel samenhangen;
 - welke vormen van uitbuiting voorkomen en waar de grens met huiselijk geweld ligt;

@@ -1,5 +1,5 @@
 ---
-vertaaldVan: 02dc9c0905
+vertaaldVan: d5ac8c59e1
 titel: About this project
 kort: About
 intro: This site is a prototype made by students of the Human Trafficking minor at Hogeschool Rotterdam.
@@ -30,7 +30,7 @@ Practical project of the Human Trafficking minor, Hogeschool Rotterdam, academic
 
 [[team]]
 
-This project examines how a website, supported by social media, can help professionals to determine when a forced marriage is also exploitation and therefore human trafficking. Five sub-questions were examined for this:
+This project examines what professionals who work with forced marriage or human trafficking need in order to determine when there is exploitation within a forced marriage, and therefore possibly human trafficking. Five sub-questions were examined for this:
 
 - how forced marriage and human trafficking are connected;
 - which forms of exploitation occur and where the line with domestic violence lies;

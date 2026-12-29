@@ -186,7 +186,10 @@ function tabel(rijen, ctx) {
   }
   const som = gewicht.reduce((a, b) => a + b, 0);
   const breedtes = gewicht.map((g) => Math.floor((g / som) * BREEDTE));
-  breedtes[breedtes.length - 1] += BREEDTE - breedtes.reduce((a, b) => a + b, 0);
+  // Een kolom is minstens 1200 breed, anders breekt een woord als "Mogelijk" af; de breedste kolom levert in.
+  const breedste = breedtes.indexOf(Math.max(...breedtes));
+  for (let k = 0; k < kolommen; k++) if (k !== breedste && breedtes[k] < 1200) breedtes[k] = 1200;
+  breedtes[breedste] += BREEDTE - breedtes.reduce((a, b) => a + b, 0);
   const rand = { style: BorderStyle.SINGLE, size: 4, color: 'B8C4CC' };
   return new Table({
     width: { size: BREEDTE, type: WidthType.DXA },

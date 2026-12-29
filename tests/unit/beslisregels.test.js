@@ -43,6 +43,20 @@ for (const c of casussen) {
   });
 }
 
+test('Waarschuwing bij geen aanwijzingen: alleen als deel A en deel B allebei "geen" zijn', () => {
+  for (const [naam, afwijkend, verwacht] of [
+    ['alles nee', {}, true],
+    ['deel A enkele', isJa('A1'), false],
+    ['deel A sterk', isJa('A1', 'A2'), false],
+    ['deel B mogelijk', isJa('W0', 'W6'), false]
+  ]) {
+    const u = beoordeel(antwoorden(afwijkend), data);
+    assert.equal(u.meldingen.geenAanwijzingen, verwacht, naam);
+    assert.equal(beoordeelAlles(antwoorden(afwijkend), data).meldingen.geenAanwijzingen, verwacht, naam);
+  }
+  for (const c of casussen) assert.equal(beoordeel(c.antwoorden, data).meldingen.geenAanwijzingen, false, `casus ${c.id}`);
+});
+
 test('Casus 1: controle doet niet mee zonder werk of voordeel (B3–B5 vallen weg)', () => {
   const u = beoordeel(casussen[0].antwoorden, data);
   assert.equal(u.onderdelen.werk.status, 'geen');

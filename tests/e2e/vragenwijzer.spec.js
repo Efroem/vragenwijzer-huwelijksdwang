@@ -56,6 +56,24 @@ test('Vooraf: noodscherm bij gevaar, kort pad bij een minderjarige, axe zonder f
   await expect(scherm(page)).toHaveAttribute('data-vw-vraag', 'A0');
 });
 
+test('Geen aanwijzingen bij deel A en deel B: waarschuwing om niet te stoppen, ook in het Engels en Arabisch', async ({ page }) => {
+  const alles = Object.fromEntries(vw.stappen.flatMap((s) => s.vragen || []).filter((id) => !vw.vragen[id].opties).map((id) => [id, 'nee']));
+  const antwoorden = Object.assign(alles, { P1: 'nee', P2: 'onderwijs', P3: 'volwassen', A0: 'officieel' });
+  for (const taal of ['nl', 'en', 'ar']) {
+    await page.goto(PAD.replace(/^nl/, taal));
+    await vulIn(page, antwoorden);
+    const res = page.locator('.vw-scherm .vw-resultaat');
+    await expect(res.nth(0)).toHaveClass(/vw-resultaat--geen/);
+    await expect(res.nth(1)).toHaveClass(/vw-resultaat--geen/);
+    const melding = page.locator('.vw-scherm .vw-melding--let');
+    await expect(melding).toHaveCount(1);
+    if (taal === 'nl') await expect(melding).toContainText(vw.uitkomst.geenAanwijzingen.titel.nl);
+    else await expect(melding).not.toContainText(vw.uitkomst.geenAanwijzingen.titel.nl);
+    expect(await axeFouten(page)).toEqual([]);
+    expect(await overloop(page)).toBeLessThanOrEqual(0);
+  }
+});
+
 test('Voorbeeld: staat onder de vraag en hoort bij de antwoorden, en is weg bij een vraag zonder voorbeeld', async ({ page }) => {
   await page.goto(PAD);
   await scherm(page).locator('[data-actie="begin"]').click();

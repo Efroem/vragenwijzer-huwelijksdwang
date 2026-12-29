@@ -44,6 +44,7 @@ De vormgeving is gebaseerd op de site van het Landelijk Knooppunt Huwelijksdwang
   - een voortgangsbalk per onderdeel;
   - een uitklapbaar "Waarom vragen we dit?" met bron;
   - bij negen vragen een kort voorbeeld, altijd zichtbaar (gevraagd door een tester);
+  - een waarschuwing als deel A en deel B allebei op "geen aanwijzingen" uitkomen (na de test: een professional kwam daar bij casus 3 op uit en zou niets doen);
   - een eigen printopmaak.
 
 ## Toegankelijkheid

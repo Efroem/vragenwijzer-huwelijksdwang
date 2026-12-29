@@ -28,7 +28,7 @@
  */
 (function (root) {
   var vragenwijzer = {
-    versie: '0.3.1',
+    versie: '0.3.2',
 
     // ------------------------------------------------------------------
     // Antwoordmogelijkheden
@@ -630,6 +630,10 @@
       zonderGedwongenHuwelijk: {
         titel: { nl: 'Ook zonder gedwongen huwelijk' },
         tekst: { nl: 'Uitbuiting binnen een huwelijk kan ook zonder gedwongen huwelijk mensenhandel zijn. De Hoge Raad bevestigde mensenhandel binnen een huwelijk ([Hoge Raad, 2020](bron:hr-2020)). De minister zei in de Eerste Kamer dat uitbuiting binnen een vrijwillig gesloten huwelijk ook onder de nieuwe wet kan vallen ([*Handelingen I 2026/27, nr. 01*, 2026](bron:handelingen-ek-2026-01)). Een wijziging die dit uitdrukkelijk in de wet zet, ligt nog bij de Eerste Kamer ([*Kamerstukken II, 36835, nr. 31*, 2026](bron:kst-36835-31)).' }
+      },
+      geenAanwijzingen: {
+        titel: { nl: 'Geen aanwijzingen? Stop dan nog niet' },
+        tekst: { nl: 'Kijk je antwoorden na. Koos je ergens "nee" terwijl je het niet zeker weet? Verander dat in "Weet ik (nog) niet". Dan verandert de uitkomst misschien. Blijf je je zorgen maken? Vraag dan advies aan Veilig Thuis of het LKHA. Dat kan ook bij twijfel ([LKHA, z.d.-a](bron:lkha-zd-a)).' }
       },
       art284: {
         titel: { nl: 'Huwelijksdwang is zelf strafbaar' },

@@ -344,8 +344,8 @@
     for (var k = 0; k < ids.length; k++) html += '<li><span class="vw-code" translate="no">' + esc(ids[k]) + '</span> ' + esc(t(D.vragen[ids[k]].kort)) + '</li>';
     return html + '</ul>';
   }
-  function melding(titel, tekst, punten) {
-    return '<section class="vw-melding">' + kop(3, t(titel)) + (tekst ? '<p>' + inline(t(tekst)) + '</p>' : '') + (punten ? lijst(punten) : '') + '</section>';
+  function melding(titel, tekst, punten, extra) {
+    return '<section class="vw-melding' + (extra ? ' vw-melding--let' : '') + '">' + kop(3, t(titel)) + (tekst ? '<p>' + inline(t(tekst)) + '</p>' : '') + (punten ? lijst(punten) : '') + '</section>';
   }
 
   function schermUitkomst() {
@@ -391,6 +391,7 @@
     html += '</section>';
 
     // Meldingen
+    if (u.meldingen.geenAanwijzingen) html += melding(U.geenAanwijzingen.titel, U.geenAanwijzingen.tekst, null, true);
     if (u.meldingen.zonderGedwongenHuwelijk) html += melding(U.zonderGedwongenHuwelijk.titel, U.zonderGedwongenHuwelijk.tekst);
     if (u.meldingen.art284) html += melding(U.art284.titel, U.art284.tekst);
     if (u.meldingen.buitenland) html += melding(U.buitenland.titel, null, U.buitenland.punten);

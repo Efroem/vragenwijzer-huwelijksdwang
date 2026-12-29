@@ -93,6 +93,7 @@ Bij mensenhandel van minderjarigen is geen middel nodig, wel het oogmerk van uit
 
 | Melding | Wanneer |
 |---|---|
+| Geen aanwijzingen? Stop dan nog niet: kijk je antwoorden na en vraag advies als je je zorgen blijft maken | deel A geen en deel B geen |
 | Ook zonder gedwongen huwelijk kan uitbuiting binnen een huwelijk mensenhandel zijn | deel B mogelijk of sterk, en deel A niet sterk (HR 2020; Eerste Kamer 22 september 2026; amendement 31 bij 36 835 nog in behandeling) |
 | Huwelijksdwang is strafbaar (art. 284 Sr) | deel A sterk en deel B geen |
 | Buitenland | A5 ja: LKHA en Nederland Wereldwijd; geen gesprek met de familie bij achterlating |

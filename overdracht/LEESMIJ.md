@@ -1,6 +1,6 @@
 # Overdracht: inhoud en vragenwijzer voor WordPress
 
-Versie 1.3.2 van 29 december 2026. Deze map is gemaakt met `npm run overdracht` (na `npm run build`) en is bedoeld voor wie de inhoud in de WordPress-site van het LKHA plaatst.
+Versie 1.3.3 van 29 december 2026. Deze map is gemaakt met `npm run overdracht` (na `npm run build`) en is bedoeld voor wie de inhoud in de WordPress-site van het LKHA plaatst.
 
 ## Makkelijkste manier: de plugin
 
@@ -10,7 +10,7 @@ De rest van dit bestand heb je alleen nodig als je de pagina's of de vragenwijze
 
 ## Stand van de toets
 
-De site is op kleine schaal getest: door drie professionals (sociaal domein) en één tester met een technische achtergrond. Het doel was vijf professionals; dat is niet gehaald. Een juridisch expert heeft de inhoud nog niet beoordeeld. Wat er nog moet gebeuren, staat in `docs/OVERNEMEN.md` ("Wat is getest, en wat nog niet?").
+De site is op kleine schaal getest: door vier professionals (sociaal domein, onderwijs of jeugdhulp) en één tester met een technische achtergrond. Het doel was vijf professionals; dat is niet gehaald. Een juridisch expert heeft de inhoud nog niet beoordeeld. Wat er nog moet gebeuren, staat in `docs/OVERNEMEN.md` ("Wat is getest, en wat nog niet?").
 
 ## Wat staat waar
 

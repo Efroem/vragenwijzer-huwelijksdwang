@@ -158,7 +158,7 @@ Een aanwijzing bij werk en diensten betekent: er is werk of er zijn diensten, en
 
 - **Geen juridisch oordeel.** De vragenwijzer ordent signalen. Of er juridisch sprake is van mensenhandel, beoordelen politie en justitie.
 - **Concept.** De beslisregels zijn gemaakt op basis van de wet, de rechtspraak en de memorie van toelichting, maar zijn nog niet getoetst door een juridisch expert. De regels staan in gewone taal op [Zo werkt de vragenwijzer](pagina:zo-werkt-het).
-- **Op kleine schaal getest.** Drie professionals en één tester met een technische achtergrond hebben de site getest. Dat is te weinig om te zeggen dat de site in de praktijk werkt (zie "Geëvalueerd").
+- **Op kleine schaal getest.** Vier professionals en één tester met een technische achtergrond hebben de site getest. Dat is te weinig om te zeggen dat de site in de praktijk werkt (zie "Geëvalueerd").
 - **De handeling wordt niet gevraagd.** Bij mensenhandel gaat het om een handeling (zoals werven, vervoeren of huisvesten), een middel en het doel van uitbuiting ([CoMensha, z.d.-c](bron:comensha-zd-c); [*Wetboek van Strafrecht*, 1881, Artikel 273f](bron:wvsr)). De vragenwijzer vraagt naar wat je als professional kunt zien en horen. De handeling beoordelen politie en justitie.
 - **Geen risicotaxatie.** De vragenwijzer zegt niets over hoe groot het gevaar is. Schat de risico's in met een deskundige, volgens de meldcode en de werkwijze van je organisatie.
 - **Geen vervanging van de meldcode of van advies.** De vragenwijzer helpt bij stap 1 en 2 van de meldcode (signalen in kaart brengen en overleggen). De stappen zelf blijven gelden ([Rijksoverheid, 2025](bron:rijksoverheid-meldcode)).
@@ -257,7 +257,7 @@ Op de pagina [Oefencasussen](pagina:oefencasussen) staan vijf verzonnen situatie
 3. Bekijk de uitkomst. Welke vragen zou je nog stellen? Wat zou je doen, en wie zou je bellen?
 4. Open daarna de uitwerking ("Bekijk de uitwerking"). Die geeft de verwachte uitkomst, de onderbouwing per onderdeel, de vragen die je nog zou stellen en de route.
 
-De casussen werken goed in een teamoverleg of intervisie. Laat ieder de casus eerst alleen doorlopen en bespreek daarna de verschillen in antwoorden. Casus 2 en 3 zijn de testcasussen. Daarmee hebben drie professionals de site getest.
+De casussen werken goed in een teamoverleg of intervisie. Laat ieder de casus eerst alleen doorlopen en bespreek daarna de verschillen in antwoorden. Casus 2 en 3 zijn de testcasussen. Daarmee hebben vier professionals de site getest.
 
 # Verantwoording: de zeven criteria
 
@@ -269,7 +269,7 @@ Het product sluit aan op het vraagstuk uit het praktijkonderzoek: wanneer is een
 
 ## Effectief en duurzaam
 
-De site draagt bij aan het tegengaan van mensenhandel doordat professionals signalen eerder herkennen, gerichter doorvragen en sneller de juiste organisatie inschakelen. Of dat in de praktijk zo werkt, is nog niet aangetoond. De drie professionals die de site hebben getest, vonden hem bruikbaar voor hun werk, maar de test was klein (zie "Geëvalueerd").
+De site draagt bij aan het tegengaan van mensenhandel doordat professionals signalen eerder herkennen, gerichter doorvragen en sneller de juiste organisatie inschakelen. Of dat in de praktijk zo werkt, is nog niet aangetoond. De vier professionals die de site hebben getest, vonden hem bruikbaar voor hun werk. Maar de test was klein, en hun uitkomst was vaak te laag (zie "Geëvalueerd").
 
 Duurzaam is het product doordat het makkelijk te beheren en over te dragen is:
 
@@ -294,9 +294,9 @@ Een professional kan de site zelfstandig gebruiken met deze handleiding, de uitl
 
 Met het LKHA is nog niet schriftelijk afgesproken of het de website overneemt. De website, de broncode, een pakket voor WordPress en een beheerhandleiding liggen klaar voor de overdracht. De groep wil die na januari 2027 met het LKHA bespreken.
 
-**Wat nog moet gebeuren.** Wie de site overneemt, moet weten dat de toets niet af is. Het doel was een test met vijf professionals. Dat is niet gehaald: drie professionals en één tester met een technische achtergrond hebben de site getest. Voordat de site in de praktijk wordt gebruikt, zijn dit de volgende stappen:
+**Wat nog moet gebeuren.** Wie de site overneemt, moet weten dat de toets niet af is. Het doel was een test met vijf professionals. Dat is niet gehaald: vier professionals en één tester met een technische achtergrond hebben de site getest. Voordat de site in de praktijk wordt gebruikt, zijn dit de volgende stappen:
 
-- laat meer professionals de site testen, uit verschillende werkvelden, met de aangepaste versie;
+- laat meer professionals de site testen, uit verschillende werkvelden, en kijk bij welke vraag de uitkomst te laag uitvalt;
 - laat een juridisch expert de beslisregels en de uitleg over de wet beoordelen;
 - laat moedertaalsprekers de vertalingen nakijken.
 
@@ -315,37 +315,42 @@ Elke bewering op de site heeft een bronverwijzing in APA. De beslisregels zijn p
 
 ## Geëvalueerd
 
-De site is op kleine schaal getest. Het doel was dat minstens vier van de vijf professionals twee fictieve casussen juist zouden beoordelen en de site bruikbaar zouden vinden, en dat een juridisch expert de inhoud zou goedkeuren. Dat doel is niet gehaald: er deden drie professionals mee, en een juridisch expert heeft de inhoud nog niet beoordeeld.
+De site is op kleine schaal getest. Het doel was dat minstens vier van de vijf professionals twee fictieve casussen juist zouden beoordelen en de site bruikbaar zouden vinden, en dat een juridisch expert de inhoud zou goedkeuren. Dat doel is niet gehaald. Er deden vier professionals mee. Eén van hen kwam bij beide casussen op alle verwachte uitkomsten. Een juridisch expert heeft de inhoud nog niet beoordeeld.
 
 **Wie hebben getest?**
 
-- **Drie professionals** uit het sociaal domein beoordeelden op 28 december 2026 met de vragenwijzer casus 2 en 3. Daarna vulden ze een vragenlijst in.
+- **Vier professionals** beoordeelden met de vragenwijzer casus 2 en 3. Daarna vulden ze een vragenlijst in. Drie werken in het sociaal domein (28 december 2026) en één in het onderwijs of de jeugdhulp (29 december 2026).
 - **Eén docent met een technische achtergrond** probeerde de site in december 2026 uit op een telefoon.
 
 We hebben meerdere pogingen gedaan om meer testers te bereiken. Het LKHA plaatste een oproep op LinkedIn en het verzoek is binnen die organisatie gedeeld. Ook deelde een van de groepsleden de site in het eigen netwerk. Voor technische feedback is de site voorgelegd aan docenten van de hogeschool, van wie er één heeft gereageerd.
 
 **Uitkomsten van de professionals**
 
-| Onderdeel | Verwacht | Prof. 1 | Prof. 2 | Prof. 3 |
-|---|---|---|---|---|
-| Casus 2, huwelijksdwang (deel A) | Sterk | Sterk | Enkele | Sterk |
-| Casus 2, uitbuiting (deel B) | Sterk | Mogelijk | Sterk | Sterk |
-| Casus 3, huwelijksdwang (deel A) | Sterk | Enkele | Sterk | Sterk |
-| Casus 3, uitbuiting (deel B) | Mogelijk | Mogelijk | Mogelijk | Mogelijk |
-| "De vragenwijzer is makkelijk te gebruiken" (1 tot 5) | | 4 | 4 | 5 |
-| "Na de uitkomst weet ik wat ik kan doen" (1 tot 5) | | 4 | 4 | 5 |
-| Bruikbaar voor het eigen werk (1 tot 5) | | 5 | 4 | 4 |
+| Onderdeel | Verwacht | Prof. 1 | Prof. 2 | Prof. 3 | Prof. 4 |
+|---|---|---|---|---|---|
+| Casus 2, huwelijksdwang (deel A) | Sterk | Sterk | Enkele | Sterk | Enkele |
+| Casus 2, uitbuiting (deel B) | Sterk | Mogelijk | Sterk | Sterk | Mogelijk |
+| Casus 3, huwelijksdwang (deel A) | Sterk | Enkele | Sterk | Sterk | Geen |
+| Casus 3, uitbuiting (deel B) | Mogelijk | Mogelijk | Mogelijk | Mogelijk | Geen |
+| "De vragenwijzer is makkelijk te gebruiken" (1 tot 5) | | 4 | 4 | 5 | 4 |
+| "Na de uitkomst weet ik wat ik kan doen" (1 tot 5) | | 4 | 4 | 5 | 5 |
+| Bruikbaar voor het eigen werk (1 tot 5) | | 5 | 4 | 4 | 5 |
 
-Bij uitbuiting kwamen de professionals in vijf van de zes gevallen op de verwachte uitkomst. Bij huwelijksdwang was dat in vier van de zes gevallen zo. Bij de technische test werkte alles wat is geprobeerd: het submenu, een andere taal, de vragenwijzer, voorlezen en de knop "Website sluiten".
+Bij uitbuiting kwamen de professionals in vijf van de acht gevallen op de verwachte uitkomst. Bij huwelijksdwang was dat in vier van de acht gevallen zo. In alle andere gevallen was de uitkomst te laag, nooit te hoog.
+
+Drie professionals noemden bij beide casussen een passende eerste stap. De vierde wilde bij casus 2 een gesprek voorstellen, maar zou bij casus 3 niets doen. Dat past niet bij die casus: het advies is daar verder vragen en overleggen. Toch gaf deze professional de site een 5 voor bruikbaarheid. Een goed cijfer betekent dus niet dat de uitkomst klopt.
+
+Bij de technische test werkte alles wat is geprobeerd: het submenu, een andere taal, de vragenwijzer, voorlezen en de knop "Website sluiten".
 
 **Wat is er daarna aangepast?**
 
 - De andere talen staan nu ook op de homepage en op de hulppagina's, omdat een professional ernaar moest zoeken.
 - Bij negen vragen staat nu een voorbeeld, omdat een professional dat miste.
 - Bij de eerste vraag van de vragenwijzer en op "Route en vervolgstappen" staat nu bij welke signalen je direct handelt. Een professional wilde meer aandacht voor acute veiligheid.
+- Bij de uitkomst "geen aanwijzingen" staat nu een waarschuwing: kijk je antwoorden na en vraag advies als je je zorgen blijft maken. Eén professional kwam daar bij casus 3 op uit.
 - De knop "Website sluiten" is gebleven. De technische tester vond hem niet nodig, maar iemand moet soms snel van de site af kunnen.
 
-**Wat zegt deze test niet?** Drie professionals uit één werkveld zijn te weinig om te zeggen dat de site in de praktijk werkt. De test geeft een eerste indruk. De aangepaste versie is nog niet opnieuw getest. Wat er nog moet gebeuren, staat bij "Overdraagbaar".
+**Wat zegt deze test niet?** Vier professionals uit twee werkvelden zijn te weinig om te zeggen dat de site in de praktijk werkt. De test geeft een eerste indruk. We weten niet bij welke vragen de uitkomst te laag uitviel. De waarschuwing bij "geen aanwijzingen" is nog niet getest. Wat er nog moet gebeuren, staat bij "Overdraagbaar".
 
 Daarnaast is de site automatisch getest: in verschillende browsers en op mobiel formaat, op toegankelijkheid en op privacy (geen cookies, opslag of externe verzoeken).
 

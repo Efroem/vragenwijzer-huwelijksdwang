@@ -1,4 +1,4 @@
-/*! Vragenwijzer huwelijksdwang en uitbuiting, versie 1.3.2 (29 december 2026). Alle stijlen staan binnen .vw. */
+/*! Vragenwijzer huwelijksdwang en uitbuiting, versie 1.3.3 (29 december 2026). Alle stijlen staan binnen .vw. */
 /* Gemaakt door scripts/overdracht.js uit src/assets/css/vragenwijzer.css en een deel van site.css. Letters: die van de eigen site. */
 .vw {
   --kleur-blauw: #1a6389;
@@ -162,6 +162,7 @@
 .vw-resultaat__titel { margin-block: .25rem .5rem; }
 .vw-resultaat > :last-child { margin-block-end: 0; }
 .vw-melding { background: var(--kleur-creme); border-inline-start: 4px solid var(--kleur-paars); padding: .75rem 1rem; margin-block: var(--ruimte-2); }
+.vw-melding--let { border-inline-start: 6px solid var(--kleur-goud); }
 .vw-melding h3 { margin-block-start: 0; font-size: 1.25rem; }
 .vw-melding > :last-child { margin-block-end: 0; }
 .vw-sectie { margin-block-start: var(--ruimte-4); }

@@ -1759,6 +1759,14 @@
       "nl": "Uitbuiting binnen een huwelijk kan ook zonder gedwongen huwelijk mensenhandel zijn. De Hoge Raad bevestigde mensenhandel binnen een huwelijk ([Hoge Raad, 2020](bron:hr-2020)). De minister zei in de Eerste Kamer dat uitbuiting binnen een vrijwillig gesloten huwelijk ook onder de nieuwe wet kan vallen ([*Handelingen I 2026/27, nr. 01*, 2026](bron:handelingen-ek-2026-01)). Een wijziging die dit uitdrukkelijk in de wet zet, ligt nog bij de Eerste Kamer ([*Kamerstukken II, 36835, nr. 31*, 2026](bron:kst-36835-31)).",
       "vertaling": "Exploitation within a marriage can be human trafficking even without a forced marriage. The Supreme Court confirmed human trafficking within a marriage ([Hoge Raad, 2020](bron:hr-2020)). In the Senate, the minister said that exploitation within a voluntarily entered marriage can also fall under the new law ([*Handelingen I 2026/27, nr. 01*, 2026](bron:handelingen-ek-2026-01)). A change that puts this explicitly in the law is still before the Senate ([*Kamerstukken II, 36835, nr. 31*, 2026](bron:kst-36835-31))."
     },
+    "uitkomst.geenAanwijzingen.titel": {
+      "nl": "Geen aanwijzingen? Stop dan nog niet",
+      "vertaling": "No indications? Do not stop yet"
+    },
+    "uitkomst.geenAanwijzingen.tekst": {
+      "nl": "Kijk je antwoorden na. Koos je ergens \"nee\" terwijl je het niet zeker weet? Verander dat in \"Weet ik (nog) niet\". Dan verandert de uitkomst misschien. Blijf je je zorgen maken? Vraag dan advies aan Veilig Thuis of het LKHA. Dat kan ook bij twijfel ([LKHA, z.d.-a](bron:lkha-zd-a)).",
+      "vertaling": "Check your answers. Did you choose \"No\" somewhere while you are not sure? Change that to \"I don't know (yet)\". The outcome may then change. Are you still worried? Then ask Veilig Thuis or the LKHA for advice. You can do this even if you are unsure ([LKHA, z.d.-a](bron:lkha-zd-a))."
+    },
     "uitkomst.art284.titel": {
       "nl": "Huwelijksdwang is zelf strafbaar",
       "vertaling": "Forced marriage is a criminal offence in itself"

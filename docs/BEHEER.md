@@ -151,7 +151,7 @@ Ging er iets mis? Draai de wijziging terug met `git revert <commit>` en push opn
 ## Checklist voor de overdracht
 
 **Inhoud en toetsing**
-- [ ] Meer professionals hebben de site getest, uit verschillende werkvelden. Stand op 28 december 2026: drie professionals (sociaal domein) en één tester met een technische achtergrond. **Het doel was vijf professionals; dat is niet gehaald.** Ook de versie die na de test is aangepast (1.3.1), is nog niet opnieuw getest. Werk na elke test de pagina "Hoe is deze site getoetst?" bij (`kennisbank/toetsing.md`, in elke taal).
+- [ ] Meer professionals hebben de site getest, uit verschillende werkvelden. Stand op 29 december 2026: vier professionals (drie uit het sociaal domein, één uit het onderwijs of de jeugdhulp) en één tester met een technische achtergrond. **Het doel was vijf professionals; dat is niet gehaald.** De waarschuwing bij "geen aanwijzingen" (versie 1.3.3) is nog niet getest. Werk na elke test de pagina "Hoe is deze site getoetst?" bij (`kennisbank/toetsing.md`, in elke taal).
 - [ ] De juridische toets van de beslisregels en van de kennisbank-onderwerpen over de wet en de rechtspraak is afgerond. De uitkomst staat in `src/data/vragenwijzer.js` en `docs/beslisregels.md`.
 - [ ] De juridische stand is bijgewerkt ("stand per …"), bijvoorbeeld na de inwerkingtreding van Stb. 2026, 312 op 1 april 2027 en na de behandeling van wetsvoorstel 36 835 in de Eerste Kamer.
 - [ ] Alle `[AANVULLEN]` en `[CONTROLEREN]` zijn opgelost (`npm run punten`).

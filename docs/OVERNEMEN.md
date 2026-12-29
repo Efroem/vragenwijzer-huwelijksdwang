@@ -16,25 +16,25 @@ Zo zet je de vragenwijzer en de pagina's op de WordPress-website van het LKHA. J
 Zet de pagina's pas online als dit klaar is:
 
 - [ ] Een juridisch expert heeft de vragenwijzer en de pagina's over de wet goedgekeurd. De beslisregels zijn nu een concept.
-- [ ] Meer professionals hebben de vragenwijzer getest. Tot nu toe zijn dat er drie; het doel was vijf (zie hieronder).
+- [ ] Meer professionals hebben de vragenwijzer getest. Tot nu toe zijn dat er vier; het doel was vijf (zie hieronder).
 - [ ] De telefoonnummers en openingstijden op "Hulp en contact" zijn opnieuw gecontroleerd.
 - [ ] Er is een reservekopie van de website.
 
 ## Wat is getest, en wat nog niet?
 
-Dit is de stand op 28 december 2026.
+Dit is de stand op 29 december 2026.
 
 | Onderdeel | Stand |
 |---|---|
-| Test door professionals | **Het doel was vijf professionals. Dat is niet gehaald.** Drie professionals uit het sociaal domein hebben de site getest, met twee verzonnen casussen. |
+| Test door professionals | **Het doel was vijf professionals. Dat is niet gehaald.** Vier professionals hebben de site getest, met twee verzonnen casussen: drie uit het sociaal domein en één uit het onderwijs of de jeugdhulp. |
 | Technische test | Eén tester met een technische achtergrond, op een telefoon. Daarnaast draaien er automatische tests. |
-| Aanpassingen na de test | De andere talen zijn beter te vinden, bij negen vragen staat een voorbeeld en er staat bij welke signalen je direct handelt. Deze aangepaste versie is nog niet opnieuw getest. |
+| Aanpassingen na de test | De andere talen zijn beter te vinden, bij negen vragen staat een voorbeeld en er staat bij welke signalen je direct handelt. Eén professional heeft de site met deze aanpassingen getest. Daarna kwam er een waarschuwing bij "geen aanwijzingen" bij. Die is nog niet getest. |
 | Juridische beoordeling | Nog niet gedaan. |
 | Vertalingen | Automatisch gemaakt. Moedertaalsprekers moeten ze nog nakijken. |
 
-Alle drie de professionals vonden de site bruikbaar voor hun werk. Maar drie testers uit één werkveld zijn te weinig om te zeggen dat de site in de praktijk werkt. De uitkomsten staan op de pagina "Hoe is deze site getoetst?".
+Alle vier de professionals vonden de site bruikbaar voor hun werk. Maar hun uitkomst was vaak te laag: bij uitbuiting klopte die in vijf van de acht gevallen, en bij huwelijksdwang in vier van de acht. Eén professional kwam bij casus 3 op "geen aanwijzingen" en zou niets doen. Vier testers zijn ook te weinig om te zeggen dat de site in de praktijk werkt. De uitkomsten staan op de pagina "Hoe is deze site getoetst?".
 
-**Advies:** laat meer professionals de site testen, uit andere werkvelden dan het sociaal domein. Laat hen casus 2 en 3 doorlopen (bij Oefencasussen) en vergelijk hun uitkomst met de uitwerking. Een vragenlijst staat klaar: zie "Voor het webbureau" onderaan.
+**Advies:** laat meer professionals de site testen, vooral uit andere werkvelden dan het sociaal domein. Laat hen casus 2 en 3 doorlopen (bij Oefencasussen) en vergelijk hun uitkomst met de uitwerking. Vraag hen de uitkomst op te slaan als pdf. Dan zie je bij welke vraag het misgaat. Een vragenlijst staat klaar: zie "Voor het webbureau" onderaan.
 
 ## Stap 0. Zet de plugin op de website
 

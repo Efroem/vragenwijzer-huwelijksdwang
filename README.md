@@ -19,7 +19,7 @@ Live: https://efroem.github.io/vragenwijzer-huwelijksdwang/
   - Indicatie voor (dreigende) huwelijksdwang (deel A) en uitbuiting (deel B).
   - Vervolgstappen per werkveld.
   - De beslisregels zijn een concept; zie `docs/beslisregels.md`.
-  - Getest door drie professionals en één tester met een technische achtergrond (december 2026). Een juridisch expert moet de inhoud nog beoordelen.
+  - Getest door vier professionals en één tester met een technische achtergrond (december 2026). Een juridisch expert moet de inhoud nog beoordelen.
 - **Privacy:**
   - geen cookies, opslag, tracking of externe verzoeken bij het laden;
   - knop "Website sluiten" en twee keer Esc;

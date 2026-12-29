@@ -391,6 +391,7 @@
       onderdelen: b.onderdelen,
       deelB: { uitkomst: b.uitkomst, redenen: b.redenen },
       meldingen: {
+        geenAanwijzingen: a.uitkomst === 'geen' && b.uitkomst === 'geen',
         zonderGedwongenHuwelijk: b.uitkomst !== 'geen' && a.uitkomst !== 'sterk',
         art284: a.uitkomst === 'sterk' && b.uitkomst === 'geen',
         buitenland: gesteld(r.buitenland) && antwoorden[r.buitenland] === 'ja'

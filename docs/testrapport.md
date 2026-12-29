@@ -1,19 +1,19 @@
 # Testrapport
 
-Stand: 29 december 2026 (versie 1.3.2: de datums van de gesprekken met de jeugdhulp en de politie ingevuld; verder gelijk aan 1.3.1: de uitkomsten van de test met drie professionals en één technische tester verwerkt; voorbeelden van acuut gevaar; de testbalk staat uit; een rij met talen in de pagina; voorbeelden bij negen vragen; vragenwijzer 0.3 met drie nieuwe signalen; uitleg over de wet, cijfers en contactgegevens bijgewerkt).
+Stand: 29 december 2026 (versie 1.3.3: een waarschuwing bij "geen aanwijzingen" en de uitkomsten van de vierde professional; versie 1.3.2: de datums van de gesprekken met de jeugdhulp en de politie; versie 1.3.1: de uitkomsten van de test met professionals en één technische tester verwerkt; voorbeelden van acuut gevaar; de testbalk staat uit; een rij met talen in de pagina; voorbeelden bij negen vragen; vragenwijzer 0.3 met drie nieuwe signalen; uitleg over de wet, cijfers en contactgegevens bijgewerkt).
 
 ## Automatische tests
 
 | Test | Hoe | Resultaat |
 |---|---|---|
-| Beslisregels, route, data, vertalingen en overname | `npm test` (node:test) | 67 van 67 geslaagd |
-| E2e Chromium, desktop | `npm run test:e2e` (Playwright 1.66 + axe-core 4.14) | 219 van 219 geslaagd |
-| E2e Firefox 162, desktop | idem, met een gewone Firefox (zie hieronder) | 211 geslaagd (één na een nieuwe poging), 4 overgeslagen, 4 niet uit te voeren (versie 1.3.1; daarna zijn alleen datums ingevuld) |
-| E2e Chromium, mobiel (Pixel 7) | idem | 208 geslaagd, 11 overgeslagen |
+| Beslisregels, route, data, vertalingen en overname | `npm test` (node:test) | 68 van 68 geslaagd |
+| E2e Chromium, desktop | `npm run test:e2e` (Playwright 1.66 + axe-core 4.14) | 220 van 220 geslaagd |
+| E2e Firefox 162, desktop | idem, met een gewone Firefox (zie hieronder) | 212 geslaagd, 4 overgeslagen, 4 niet uit te voeren |
+| E2e Chromium, mobiel (Pixel 7) | idem | 209 geslaagd, 11 overgeslagen |
 
 Overgeslagen tests draaien bewust niet overal: de linkcontrole en de twee tests op 320 px alleen in Chromium, en de tests van het submenu met muis en toetsenbord niet op mobiel.
 
-**De vier tests die in Firefox niet konden draaien.** Voor versie 1.3.0 is een gewone Firefox gebruikt in plaats van de Firefox van Playwright. Daarin kan Playwright JavaScript niet uitzetten, de printweergave niet nabootsen en één toegankelijkheidsmeting niet afmaken. Drie van de vier tests falen daar ook op versie 1.2.3, die eerder wel slaagde met de Firefox van Playwright. De vierde is nieuw en gebruikt dezelfde functies. Los nagekeken in Firefox: het zoekveld van de kennisbank en de homepage zonder JavaScript werken. De printweergave is alleen in Chromium getest.
+**De vier tests die in Firefox niet konden draaien.** Sinds versie 1.3.0 is een gewone Firefox gebruikt in plaats van de Firefox van Playwright. Daarin kan Playwright JavaScript niet uitzetten, de printweergave niet nabootsen en één toegankelijkheidsmeting niet afmaken. Drie van de vier tests falen daar ook op versie 1.2.3, die eerder wel slaagde met de Firefox van Playwright. De vierde is nieuw en gebruikt dezelfde functies. Los nagekeken in Firefox: het zoekveld van de kennisbank en de homepage zonder JavaScript werken. De printweergave is alleen in Chromium getest.
 
 **De e2e-tests controleren:**
 - **Per pagina** (alle 155 pagina's in vijf talen):
@@ -100,12 +100,13 @@ Afwijkingen in betekenis, ontkenningen, getallen, telefoonnummers of tijden zijn
 
 ## Test met mensen
 
-Het doel was een test met vijf professionals. **Dat is niet gehaald:** drie professionals uit het sociaal domein hebben de site getest (28 december 2026), en één tester met een technische achtergrond (december 2026, op een telefoon met Samsung Internet). De uitkomsten en de aanpassingen staan op de pagina "Hoe is deze site getoetst?" en in de handleiding voor de beroepsgroep ("Geëvalueerd").
+Het doel was een test met vijf professionals. **Dat is niet gehaald:** vier professionals hebben de site getest (drie uit het sociaal domein op 28 december 2026, één uit het onderwijs of de jeugdhulp op 29 december 2026), en één tester met een technische achtergrond (december 2026, op een telefoon met Samsung Internet). De uitkomsten en de aanpassingen staan op de pagina "Hoe is deze site getoetst?" en in de handleiding voor de beroepsgroep ("Geëvalueerd").
 
 - **Techniek:** het submenu, een andere taal, de vragenwijzer, voorlezen en "Website sluiten" werkten op de telefoon.
 - **Niet overgenomen:** de technische tester vond "Website sluiten" overbodig. De knop blijft, omdat iemand soms snel van de site af moet kunnen.
 - **Overgenomen:** bij de eerste vraag van de vragenwijzer (P1) en op "Route en vervolgstappen" staat bij welke signalen je direct handelt. Een professional vroeg daarom.
-- **De aangepaste versie (1.3.1 en 1.3.2)** is nog niet opnieuw door mensen getest.
+- **Overgenomen:** de vierde professional kwam bij casus 3 op "geen aanwijzingen" en zou niets doen. Bij die uitkomst staat nu een waarschuwing (versie 1.3.3).
+- **Nog niet getest door mensen:** de waarschuwing bij "geen aanwijzingen". De vierde professional testte toen versie 1.3.1 online stond.
 
 ## Handmatig gecontroleerd
 
@@ -169,7 +170,7 @@ Op 21 december, op een lege, lokale WordPress 7.2 in het Nederlands (thema Twent
 ## Testomgeving
 
 - Tot en met versie 1.2.3: Windows 11, Node 24.16, Playwright 1.66.
-- Versie 1.3.0 tot en met 1.3.2: Ubuntu 24.04, Node 22.24, Playwright 1.66, met Chromium en Firefox 162.
+- Versie 1.3.0 tot en met 1.3.3: Ubuntu 24.04, Node 22.24, Playwright 1.66, met Chromium en Firefox 162.
 - **Firefox:** de standaardinstallatie van Playwright startte hier niet (Windows-fout "afhankelijke assembly niet gevonden"). Firefox staat daarom in de projectmap: `PLAYWRIGHT_BROWSERS_PATH=0 npx playwright install firefox`. De Playwright-config gebruikt die versie automatisch als hij er staat.
 
 ## Nog te doen
